@@ -57,6 +57,15 @@ description: ELIXIR-UK Clubs and the ELIXIR Platforms, Communities and Focus Gro
       </a></li>
       {%- endfor %}
     </ul>
+    {%- if v.past.size > 0 %}
+    <details class="past-groups">
+      <summary>Past focus groups <span>{{ v.past.size }}</span></summary>
+      <p>Focus groups work on a topic for a set period, then close or become a Community. These are the closed ones UK members took part in.</p>
+      <ul>
+        {%- for r in v.past %}<li><a href="{{ r.href }}">{{ r.name }}</a>{% if r.leading %} <span class="lead-badge">UK co-led</span>{% endif %}</li>{% endfor %}
+      </ul>
+    </details>
+    {%- endif %}
   </div>
 </section>
 

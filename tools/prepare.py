@@ -2,7 +2,7 @@
 
     python3 tools/prepare.py
 
-Reads the content files, the directory records and the people; checks them; builds the
+Reads the content files, and the records and people from Baserow; checks them; builds the
 knowledge graph; resizes images; and writes:
   _data/gen/*.json           – what every page shows (the templates only print this)
   collections/_<kind>/*.md   – one small stub per generated page (members, services, people ...)
@@ -18,15 +18,17 @@ import shutil
 import sys
 
 from sitebuild.common import BASEURL, GEN, KINDS, REPORT, ROOT, STUBS, first_sentence, plain, slugify, write_json
-from sitebuild.content import load_directory, load_events, load_news, load_webpages
+from sitebuild import baserow
+from sitebuild.content import check_directory, load_events, load_news, load_webpages
 from sitebuild.graph import Graph
 from sitebuild.images import Images
-from sitebuild.people import load_people
+from sitebuild.people import from_sample
 from sitebuild.views import Views
 
 GENERATED = {          # stub folder -> layout
     'members': 'member', 'services': 'record', 'projects': 'record', 'collaborations': 'record', 'area': 'record',
     'activities': 'activity', 'people': 'person', 'newscats': 'news-list', 'eventtypes': 'event-list',
+    'opportunities': 'opportunity',
 }
 
 
@@ -36,9 +38,14 @@ def stub(folder, slug, layout, title):
 
 
 def main():
-    directory = load_directory()
     news, events, pages = load_news(), load_events(), load_webpages()
-    people = load_people(directory)
+    directory, people, tables = baserow.load()
+    if directory is None:
+        return finish()
+    check_directory(directory)
+    if os.environ.get('PEOPLE_SOURCE') == 'sample':
+        people = from_sample()
+        REPORT.warn('people', f'using {len(people)} INVENTED sample people (PEOPLE_SOURCE=sample) – never publish this build')
     if REPORT.errors:
         return finish()
 
@@ -47,7 +54,9 @@ def main():
     v = Views(directory, news, events, people, pages, graph, images)
     stats = v.stats()
 
-    out = {'site': {'header': v.header(), 'map': v.ukmap(), 'orbit': v.orbit(), 'stats': stats, 'baseurl': BASEURL}}
+    import yaml
+    funding = yaml.safe_load((ROOT / '_data/funding.yml').read_text()) or {}
+    out = {'site': {'grants': baserow.grants(tables, funding.get('grant_notes')), 'header': v.header(), 'map': v.ukmap(), 'orbit': v.orbit(), 'stats': stats, 'baseurl': BASEURL}}
     out['pages'] = {
         'home': v.home(stats), 'about': v.about(stats), 'activities': v.activities_index(), 'services': v.services_index(),
         'people': v.people_index(), 'news': v.news_list(news), 'events': v.event_list(events),
@@ -92,6 +101,12 @@ def main():
         vm['description'] = ', '.join(x for x in [plain(p['role']), plain(p['institution'])] if x) or None
         out['people'][p['id']] = vm
         stub('people', p['id'], 'person', f"{p['honorific']} {p['name']}".strip())
+    opps = tables['_opportunities']
+    out['pages']['opportunities'] = v.opportunities_index(opps)
+    out['opportunities'] = {}
+    for o in opps:
+        out['opportunities'][o['slug']] = v.opportunity(o)
+        stub('opportunities', o['slug'], 'opportunity', o['title'])
     out['news'] = {n['slug']: v.story(n) for n in news}
     out['events'] = {e['slug']: v.event(e) for e in events}
     out['webpages'] = {pg['slug']: v.webpage(pg) for pg in pages}

@@ -187,16 +187,10 @@ collections:
           - { label: Note at the top of the Projects page, name: projects_note, widget: text }
           - { label: Grants heading, name: grants_title, widget: string }
           - { label: Grants introduction, name: grants_intro, widget: text }
-          - label: Grants
-            name: grants
-            widget: list
-            summary: "{{years}} – {{title}}"
-            hint: "Newest first"
+          - label: Notes under grants
+            name: grant_notes
+            widget: object
+            hint: "The grants come from Baserow (Projects rows with Coordination office grant ticked). A note is keyed by the grant title as shown."
             fields:
-              - { label: Years, name: years, widget: string, hint: "e.g. 2025–2030" }
-              - { label: Grant title, name: title, widget: string }
-              - { label: Funder, name: funder, widget: string }
-              - { label: Reference, name: reference, widget: string, required: false, default: "" }
-              - { label: Value, name: value, widget: string, hint: "e.g. £582,025" }
-              - { label: Note shown under the title, name: note, widget: string, required: false, default: "" }
-              - { label: Baserow row ids (never shown), name: baserow, widget: string, required: false, default: "" }
+              - { label: ELIXIR-UK coordination office, name: ELIXIR-UK coordination office, widget: string, required: false }
+              - { label: Delivering ELIXIR-UK, name: Delivering ELIXIR-UK, widget: text, required: false }

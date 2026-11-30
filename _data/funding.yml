@@ -1,8 +1,8 @@
 # How ELIXIR-UK is funded – shown on /about/ (#funding). projects_note is shown at the top of /projects/.
 # Text fields are Markdown. Edit in /admin/ (Site settings › Funding) or here.
-# Every grant needs all seven keys; leave a value empty ("") rather than deleting the key.
-# "check" is never shown on the site: it lists values that come from public sources (UKRI, BBSRC, papers) and need checking
-# and need checking against the award letters before launch. Empty it once checked.
+# The grants themselves (years, references, values) come from Baserow: Projects rows with "Coordination office grant"
+# ticked. Rows titled "Name – part" with the same Name show as one line. grant_notes adds a line under a grant,
+# keyed by the title as shown on the site.
 
 title: How we are funded
 lede: >-
@@ -27,7 +27,7 @@ ways:
       coordination and engagement: bringing UK people, services and training into ELIXIR, and channelling
       funding calls, projects and collaborations from the UK and Europe to member organisations through
       opportunities, visits, bursaries, Clubs and the Ambassadors Programme.
-    link: { label: Find opportunities, href: "https://elixiruknode.org/opportunities/" }
+    link: { label: Find opportunities, href: "/opportunities/" }
   - title: Our members' projects
     body: >-
       Members are funded for their work in ELIXIR through projects: ELIXIR projects paid for from
@@ -46,46 +46,8 @@ grants_intro: >-
   BBSRC grants that have funded ELIXIR-UK's coordination, newest first. Figures from UKRI Gateway to
   Research.
 
-grants:
-  - years: "2025–2030"
-    title: ELIXIR-UK coordination office
-    funder: BBSRC
-    reference: UKRI1384
-    value: £2,378,911
-    note: Lead research organisation Earlham Institute.
-    baserow: "136"
-  - years: "2022–2024"
-    title: ELIXIR-UK Coordination Office
-    funder: BBSRC
-    reference: BB/X011100/1
-    value: £582,025
-    note: ""
-    baserow: "137"
-  - years: "2017–2019"
-    title: "European Partnering Award: ELIXIR – Broadening UK Participation"
-    funder: BBSRC
-    reference: BB/P026001/1
-    value: £20,216
-    note: ""
-    baserow: "140"
-  - years: "2016–2022"
-    title: ELIXIR-UK Coordination Office
-    funder: BBSRC
-    reference: BB/P017193/1
-    value: £767,420
-    note: ""
-    baserow: "138"
-  - years: "2016–2017"
-    title: ELIXIR-UK Coordination Office – institute project
-    funder: BBSRC
-    reference: BBS/E/T/000GP081
-    value: £5,285
-    note: ""
-    baserow: "139"
-  - years: "2014–2018"
-    title: Delivering ELIXIR-UK
-    funder: BBSRC
-    reference: BB/L005026/1, BB/L005042/1, BB/L005050/1, BB/L005069/1, BB/L005069/2, BB/L005077/1, BBS/E/T/000GP021
-    value: £1,880,764 in total
-    note: Seven linked grants to the Earlham Institute (then TGAC), EMBL-EBI and the universities of Birmingham, Edinburgh, Manchester and Oxford, which set up the Node and its training coordination role.
-    baserow: "141–147"
+grant_notes:
+  ELIXIR-UK coordination office: Lead research organisation Earlham Institute.
+  Delivering ELIXIR-UK: >-
+    Seven linked grants to the Earlham Institute (then TGAC), EMBL-EBI and the universities of Birmingham,
+    Edinburgh, Manchester and Oxford, which set up the Node and its training coordination role.

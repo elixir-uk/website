@@ -18,7 +18,7 @@
     { "heading": "Join in", "links": [
       { "label": "Join an event", "href": "/events/" },
       { "label": "Find a community", "href": "/activities/" },
-      { "label": "Find opportunities", "href": "https://elixiruknode.org/opportunities/" },
+      { "label": "Find opportunities", "href": "/opportunities/" },
       { "label": "Get your service endorsed", "href": "/services/" }
     ]},
     { "heading": "Contact us", "links": [

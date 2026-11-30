@@ -1,0 +1,19 @@
+// Pages: opportunities list and a single opportunity – applies only there
+:where(.pg-opportunities) {
+  .opps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: var(--s4); }
+  .opps li { display: flex; }
+  .opp { flex: 1; gap: var(--s3); }
+  .opp__text { font-size: var(--fs-sm); line-height: 1.5; flex: 1; }
+  .opp__facts { display: flex; flex-direction: column; gap: 2px; padding-top: var(--s3); border-top: 1px solid var(--border); font-size: var(--fs-xs); }
+  .opp__facts b { display: inline-block; min-width: 4.5rem; color: var(--navy); }
+  .opps-none { max-width: 44rem; }
+  .opps-past summary { display: flex; align-items: baseline; gap: var(--s3); cursor: pointer; list-style: none; margin-bottom: var(--s6); }
+  .opps-past summary::-webkit-details-marker { display: none; }
+  .opps-past summary::before { content: "+"; font-weight: 700; color: var(--orange-text); font-size: 1.5rem; }
+  .opps-past[open] summary::before { content: "–"; }
+  .opps-past summary span { color: #5b6770; }
+}
+:where(.pg-opportunity) {
+  .opp-closed { margin: 0 0 var(--s6); padding: var(--s3) var(--s4); border-left: 4px solid var(--orange); background: var(--grey-light); font-size: var(--fs-sm); }
+  .glance .btn { margin-top: var(--s5); }
+}

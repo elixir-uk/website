@@ -16,7 +16,6 @@ from .people import is_current
 HOME = load_json(DATA / 'home.json')
 LABELS_SVC = load_json(DATA / 'service-labels.json')
 LOCATIONS = load_json(DATA / 'member-locations.json')
-CORRECTIONS = load_json(DATA / 'corrections.json')
 NAV = load_json(DATA / 'navigation.json')
 SINGULAR = {'services': 'Service', 'members': 'Member', 'projects': 'Project', 'activities': 'Activity', 'collaborations': 'Collaborator', 'area': 'Thematic area'}
 PLURAL = {'services': 'Services', 'members': 'Members', 'projects': 'Projects', 'activities': 'Communities of practice', 'collaborations': 'Collaborations', 'area': 'Thematic areas'}
@@ -65,8 +64,11 @@ def is_upcoming(e):
 
 class Views:
     def __init__(self, directory, news, events, people, pages, graph, images):
-        self.d, self.news, self.events, self.people, self.pages, self.g, self.img = directory, news, events, people, pages, graph, images
+        self.news, self.events, self.people, self.pages, self.g, self.img = news, events, people, pages, graph, images
         self.rec = {k: {r['slug']: r for r in directory[k]} for k in KINDS}
+        # Past focus groups keep their own pages but leave the lists, counts and the home page
+        self.past_acts = sorted([a for a in directory['activities'] if a['status'] == 'Past'], key=lambda r: plain(r['name']).lower())
+        self.d = {**directory, 'activities': [a for a in directory['activities'] if a['status'] != 'Past']}
         self.news_by = {n['slug']: n for n in news}
         self.events_by = {e['slug']: e for e in events}
         self.people_by = {p['id']: p for p in people}
@@ -154,7 +156,7 @@ class Views:
         """Who is involved in a record, split into leads and everyone else – each person once."""
         pool = [p for p in self.people if (p['status'] != 'Alumni' if kind == 'collaborations' else is_current(p))]
         linked = set(self.g.links(kind, r['slug']).get('people', []))
-        removed = set(CORRECTIONS.get('removeLeads', {}).get(r['slug'], []))
+        removed = set()
 
         def is_lead(p):
             return p['id'] not in removed and ((kind == 'activities' and r['slug'] in p['leads']) or (p['wpId'] and p['wpId'] in r['leadIds']))
@@ -332,6 +334,7 @@ class Views:
             'clubs': [{'href': f"/activities/{r['slug']}/", 'name': t(r['name']), 'icon': self.icon(r), 'text': text(r)} for r in clubs],
             'europe': [{'href': f"/activities/{r['slug']}/", 'name': t(r['name']), 'icon': self.icon(r), 'type': type_of(r), 'leading': 'Leading' in r['tags'], 'text': text(r)} for r in europe],
             'types': [{'key': k, 'label': l, 'text': x, 'n': sum(1 for r in europe if type_of(r) == k)} for k, l, x in types],
+            'past': [{'href': f"/activities/{r['slug']}/", 'name': t(r['name']), 'icon': self.icon(r), 'leading': 'Leading' in r['tags']} for r in self.past_acts],
         }
 
     def activity(self, r):
@@ -343,7 +346,8 @@ class Views:
         fellowship = r['slug'] == 'fellowship'
         kind = 'Fellowship' if fellowship else next((x for x in r['tags'] if x in COMMUNITY_TYPES), 'Community')
         club = kind == 'Club'
-        nxt = upcoming[0] if upcoming else None
+        closed = r['status'] == 'Past'
+        nxt = upcoming[0] if upcoming and not closed else None
         call = nxt and nxt['type'] == 'Community Call'
         lead_ids = {p['id'] for p in leads}
         ev = lambda e: {'href': self.href('events', e['slug']), 'date': date_parts(e['start'])['short'], 'title': t(e['title']),
@@ -352,8 +356,9 @@ class Views:
             'name': t(r['name']), 'stop': needs_stop(r['name']), 'club': club, 'fellowship': fellowship,
             'kind_label': {'Club': 'ELIXIR-UK Club', 'Community': 'ELIXIR Community', 'Focus Group': 'ELIXIR Focus Group', 'Platform': 'ELIXIR Platform', 'Fellowship': 'ELIXIR-UK Fellowship'}[kind],
             'leading': 'Leading' in r['tags'],
+            'closed': f"This {kind.lower()} has closed. Its page stays as a record of the UK’s part in it." if closed else None,
             'lead_text': t(r['excerpt'] or first_sentence(r['summary'], 260)) or None,
-            'join': r['joinLink'] or None,
+            'join': None if closed else (r['joinLink'] or None),
             'website': r['website'] if r['website'] and 'elixiruknode.org' not in r['website'] else None,
             'icon': self.icon(r),
             'next': nxt and {'href': self.href('events', nxt['slug']), 'label': 'Next call' if call else 'Next event',
@@ -504,8 +509,8 @@ class Views:
         """What the editor's pickers offer, published on the site as /cms-index.json.
         People: published, current people only, by number – the same names the People page already shows.
         Records: every service, member, project … by slug. Nothing here is stored in the repository."""
-        ps = sorted([p for p in self.current if p['wpId']], key=lambda p: surname_key(p['name']))
-        out = {'people': [{'value': str(p['wpId']), 'label': ' – '.join(x for x in [plain(p['name']), plain(p['institution'] or p['role'])] if x)} for p in ps]}
+        ps = sorted(self.current, key=lambda p: surname_key(p['name']))
+        out = {'people': [{'value': str(p['wpId'] or p.get('rowId')), 'label': ' – '.join(x for x in [plain(p['name']), plain(p['institution'] or p['role'])] if x)} for p in ps]}
         for k in KINDS:
             out[k] = sorted([{'value': r['slug'], 'label': plain(r['name'])} for r in self.d[k]], key=lambda o: o['label'].lower())
         out['events'] = [{'value': e['slug'], 'label': f"{plain(e['title'])} ({e['start']:%b %Y})"} for e in sorted(self.events, key=lambda e: e['start'], reverse=True)]
@@ -677,3 +682,38 @@ class Views:
                     toc.append({'id': slugify(text), 'text': t(text)})   # tools/finish.py gives each h2 this id
         return {'blocks': pg['blocks'], 'art': asset(art), 'legal': pg['slug'] in ('privacy-policy', 'terms-of-use'), 'toc': toc if len(toc) >= 3 else [],
                 'description': pg['description'] or None, 'jsonld': None}
+
+    # ------------------------------------------------------------------ opportunities
+    @staticmethod
+    def _when(d):
+        if not d:
+            return None
+        return f"{date_parts(d.date())['full']}, {d:%H:%M}"
+
+    def opportunity_card(self, o):
+        return {'href': f"/opportunity/{o['slug']}/", 'title': t(o['title']), 'type': t(o['type']) or None,
+                'deadline': date_parts(o['deadline'].date())['long'] if o['deadline'] else None,
+                'funder': t(o['funder']) or None, 'amount': t(o['amount']) or None,
+                'text': t(o['excerpt'] or first_sentence(o['body'], 200)) or None}
+
+    def opportunities_index(self, opps):
+        far = TODAY.replace(year=TODAY.year + 100)
+        open_ = sorted([o for o in opps if o['open']], key=lambda o: o['deadline'])
+        past = sorted([o for o in opps if not o['open']], key=lambda o: o['deadline'].date() if o['deadline'] else TODAY.replace(year=1900), reverse=True)
+        return {'count': len(open_), 'open': [self.opportunity_card(o) for o in open_],
+                'past': [self.opportunity_card(o) for o in past], 'description': None, 'jsonld': None}
+
+    def opportunity(self, o):
+        facts = [{'k': k, 'v': t(v)} for k, v in [
+            ('Deadline', self._when(o['deadline'])), ('Type', o['type']), ('Funder', o['funder']),
+            ('Funding', o['amount']), ('Duration', o['duration']), ('Frequency', o['frequency'])] if v]
+        return {
+            'title': t(o['title']), 'stop': needs_stop(o['title']),
+            'status': 'Open' if o['open'] else 'Closed',
+            'lead_text': t(o['excerpt']) or None,
+            'apply': o['apply'] if o['open'] and o['apply'] else None,
+            'closed_text': None if o['open'] else ('This call closed on ' + date_parts(o['deadline'].date())['long'] + '.' if o['deadline'] else 'This call has closed.'),
+            'body': o['body'] or None, 'facts': facts,
+            'description': plain(o['excerpt']) or None,
+            'jsonld': None,
+        }

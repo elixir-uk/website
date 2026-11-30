@@ -9,7 +9,6 @@ both pages then show it. Three rules shape what each page shows:
    organisation itself. An organisation's own page still lists stories and events about its people.
 2. Display rules (_data/display-rules.json and per-record `display:`) decide which kinds of links a
    page lists. Links stay two-way; hiding only stops one side listing them.
-3. corrections.json removes people from leads or governance roles until the source data is fixed.
 """
 from collections import defaultdict
 
@@ -38,8 +37,10 @@ class Graph:
             self._add('events', e['slug'], e, e['related'], e['about'], pending)
         for p in people:
             self._add('people', p['id'], p, p['related'], None, pending)
-        # People are tagged by number (their WordPress, later Baserow, id), so no names are stored in content
-        by_number = {str(p['wpId']): p['id'] for p in people if p.get('wpId')}
+        # People are tagged by number, so no names are stored in content: their Baserow row id,
+        # or for tags made before the switch, their old WordPress id
+        by_number = {**{str(p['wpId']): p['id'] for p in people if p.get('wpId')},
+                     **{str(p['rowId']): p['id'] for p in people if p.get('rowId')}}
         dangling = defaultdict(list)
         for src, related in pending:
             for kind, slugs in related.items():

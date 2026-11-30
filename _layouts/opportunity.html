@@ -1,0 +1,32 @@
+---
+layout: base
+page_class: pg-record pg-opportunity
+# One opportunity (call, bursary, award) from Baserow: the summary and Apply button, the full text,
+# and the key facts. Closed calls stay online with a note.
+---
+{%- assign v = site.data.gen.opportunities[page.slug] -%}
+<section class="banner rec-hero">
+  <div class="container rec-hero__grid">
+    <div>
+      {% include crumbs.html section="Opportunities" href="/opportunities/" current=v.title dark=true %}
+      <p class="eyebrow-sm rec-hero__eyebrow">Opportunity · {{ v.status }}</p>
+      <h1 class="display rec-hero__title">{{ v.title }}{% if v.stop %}<span class="stop">.</span>{% endif %}</h1>
+      {%- if v.lead_text %}<p class="rec-hero__lead">{{ v.lead_text }}</p>{% endif %}
+      {%- if v.apply %}<div class="rec-hero__actions"><a class="btn" href="{{ v.apply }}" rel="noopener">Apply</a></div>{% endif %}
+    </div>
+  </div>
+</section>
+
+<div class="container rec-body">
+  <div class="rec-main">
+    {%- if v.closed_text %}<p class="opp-closed">{{ v.closed_text }} <a href="/opportunities/">See open opportunities</a></p>{% endif %}
+    {%- if v.body %}<div class="prose" data-content>{{ v.body }}</div>{% endif %}
+  </div>
+  {%- if v.facts.size > 0 %}
+  <aside class="glance" aria-label="At a glance">
+    <p class="glance__h">At a glance</p>
+    <dl class="glance__facts">{% for f in v.facts %}<div><dt>{{ f.k }}</dt><dd>{{ f.v }}</dd></div>{% endfor %}</dl>
+    {%- if v.apply %}<a class="btn" href="{{ v.apply }}" rel="noopener">Apply</a>{% endif %}
+  </aside>
+  {%- endif %}
+</div>

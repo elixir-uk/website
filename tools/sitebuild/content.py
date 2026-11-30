@@ -9,7 +9,7 @@ import re
 
 import yaml
 
-from .common import DATA, KINDS, REPORT, ROOT, load_json, to_date
+from .common import KINDS, REPORT, ROOT, to_date
 
 FRONT = re.compile(r'^---\n(.*?)\n---\n?(.*)$', re.S)
 LINK_KINDS = set(KINDS) | {'news', 'events', 'people'}
@@ -216,25 +216,17 @@ DIRECTORY_FIELDS = {'slug': str, 'name': str, 'website': str, 'logo': str, 'summ
                     'tags': list, 'status': str, 'joinLink': str, 'leadIds': list, 'peopleIds': list, 'related': dict}
 
 
-def load_directory():
-    """Directory records (services, members, projects ...). Today these are JSON files in _data/directory;
-    when Baserow becomes the source, the same shape comes from its API instead."""
-    out = {}
-    for kind in KINDS:
-        rows = load_json(DATA / 'directory' / f'{kind}.json')
-        seen = set()
+def check_directory(directory):
+    """Records come from Baserow (tools/sitebuild/baserow.py). Check each has what the pages need."""
+    for kind, rows in directory.items():
         for r in rows:
-            where = f'_data/directory/{kind}.json [{r.get("slug", "?")}]'
+            where = f'Baserow {kind} [{r.get("name") or r.get("slug") or "?"}]'
             for key, typ in DIRECTORY_FIELDS.items():
                 if r.get(key) is None:
                     r[key] = typ()
                 elif not isinstance(r[key], typ):
                     REPORT.error(where, f'"{key}" should be {typ.__name__}')
-            if r['slug'] in seen:
-                REPORT.error(where, 'duplicate slug')
-            seen.add(r['slug'])
-            r['start'], r['end'] = to_date(r.get('start')), to_date(r.get('end'))
-            r['display'] = {'hide': list((r.get('display') or {}).get('hide') or []), 'show': list((r.get('display') or {}).get('show') or [])}
-            r['about'] = r.get('about') or {}
-        out[kind] = rows
-    return out
+            if not r['name']:
+                REPORT.error(where, 'has no name')
+            if not r['slug']:
+                REPORT.error(where, 'has no web address (WP URL) and no name to make one from')

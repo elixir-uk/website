@@ -9,9 +9,10 @@ page_class: pg-activity
   <div class="container c-hero__grid">
     <div>
       {% include crumbs.html section="Communities of practice" href="/activities/" current=v.name dark=false %}
-      <p class="eyebrow-sm">{{ v.kind_label }}{% if v.leading %} · UK co-leads{% endif %}</p>
+      <p class="eyebrow-sm">{{ v.kind_label }}{% if v.closed %} · Closed{% elsif v.leading %} · UK co-leads{% endif %}</p>
       <h1 class="display c-hero__title">{{ v.name }}{% if v.stop %}<span class="stop">.</span>{% endif %}</h1>
       {%- if v.lead_text %}<p class="c-hero__lead">{{ v.lead_text }}</p>{% endif %}
+      {%- if v.closed %}<p class="c-closed">{{ v.closed }}</p>{% endif %}
       <div class="c-hero__actions">
         {%- if v.join %}<a class="btn" href="{{ v.join }}" rel="noopener">{{ v.join_label }}</a>{% endif %}
         {%- if v.website %}<a class="btn btn--line" href="{{ v.website }}" rel="noopener">Visit website</a>{% endif %}

@@ -16,6 +16,7 @@ collections/_activities/
 collections/_people/
 collections/_newscats/
 collections/_eventtypes/
+collections/_opportunities/
 # Old Astro build
 node_modules/
 dist/

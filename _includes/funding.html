@@ -1,5 +1,5 @@
 {%- comment -%}
-  How ELIXIR-UK is funded – from _data/funding.yml. Shown on /projects/ under the project list.
+  How ELIXIR-UK is funded – text from _data/funding.yml, grants from Baserow (via _data/gen/site.json). Shown on /about/.
 {%- endcomment -%}
 {%- assign _fd = site.data.funding -%}
 <section class="section funding" id="funding" aria-labelledby="h-funding">
@@ -23,7 +23,7 @@
       <table class="funding__table">
         <thead><tr><th scope="col">Years</th><th scope="col">Grant</th><th scope="col">Funder</th><th scope="col">Reference</th><th scope="col">Value</th></tr></thead>
         <tbody>
-          {%- for _fd_g in _fd.grants %}
+          {%- for _fd_g in site.data.gen.site.grants %}
           <tr>
             <td class="funding__years">{{ _fd_g.years }}</td>
             <td><span class="funding__title">{{ _fd_g.title | smartify }}</span>{% if _fd_g.note != "" %}<span class="funding__note">{{ _fd_g.note }}</span>{% endif %}</td>

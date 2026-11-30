@@ -8,7 +8,7 @@ Every push, every night and every Baserow change runs three steps. **If any step
 
 | Step | What it does | Stops the build when |
 |---|---|---|
-| 1. `tools/prepare.py` | Reads the content files, the directory records and the people. Checks every field, builds the knowledge graph, resizes images and writes what each page shows into `_data/gen/`. | A content file is wrong: missing title, a date that isn't a date, an unknown event format… |
+| 1. `tools/prepare.py` | Reads the content files, and the records and people from Baserow. Checks every field, builds the knowledge graph, resizes images and writes what each page shows into `_data/gen/`. | A content file is wrong: missing title, a date that isn't a date, an unknown event format… |
 | 2. `jekyll build` | Turns the templates and that data into pages. Liquid runs in **strict mode**. | A template uses a value that doesn't exist (named with file and line). |
 | 3. `tools/finish.py` | Adds the base path to links, builds the search index and checks every internal link and image. | A link made by a template is broken. Broken links inside text written in the CMS are listed as warnings. |
 
@@ -21,10 +21,13 @@ The templates contain no logic beyond "print this, repeat that". Anything that n
 | News and stories | `collections/_news/*.md` | the CMS |
 | Events | `collections/_events/*.md` | the CMS |
 | Content pages (What we do, Join in …) | `collections/_webpages/*.md` | the CMS |
-| Services, members, projects, communities, collaborators, thematic areas | `_data/directory/*.json` | Baserow (later) |
-| People | fetched at build time; **never stored in this repository** | Baserow / WordPress |
+| Services, members, projects, communities, collaborators, thematic areas, opportunities | read from Baserow at build time; a record shows when **Public** is ticked | Baserow |
+| Long page text for those records (community, service, project and opportunity pages) | `_records/<kind>/<name>.md` – without a file, the page shows Baserow's description | GitHub |
+| People | read from Baserow at build time – shown when **Public** is ticked and **Consent status** is "Given"; **never stored in this repository** | Baserow |
+| Coordination office grants (About page) | Baserow Projects rows with **Coordination office grant** ticked; they never appear as projects | Baserow |
+| Past focus groups | Baserow Activities with **Activity status** "Past": listed at the foot of Communities, with a closed note on their page | Baserow |
 | Menus, footer, home page text, service labels | `_data/*.json` | GitHub |
-| How we are funded and the grants list (About page; short note on Projects) | `_data/funding.yml` | the CMS (Site settings) or GitHub |
+| How we are funded – the text, and notes under grants (About page; short note on Projects) | `_data/funding.yml` | the CMS (Site settings) or GitHub |
 | Page templates | `_layouts/`, `_includes/`, `index.html`, `about.html`, `*/index.html` | GitHub |
 | Styles | `_sass/` – one file per component, and one per page (applies only to that page) | GitHub |
 | Scripts | `assets/js/` – one file per component or page | GitHub |
@@ -35,7 +38,7 @@ Front matter of a story or event (the block between `---` lines) can also list:
 - `about:` organisations the item is **about**. A story tagged with a person *and* their organisation drops the organisation – it is there because of the person – unless the organisation is listed here;
 - `display:` `hide` or `show` linked records on this page only (see `_data/display-rules.json`).
 
-`_data/corrections.json` removes people from leads or governance roles until the source data is fixed. Review it when moving people to Baserow.
+Old WordPress addresses of opportunities are kept in `_data/opportunity-addresses.json`; new opportunities get an address from their title.
 
 ## Editing in the CMS, with review
 
@@ -66,7 +69,8 @@ The picker's lists come from `/assets/cms-index.json`, which the build publishes
 ```sh
 pip install -r tools/requirements.txt
 bundle install
-python3 tools/prepare.py                         # real published profiles from WordPress
+export BASEROW_TOKEN=…                            # a read-only Baserow database token – never commit it
+python3 tools/prepare.py
 # PEOPLE_SOURCE=sample python3 tools/prepare.py  # invented people, only for working offline
 bundle exec jekyll serve
 ```

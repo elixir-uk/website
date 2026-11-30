@@ -50,7 +50,7 @@ jobs:
       - name: 1. Prepare and check the data
         run: python3 tools/prepare.py
         env:
-          # People come from WordPress (published profiles only) until Baserow takes over.
+          # Records and people come from Baserow (read-only token). The build stops if it can't be read.
           BASEROW_TOKEN: ${{ secrets.BASEROW_TOKEN }}
       - name: 2. Build the pages
         run: bundle exec jekyll build --trace

@@ -1,0 +1,384 @@
+"""Records and people come from Baserow, database "Website" (412171) – the single source of truth.
+
+The build only reads. It needs BASEROW_TOKEN (a read-only database token, kept as a GitHub secret).
+If Baserow can't be reached, the build stops: a site with missing records is never published.
+
+What appears on the site:
+  - a record (member, service, project, community, collaborator) when Public is ticked;
+  - a person when Public is ticked AND Consent status is "Given".
+Thematic areas have no Public field yet: an area appears when it has a WordPress address.
+
+Long page text for a record (community pages, service pages) lives in the repository as
+_records/<kind>/<slug>.md, edited like stories. Without a file, the page shows Baserow's Description.
+
+Offline work: BASEROW_SNAPSHOT=/some/folder reads <table>.json files saved there instead of the API.
+Keep that folder outside the repository: it holds personal data.
+"""
+import json
+import os
+import pathlib
+import re
+import urllib.parse
+import urllib.request
+
+from .common import REPORT, ROOT, SSL, plain, slugify, to_date
+
+API = os.environ.get('BASEROW_URL', 'https://api.baserow.io').rstrip('/')
+TABLES = {
+    'people': 1077918, 'members': 1077919, 'opportunities': 1075471, 'collaborations': 1092322,
+    'activities': 1092323, 'projects': 1092324, 'services': 1092325, 'events': 1092326,
+    'area': 1092327, 'posts': 1092328,
+}
+RECORDS = ROOT / '_records'
+NAME_FIX = {'Management Cmte': 'Management Committee', 'Steering Cmte': 'Steering Committee'}
+# Baserow link field -> the site's kind of record
+LINKS = {
+    'Related Members': 'members', 'Related Services': 'services', 'Related Projects': 'projects',
+    'Related Activities': 'activities', 'Activities': 'activities', 'Related Collaborators': 'collaborations',
+    'Related Thematic areas': 'area', 'Related Posts': 'news', 'Related Events': 'events', 'Related People': 'people',
+}
+
+
+# ---------------------------------------------------------------------------
+# Reading
+# ---------------------------------------------------------------------------
+def _api_rows(table_id, token):
+    rows, page = [], 1
+    while True:
+        url = f'{API}/api/database/rows/table/{table_id}/?user_field_names=true&size=200&page={page}'
+        req = urllib.request.Request(url, headers={'Authorization': f'Token {token}', 'User-Agent': 'elixir-uk-site-build'})
+        with urllib.request.urlopen(req, timeout=60, context=SSL) as r:
+            data = json.loads(r.read().decode())
+        rows += data['results']
+        if not data.get('next'):
+            return rows
+        page += 1
+
+
+def read_tables():
+    """Every table the site uses, as lists of rows keyed by Baserow field name. None if Baserow can't be read."""
+    snapshot = os.environ.get('BASEROW_SNAPSHOT')
+    token = os.environ.get('BASEROW_TOKEN')
+    out = {}
+    if snapshot:
+        folder = pathlib.Path(snapshot)
+        for name in TABLES:
+            f = folder / f'{name}.json'
+            out[name] = json.loads(f.read_text()) if f.exists() else []
+        REPORT.warn('baserow', f'read from the saved copy in {snapshot}, not live Baserow – never publish this build')
+        return out
+    if not token:
+        REPORT.error('baserow', 'BASEROW_TOKEN is not set, so records and people cannot be read. '
+                                'Add it as a GitHub secret, or locally: export BASEROW_TOKEN=… (a read-only database token).')
+        return None
+    try:
+        for name, table_id in TABLES.items():
+            out[name] = _api_rows(table_id, token)
+    except Exception as e:  # network down, token wrong, certificates missing
+        hint = ''
+        if 'CERTIFICATE' in str(e).upper():
+            hint = ' – run: pip install -r tools/requirements.txt (adds the certificates Python needs)'
+        elif '401' in str(e):
+            hint = ' – the token was refused: check BASEROW_TOKEN'
+        REPORT.error('baserow', f'Baserow could not be read ({e}){hint}. Nothing was published.')
+        return None
+    REPORT.note('Records and people read from Baserow: ' + ', '.join(f'{len(v)} {k}' for k, v in out.items()))
+    return out
+
+
+# ---------------------------------------------------------------------------
+# Field helpers
+# ---------------------------------------------------------------------------
+def val(x):
+    """A Baserow value as plain Python: select options become their label, links their row ids."""
+    if isinstance(x, dict):
+        return x.get('value')
+    return x
+
+
+def labels(x):
+    return [i.get('value') for i in (x or []) if isinstance(i, dict) and i.get('value')]
+
+
+def ids(x):
+    return [i['id'] for i in (x or []) if isinstance(i, dict) and 'id' in i]
+
+
+def text(x):
+    return str(val(x) or '').strip()
+
+
+def number(x):
+    try:
+        return int(float(val(x)))
+    except (TypeError, ValueError):
+        return None
+
+
+def wp_slug(url):
+    """The last part of a WordPress address: https://elixiruknode.org/members/cardiff-university/ -> cardiff-university"""
+    path = urllib.parse.urlparse(text(url)).path.strip('/')
+    return path.split('/')[-1] if path else ''
+
+
+def html_text(s):
+    """Baserow's rich text is Markdown-ish; the record pages print HTML."""
+    s = text(s)
+    if not s:
+        return ''
+    if '<' in s and '>' in s:
+        return s
+    import markdown
+    return markdown.markdown(s)
+
+
+def long_text(kind, slug):
+    f = RECORDS / kind / f'{slug}.md'
+    if not f.exists():
+        return ''
+    raw = f.read_text()
+    m = re.match(r'^---\n.*?\n---\n?(.*)$', raw, re.S)
+    body = (m.group(1) if m else raw).strip()
+    import markdown
+    return markdown.markdown(body, extensions=['extra']) if body else ''
+
+
+# ---------------------------------------------------------------------------
+# Mapping rows to the shapes the site uses
+# ---------------------------------------------------------------------------
+NAME_FIELD = {'members': 'Organisation name', 'projects': 'Title'}
+LOGO_FIELD = {'members': 'Logo URL'}
+
+
+class Mapper:
+    def __init__(self, tables):
+        self.t = tables
+        # Row id -> slug for every linkable table, so links between records use the site's addresses
+        self.slugs = {}
+        for kind, table in [('members', 'members'), ('services', 'services'), ('projects', 'projects'),
+                            ('activities', 'activities'), ('collaborations', 'collaborations'), ('area', 'area')]:
+            self.slugs[kind] = {r['id']: self.slug(kind, r) for r in tables[table]}
+        # Stories and events live in the repository: Baserow's Posts/Events rows are matched by WordPress address
+        self.slugs['news'] = {r['id']: wp_slug(r.get('WP URL')) for r in tables['posts'] if wp_slug(r.get('WP URL'))}
+        self.slugs['events'] = {r['id']: wp_slug(r.get('WP URL')) for r in tables['events'] if wp_slug(r.get('WP URL'))}
+        self.people_slugs = {r['id']: self.person_slug(r) for r in tables['people']}
+        self.shown_people = {r['id'] for r in tables['people'] if self.person_shown(r)}
+        self.shown = {kind: {r['id'] for r in tables[kind] if self.record_shown(kind, r)}
+                      for kind in ['members', 'services', 'projects', 'activities', 'collaborations', 'area']}
+
+    def name(self, kind, r):
+        return text(r.get(NAME_FIELD.get(kind, 'Name')))
+
+    def slug(self, kind, r):
+        return wp_slug(r.get('WP URL')) or slugify(self.name(kind, r))
+
+    def person_slug(self, r):
+        return wp_slug(r.get('WP profile URL')) or slugify(text(r.get('Name')))
+
+    @staticmethod
+    def person_shown(r):
+        return bool(r.get('Public')) and text(r.get('Consent status')) == 'Given'
+
+    @staticmethod
+    def record_shown(kind, r):
+        if kind == 'projects' and r.get('Coordination office grant'):
+            return False
+        if kind == 'area':
+            return bool(text(r.get('WP URL')))
+        return bool(r.get('Public'))
+
+    def related(self, r, skip=()):
+        out = {}
+        for field, kind in LINKS.items():
+            if field in skip or field not in r:
+                continue
+            if kind == 'people':
+                slugs = [self.people_slugs[i] for i in ids(r[field]) if i in self.shown_people]
+            elif kind in ('news', 'events'):
+                slugs = [self.slugs[kind][i] for i in ids(r[field]) if i in self.slugs[kind]]
+            else:
+                slugs = [self.slugs[kind][i] for i in ids(r[field]) if i in self.shown[kind]]
+            if slugs:
+                out.setdefault(kind, [])
+                out[kind] += [s for s in slugs if s not in out[kind]]
+        return out
+
+    # -- records --------------------------------------------------------
+    def record(self, kind, r):
+        slug = self.slug(kind, r)
+        excerpt = plain(text(r.get('Excerpt')))
+        description = html_text(r.get('Description'))
+        body = long_text(kind, slug) or description
+        tags, status, start, end, join = [], '', None, None, ''
+        lead_people = []
+        if kind == 'services':
+            status = text(r.get('Status of service'))
+            tags = [status] + labels(r.get('Other recognitions')) + labels(r.get('Activity themes'))
+            start = to_date(text(r.get('Year service selected')) or None)
+        elif kind == 'projects':
+            tags = labels(r.get('Types of project')) + ([text(r.get('Status of project'))] if text(r.get('Status of project')) else [])
+            start, end = to_date(text(r.get('Start date')) or None), to_date(text(r.get('End date')) or None)
+        elif kind == 'activities':
+            tags = labels(r.get('Types of activity')) + ([text(r.get('Engagement level'))] if text(r.get('Engagement level')) else []) + labels(r.get('Activity themes'))
+            status = text(r.get('Activity status')) or 'Active'
+            join = text(r.get('Join-in link'))
+            lead_people = [self.people_slugs[i] for i in ids(r.get('Activity leads')) if i in self.shown_people]
+        elif kind == 'members':
+            start = to_date(text(r.get('Year membership started')) or None)
+        return {
+            'rowId': r['id'], 'wpId': number(r.get('WP Post ID')), 'slug': slug, 'name': self.name(kind, r),
+            'website': text(r.get('Project website' if kind == 'projects' else 'Website')),
+            'logo': text(r.get('Logo URL')),
+            'summary': excerpt or plain(description)[:220], 'excerpt': excerpt, 'body': body,
+            'tags': [x for x in tags if x], 'status': status, 'start': start, 'end': end, 'joinLink': join,
+            'leadIds': [], 'peopleIds': [], 'leads': lead_people,
+            'related': self.related(r, skip=('Activity leads',)),
+            'display': {'hide': [], 'show': []}, 'about': {},
+        }
+
+    def records(self, kind):
+        rows = [r for r in self.t[kind] if r['id'] in self.shown[kind]]
+        out = sorted((self.record(kind, r) for r in rows), key=lambda x: x['name'].lower())
+        seen = {}
+        for rec in out:
+            if rec['slug'] in seen:
+                REPORT.error(f'Baserow {kind}', f'two rows have the address /{rec["slug"]}/ ("{rec["name"]}" and "{seen[rec["slug"]]}") – rename one')
+            seen[rec['slug']] = rec['name']
+        return out
+
+    # -- people ---------------------------------------------------------
+    def person(self, r):
+        member = next((self.slugs['members'][i] for i in ids(r.get('Related Members')) if i in self.shown['members']), None)
+        collab = next((self.slugs['collaborations'][i] for i in ids(r.get('Related Collaborators')) if i in self.shown['collaborations']), None)
+        names = {**{s: n for s, n in ((self.slugs['members'][x['id']], self.name('members', x)) for x in self.t['members'])},
+                 **{s: n for s, n in ((self.slugs['collaborations'][x['id']], self.name('collaborations', x)) for x in self.t['collaborations'])}}
+        photo = text(r.get('Photo URL'))
+        files = r.get('Profile photo') or []
+        if files and isinstance(files[0], dict) and files[0].get('url'):
+            photo = (files[0].get('thumbnails') or {}).get('card_cover', {}).get('url') or files[0]['url']
+        elif 'drive.google.com' in photo:
+            REPORT.warn('people', f'{text(r.get("Name"))}: Photo URL is a Google Drive link, which can\'t be shown – add the photo to "Profile photo"')
+            photo = ''
+        leads = [self.slugs['activities'][i] for i in ids(r.get('Activity leads')) if i in self.shown['activities']]
+        related = self.related(r)
+        related.pop('people', None)
+        return {
+            'id': self.person_slug(r), 'wpId': number(r.get('WP Post ID')), 'rowId': r['id'],
+            'honorific': text(r.get('Prefix')),
+            'name': re.sub(r'^(Dr|Prof|Professor)\.?\s+', '', text(r.get('Name')), flags=re.I),
+            'leads': leads, 'email': None,
+            'role': plain(text(r.get('UK Node Role'))),
+            'institution': names.get(member) or names.get(collab) or '',
+            'institutionSlug': member or collab,
+            'institutionKind': 'members' if member else 'collaborations' if collab else None,
+            'bio': re.sub(r'\s+', ' ', plain(text(r.get('Description')))),
+            'orcid': text(r.get('ORCID ID')) or None, 'website': text(r.get('Website')) or None,
+            'linkedin': text(r.get('LinkedIn')) or None, 'photo': photo or None,
+            'governance': [NAME_FIX.get(g, g) for g in labels(r.get('Governance roles'))],
+            'status': text(r.get('Status')),
+            'related': related,
+        }
+
+    def people(self):
+        rows = [r for r in self.t['people'] if r['id'] in self.shown_people]
+        return [self.person(r) for r in rows]
+
+
+# ---------------------------------------------------------------------------
+# Coordination office grants (About page, "How we are funded")
+# ---------------------------------------------------------------------------
+def _money(s):
+    try:
+        return float(re.sub(r'[^0-9.]', '', text(s)) or 'x')
+    except ValueError:
+        return None
+
+
+def grants(tables, notes):
+    """Projects rows with "Coordination office grant" ticked, newest first. They never appear as projects.
+    Rows titled "Name – part" with the same Name are shown as one line (e.g. the seven Delivering ELIXIR-UK grants).
+    The wording under a title comes from notes (in _data/funding.yml), keyed by the title shown."""
+    rows = [r for r in tables['projects'] if r.get('Coordination office grant')]
+    groups = {}
+    for r in rows:
+        title = re.sub(r'\s*\(\d{4}[–-]\d{4}\)\s*$', '', text(r.get('Title')))
+        dashed = ' – ' in title and ':' not in title.split(' – ')[0]
+        groups.setdefault(title.split(' – ')[0] if dashed else ('row', r['id']), []).append((title, r))
+    out = []
+    for key, items in groups.items():
+        rs = [r for _, r in items]
+        starts = [to_date(text(r.get('Start date')) or None) for r in rs]
+        ends = [to_date(text(r.get('End date')) or None) for r in rs]
+        starts, ends = [d for d in starts if d], [d for d in ends if d]
+        first, last = (min(starts).year if starts else None), (max(ends).year if ends else None)
+        values = [_money(r.get('Budget')) for r in rs]
+        total = round(sum(v for v in values if v)) if any(values) else None
+        refs = sorted(text(r.get('Grant reference')) for r in rs if text(r.get('Grant reference')))
+        funders = sorted({text(r.get('Funder')) for r in rs if text(r.get('Funder'))})
+        title = key if len(items) > 1 else items[0][0]
+        out.append({
+            'years': '–'.join(str(y) for y in dict.fromkeys([first, last]) if y),
+            'title': title, 'funder': ', '.join(funders), 'reference': ', '.join(refs),
+            'value': (f'£{total:,}' + (' in total' if len(items) > 1 else '')) if total else '',
+            'note': (notes or {}).get(title, ''),
+            '_start': min(starts) if starts else None, '_total': total or 0,
+        })
+    out.sort(key=lambda g: (g['_start'] or to_date('1900-01-01'), g['_total']), reverse=True)
+    for g in out:
+        del g['_start'], g['_total']
+    return out
+
+
+# ---------------------------------------------------------------------------
+# Opportunities (calls, bursaries, awards) – /opportunities/ and /opportunity/<name>/
+# ---------------------------------------------------------------------------
+def opportunities(tables, mapper):
+    """Public rows. Open until the deadline passes (UK time); then listed as past. Long text: _records/opportunities/<name>.md,
+    else Baserow's "Initial description"."""
+    import datetime as dt
+    from zoneinfo import ZoneInfo
+    legacy = json.loads((ROOT / '_data/opportunity-addresses.json').read_text())
+    uk = ZoneInfo('Europe/London')
+    now = dt.datetime.now(uk)
+    out, seen = [], {}
+    for r in tables['opportunities']:
+        if not r.get('Public'):
+            continue
+        title = text(r.get('Title'))
+        wp = number(r.get('WP Post ID'))
+        slug = legacy.get(str(wp)) if wp else None
+        slug = slug or slugify(title)
+        if slug in seen:
+            REPORT.error('Baserow opportunities', f'"{title}" and "{seen[slug]}" would share the address /opportunity/{slug}/ – rename one')
+        seen[slug] = title
+        deadline = None
+        if text(r.get('Deadline to apply')):
+            deadline = dt.datetime.fromisoformat(text(r['Deadline to apply']).replace('Z', '+00:00')).astimezone(uk)
+        body = long_text('opportunities', slug) or html_text(r.get('Initial description'))
+        out.append({
+            'rowId': r['id'], 'wpId': wp, 'slug': slug, 'title': title,
+            'type': text(r.get('Opportunity type')), 'deadline': deadline,
+            'open': bool(deadline and deadline >= now),
+            'funder': text(r.get('Funder')), 'amount': text(r.get('Funding amount')),
+            'duration': text(r.get('Funding duration')), 'frequency': text(r.get('Frequency')),
+            'apply': text(r.get('Application form URL')), 'excerpt': plain(text(r.get('Excerpt'))), 'body': body,
+            'related': mapper.related(r),
+        })
+    no_deadline = [o['title'] for o in out if not o['deadline']]
+    if no_deadline:
+        REPORT.warn('Baserow opportunities', f'no "Deadline to apply", so listed as past: {"; ".join(no_deadline)}')
+    return out
+
+
+def load():
+    """(directory, people, tables) from Baserow, or (None, None, None) if it can't be read."""
+    tables = read_tables()
+    if tables is None:
+        return None, None, None
+    m = Mapper(tables)
+    directory = {kind: m.records(kind) for kind in ['services', 'members', 'projects', 'activities', 'collaborations', 'area']}
+    people = m.people()
+    tables['_opportunities'] = opportunities(tables, m)
+    hidden = sum(1 for r in tables['people'] if r.get('Public') and r['id'] not in m.shown_people)
+    REPORT.note(f'{len(people)} people shown (Public and consent given)' + (f'; {hidden} ticked Public but without consent "Given" are left out' if hidden else ''))
+    return directory, people, tables
