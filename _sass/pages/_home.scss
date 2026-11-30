@@ -22,7 +22,7 @@
   .hero__facts div { display: flex; flex-direction: column-reverse; gap: 4px; padding-top: var(--s3); border-top: 2px solid var(--orange); }
   .hero__facts dt { font-size: var(--fs-sm); color: #9fbcd0; }
   .hero__facts dd { margin: 0; font-size: clamp(2rem, 1.4rem + 2vw, 3.25rem); font-weight: 900; line-height: 1; color: var(--white); letter-spacing: -0.02em; }
-  .numbers__top { display: grid; grid-template-columns: minmax(220px, 0.7fr) minmax(0, 2fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
+  .numbers__top { display: grid; grid-template-columns: minmax(220px, 0.7fr) minmax(0, 2fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
   .numbers__map { max-width: 320px; }
   .numbers__hint { margin: var(--s3) 0 0; text-align: center; font-size: var(--fs-xs); color: #8fa9bc; }
 

@@ -14,6 +14,6 @@
   .opps-past summary span { color: #5b6770; }
 }
 :where(.pg-opportunity) {
-  .opp-closed { margin: 0 0 var(--s6); padding: var(--s3) var(--s4); border-left: 4px solid var(--orange); background: var(--grey-light); font-size: var(--fs-sm); }
+  .opp-closed { margin: 0 0 var(--s6); padding: var(--s3) var(--s5); background-color: var(--grey-light); font-size: var(--fs-sm); }
   .glance .btn { margin-top: var(--s5); }
 }

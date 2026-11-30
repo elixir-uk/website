@@ -8,7 +8,7 @@ page_class: pg-person
 <div class="banner pf-band"><div class="container">{% include crumbs.html section="People" href="/people/" current=v.name dark=true %}</div></div>
 <div class="container pf">
   <aside class="pf-side">
-    <div class="pf-photo">{% include avatar.html img=v.photo initials=v.initials alt="" size=220 logo=false ring="var(--white)" eager=true %}</div>
+    <div class="pf-photo">{% include avatar.html img=v.photo initials=v.initials alt="" size=220 logo=false ring="var(--white)" full=true eager=true %}</div>
     {%- if v.honorific != "" %}<p class="pf-hon">{{ v.honorific }}</p>{% endif %}
     <h1 class="pf-name">{{ v.name }}<span class="stop">.</span></h1>
     {%- if v.role != "" %}<p class="pf-role">{{ v.role }}</p>{% endif %}

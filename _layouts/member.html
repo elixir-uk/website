@@ -9,7 +9,7 @@ page_class: pg-member
 <section class="banner m-banner">
   <div class="container m-banner__grid">
     {% capture alt %}{{ v.name }} logo{% endcapture %}
-    {% include avatar.html img=v.logo initials=v.initials alt=alt size=200 logo=true ring="var(--ink)" eager=true %}
+    {% include avatar.html img=v.logo initials=v.initials alt=alt size=200 logo=true ring="var(--ink)" full=false eager=true %}
     <div>
       {% include crumbs.html section="Members" href="/members/" current=v.name dark=true %}
       <p class="eyebrow-sm m-banner__eyebrow">Member organisation{% if v.city %} · {{ v.city }}{% endif %}{% if v.since %} · since {{ v.since }}{% endif %}</p>
@@ -32,7 +32,7 @@ page_class: pg-member
     <ul class="m-rep__people">
       {%- for p in v.reps %}
       <li><a class="m-rep__card" href="{{ p.href }}">
-        {% include avatar.html img=p.photo initials=p.initials alt="" size=112 logo=false ring="var(--white)" eager=false %}
+        {% include avatar.html img=p.photo initials=p.initials alt="" size=112 logo=false ring="var(--white)" full=false eager=false %}
         <span>
           <span class="m-rep__name">{{ p.name }}</span>
           {%- if p.role != "" %}<span class="m-person__role">{{ p.role }}</span>{% endif %}
@@ -50,7 +50,7 @@ page_class: pg-member
     <div class="m-people">
       {%- for p in v.crew %}
       <a class="m-person lift" href="{{ p.href }}">
-        {% include avatar.html img=p.photo initials=p.initials alt="" size=96 logo=false ring="var(--grey-light)" eager=false %}
+        {% include avatar.html img=p.photo initials=p.initials alt="" size=96 logo=false ring="var(--grey-light)" full=false eager=false %}
         <span class="m-person__name">{{ p.name }}</span>
         {%- if p.role != "" %}<span class="m-person__role">{{ p.role }}</span>{% endif %}
       </a>

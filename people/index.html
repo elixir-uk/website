@@ -26,7 +26,7 @@ description: The people behind ELIXIR-UK.
       {%- for p in v.people %}
       <li data-q="{{ p.q }}" data-g="{{ p.g }}">
         <a class="person" href="{{ p.href }}">
-          {% include avatar.html img=p.photo initials=p.initials alt="" size=136 logo=false ring="var(--white)" eager=false %}
+          {% include avatar.html img=p.photo initials=p.initials alt="" size=136 logo=false ring="var(--white)" full=false eager=false %}
           <span class="person__name">{{ p.name }}</span>
           {%- if p.role != "" %}<span class="person__role">{{ p.role }}</span>{% endif %}
           {%- if p.institution != "" %}<span class="person__inst">{{ p.institution }}</span>{% endif %}

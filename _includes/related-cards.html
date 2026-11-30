@@ -11,7 +11,7 @@
       <a class="rc__card" href="{{ c.href }}">
         {%- if _rc_style == "story" %}<span class="rc__img">{% if c.image %}{% include img.html img=c.image size="small" alt="" cls=nil loading="lazy" %}{% else %}<span class="rc__ph"></span>{% endif %}</span>{% endif %}
         {%- if _rc_style == "event" %}<span class="rc__date"><span>{{ c.date.month }}</span><b>{{ c.date.day }}</b><span>{{ c.date.year }}</span></span>{% endif %}
-        {%- if _rc_style == "person" %}{% include avatar.html img=c.image initials=c.initials alt="" size=72 logo=false ring="var(--white)" eager=false %}{% endif %}
+        {%- if _rc_style == "person" %}{% include avatar.html img=c.image initials=c.initials alt="" size=72 logo=false ring="var(--white)" full=false eager=false %}{% endif %}
         {%- if _rc_style == "icon" %}<span class="icon-disc">{% if c.image %}<img src="{{ c.image.small.src }}" alt="" loading="lazy">{% else %}<b>{{ c.initials }}</b>{% endif %}</span>{% endif %}
         {%- if _rc_style == "logo" %}<span class="rc__logo">{% if c.image %}{% include img.html img=c.image size="small" alt="" cls=nil loading="lazy" %}{% else %}<b>{{ c.title }}</b>{% endif %}</span>{% endif %}
         {%- if _rc_style == "art" and c.image %}<span class="rc__art"><img src="{{ c.image.small.src }}" alt="" loading="lazy"></span>{% endif %}
