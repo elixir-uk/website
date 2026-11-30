@@ -24,10 +24,10 @@ The templates contain no logic beyond "print this, repeat that". Anything that n
 | Services, members, projects, communities, collaborators, thematic areas, opportunities | read from Baserow at build time; a record shows when **Public** is ticked | Baserow |
 | Long page text for those records (community, service, project and opportunity pages) | `_records/<kind>/<name>.md` – without a file, the page shows Baserow's description | GitHub |
 | People | read from Baserow at build time – shown when **Public** is ticked and **Consent status** is "Given"; **never stored in this repository** | Baserow |
-| Coordination office grants (About page) | Baserow Projects rows with **Coordination office grant** ticked; they never appear as projects | Baserow |
+| Coordination office grants (How we are funded page) | Baserow Projects rows with **Coordination office grant** ticked; they never appear as projects | Baserow |
 | Past focus groups | Baserow Activities with **Activity status** "Past": listed at the foot of Communities, with a closed note on their page | Baserow |
 | Menus, footer, home page text, service labels | `_data/*.json` | GitHub |
-| How we are funded – the text, and notes under grants (About page; short note on Projects) | `_data/funding.yml` | the CMS (Site settings) or GitHub |
+| How we are funded – the text, and notes under grants (`/about/funding/`; pointer on About; short note on Projects) | `_data/funding.yml` | the CMS (Site settings) or GitHub |
 | Page templates | `_layouts/`, `_includes/`, `index.html`, `about.html`, `*/index.html` | GitHub |
 | Styles | `_sass/` – one file per component, and one per page (applies only to that page) | GitHub |
 | Scripts | `assets/js/` – one file per component or page | GitHub |

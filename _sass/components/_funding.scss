@@ -1,8 +1,6 @@
-// How we are funded – /projects/ (_includes/funding.html)
-.funding { scroll-margin-top: 80px; }
-.funding__head { max-width: 46rem; margin-bottom: var(--s7); }
-.funding__head h2 { font-size: var(--fs-section); font-weight: 900; letter-spacing: -0.025em; line-height: 1; }
-.funding__head .lead { margin: var(--s4) 0 0; }
+// How we are funded – /about/funding/ (_includes/funding.html); pointer on /about/
+.funding-teaser > * { max-width: 46rem; }
+.funding-teaser .lead { margin: var(--s4) 0 var(--s5); }
 
 .funding__ways { list-style: none; margin: 0 0 var(--s8); padding: 0; display: grid; gap: var(--s5); grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); counter-reset: way; }
 .funding__way { counter-increment: way; gap: var(--s3); }
@@ -42,7 +40,7 @@
   .funding__value, .funding__ref { white-space: normal; max-width: none; }
 }
 
-// Note at the top of /projects/ pointing to /about/#funding
+// Note at the top of /projects/ pointing to /about/funding/
 .projects-note { margin: 0 0 var(--s6); max-width: 52rem; }
 .projects-note p { margin: 0 0 var(--s2); }
 .projects-note p:last-child { margin: 0; font-weight: 700; }

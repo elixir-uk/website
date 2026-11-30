@@ -23,6 +23,11 @@
               "desc": "The people behind ELIXIR-UK"
             },
             {
+              "label": "How we are funded",
+              "href": "/about/funding/",
+              "desc": "Where the Node’s funding comes from"
+            },
+            {
               "label": "Collaborations",
               "href": "/collaborations/",
               "desc": "Organisations we work with"

@@ -1,0 +1,12 @@
+---
+layout: base
+page_class: pg-funding
+title: How we are funded
+description: How ELIXIR-UK is funded – the UK's subscription to ELIXIR, the Coordination office grant and our members' projects.
+permalink: /about/funding/
+# Text from _data/funding.yml (edit in the CMS: Site settings › Funding); grants from Baserow via _data/gen/site.json.
+---
+{%- capture _fd_intro %}{{ site.data.funding.lede | smartify }}{% endcapture -%}
+{% include page-header.html title=site.data.funding.title intro=_fd_intro section="Who we are" href="/about/" art=nil count=nil count_label=nil size="md" %}
+
+{% include funding.html %}

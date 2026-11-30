@@ -122,4 +122,10 @@ permalink: /about/
 </section>
 {%- endif %}
 
-{% include funding.html %}
+<section class="section" id="funding" aria-labelledby="h-funding">
+  <div class="container funding-teaser">
+    <h2 class="section-title" id="h-funding">{{ site.data.funding.title }}<span class="stop">.</span></h2>
+    <p class="lead">{{ site.data.funding.lede | smartify }}</p>
+    <a class="more-link" href="/about/funding/">Read how we are funded</a>
+  </div>
+</section>

@@ -1,13 +1,10 @@
 {%- comment -%}
-  How ELIXIR-UK is funded – text from _data/funding.yml, grants from Baserow (via _data/gen/site.json). Shown on /about/.
+  How ELIXIR-UK is funded – text from _data/funding.yml, grants from Baserow (via _data/gen/site.json).
+  The body of /about/funding/; the title and lede are in the page header there.
 {%- endcomment -%}
 {%- assign _fd = site.data.funding -%}
-<section class="section funding" id="funding" aria-labelledby="h-funding">
+<section class="section funding">
   <div class="container">
-    <header class="funding__head">
-      <h2 id="h-funding">{{ _fd.title }}<span class="stop">.</span></h2>
-      <p class="lead">{{ _fd.lede | smartify }}</p>
-    </header>
     <ol class="funding__ways">
       {%- for _fd_w in _fd.ways %}
       <li class="card funding__way">

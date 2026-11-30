@@ -164,7 +164,7 @@ collections:
     editor: { preview: false }
     files:
       - name: funding
-        label: How we are funded (About page and Projects note)
+        label: How we are funded (its own page and the Projects note)
         file: _data/funding.yml
         format: yml
         fields:

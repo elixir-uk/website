@@ -29,7 +29,7 @@ BASEURL= python3 tools/prepare.py && bundle exec jekyll serve --baseurl ""   # h
 - Stories, events, pages: `collections/_news`, `_events`, `_webpages` – Markdown with `blocks:` (accordion, tabs) in front matter. Edited in Decap CMS at `/admin/`; every change is a pull request reviewed by Xènia or Joe.
 - Records (people, members, services, projects, communities, grants): Baserow, database "Website" (412171) – the single source of truth. The site decides what each record shows (`_data/display-rules.json`).
 - The build reads records, people, grants and opportunities from Baserow (`tools/sitebuild/baserow.py`) with the read-only `BASEROW_TOKEN`. A record shows when Public is ticked; a person also needs Consent status "Given". Long page text lives in `_records/<kind>/<name>.md`.
-- How we are funded (About page; note on Projects): text in `_data/funding.yml`; the grants come from Baserow Projects rows with "Coordination office grant" ticked.
+- How we are funded (`/about/funding/`, pointer on About, note on Projects): text in `_data/funding.yml`; the grants come from Baserow Projects rows with "Coordination office grant" ticked.
 - Styles: `_sass/` – `_global.scss`, `components/`, and `pages/` (each scoped to one page type with `:where(.pg-x)`).
 
 ## Rules
