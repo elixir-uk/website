@@ -165,6 +165,7 @@ class Mapper:
         self.slugs['news'] = {r['id']: wp_slug(r.get('WP URL')) for r in tables['posts'] if wp_slug(r.get('WP URL'))}
         self.slugs['events'] = {r['id']: wp_slug(r.get('WP URL')) for r in tables['events'] if wp_slug(r.get('WP URL'))}
         self.people_slugs = {r['id']: self.person_slug(r) for r in tables['people']}
+        self.person_rows = {r['id']: r for r in tables['people']}
         self.shown_people = {r['id'] for r in tables['people'] if self.person_shown(r)}
         self.shown = {kind: {r['id'] for r in tables[kind] if self.record_shown(kind, r)}
                       for kind in ['members', 'services', 'projects', 'activities', 'collaborations', 'area']}
@@ -233,6 +234,15 @@ class Mapper:
             lead_people = [self.people_slugs[i] for i in ids(r.get('Activity leads')) if i in self.shown_people]
         elif kind == 'members':
             start = to_date(text(r.get('Year membership started')) or None)
+        related = self.related(r, skip=('Activity leads',) + (('Related Members', 'Related Collaborators') if kind == 'activities' else ()))
+        if kind == 'activities':
+            # Communities follow people: their organisations come from everyone linked (leads and people), taken from
+            # each person's current affiliation – including people without consent, who are never shown themselves.
+            people = {i for f in ('Related People', 'Activity leads') for i in ids(r.get(f))}
+            for field, okind in (('Related Members', 'members'), ('Related Collaborators', 'collaborations')):
+                orgs = [self.slugs[okind][o] for i in people for o in ids(self.person_rows.get(i, {}).get(field)) if o in self.shown[okind]]
+                if orgs:
+                    related[okind] = sorted(set(orgs))
         return {
             'rowId': r['id'], 'wpId': number(r.get('WP Post ID')), 'slug': slug, 'name': self.name(kind, r),
             'website': text(r.get('Project website' if kind == 'projects' else 'Website')),
@@ -240,7 +250,7 @@ class Mapper:
             'summary': excerpt or plain(description)[:220], 'excerpt': excerpt, 'body': body,
             'tags': [x for x in tags if x], 'status': status, 'start': start, 'end': end, 'joinLink': join, 'funder': funder,
             'leadIds': [], 'peopleIds': [], 'leads': lead_people,
-            'related': self.related(r, skip=('Activity leads',)),
+            'related': related,
             'display': {'hide': [], 'show': []}, 'about': {},
         }
 
