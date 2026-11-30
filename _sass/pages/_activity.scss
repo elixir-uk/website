@@ -2,7 +2,7 @@
 :where(.pg-activity) {
 .c-hero { background: var(--grey-light); }
   .c-hero__grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: center; padding-block: clamp(48px, 6vw, 80px); }
-  .c-hero__title { font-size: clamp(2.4rem, 1.6rem + 3vw, 4rem); margin: 0; color: var(--navy); }
+  .c-hero__title { font-size: clamp(2.1rem, 1.5rem + 2vw, 3rem); margin: 0; color: var(--navy); }
   .c-hero__lead { margin: var(--s5) 0 var(--s6); max-width: 40rem; font-size: var(--fs-lead); line-height: 1.55; color: #2f3e49; }
   .c-hero__actions { display: flex; gap: var(--s3); flex-wrap: wrap; }
   .c-hero .crumb a { color: var(--blue-dark); }
@@ -54,7 +54,7 @@
   .evlist__rec { color: var(--blue-dark); font-weight: 700; }
   .c-none { color: var(--muted); }
   @media (max-width: 800px) { .c-evs__cols { grid-template-columns: 1fr; } .evlist a { grid-template-columns: 1fr; gap: 2px; } }
-  .c-join-band { padding-block: clamp(64px, 8vw, 96px); }
+  .c-join-band { padding-block: clamp(48px, 6vw, 72px); }
   .c-join { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s7); align-items: center; }
   .c-join p { margin: var(--s3) 0 0; color: var(--on-dark); }
   .c-join__btn { font-size: 1.05rem; min-height: 56px; padding: 0 2em; }

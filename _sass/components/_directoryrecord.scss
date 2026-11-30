@@ -2,7 +2,7 @@
 .rec-hero { padding-block: clamp(48px, 6vw, 80px); }
   .rec-hero__grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(240px, 0.8fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
   .rec-hero__eyebrow { color: var(--orange-soft); }
-  .rec-hero__title { font-size: clamp(2.2rem, 1.5rem + 2.8vw, 3.75rem); margin: 0; }
+  .rec-hero__title { font-size: clamp(2rem, 1.5rem + 1.8vw, 3rem); margin: 0; }
   .rec-hero__lead { margin: var(--s5) 0 0; max-width: 42rem; font-size: var(--fs-lead); line-height: 1.55; color: var(--on-dark); }
   .rec-hero__badges { list-style: none; display: flex; flex-wrap: wrap; gap: var(--s2); margin: var(--s5) 0 0; padding: 0; }
   .rec-hero__badges a { display: inline-flex; align-items: center; min-height: 30px; padding: 0 var(--s3); border-radius: 999px; border: 1px solid rgb(255 255 255 / 0.3); color: var(--white); font-size: var(--fs-xs); font-weight: 700; }

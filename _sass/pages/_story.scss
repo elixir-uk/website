@@ -1,10 +1,10 @@
 // Page: story – applies only on this page
 :where(.pg-story) {
-.a-head { background: var(--grey-light); padding-block: clamp(40px, 5vw, 72px) clamp(56px, 7vw, 120px); }
+.a-head { background: var(--grey-light); padding-block: clamp(32px, 4vw, 56px) clamp(48px, 6vw, 88px); }
   .a-head .crumb a { color: var(--blue-dark); }
   .a-meta { display: flex; gap: var(--s4); margin: 0 0 var(--s4); font-size: var(--fs-sm); color: var(--muted); }
   .a-meta time { font-weight: 700; color: var(--orange-text); }
-  .a-title { font-size: clamp(2.2rem, 1.4rem + 3vw, 3.8rem); margin: 0; color: var(--navy); text-wrap: pretty; }
+  .a-title { font-size: clamp(1.9rem, 1.4rem + 1.6vw, 2.75rem); margin: 0; color: var(--navy); text-wrap: pretty; }
   .a-stand { margin: var(--s5) 0 0; font-size: clamp(1.2rem, 1.05rem + 0.6vw, 1.5rem); line-height: 1.45; color: #2f3e49; max-width: 60rem; }
   .a-lead { margin: calc(-1 * clamp(32px, 5vw, 80px)) auto 0; }
   .a-lead img { width: 100%; max-height: 620px; object-fit: cover; border-radius: var(--radius-lg); box-shadow: var(--shadow); }

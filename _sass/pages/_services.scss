@@ -10,7 +10,7 @@
   .label-explain__h { margin: 0 0 var(--s2); font-weight: 700; font-size: 1.15rem; color: var(--navy); }
   .label-explain p:last-child { margin: 0; max-width: 62ch; }
   .about-svc__grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
-  .about-svc .section-title { font-size: clamp(1.9rem, 1.3rem + 2vw, 2.8rem); margin-bottom: var(--s5); }
+  .about-svc .section-title { font-size: var(--fs-section); margin-bottom: var(--s5); }
   .about-svc__key { font-weight: 700; color: var(--navy); }
   .selected-how { padding: var(--s6); border-radius: var(--radius-lg); background: var(--grey-light); border-left: 4px solid var(--orange); }
   .selected-how h3 { margin: 0 0 var(--s4); }

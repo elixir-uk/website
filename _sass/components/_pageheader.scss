@@ -5,8 +5,8 @@
   .ph__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(24px, 4vw, 64px); align-items: center; }
   .ph--art .ph__grid, .ph__grid:has(.ph__side) { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); }
   .ph__eyebrow { color: var(--orange-soft); }
-  .ph__title { font-size: clamp(2.4rem, 1.6rem + 3vw, 4rem); margin: 0; max-width: 18ch; }
-  .ph--md .ph__title { font-size: clamp(2rem, 1.4rem + 2.2vw, 3.2rem); max-width: 26ch; }
+  .ph__title { font-size: clamp(2.1rem, 1.5rem + 2vw, 3rem); margin: 0; max-width: 18ch; }
+  .ph--md .ph__title { font-size: clamp(1.9rem, 1.4rem + 1.6vw, 2.5rem); max-width: 26ch; }
   .ph__intro { margin: var(--s5) 0 0; max-width: 40rem; font-size: var(--fs-lead); line-height: 1.55; color: var(--on-dark); }
   .ph__side { display: flex; flex-direction: column; align-items: flex-end; gap: var(--s4); }
   .ph__art { width: 100%; max-width: 360px; max-height: 260px; object-fit: contain; filter: invert(1) hue-rotate(180deg) brightness(1.1); mix-blend-mode: screen; opacity: 0.9; }

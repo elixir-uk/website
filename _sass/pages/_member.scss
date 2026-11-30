@@ -17,14 +17,14 @@
   .m-banner__map { width: 150px; }
   .m-banner__eyebrow { color: var(--orange-soft); margin: 0 0 var(--s2); }
   .m-banner .crumb { margin-bottom: var(--s4); }
-  .m-banner__title { font-size: clamp(2.4rem, 5vw, 3.75rem); margin: 0; }
+  .m-banner__title { font-size: clamp(2rem, 4vw, 3rem); margin: 0; }
   .m-banner__about { margin: 14px 0 0; max-width: 40rem; font-size: var(--fs-lead); color: var(--on-dark); }
   .m-banner__actions { display: flex; gap: 10px; margin-top: 22px; }
   .m-main { padding-bottom: 96px; }
   .m-sec { padding: 56px 0; border-top: 1px solid var(--border); }
   .m-sec--first { border-top: 0; }
   .m-sec__head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 24px; flex-wrap: wrap; }
-  .m-sec__head h2 { margin: 0; font-size: clamp(1.8rem, 3vw, 2.25rem); font-weight: 900; letter-spacing: -0.02em; }
+  .m-sec__head h2 { margin: 0; font-size: var(--fs-section); font-weight: 900; letter-spacing: -0.02em; }
   .m-sec__head a { font-weight: 700; }
   .m-count { font-size: 20px; font-weight: 400; color: var(--muted); }
   .m-people { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }

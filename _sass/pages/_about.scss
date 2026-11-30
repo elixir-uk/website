@@ -13,7 +13,7 @@
   .diff__n { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--orange); color: var(--on-orange); font-weight: 900; }
   .diff li > span:last-child { display: flex; flex-direction: column; gap: 2px; }
   .diff b { color: var(--navy); font-size: 1.1rem; }
-  .vision { padding-block: clamp(72px, 9vw, 128px); }
+  .vision { padding-block: clamp(56px, 7vw, 96px); }
   .vision__label { margin: 0 0 var(--s4); font-weight: 700; color: var(--orange-soft); }
   .vision__text { margin: 0; max-width: 28ch; font-size: clamp(1.8rem, 1.2rem + 2.4vw, 3.2rem); font-weight: 900; line-height: 1.12; letter-spacing: -0.02em; color: var(--white); }
   .hub { display: grid; grid-template-columns: minmax(240px, 0.8fr) minmax(0, 1.4fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
@@ -34,7 +34,7 @@
   .k-node { background: var(--blue); }
   .k-hub { background: var(--navy); }
   .k-uk { background: var(--orange); }
-  .hub .section-title { font-size: clamp(1.8rem, 1.3rem + 1.8vw, 2.6rem); margin-bottom: var(--s5); }
+  .hub .section-title { font-size: var(--fs-section); margin-bottom: var(--s5); }
   .hub__list { padding-left: 1.2em; }
   .hub__list li { margin-bottom: var(--s2); }
   .hub__list li::marker { color: var(--orange); }
