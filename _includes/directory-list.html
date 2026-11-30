@@ -43,19 +43,34 @@
 
     {%- if include.kind == "projects" %}
     <aside class="wp-note projects-note"><p>{{ site.data.funding.projects_note | smartify }}</p><p><a href="/about/funding/">How we are funded</a> · <a href="/opportunities/">Find opportunities</a></p></aside>
-    <nav class="jump" aria-label="Project groups">{% for _dl_g in _dl.project_groups %}<a href="#{{ _dl_g.id }}">{{ _dl_g.title }} <span>{{ _dl_g.items.size }}</span></a>{% endfor %}</nav>
+    <form class="pfilter" data-pfilter role="search" aria-label="Filter projects">
+      <label class="pfilter__field pfilter__field--search"><span>Search</span><input type="search" id="pf-q" name="q" placeholder="Project name or topic" autocomplete="off"></label>
+      <label class="pfilter__field"><span>Member organisation</span><select id="pf-member" name="member"><option value="">All members</option>{% for _dl_m in _dl.filter_members %}<option value="{{ _dl_m.slug }}">{{ _dl_m.name }}</option>{% endfor %}</select></label>
+      <label class="pfilter__field"><span>Current or past</span><select id="pf-when" name="when"><option value="">All projects</option><option value="current">Current</option><option value="upcoming">Starting soon</option><option value="past">Past</option></select></label>
+      <label class="pfilter__field"><span>Running in</span><select id="pf-year" name="year"><option value="">Any year</option>{% for _dl_y in _dl.filter_years %}<option value="{{ _dl_y }}">{{ _dl_y }}</option>{% endfor %}</select></label>
+      {%- if _dl.filter_funders.size > 0 %}
+      <label class="pfilter__field"><span>Funder</span><select id="pf-funder" name="funder"><option value="">All funders</option>{% for _dl_f in _dl.filter_funders %}<option value="{{ _dl_f }}">{{ _dl_f }}</option>{% endfor %}</select></label>
+      {%- endif %}
+      <div class="pfilter__view" role="group" aria-label="Show as"><button type="button" data-pview="list" aria-pressed="true">List</button><button type="button" data-pview="timeline" aria-pressed="false">Timeline</button></div>
+      <p class="pfilter__status" aria-live="polite"><span data-pfilter-status></span> <button type="reset" class="linkish" data-pfilter-reset hidden>Clear filters</button></p>
+    </form>
+    <nav class="jump" aria-label="Project groups">{% for _dl_g in _dl.project_groups %}<a href="#{{ _dl_g.id }}" data-pgroup-link="{{ _dl_g.id }}">{{ _dl_g.title }}</a>{% endfor %}</nav>
     {%- for _dl_g in _dl.project_groups %}
     <section class="group" id="{{ _dl_g.id }}" aria-labelledby="h-{{ _dl_g.id }}">
-      <header class="group__head"><h2 id="h-{{ _dl_g.id }}">{{ _dl_g.title }} <span>{{ _dl_g.items.size }}</span></h2><p>{{ _dl_g.text }}</p></header>
+      <header class="group__head"><h2 id="h-{{ _dl_g.id }}">{{ _dl_g.title }}</h2><p>{{ _dl_g.text }}</p></header>
+      {%- for _dl_s in _dl_g.subs %}
+      <div class="plist__sub">
+      {%- if _dl_s.title != "" %}<h3 class="plist__funder">{{ _dl_s.title }}</h3>{% endif %}
       <ul class="plist">
-        {%- for _dl_r in _dl_g.items %}
-        <li><a href="{{ _dl_r.href }}" class="plist__row">
+        {%- for _dl_r in _dl_s.items %}
+        <li class="prow" data-members="{{ _dl_r.member_slugs }}" data-from="{{ _dl_r.from }}" data-to="{{ _dl_r.to }}" data-funder="{{ _dl_r.funder | escape }}" data-start="{{ _dl_r.start }}" data-end="{{ _dl_r.end }}"><a href="{{ _dl_r.href }}" class="plist__row">
           <span class="plist__years">{{ _dl_r.years }}</span>
-          <span class="plist__main"><span class="plist__name">{{ _dl_r.name }}</span>{% if _dl_r.sum %}<span class="plist__sum">{{ _dl_r.sum }}</span>{% endif %}</span>
-          <span class="plist__tags">{% for _dl_x in _dl_r.tags %}<span>{{ _dl_x }}</span>{% endfor %}</span>
+          <span class="plist__main"><span class="plist__name">{{ _dl_r.name }}</span>{% if _dl_r.sum %}<span class="plist__sum">{{ _dl_r.sum }}</span>{% endif %}{% if _dl_r.members != "" %}<span class="plist__members"><b>Members funded:</b> {{ _dl_r.members }}</span>{% endif %}</span>
         </a></li>
         {%- endfor %}
       </ul>
+      </div>
+      {%- endfor %}
     </section>
     {%- endfor %}
     {%- endif %}
@@ -70,6 +85,8 @@
       {%- endfor %}
     </ul>
     {%- endif %}
+    {%- if include.kind == "projects" %}<div class="ptl" data-ptimeline hidden></div>{% endif %}
+    {%- if include.kind == "projects" %}<p class="pfilter__empty" data-pfilter-empty hidden>No projects match these filters. <button type="button" class="linkish" data-pfilter-clear>Clear filters</button></p>{% endif %}
     <p class="filters__empty" hidden>Nothing matches this filter. <button type="button" class="linkish" data-filter="">Show all</button></p>
   </div>
 </section>

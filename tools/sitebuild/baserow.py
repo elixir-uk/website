@@ -216,7 +216,7 @@ class Mapper:
             description = description or html_text(r.get('Excerpt'))
             excerpt = ''
         body = long_text(kind, slug) or description
-        tags, status, start, end, join = [], '', None, None, ''
+        tags, status, start, end, join, funder = [], '', None, None, '', ''
         lead_people = []
         if kind == 'services':
             status = text(r.get('Status of service'))
@@ -225,6 +225,7 @@ class Mapper:
         elif kind == 'projects':
             tags = labels(r.get('Types of project')) + ([text(r.get('Status of project'))] if text(r.get('Status of project')) else [])
             start, end = to_date(text(r.get('Start date')) or None), to_date(text(r.get('End date')) or None)
+            funder = text(r.get('Funder'))
         elif kind == 'activities':
             tags = labels(r.get('Types of activity')) + ([text(r.get('Engagement level'))] if text(r.get('Engagement level')) else []) + labels(r.get('Activity themes'))
             status = text(r.get('Activity status')) or 'Active'
@@ -237,7 +238,7 @@ class Mapper:
             'website': text(r.get('Project website' if kind == 'projects' else 'Website')),
             'logo': text(r.get('Logo URL')),
             'summary': excerpt or plain(description)[:220], 'excerpt': excerpt, 'body': body,
-            'tags': [x for x in tags if x], 'status': status, 'start': start, 'end': end, 'joinLink': join,
+            'tags': [x for x in tags if x], 'status': status, 'start': start, 'end': end, 'joinLink': join, 'funder': funder,
             'leadIds': [], 'peopleIds': [], 'leads': lead_people,
             'related': self.related(r, skip=('Activity leads',)),
             'display': {'hide': [], 'show': []}, 'about': {},

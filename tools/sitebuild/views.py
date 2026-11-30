@@ -16,6 +16,9 @@ from .people import is_current
 HOME = load_json(DATA / 'home.json')
 LABELS_SVC = load_json(DATA / 'service-labels.json')
 LOCATIONS = load_json(DATA / 'member-locations.json')
+# Project tags readers don't need: Leading becomes its own group, and how ELIXIR splits its own projects
+# (Platform-led, Community-led, Strategic) is internal detail. Kept in Baserow, never shown.
+HIDDEN_PROJECT_TAGS = ('Leading', 'Platform-led', 'Community-led', 'Strategic')
 NAV = load_json(DATA / 'navigation.json')
 SINGULAR = {'services': 'Service', 'members': 'Member', 'projects': 'Project', 'activities': 'Activity', 'collaborations': 'Collaborator', 'area': 'Thematic area'}
 PLURAL = {'services': 'Services', 'members': 'Members', 'projects': 'Projects', 'activities': 'Communities of practice', 'collaborations': 'Collaborations', 'area': 'Thematic areas'}
@@ -415,7 +418,7 @@ class Views:
             'crew': [crew_view(p) for p in crew[:10]], 'crew_count': len(crew),
             'services': self.cards('services', links.get('services', [])),
             'communities': act_cards,
-            'projects': [{'href': self.href('projects', s), 'name': t(self.rec['projects'][s]['name']), 'meta': t((self.rec['projects'][s]['tags'] or [None])[0]) or None} for s in links.get('projects', [])],
+            'projects': [{'href': self.href('projects', s), 'name': t(self.rec['projects'][s]['name']), 'meta': t(next((x for x in self.rec['projects'][s]['tags'] if x not in HIDDEN_PROJECT_TAGS), None)) or None} for s in links.get('projects', [])],
             'events': self.cards('events', [e['slug'] for e in evs]),
             'news': self.cards('news', [n['slug'] for n in stories]),
             'jsonld': {'@context': 'https://schema.org', '@type': 'Organization', 'name': plain(r['name']), 'url': r['website'] or None, 'logo': r['logo'] or None,
@@ -436,8 +439,10 @@ class Views:
             facts.append({'k': 'Endorsed since', 'v': year(r['start'])})
         if kind == 'projects' and r['start']:
             facts.append({'k': 'Dates', 'v': year(r['start']) + (f"–{year(r['end'])}" if r['end'] and year(r['end']) != year(r['start']) else '')})
-        if kind == 'projects' and [x for x in r['tags'] if x != 'Leading']:
-            facts.append({'k': 'Type', 'v': ' · '.join(x for x in r['tags'] if x != 'Leading')})
+        if kind == 'projects' and [x for x in r['tags'] if x not in HIDDEN_PROJECT_TAGS]:
+            facts.append({'k': 'Type', 'v': ' · '.join(x for x in r['tags'] if x not in HIDDEN_PROJECT_TAGS)})
+        if kind == 'projects' and r.get('funder'):
+            facts.append({'k': 'Funded by', 'v': r['funder']})
         if 'Leading' in r['tags']:
             facts.append({'k': 'Role', 'v': 'Led or coordinated by ELIXIR-UK'})
         art = HOME['areaIllustrations'].get(r['slug']) if kind == 'area' else None
@@ -476,16 +481,52 @@ class Views:
                              'sum': t(first_sentence(r['summary'], 140)) if r['summary'] else None} for r in recs]
         if kind == 'projects':
             by_start = lambda r: r['start'] or dt.date(1900, 1, 1)
-            leading = sorted([r for r in recs if 'Leading' in r['tags']], key=by_start, reverse=True)
-            groups = [('leading', 'Led or coordinated by ELIXIR-UK', 'Projects ELIXIR-UK leads or coordinates.', leading),
-                      ('elixir', 'ELIXIR projects', 'Funded within ELIXIR: Platform-led, Community-led and strategic projects.',
-                       sorted([r for r in recs if r not in leading and 'ELIXIR Project' in r['tags']], key=by_start, reverse=True)),
-                      ('eu-national', 'EU and national projects', 'European and UK projects with ELIXIR-UK members as partners.',
-                       sorted([r for r in recs if r not in leading and 'ELIXIR Project' not in r['tags']], key=by_start, reverse=True))]
-            out['project_groups'] = [{'id': i, 'title': ti, 'text': tx, 'items': [{
-                'href': href(r), 'name': t(r['name']), 'sum': sum_(r, 160),
-                'years': year(r['start']) + (f"–{year(r['end'])}" if r['end'] and year(r['end']) != year(r['start']) else ''),
-                'tags': [x for x in r['tags'] if x not in ('ELIXIR Project', 'Leading')][:2]} for r in items]} for i, ti, tx, items in groups if items]
+            def item(r):
+                # The member organisations funded through the project, as on the project's own page
+                ms = [s for s in self.g.links('projects', r['slug']).get('members', []) if s in self.rec['members']]
+                names = sorted(plain(self.rec['members'][s]['name']) for s in ms)
+                return {'href': href(r), 'name': t(r['name']), 'sum': sum_(r, 160),
+                        'years': year(r['start']) + (f"–{year(r['end'])}" if r['end'] and year(r['end']) != year(r['start']) else ''),
+                        'members': ', '.join(names[:5]) + (f' and {len(names) - 5} more' if len(names) > 5 else ''),
+                        # for the filters on the page
+                        'member_slugs': ' '.join(ms), 'from': r['start'].year if r['start'] else '',
+                        'to': (r['end'] or r['start']).year if (r['end'] or r['start']) else '', 'funder': r.get('funder') or '',
+                        # exact dates for current/past and the timeline; no end date means it runs to the end of its start year
+                        'start': r['start'].isoformat() if r['start'] else '',
+                        'end': (r['end'] or dt.date(r['start'].year, 12, 31)).isoformat() if r['start'] else (r['end'].isoformat() if r['end'] else '')}
+            def kind_of(r):
+                if 'National Project' in r['tags']:
+                    return 'national'
+                if 'EU project' in r['tags']:
+                    return 'european'
+                return 'elixir' if 'ELIXIR Project' in r['tags'] else 'other'
+            def by_funder(rs):
+                # One sub-list per funding agency, biggest first; projects with no funder recorded come last
+                funders = {}
+                for r in rs:
+                    funders.setdefault(r.get('funder') or '', []).append(r)
+                order = sorted(funders, key=lambda f: (f == '', -len(funders[f]), f.lower()))
+                return [{'title': f or 'Funder not recorded', 'items': [item(r) for r in sorted(funders[f], key=by_start, reverse=True)]} for f in order]
+            whole = lambda rs: [{'title': '', 'items': [item(r) for r in sorted(rs, key=by_start, reverse=True)]}]
+            groups = [('national', 'National projects', 'UK projects with ELIXIR-UK members, by the agency that funds them.', by_funder),
+                      ('european', 'European projects', 'European projects with ELIXIR-UK members as partners, by the programme that funds them.', by_funder),
+                      ('other', 'Other projects', 'Projects funded another way.', whole),
+                      ('elixir', 'ELIXIR internal projects', 'Paid for from ELIXIR’s own budget, such as Commissioned Services.', whole)]
+            for gid, title, text_, split in groups:
+                rs = [r for r in recs if kind_of(r) == gid]
+                if rs:
+                    out['project_groups'].append({'id': gid, 'title': title, 'text': text_, 'n': len(rs), 'subs': split(rs)})
+            # Filter menus: members with projects (most first), years any project runs in (newest first), funders
+            items_ = [i for g in out['project_groups'] for s in g['subs'] for i in s['items']]
+            counts = {}
+            for i in items_:
+                for s in i['member_slugs'].split():
+                    counts[s] = counts.get(s, 0) + 1
+            out['filter_members'] = [{'slug': s, 'name': t(self.rec['members'][s]['name']), 'n': n}
+                                     for s, n in sorted(counts.items(), key=lambda x: plain(self.rec['members'][x[0]]['name']).lower())]
+            ys = {y for i in items_ if i['from'] != '' for y in range(i['from'], i['to'] + 1)}
+            out['filter_years'] = sorted(ys, reverse=True)
+            out['filter_funders'] = sorted({i['funder'] for i in items_ if i['funder']}, key=str.lower)
         return out
 
     def services_index(self):
