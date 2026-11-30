@@ -9,11 +9,10 @@ import concurrent.futures as cf
 import hashlib
 import pathlib
 import re
-import urllib.request
 
 from PIL import Image
 
-from .common import REPORT, ROOT
+from .common import REPORT, ROOT, fetch
 
 CACHE = ROOT / '.cache/images'
 OUT = ROOT / 'assets/img'
@@ -78,9 +77,7 @@ class Images:
             original = CACHE / hashlib.sha1(src.encode()).hexdigest()
             if not original.exists():
                 try:
-                    req = urllib.request.Request(src, headers={'User-Agent': 'elixir-uk-site-build'})
-                    with urllib.request.urlopen(req, timeout=30) as r:
-                        original.write_bytes(r.read())
+                    original.write_bytes(fetch(src))
                 except Exception as e:
                     REPORT.warn(src, f'image could not be downloaded ({e}); using the original address')
                     return

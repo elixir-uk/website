@@ -1,0 +1,44 @@
+# ELIXIR-UK website – notes for Claude
+
+The ELIXIR-UK website (elixiruknode.org), rebuilt from WordPress as a static Jekyll site. Owner: Xènia Pérez Sitjà (Coordination office). Test site: https://sitjart.github.io/website-test/ (hidden from search engines). The README has the full detail; this file is the short version plus the house rules.
+
+## How it builds
+
+Three checked steps, run by `.github/workflows/deploy.yml` on every push, nightly and on a Baserow webhook. Only `main` is published.
+
+1. `python3 tools/prepare.py` – modules in `tools/sitebuild/`. Reads and checks content, fetches people, builds the links between records, resizes images, writes `_data/gen/` and page stubs (both generated, never committed).
+2. `bundle exec jekyll build` – Liquid in strict mode: a missing value stops the build.
+3. `python3 tools/finish.py` – base path, heading ids, search (Pagefind), sitemap, and a check of every link, image and old WordPress address.
+
+Templates only print prepared data. Put logic in Python, not Liquid. Variables inside includes start with `_` so they don't overwrite page variables.
+
+Run locally:
+
+```sh
+pip install -r tools/requirements.txt
+bundle install
+python3 tools/prepare.py          # real profiles from WordPress
+bundle exec jekyll serve
+```
+
+`PEOPLE_SOURCE=sample` uses invented people for offline work only. Never publish or commit anything built with it.
+
+## Where things live
+
+- Stories, events, pages: `collections/_news`, `_events`, `_webpages` – Markdown with `blocks:` (accordion, tabs) in front matter. Edited in Decap CMS at `/admin/`; every change is a pull request reviewed by Xènia or Joe.
+- Records (people, members, services, projects, communities, grants): Baserow, database "Website" (412171) – the single source of truth. The site decides what each record shows (`_data/display-rules.json`).
+- People are still read from the WordPress REST API until the Baserow switch. Temporary fixes on top of that data: `_data/corrections.json`.
+- How we are funded (About page; note on Projects): `_data/funding.yml`, a copy of the Baserow grant rows until the build reads Baserow.
+- Styles: `_sass/` – `_global.scss`, `components/`, and `pages/` (each scoped to one page type with `:where(.pg-x)`).
+
+## Rules
+
+- No personal data in the repository, ever. People are fetched at build time and only published, consented profiles are shown. Never commit a WordPress export or any file with emails or profile data.
+- Don't change anything in WordPress or Baserow without Xènia's explicit go-ahead.
+- Every page keeps its WordPress address. Anything that moves gets a line in `_redirects`.
+- Organisation rule: when a story or event tags a person and that person's organisation, the organisation tag is dropped unless the organisation is listed under `about:`.
+- Commits: authored as `Xènia Pérez Sitjà <sitjart@users.noreply.github.com>`, one short line, no description body, no Claude attribution (no Co-Authored-By, no session links, no "Generated with"). Claude is credited in the README only.
+
+## Writing style for anything on the site
+
+British English. Spaced en dashes ( – ), never em dashes. No Oxford comma. Numbers under ten spelled out. Sentence case for headings and labels. "Node" capitalised when it means an ELIXIR Node. ELIXIR is "Europe's infrastructure for bioscience research data objects". Plain, direct, no marketing language.

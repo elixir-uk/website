@@ -2,7 +2,8 @@
   1. Baserow, when BASEROW_TOKEN is set – the long-term source, consent-gated;
   2. otherwise the live WordPress REST API – published profiles only (the current
      Baserow -> WordPress sync already gates them on consent);
-  3. otherwise (working offline) the invented sample people in tools/sample/people.json.
+  3. the invented sample people in tools/sample/people.json – only when asked for with
+     PEOPLE_SOURCE=sample, so fake people never appear by accident.
 """
 import json
 import os
@@ -10,7 +11,7 @@ import re
 import urllib.error
 import urllib.request
 
-from .common import DATA, REPORT, ROOT, load_json, plain, slugify
+from .common import DATA, REPORT, ROOT, fetch, load_json, plain, slugify
 
 WP = os.environ.get('WP_URL', 'https://elixiruknode.org')
 NAME_FIX = {'Management Cmte': 'Management Committee', 'Steering Cmte': 'Steering Committee'}
@@ -19,9 +20,7 @@ RELATED_KEYS = ['people_related_member', 'people_related_organisation', 'people_
 
 
 def _get(url):
-    req = urllib.request.Request(url, headers={'User-Agent': 'elixir-uk-site-build'})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read().decode())
+    return json.loads(fetch(url).decode())
 
 
 def _ids(v):
@@ -116,22 +115,22 @@ def from_sample():
 
 def load_people(directory):
     source = os.environ.get('PEOPLE_SOURCE', 'wordpress')
+    if source == 'sample':
+        people = from_sample()
+        REPORT.warn('people', f'using {len(people)} INVENTED sample people (PEOPLE_SOURCE=sample) – never publish this build')
+        return people
     if os.environ.get('BASEROW_TOKEN'):
         REPORT.warn('people', 'BASEROW_TOKEN is set but reading people from Baserow is not wired up yet; using WordPress')
-    if source != 'sample':
-        try:
-            people = from_wordpress(directory)
-            if people:
-                REPORT.note(f'{len(people)} published profiles from WordPress')
-                return people
-        except Exception as e:  # network down, WordPress down
-            if os.environ.get('CI'):
-                # On the real build a missing people list would publish a site with no people: stop instead.
-                REPORT.error('people', f'WordPress could not be reached ({e}); the site was not published')
-                return []
-            REPORT.warn('people', f'WordPress not reachable ({e}); using the invented sample people')
-    people = from_sample()
-    REPORT.note(f'{len(people)} sample people (invented, for local work)')
+    try:
+        people = from_wordpress(directory)
+    except Exception as e:  # network down, WordPress down, certificates missing
+        hint = ''
+        if 'CERTIFICATE' in str(e).upper():
+            hint = ' – run: pip install -r tools/requirements.txt (adds the certificates Python needs)'
+        REPORT.error('people', f'WordPress could not be reached ({e}){hint}. No people were loaded, so the build stops. '
+                               'To work offline with invented people, run with PEOPLE_SOURCE=sample.')
+        return []
+    REPORT.note(f'{len(people)} published profiles from WordPress')
     return people
 
 

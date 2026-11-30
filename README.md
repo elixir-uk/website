@@ -66,7 +66,8 @@ The picker's lists come from `/assets/cms-index.json`, which the build publishes
 ```sh
 pip install -r tools/requirements.txt
 bundle install
-PEOPLE_SOURCE=sample python3 tools/prepare.py   # invented sample people; leave it out to fetch from WordPress
+python3 tools/prepare.py                         # real published profiles from WordPress
+# PEOPLE_SOURCE=sample python3 tools/prepare.py  # invented people, only for working offline
 bundle exec jekyll serve
 ```
 

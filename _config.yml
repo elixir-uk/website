@@ -60,6 +60,7 @@ include:
 exclude:
   - tools
   - README.md
+  - CLAUDE.md
   - Gemfile
   - Gemfile.lock
   - vendor

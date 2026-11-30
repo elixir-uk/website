@@ -5,7 +5,9 @@ import json
 import os
 import pathlib
 import re
+import ssl
 import unicodedata
+import urllib.request
 from zoneinfo import ZoneInfo
 
 import yaml
@@ -119,3 +121,22 @@ def date_parts(d):
         'weekday': f'{d:%a}',
         'full': f'{d:%A} {d.day} {d:%B %Y}',          # Wednesday 14 October 2026
     }
+
+
+def _ssl_context():
+    """Use certifi's certificates when installed: Python from python.org on a Mac has none of its own."""
+    try:
+        import certifi
+        return ssl.create_default_context(cafile=certifi.where())
+    except ImportError:
+        return ssl.create_default_context()
+
+
+SSL = _ssl_context()
+
+
+def fetch(url, timeout=30):
+    """Download a URL and return the bytes."""
+    req = urllib.request.Request(url, headers={'User-Agent': 'elixir-uk-site-build'})
+    with urllib.request.urlopen(req, timeout=timeout, context=SSL) as r:
+        return r.read()
