@@ -147,6 +147,8 @@ def long_text(kind, slug):
 # Mapping rows to the shapes the site uses
 # ---------------------------------------------------------------------------
 NAME_FIELD = {'members': 'Organisation name', 'projects': 'Title'}
+EXCERPT_MAX = 260   # an "Excerpt" longer than this is really a description: cards use its first sentence instead
+LONG_EXCERPTS = []
 LOGO_FIELD = {'members': 'Logo URL'}
 
 
@@ -208,6 +210,10 @@ class Mapper:
         slug = self.slug(kind, r)
         excerpt = plain(text(r.get('Excerpt')))
         description = html_text(r.get('Description'))
+        if len(excerpt) > EXCERPT_MAX:
+            LONG_EXCERPTS.append(f'{self.name(kind, r)} ({len(excerpt)} characters)')
+            description = description or html_text(r.get('Excerpt'))
+            excerpt = ''
         body = long_text(kind, slug) or description
         tags, status, start, end, join = [], '', None, None, ''
         lead_people = []
@@ -361,7 +367,8 @@ def opportunities(tables, mapper):
             'open': bool(deadline and deadline >= now),
             'funder': text(r.get('Funder')), 'amount': text(r.get('Funding amount')),
             'duration': text(r.get('Funding duration')), 'frequency': text(r.get('Frequency')),
-            'apply': text(r.get('Application form URL')), 'excerpt': plain(text(r.get('Excerpt'))), 'body': body,
+            'apply': text(r.get('Application form URL')),
+            'excerpt': plain(text(r.get('Excerpt'))) if len(plain(text(r.get('Excerpt')))) <= EXCERPT_MAX else '', 'body': body,
             'related': mapper.related(r),
         })
     no_deadline = [o['title'] for o in out if not o['deadline']]
@@ -380,5 +387,7 @@ def load():
     people = m.people()
     tables['_opportunities'] = opportunities(tables, m)
     hidden = sum(1 for r in tables['people'] if r.get('Public') and r['id'] not in m.shown_people)
+    if LONG_EXCERPTS:
+        REPORT.warn('Baserow', f'{len(LONG_EXCERPTS)} excerpts are longer than {EXCERPT_MAX} characters, so cards show the first sentence instead: ' + '; '.join(LONG_EXCERPTS))
     REPORT.note(f'{len(people)} people shown (Public and consent given)' + (f'; {hidden} ticked Public but without consent "Given" are left out' if hidden else ''))
     return directory, people, tables
