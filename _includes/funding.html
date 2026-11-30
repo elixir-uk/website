@@ -1,11 +1,13 @@
 {%- comment -%}
-  How ELIXIR-UK is funded – text from _data/funding.yml, grants from Baserow (via _data/gen/site.json).
-  The body of /about/funding/; the title and lede are in the page header there.
+  How ELIXIR-UK is funded – the body of /about/funding/ (the title and lede are in the page header there).
+  Two sections: who funds the Node (the ways, then the Coordination office grants) and how members are funded.
+  Text from _data/funding.yml; grants from Baserow via _data/gen/site.json.
 {%- endcomment -%}
 {%- assign _fd = site.data.funding -%}
-<section class="section funding">
+<section class="section funding" aria-labelledby="h-funders">
   <div class="container">
-    <ol class="funding__ways">
+    <h2 class="section-title funding__heading" id="h-funders">{{ _fd.funders_title }}<span class="stop">.</span></h2>
+    <ul class="funding__ways">
       {%- for _fd_w in _fd.ways %}
       <li class="card funding__way">
         <h3>{{ _fd_w.title }}</h3>
@@ -13,8 +15,8 @@
         {%- if _fd_w.link and _fd_w.link.href != "" %}<a class="btn btn--line" href="{{ _fd_w.link.href }}">{{ _fd_w.link.label }}</a>{% endif %}
       </li>
       {%- endfor %}
-    </ol>
-    <h3 class="funding__h">{{ _fd.grants_title }}</h3>
+    </ul>
+    <h3 class="funding__h" id="grants">{{ _fd.grants_title }}</h3>
     <p class="funding__intro">{{ _fd.grants_intro | smartify }}</p>
     <div class="funding__scroll">
       <table class="funding__table">
@@ -23,14 +25,24 @@
           {%- for _fd_g in site.data.gen.site.grants %}
           <tr>
             <td class="funding__years">{{ _fd_g.years }}</td>
-            <td><span class="funding__title">{{ _fd_g.title | smartify }}</span>{% if _fd_g.note != "" %}<span class="funding__note">{{ _fd_g.note }}</span>{% endif %}</td>
+            <td>{% if _fd_g.href != "" %}<a class="funding__title" href="{{ _fd_g.href }}" rel="noopener">{{ _fd_g.title | smartify }}</a>{% else %}<span class="funding__title">{{ _fd_g.title | smartify }}</span>{% endif %}{% if _fd_g.note != "" %}<span class="funding__note">{{ _fd_g.note }}</span>{% endif %}</td>
             <td data-label="Funder">{{ _fd_g.funder }}</td>
-            <td class="funding__ref" data-label="Reference">{{ _fd_g.reference }}</td>
+            <td class="funding__ref" data-label="Reference">{% for _fd_r in _fd_g.refs %}{% if _fd_r.href != "" %}<a href="{{ _fd_r.href }}" rel="noopener">{{ _fd_r.ref }}</a>{% else %}{{ _fd_r.ref }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</td>
             <td class="funding__value" data-label="Value">{{ _fd_g.value }}</td>
           </tr>
           {%- endfor %}
         </tbody>
       </table>
+    </div>
+  </div>
+</section>
+
+<section class="section section--grey funding-members" aria-labelledby="h-members">
+  <div class="container funding-members__grid">
+    <h2 class="section-title" id="h-members">{{ _fd.members.title }}<span class="stop">.</span></h2>
+    <div>
+      <div class="funding-members__body">{{ _fd.members.body | markdownify }}</div>
+      <p class="funding-members__links">{% for _fd_l in _fd.members.links %}<a class="btn{% if forloop.first == false %} btn--line{% endif %}" href="{{ _fd_l.href }}">{{ _fd_l.label }}</a>{% endfor %}</p>
     </div>
   </div>
 </section>

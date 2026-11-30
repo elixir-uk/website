@@ -169,8 +169,9 @@ collections:
         format: yml
         fields:
           - { label: Heading, name: title, widget: string }
-          - { label: Introduction, name: lede, widget: text }
-          - label: Ways we are funded
+          - { label: "Introduction (one line, also used on the About page)", name: lede, widget: string }
+          - { label: Who funds the Node – heading, name: funders_title, widget: string }
+          - label: Who funds the Node – cards
             name: ways
             widget: list
             summary: "{{title}}"
@@ -194,3 +195,16 @@ collections:
             fields:
               - { label: ELIXIR-UK coordination office, name: ELIXIR-UK coordination office, widget: string, required: false }
               - { label: Delivering ELIXIR-UK, name: Delivering ELIXIR-UK, widget: text, required: false }
+          - label: How members are funded
+            name: members
+            widget: object
+            fields:
+              - { label: Heading, name: title, widget: string }
+              - { label: Text, name: body, widget: markdown }
+              - label: Buttons
+                name: links
+                widget: list
+                summary: "{{label}}"
+                fields:
+                  - { label: Label, name: label, widget: string }
+                  - { label: Address, name: href, widget: string, hint: "e.g. /projects/" }

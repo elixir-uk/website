@@ -1,19 +1,26 @@
 // How we are funded – /about/funding/ (_includes/funding.html); pointer on /about/
+.funding__heading { margin-bottom: var(--s6); }
 .funding-teaser > * { max-width: 46rem; }
 .funding-teaser .lead { margin: var(--s4) 0 var(--s5); }
 
-.funding__ways { list-style: none; margin: 0 0 var(--s8); padding: 0; display: grid; gap: var(--s5); grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); counter-reset: way; }
-.funding__way { counter-increment: way; gap: var(--s3); }
-.funding__way::before { content: counter(way, decimal-leading-zero); font-weight: 900; font-size: 1.5rem; line-height: 1; color: var(--orange); border-top: 3px solid var(--orange); padding-top: var(--s3); width: max-content; }
+.funding__ways { list-style: none; margin: 0 0 var(--s8); padding: 0; display: grid; gap: var(--s5); grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+.funding__way { gap: var(--s3); }
 .funding__way h3 { font-size: var(--fs-h3); margin: 0; }
 .funding__body { font-size: var(--fs-sm); line-height: 1.55; }
 .funding__body p { margin: 0 0 var(--s3); }
 .funding__body p:last-child { margin-bottom: 0; }
 .funding__way .btn { margin-top: auto; align-self: flex-start; }
 
-.funding__h { margin: 0; }
+// How members are funded – heading beside the text on wide screens
+.funding-members__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
+.funding-members__body { max-width: 46rem; }
+.funding-members__body p { margin: 0 0 var(--s4); }
+.funding-members__links { display: flex; flex-wrap: wrap; gap: var(--s3); margin: var(--s5) 0 0; }
+@media (max-width: 860px) { .funding-members__grid { grid-template-columns: 1fr; gap: var(--s4); } }
+
+.funding__h { margin: 0; scroll-margin-top: 100px; }
 .funding__intro { color: var(--muted); font-size: var(--fs-sm); margin: var(--s2) 0 var(--s5); max-width: 46rem; }
-.funding__scroll { overflow-x: auto; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg); }
+.funding__scroll { overflow-x: auto; background: var(--white); border: 1px solid var(--border); border-radius: 22px 6px; }
 .funding__table { width: 100%; min-width: 720px; border-collapse: collapse; font-size: var(--fs-sm); }
 .funding__table th, .funding__table td { text-align: left; vertical-align: top; padding: var(--s3) var(--s4); border-bottom: 1px solid var(--border); }
 .funding__table tbody tr:last-child td { border-bottom: 0; }

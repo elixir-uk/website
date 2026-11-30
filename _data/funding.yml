@@ -1,53 +1,58 @@
-# How ELIXIR-UK is funded – its own page, /about/funding/, with a short pointer on /about/. projects_note is shown at the top of /projects/.
-# Text fields are Markdown. Edit in /admin/ (Site settings › Funding) or here.
+# How ELIXIR-UK is funded – its own page, /about/funding/. The title and lede also make the short pointer on /about/;
+# projects_note is shown at the top of /projects/. The page answers two questions: who funds the Node (ways + the grants
+# table) and how members are funded (members). Text fields are Markdown. Edit in /admin/ (Site settings › Funding) or here.
 # The grants themselves (years, references, values) come from Baserow: Projects rows with "Coordination office grant"
 # ticked. Rows titled "Name – part" with the same Name show as one line. grant_notes adds a line under a grant,
 # keyed by the title as shown on the site.
 
 title: How we are funded
-lede: >-
-  ELIXIR-UK is funded to connect UK research organisations with ELIXIR and to channel funding,
-  projects and opportunities from the UK and Europe to them. The Node does not fund members' services or
-  research: we help members win the funding that does.
+lede: Where the Node's funding comes from, and how we help members find theirs.
 
+funders_title: Who funds the Node
 ways:
   - title: The UK's subscription to ELIXIR
     body: >-
-      The UK is a member of ELIXIR. UKRI pays the country's subscription through BBSRC, MRC and NERC,
-      and BBSRC signed the ELIXIR Consortium Agreement on the UK's behalf.
-
-
-      The subscription is an investment the UK has already made on behalf of its universities and
-      research institutes. Joining ELIXIR-UK is free. An eligible organisation that does not join
-      leaves part of that investment unused.
+      The UK is a member of ELIXIR and pays a subscription to belong. The subscription is an investment
+      the UK has already made on behalf of its universities and research institutes. Joining ELIXIR-UK is
+      free. An eligible organisation that does not join leaves part of that investment unused.
     link: { label: Become a member, href: /about/new-members/ }
   - title: The Coordination office
     body: >-
       BBSRC funds the ELIXIR-UK Coordination office at the Earlham Institute. The grant pays for
-      coordination and engagement: bringing UK people, services and training into ELIXIR, and channelling
-      funding calls, projects and collaborations from the UK and Europe to member organisations through
-      opportunities, visits, bursaries, Clubs and the Ambassadors Programme.
-    link: { label: Find opportunities, href: "/opportunities/" }
-  - title: Our members' projects
-    body: >-
-      Members are funded for their work in ELIXIR through projects: ELIXIR projects paid for from
-      ELIXIR's own budget, such as Commissioned Services; European projects that ELIXIR coordinates or
-      takes part in; and national projects from UK funders or the members themselves. We help members
-      find and join them. These projects fund members' work, not the Coordination office.
-    link: { label: See the projects, href: /projects/ }
-
-projects_note: >-
-  These projects fund our members' work in ELIXIR, Europe and the UK. None of them funds the ELIXIR-UK
-  Coordination office, which BBSRC funds directly. The Node helps members win this funding by channelling
-  calls and opportunities from the UK and Europe.
+      coordination and engagement: bringing UK people, services and training into ELIXIR, and running
+      visits, bursaries, Clubs and the Ambassadors Programme for member organisations. The grants are listed below.
+    link: { label: "", href: "" }   # no button; the grants are just below
 
 grants_title: Coordination office grants
 grants_intro: >-
   BBSRC grants that have funded ELIXIR-UK's coordination, newest first. Figures from UKRI Gateway to
-  Research.
+  Research; each reference links to its record there.
 
 grant_notes:
   ELIXIR-UK coordination office: Lead research organisation Earlham Institute.
   Delivering ELIXIR-UK: >-
     Seven linked grants to the Earlham Institute (then TGAC), EMBL-EBI and the universities of Birmingham,
     Edinburgh, Manchester and Oxford, which set up the Node and its training coordination role.
+
+members:
+  title: How members are funded
+  body: >-
+    Members are funded for their work in ELIXIR through projects: ELIXIR projects paid for from
+    ELIXIR's own budget, such as Commissioned Services; European projects that ELIXIR coordinates or
+    takes part in; and national projects from UK funders or the members themselves.
+
+
+    The Node has no fund of its own to give out. We help members win this funding by matchmaking: when a
+    call for proposals, a project looking for partners or a consortium being formed reaches us, we pass it
+    on to the members it suits and put people in touch. Open calls are listed under opportunities as soon
+    as we receive them.
+
+
+    We also give small awards – Ambassador funds, travel bursaries and impact awards – to recognise the time
+    members give to ELIXIR, to make sure they can be there when opportunities in Europe come up, and to help
+    local, regional and national communities form and keep going.
+  links:
+    - { label: See the research projects, href: /projects/ }
+    - { label: Find opportunities, href: /opportunities/ }
+
+projects_note: These projects fund our members' work, not the ELIXIR-UK Coordination office.

@@ -14,6 +14,7 @@ _records/<kind>/<slug>.md, edited like stories. Without a file, the page shows B
 Offline work: BASEROW_SNAPSHOT=/some/folder reads <table>.json files saved there instead of the API.
 Keep that folder outside the repository: it holds personal data.
 """
+from urllib.parse import quote
 import json
 import os
 import pathlib
@@ -300,8 +301,15 @@ def _money(s):
         return None
 
 
+def _gtr(ref):
+    """The grant's record on UKRI Gateway to Research. Research council references have slashes (BB/X011100/1,
+    BBS/E/T/000GP081); newer UKRI-style ones (UKRI1384) are not always listed there yet, so they get no link."""
+    return f"https://gtr.ukri.org/projects?ref={quote(ref, safe='')}" if '/' in ref else ''
+
+
 def grants(tables, notes):
     """Projects rows with "Coordination office grant" ticked, newest first. They never appear as projects.
+    The title links to the row's Project website when there is one; each reference links to Gateway to Research.
     Rows titled "Name – part" with the same Name are shown as one line (e.g. the seven Delivering ELIXIR-UK grants).
     The wording under a title comes from notes (in _data/funding.yml), keyed by the title shown."""
     rows = [r for r in tables['projects'] if r.get('Coordination office grant')]
@@ -320,11 +328,13 @@ def grants(tables, notes):
         values = [_money(r.get('Budget')) for r in rs]
         total = round(sum(v for v in values if v)) if any(values) else None
         refs = sorted(text(r.get('Grant reference')) for r in rs if text(r.get('Grant reference')))
+        site = next((text(r.get('Project website')) for r in rs if text(r.get('Project website'))), '')
         funders = sorted({text(r.get('Funder')) for r in rs if text(r.get('Funder'))})
         title = key if len(items) > 1 else items[0][0]
         out.append({
             'years': '–'.join(str(y) for y in dict.fromkeys([first, last]) if y),
-            'title': title, 'funder': ', '.join(funders), 'reference': ', '.join(refs),
+            'title': title, 'href': site, 'funder': ', '.join(funders),
+            'refs': [{'ref': x, 'href': _gtr(x)} for x in refs],
             'value': (f'£{total:,}' + (' in total' if len(items) > 1 else '')) if total else '',
             'note': (notes or {}).get(title, ''),
             '_start': min(starts) if starts else None, '_total': total or 0,
