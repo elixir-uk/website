@@ -28,7 +28,7 @@ API = os.environ.get('BASEROW_URL', 'https://api.baserow.io').rstrip('/')
 TABLES = {
     'people': 1077918, 'members': 1077919, 'opportunities': 1075471, 'collaborations': 1092322,
     'activities': 1092323, 'projects': 1092324, 'services': 1092325, 'events': 1092326,
-    'area': 1092327, 'posts': 1092328,
+    'area': 1092327, 'posts': 1092328, 'allocations': 1092806,
 }
 RECORDS = ROOT / '_records'
 NAME_FIX = {'Management Cmte': 'Management Committee', 'Steering Cmte': 'Steering Committee'}
@@ -397,6 +397,13 @@ def load():
     directory = {kind: m.records(kind) for kind in ['services', 'members', 'projects', 'activities', 'collaborations', 'area']}
     people = m.people()
     tables['_opportunities'] = opportunities(tables, m)
+    # Safeguard: a public project should show some UK involvement – a member, a person or an allocation row.
+    # Rows kept only for comparison (other Nodes' projects) must stay unticked.
+    allocated = {i for a in tables.get('allocations', []) for i in ids(a.get('Project'))}
+    lonely = [m.name('projects', r) for r in tables['projects'] if r['id'] in m.shown['projects']
+              and not ids(r.get('Related Members')) and not ids(r.get('Related People')) and r['id'] not in allocated]
+    if lonely:
+        REPORT.warn('Baserow projects', f'{len(lonely)} public projects have no UK member, person or allocation row – untick Public if UK members weren\'t involved: ' + '; '.join(lonely))
     hidden = sum(1 for r in tables['people'] if r.get('Public') and r['id'] not in m.shown_people)
     if LONG_EXCERPTS:
         REPORT.warn('Baserow', f'{len(LONG_EXCERPTS)} excerpts are longer than {EXCERPT_MAX} characters, so cards show the first sentence instead: ' + '; '.join(LONG_EXCERPTS))
