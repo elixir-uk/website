@@ -19,7 +19,10 @@
   .ev-card__when { font-weight: 700; color: var(--navy); font-size: 17px !important; }
   .ev-card__actions { grid-column: 1 / -1; display: grid; gap: 10px; }
   .ev-card__actions .btn { text-align: center; }
+  .ev-card__actions:not(:has(*)) { display: none; }
   .ev-card__note { margin: 0; font-size: 15px; color: var(--muted); }
+  .ev-aside { display: grid; gap: var(--s3); }
+  .ev-past { margin: 0; padding: 10px 16px; border-radius: 12px; background: #b3261e; color: var(--white); font-weight: 700; text-align: center; }
   .ev-card__join { margin: 0; font-size: 15px; line-height: 1.4; color: var(--text); }
   .ev-card__join strong { color: var(--navy); }
   .ev-body { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 64px; padding-block: 72px 32px; }

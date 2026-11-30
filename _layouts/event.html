@@ -17,11 +17,11 @@ page_class: pg-event
         {%- if v.org %}<a class="pill" href="{{ v.org.href }}">{{ v.org.name }}</a>{% endif %}
         <span class="pill pill--format">{{ v.format_label }}</span>
         {%- if v.cancelled %}<span class="pill pill--cancel">Cancelled</span>{% endif %}
-        {%- if v.past and v.cancelled == false %}<span class="pill">Past event</span>{% endif %}
       </div>
       <h1 class="display ev-title">{{ page.title }}{% if v.stop %}<span class="stop">.</span>{% endif %}</h1>
       {%- if v.standfirst %}<p class="ev-stand">{{ v.standfirst }}</p>{% endif %}
     </div>
+    <div class="ev-aside">
     <div class="ev-card">
       <div class="ev-card__date"><span>{{ v.month }}</span><strong>{{ v.day }}</strong></div>
       <div class="ev-card__body">
@@ -39,8 +39,11 @@ page_class: pg-event
         {%- if v.cancelled %}<p class="ev-card__note">This event has been cancelled.</p>{% endif %}
         {%- if v.recording %}<a class="btn" href="{{ v.recording }}" rel="noopener">Watch the recording</a>{% endif %}
         {%- if v.slides %}<a class="btn btn--line" href="{{ v.slides }}" rel="noopener">Slides</a>{% endif %}
-        {%- if v.past and v.recording == nil and v.slides == nil %}<p class="ev-card__note">This event has finished.</p>{% endif %}
       </div>
+    </div>
+    {%- if v.past and v.cancelled == false %}
+    <p class="ev-past">Past event</p>
+    {%- endif %}
     </div>
   </div>
 </section>

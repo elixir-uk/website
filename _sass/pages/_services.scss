@@ -6,13 +6,13 @@
   .chip:hover { border-color: var(--navy); }
   .chip.is-active { background: var(--navy); border-color: var(--navy); color: var(--white); }
   .chip.is-active span { color: #9fbcd0; }
-  .label-explain { margin-bottom: var(--s6); padding: var(--s5) var(--s6); background-color: #fff6ef; }
+  .label-explain { margin-bottom: var(--s6); padding: var(--s5) var(--s6); }
   .label-explain__h { margin: 0 0 var(--s2); font-weight: 700; font-size: 1.15rem; color: var(--navy); }
   .label-explain p:last-child { margin: 0; max-width: 62ch; }
   .about-svc__grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
   .about-svc .section-title { font-size: var(--fs-section); margin-bottom: var(--s5); }
   .about-svc__key { font-weight: 700; color: var(--navy); }
-  .selected-how { padding: var(--s6); background-color: var(--grey-light); }
+  .selected-how { padding: var(--s6); }
   .selected-how h3 { margin: 0 0 var(--s3); }
   @media (max-width: 900px) { .about-svc__grid { grid-template-columns: 1fr; } }
   .svc { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: clamp(32px, 4vw, 64px); align-items: start; }

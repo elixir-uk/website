@@ -14,6 +14,9 @@
   --on-dark: #c9d7e2;     /* body text on navy */
   --border: #e1e8ed;
   --grey-light: #f2f5f7;
+  --cream: #fff6ef;       /* warm panels */
+  --orange-pale: #fde3cf; /* edge of warm and outlined panels */
+  --navy-pale: #e3ecf2;   /* counters */
   --page-bg: #ffffff;
   --white: #ffffff;
 
@@ -247,25 +250,24 @@ a.card:hover { color: var(--text); transform: translateY(-3px); box-shadow: var(
 .site-main > :last-child:not(.section):not(.banner):not(.c-join-band) { padding-bottom: var(--section-pad); }
 
 /* Counters rebuilt from WordPress */
-.wp-counter { display: flex; flex-direction: column; gap: 2px; padding: var(--s4) var(--s5); background-color: var(--grey-light); }
+.wp-counter { display: flex; flex-direction: column; gap: 2px; padding: var(--s4) var(--s5); }
 .wp-counter b { font-size: clamp(2rem, 1.6rem + 1.5vw, 2.8rem); font-weight: 900; line-height: 1; color: var(--navy); letter-spacing: -0.02em; }
 .wp-counter span { font-size: var(--fs-sm); }
 :is(.wp-block-group, .gspb_container, div):has(> .wp-counter) { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--s3); margin-block: var(--s5); }
 .crumb a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: rgb(127 127 127 / 0.5); }
 
-/* Soft panels: rounded, with a pale orange disc rising from the top-right corner (the logo's dot, up close).
-   Pages set only background-color and padding, so the disc is never reset. */
-.wp-note, .label-explain, .selected-how, .which, .m-rep, .c-closed, .opp-closed, .wp-counter {
-  --disc: 120px;
-  --disc-c: rgb(244 125 33 / 0.16);
-  border-radius: 28px;
-  background-image: radial-gradient(circle at calc(100% + var(--disc) * 0.3) calc(var(--disc) * -0.3), var(--disc-c) 0 var(--disc), transparent calc(var(--disc) + 1px));
-}
-.c-closed, .opp-closed, .wp-counter { --disc: 56px; border-radius: 20px; }
-.selected-how, .opp-closed, .wp-counter { --disc-c: rgb(4 126 170 / 0.1); } /* on grey, a blue disc */
+/* Leaf panels: two round corners and two tight ones, opposite each other. Colour by role:
+   warm (notes, explanations, the member rep) – cream with a pale orange edge; outlined panels – white with a pale orange edge;
+   counters – pale navy; short notices – white with a grey edge. Pages set only padding and layout. */
+.wp-note, .label-explain, .selected-how, .which, .m-rep { border-radius: 36px 10px; border: 1px solid var(--orange-pale); }
+.wp-note, .label-explain, .m-rep { background: var(--cream); }
+.selected-how, .which { background: var(--white); }
+.wp-counter, .c-closed, .opp-closed { border-radius: 22px 6px; }
+.wp-counter { background: var(--navy-pale); }
+.c-closed, .opp-closed { background: var(--white); border: 1px solid var(--border); }
 
 /* Note panels rebuilt from WordPress info boxes */
-.wp-note { position: relative; margin: var(--s6) 0; padding: var(--s5) var(--s5) var(--s5) 64px; background-color: #fff6ef; }
+.wp-note { position: relative; margin: var(--s6) 0; padding: var(--s5) var(--s5) var(--s5) 64px; }
 .wp-note::before { content: 'i'; position: absolute; left: var(--s5); top: var(--s5); display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--orange); color: var(--on-orange); font-weight: 900; font-size: 15px; font-family: Georgia, serif; }
 .wp-note > :last-child { margin-bottom: 0; }
 .prose svg:not([width]) { max-width: 64px; height: auto; }
@@ -281,4 +283,4 @@ a.card:hover { color: var(--text); transform: translateY(-3px); box-shadow: var(
 
 /* Markdown in the CMS: [Label](link){: .btn} is a button; a quote marked {: .wp-note} is a note panel */
 .prose a.btn { text-decoration: none; margin: var(--s2) var(--s2) var(--s2) 0; }
-.prose blockquote.wp-note { font-size: var(--fs-base); color: var(--text); border-left: 0; padding: var(--s5) var(--s5) var(--s5) 64px; }
+.prose blockquote.wp-note { font-size: var(--fs-base); color: var(--text); border: 1px solid var(--orange-pale); padding: var(--s5) var(--s5) var(--s5) 64px; }
