@@ -137,6 +137,8 @@ a.pill--light:hover { background: var(--navy); color: var(--white); }
 
 /* Long-form text */
 .prose { max-width: 68ch; font-size: var(--fs-base); }
+// Next to a side column, text fills its column so there is no gap before the side column
+.a-body .prose, .ev-body .prose, .c-body .prose, .rec-body .prose, .svc .prose, .page--toc .prose { max-width: none; }
 .prose a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .prose img { border-radius: 8px; margin-block: var(--s5); max-height: 560px; width: auto; margin-inline: auto; }
 .prose figure { margin: var(--s5) 0; }
