@@ -64,6 +64,10 @@ The picker's lists come from `/assets/cms-index.json`, which the build publishes
 - The build writes `sitemap.xml` and `robots.txt`. `indexable: false` in `_config.yml` keeps the test site out of
   search engines; set it to `true` on the real domain.
 
+## When Baserow changes reach the site
+
+The site rebuilds every night at 03:17 (UK winter time) with whatever Baserow holds then, and on every push to `main`. For a change that can't wait, open Actions › Build and deploy › Run workflow on `main`; the site updates about two minutes later. There is deliberately no automatic rebuild on each Baserow edit, so there's time to spot a mistake before it goes live.
+
 ## Working on it locally
 
 ```sh
