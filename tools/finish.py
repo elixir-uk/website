@@ -2,7 +2,7 @@
 
     python3 tools/finish.py
 
-1. Adds the site's base path to internal links (only needed on the test address, /website-test/).
+1. Adds the site's base path to internal links (only needed on the test address, /website/).
    Templates and content write plain addresses such as /news/my-story/.
 2. Stamps stylesheet and script addresses with the build number, so visitors get the new versions.
    Gives every <h2> an id, so "On this page" links and shared #links work.

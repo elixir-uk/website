@@ -1,6 +1,6 @@
 # ELIXIR-UK website (test rebuild)
 
-A static rebuild of [elixiruknode.org](https://elixiruknode.org) with Jekyll. Live test: https://sitjart.github.io/website-test/
+A static rebuild of [elixiruknode.org](https://elixiruknode.org) with Jekyll. Live test: https://elixir-uk.github.io/website/
 
 ## How a build works
 

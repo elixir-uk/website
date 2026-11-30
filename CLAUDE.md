@@ -1,6 +1,6 @@
 # ELIXIR-UK website – notes for Claude
 
-The ELIXIR-UK website (elixiruknode.org), rebuilt from WordPress as a static Jekyll site. Owner: Xènia Pérez Sitjà (Coordination office). Test site: https://sitjart.github.io/website-test/ (hidden from search engines). The README has the full detail; this file is the short version plus the house rules.
+The ELIXIR-UK website (elixiruknode.org), rebuilt from WordPress as a static Jekyll site. Owner: Xènia Pérez Sitjà (Coordination office). Test site: https://elixir-uk.github.io/website/ (hidden from search engines). The README has the full detail; this file is the short version plus the house rules.
 
 ## How it builds
 

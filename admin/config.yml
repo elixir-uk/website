@@ -7,16 +7,16 @@
 
 backend:
   name: github
-  repo: sitjart/website-test
+  repo: elixir-uk/website
   branch: main
   base_url: https://REPLACE-WITH-YOUR-LOGIN-HELPER.workers.dev   # see admin/README.md
   squash_merges: true
 publish_mode: editorial_workflow
 local_backend: true            # working on your own computer with "npx decap-server": no login needed
 
-site_url: https://sitjart.github.io/website-test
-display_url: https://sitjart.github.io/website-test
-logo_url: https://sitjart.github.io/website-test/assets/images/elixir-uk-logo.svg
+site_url: https://elixir-uk.github.io/website
+display_url: https://elixir-uk.github.io/website
+logo_url: https://elixir-uk.github.io/website/assets/images/elixir-uk-logo.svg
 media_folder: assets/uploads
 public_folder: /assets/uploads
 
