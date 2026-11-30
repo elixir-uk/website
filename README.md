@@ -74,9 +74,8 @@ The site rebuilds every night at 03:17 (UK winter time) with whatever Baserow ho
 pip install -r tools/requirements.txt
 bundle install
 export BASEROW_TOKEN=…                            # a read-only Baserow database token – never commit it
-python3 tools/prepare.py
-# PEOPLE_SOURCE=sample python3 tools/prepare.py  # invented people, only for working offline
-bundle exec jekyll serve
+BASEURL= python3 tools/prepare.py && bundle exec jekyll serve --baseurl ""   # then open http://127.0.0.1:4000/
+# PEOPLE_SOURCE=sample …                          # invented people, only for working offline
 ```
 
 ## Credits

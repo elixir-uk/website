@@ -17,8 +17,9 @@ Run locally:
 ```sh
 pip install -r tools/requirements.txt
 bundle install
-BASEROW_TOKEN=… python3 tools/prepare.py   # never commit the token
-bundle exec jekyll serve
+export BASEROW_TOKEN=…                      # never commit the token
+BASEURL= python3 tools/prepare.py && bundle exec jekyll serve --baseurl ""   # http://127.0.0.1:4000/
+# Locally there's no /website base path: finish.py adds it only on GitHub.
 ```
 
 `PEOPLE_SOURCE=sample` uses invented people for offline work only. Never publish or commit anything built with it.
