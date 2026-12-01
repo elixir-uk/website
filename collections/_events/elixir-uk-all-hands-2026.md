@@ -58,12 +58,12 @@ blocks:
     ## Day 1
 
     > 09:30
-    {: .wp-note}
+    {: .note}
 
     Registration opens with tea/coffee upon arrival
 
     > 10:00
-    {: .wp-note}
+    {: .note}
 
     **Session one**. **Welcome and introduction**
 
@@ -74,96 +74,96 @@ blocks:
     Neil Hall, *Earlham Institute*
 
     > 11:15
-    {: .wp-note}
+    {: .note}
 
     Coffee Break
 
     > 11:45
-    {: .wp-note}
+    {: .note}
 
     **Session two**. ****ELIXIR-UK success and future****
 
     This session celebrates what the community has achieved and welcomes new voices into it. Expect flash talks from our newest member institutions, new Node Services, updates from our BioFAIR Pathfinder projects, a look at the BioFAIR Method Commons, and news/projects/developments from across our community.
 
     > 13:00
-    {: .wp-note}
+    {: .note}
 
     Lunch
 
     > 14:00
-    {: .wp-note}
+    {: .note}
 
     **Session three: How to engage with industry**
 
     A practical, panel-led session on what it takes to build effective academia-industry partnerships from those building partnerships with industry: what industry looks for in academic collaborators, where the friction points tend to sit and where to start.
 
     > 15:30
-    {: .wp-note}
+    {: .note}
 
     Coffee Break & Group Photo
 
     > 15:45
-    {: .wp-note}
+    {: .note}
 
     **Session four. **World Café – conversations with the community to shape ELIXIR-UK****
 
     An interactive format to connect and hear about different activities in ELIXIR-UK. Join small, rotating discussions to share experiences, surface challenges and spark new ideas.
 
     > 17:00
-    {: .wp-note}
+    {: .note}
 
     **Posters and early career spotlight**
 
     Posters from across the community, alongside dedicated time for early career researchers to share funding needs and ideas.
 
     > 18:00
-    {: .wp-note}
+    {: .note}
 
     Social activity
 
     > 19:00
-    {: .wp-note}
+    {: .note}
 
     Dinner at the venue
 
     ## Day 2
 
     > 08:30
-    {: .wp-note}
+    {: .note}
 
     Registration opens with tea/coffee
 
     > 09:00
-    {: .wp-note}
+    {: .note}
 
     **Session six: Sustaining our resources**
 
     A look at how ELIXIR-UK's endorsed services can evolve and thrive as the funding landscape shifts. Listen to short case studies of different funding models in practice, from industry partnership to spin-out to donation-based support, and a panel discussion drawing out what's transferable.
 
     > 10:45
-    {: .wp-note}
+    {: .note}
 
     Coffee Break
 
     > 11:15
-    {: .wp-note}
+    {: .note}
 
     **Session seven: AI and the future of bioinformatics**
 
     An interactive, world café-style session on skills, trust, data and responsible innovation. We'll dig into how bioinformatics expertise is valued as AI tools become more capable, what training and development needs to change to keep pace, and how funders are starting to position themselves on AI use in grant writing and research design.
 
     > 12:45
-    {: .wp-note}
+    {: .note}
 
     **Closing remarks**
 
     > 13:00
-    {: .wp-note}
+    {: .note}
 
     Lunch
 
     > 14:00
-    {: .wp-note}
+    {: .note}
 
     **SIAB annual meeting** (co-located, invitation only)
 

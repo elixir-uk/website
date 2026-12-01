@@ -76,12 +76,12 @@ blocks:
   - title: Agenda
     body: |-
       > 09:00
-      {: .wp-note}
+      {: .note}
 
       ****Conference Plenary Keynote**** at the ISMB/ECCB 2025
 
       > 10:45
-      {: .wp-note}
+      {: .note}
 
       Conference break and conference poster session
 
@@ -92,7 +92,7 @@ blocks:
       Chair: **Neil Hall**, Director, *Earlham Institute*, and Joint Head of Node, *ELIXIR-UK*
 
       > 11:20
-      {: .wp-note}
+      {: .note}
 
       KEYNOTE. Molecular digitisation and biodiversity bioinformatics
 
@@ -100,7 +100,7 @@ blocks:
       Director of Research, *Royal Botanical Gardens Kew*
 
       > 12:00
-      {: .wp-note}
+      {: .note}
 
       AI‑enhanced knowledge mining with KnetMiner: A bioinformatics platform for crop gene discovery
 
@@ -108,7 +108,7 @@ blocks:
       ***Rothamsted Research***
 
       > 12:20
-      {: .wp-note}
+      {: .note}
 
       Lichen Cell Atlas: Tools for exploring photosymbiotic associations
 
@@ -116,7 +116,7 @@ blocks:
       ***Earlham Institute,** The Sainsbury Laboratory, EMBL-EBI, Wellcome Sanger*
 
       > 12:40
-      {: .wp-note}
+      {: .note}
 
       How can emerging AI technologies benefit multi-omic analysis for crop and soil sustainability
 
@@ -124,7 +124,7 @@ blocks:
       *IBM*
 
       > 13:00
-      {: .wp-note}
+      {: .note}
 
       Lunch
 
@@ -133,7 +133,7 @@ blocks:
       Chair: **Peter Harrison**, Deputy CTO, *Health Data Research UK (HDR UK)*
 
       > 14:00
-      {: .wp-note}
+      {: .note}
 
       Civic data-driven innovation for global health and AI for all
 
@@ -141,7 +141,7 @@ blocks:
       W.H. Duncan Chair in Public Health Systems, Associate Pro Vice Chancellor for Innovation, *Civic Health Innovation Labs (CHIL)*, Director, Public Health, Policy & Systems, *The University of Liverpool*
 
       > 14:20
-      {: .wp-note}
+      {: .note}
 
       KEYNOTE. Health data organisation and landscape across the UK.
 
@@ -154,7 +154,7 @@ blocks:
       Professor of Health Data Science, Department of Public Health and Primary Care, *University of Cambridge*
 
       > 15:00
-      {: .wp-note}
+      {: .note}
 
       TRE-FX platform for federated analytics of sensitive data in Trusted Research Environments
 
@@ -162,7 +162,7 @@ blocks:
       ***University of Nottingham**, University of Manchester, Swansea University*
 
       > 15:20
-      {: .wp-note}
+      {: .note}
 
       SurvivEHR: A primary care foundation prediction model for multiple long-term conditions
 
@@ -170,7 +170,7 @@ blocks:
       ***University of Oxford**, University of Birmingham, King's College London*
 
       > 15:40
-      {: .wp-note}
+      {: .note}
 
       Pathogen Analysis System (PAS): A scalable genomic data processing framework integrated with the European Nucleotide Archive
 
@@ -178,7 +178,7 @@ blocks:
       ***EMBL-EBI**, Earlham Institute*
 
       > 15:50
-      {: .wp-note}
+      {: .note}
 
       AI in Histopathology Explorer for comprehensive analysis of the evolving AI landscape in histopathology
 
@@ -186,7 +186,7 @@ blocks:
       ***King's College London***
 
       > 16:00
-      {: .wp-note}
+      {: .note}
 
       Conference break and conference poster session
 
@@ -195,7 +195,7 @@ blocks:
       Chairs: **Lucia Marucci**, *University of Bristol*, UK, **Eva Caamano Gutierrez**, *University of Liverpool* and **Urmi Trivedi,** *University of Edinburgh*
 
       > 16:40
-      {: .wp-note}
+      {: .note}
 
       Generative machine learning to model cellular perturbations
 
@@ -203,7 +203,7 @@ blocks:
       *Wellcome Sanger Institute*
 
       > 17:00
-      {: .wp-note}
+      {: .note}
 
       Building the world’s largest, ethically-sourced database of biological information to pioneer a new class of foundational AI models
 
@@ -211,7 +211,7 @@ blocks:
       *Basecamp Research*
 
       > 17:10
-      {: .wp-note}
+      {: .note}
 
       Multimodal generative machine learning for non-clinical safety evaluations in drug discovery and development
 
@@ -219,7 +219,7 @@ blocks:
       *UCB*
 
       > 17:20
-      {: .wp-note}
+      {: .note}
 
       CUPiD: a machine learning approach for determining tissue-of-origin in cancers of unknown primary from cell-free DNA methylation profiles
 
@@ -227,7 +227,7 @@ blocks:
       *Cancer Research UK National Biomarker Centre, Christie NHS Foundation Trust and The University of Manchester*
 
       > 17:30
-      {: .wp-note}
+      {: .note}
 
       Introduction to AIBIO UK
 
@@ -235,7 +235,7 @@ blocks:
       *Aberystwyth University, UK*
 
       > 17:35
-      {: .wp-note}
+      {: .note}
 
       PANEL DISCUSSION: Careers and trajectories
 
@@ -244,12 +244,12 @@ blocks:
       **Harpreet Saini**, *Astex Pharmaceuticals*
 
       > 18:00
-      {: .wp-note}
+      {: .note}
 
       Poster session and networking event
 
       > 20:00
-      {: .wp-note}
+      {: .note}
 
       End of day
   - title: Speakers

@@ -110,134 +110,134 @@ blocks:
   - title: Day 1
     body: |-
       > 12:00
-      {: .wp-note}
+      {: .note}
 
       Arrival and lunch
 
       > 13:00
-      {: .wp-note}
+      {: .note}
 
       **Welcome and introduction**
 
       > 13:15
-      {: .wp-note}
+      {: .note}
 
       **Project flash presentations**
 
       > 14:00
-      {: .wp-note}
+      {: .note}
 
       **Hacking session 1**
 
       > 15:30
-      {: .wp-note}
+      {: .note}
 
       Coffee Break
 
       > 15:50
-      {: .wp-note}
+      {: .note}
 
       **Hacking session 2**
 
       > 18:00
-      {: .wp-note}
+      {: .note}
 
       Dinner
 
       > 19:30
-      {: .wp-note}
+      {: .note}
 
       Social activity – Team Quiz
   - title: Day 2
     body: |-
       > 08:00
-      {: .wp-note}
+      {: .note}
 
       Breakfast
 
       > 09:00
-      {: .wp-note}
+      {: .note}
 
       **Hacking session 3**
 
       > 11:00
-      {: .wp-note}
+      {: .note}
 
       Coffee Break
 
       > 11:20
-      {: .wp-note}
+      {: .note}
 
       **Hacking session 4 and prepare project reporting**
 
       > 13:00
-      {: .wp-note}
+      {: .note}
 
       Lunch
 
       > 14:00
-      {: .wp-note}
+      {: .note}
 
       **Project reporting – goals and challenges**
 
       > 14:30
-      {: .wp-note}
+      {: .note}
 
       **Hacking session 5**
 
       > 15:30
-      {: .wp-note}
+      {: .note}
 
       Coffee Break
 
       > 15:50
-      {: .wp-note}
+      {: .note}
 
       **Hacking session 6**
 
       > 17:30
-      {: .wp-note}
+      {: .note}
 
       Networking drinks
 
       > 18:00
-      {: .wp-note}
+      {: .note}
 
       Dinner
 
       > 19:30
-      {: .wp-note}
+      {: .note}
 
       Social activity – Escape Room
   - title: Day 3
     body: |-
       > 08:00
-      {: .wp-note}
+      {: .note}
 
       Breakfast
 
       > 09:00
-      {: .wp-note}
+      {: .note}
 
       **Hacking session 7**
 
       > 11:00
-      {: .wp-note}
+      {: .note}
 
       Coffee Break
 
       > 11:20
-      {: .wp-note}
+      {: .note}
 
       **Final project presentations**
 
       > 13:00
-      {: .wp-note}
+      {: .note}
 
       **Wrap-up and close**
 
       > 13:15
-      {: .wp-note}
+      {: .note}
 
       Lunch (until 14:30)
 ---

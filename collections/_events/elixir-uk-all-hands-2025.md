@@ -100,12 +100,12 @@ blocks:
       Preliminary agenda subject to changes
 
       > 09:30
-      {: .wp-note}
+      {: .note}
 
       Registration opens with tea/coffee & snacks
 
       > 10:00
-      {: .wp-note}
+      {: .note}
 
       **Session one**. **Welcome and introduction**
 
@@ -123,12 +123,12 @@ blocks:
       Katie Finch*, University of Exeter*
 
       > 11:15
-      {: .wp-note}
+      {: .note}
 
       Coffee Break
 
       > 11:45
-      {: .wp-note}
+      {: .note}
 
       **Session two**. ****ELIXIR-UK success and Future****
 
@@ -147,12 +147,12 @@ blocks:
       Marisa Loach,  *The Open University* TBC
 
       > 13:00
-      {: .wp-note}
+      {: .note}
 
       Lunch
 
       > 14:00
-      {: .wp-note}
+      {: .note}
 
       **Session three. Funding futures: policy, priorities and opportunities**
 
@@ -165,12 +165,12 @@ blocks:
       Nishadi De Silva, *BioFAIR*
 
       > 15:30
-      {: .wp-note}
+      {: .note}
 
       Coffee Break & Group Photo
 
       > 15:45
-      {: .wp-note}
+      {: .note}
 
       **Session four. **World Café – conversations with the community to shape ELIXIR-UK****
 
@@ -186,19 +186,19 @@ blocks:
       - The future of AI in research and ELIXIR-UK's strategy
 
       > 17:00
-      {: .wp-note}
+      {: .note}
 
       **Poster presentation with an ECR focus**
 
       Posters from across the community, alongside dedicated time for Early Career Researchers to share funding needs and ideas. Informal discussion continues as the bar opens.
 
       > 18:00
-      {: .wp-note}
+      {: .note}
 
       Break
 
       > 19:00
-      {: .wp-note}
+      {: .note}
 
       Dinner at the venue
   - title: Day 2
@@ -206,38 +206,38 @@ blocks:
       Preliminary agenda subject to changes
 
       > 09:00
-      {: .wp-note}
+      {: .note}
 
       Arrival tea/coffee & snacks
 
       > 09:30
-      {: .wp-note}
+      {: .note}
 
       **Session six**:  **Live conversation – AI in practice: reality, assumptions and reflections**
       An interactive, conversational session designed to make AI approachable and relevant. We’ll explore how AI is being understood, applied, and questioned in the life sciences, while also connecting to broader societal conversations. The session combines rapid audience interaction with candid panel reflections to spark honest debate and practical takeaways.
 
       > 10:45
-      {: .wp-note}
+      {: .note}
 
       Break
 
       > 11:15
-      {: .wp-note}
+      {: .note}
 
       **Session seven**:  **Responsible AI (TBD)**
 
       > 12:45
-      {: .wp-note}
+      {: .note}
 
       **Closing remarks from our Joint Heads of Node**
 
       > 13:00
-      {: .wp-note}
+      {: .note}
 
       Lunch
 
       > 14:00
-      {: .wp-note}
+      {: .note}
 
       **Co-located – Scientific and Industry Advisory Board yearly meeting**
 

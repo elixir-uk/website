@@ -70,12 +70,12 @@ blocks:
   - title: Day 1
     body: |-
       > 09:30
-      {: .wp-note}
+      {: .note}
 
       Registration opens
 
       > 10:00
-      {: .wp-note}
+      {: .note}
 
       **Session one**. **Welcome and introduction**
 
@@ -88,12 +88,12 @@ blocks:
       Neil Hall, *Earlham Institute*
 
       > 10:45
-      {: .wp-note}
+      {: .note}
 
       Coffee Break
 
       > 11:15
-      {: .wp-note}
+      {: .note}
 
       **Session two**. **Celebrating successes and searching for new ones with ELIXIR-UK**
 
@@ -112,12 +112,12 @@ blocks:
       Jamie Harrison, University of Exeter
 
       > 13:00
-      {: .wp-note}
+      {: .note}
 
       Lunch
 
       > 14:30
-      {: .wp-note}
+      {: .note}
 
       **Session three. Flash talks and panel discussion. DRIs and sister networks. How can ELIXIR-UK interact with them?**
 
@@ -129,12 +129,12 @@ blocks:
       Tony Pridomore, *PhenomUK*
 
       > 15:30
-      {: .wp-note}
+      {: .note}
 
       Coffee Break
 
       > 16:00
-      {: .wp-note}
+      {: .note}
 
       **Session four. Open discussion on collaboration strategies and dedicated conversations with session three representatives.**
 
@@ -143,28 +143,28 @@ blocks:
       **Chairs:** Korneel Hens, *Oxford Brookes University* and Xenia Perez Sitja*, Earlham Institute*
 
       > 17:45
-      {: .wp-note}
+      {: .note}
 
       **Poster presentation**s
 
       > 18:30
-      {: .wp-note}
+      {: .note}
 
       Rugby ground tour & Group photo
 
       > 19:00
-      {: .wp-note}
+      {: .note}
 
       Dinner at the venue
   - title: Day 2
     body: |-
       > 09:00
-      {: .wp-note}
+      {: .note}
 
       Arrival tea/coffee & muffins
 
       > 09:30
-      {: .wp-note}
+      {: .note}
 
       **Session five**:  **An update and an open discussion on how ELIXIR-UK contributes to BioFAIR**
 
@@ -172,12 +172,12 @@ blocks:
       Speaker: Gerry Reilly, *BioFAIR*
 
       > 10:40
-      {: .wp-note}
+      {: .note}
 
       Break
 
       > 11:00
-      {: .wp-note}
+      {: .note}
 
       **Session six**:  **World café: What opportunities inspire me? What new initiatives or changes should we consider?**
 
@@ -188,7 +188,7 @@ blocks:
       **Chair**: Xenia Perez Sitja*, Earlham Institute*
 
       > 12:30
-      {: .wp-note}
+      {: .note}
 
       **Closing remarks from our Joint Heads of Node**
 
@@ -196,12 +196,12 @@ blocks:
       Neil Hall, *Earlham Institute*
 
       > 12:45
-      {: .wp-note}
+      {: .note}
 
       Lunch & Networking
 
       > 14:00
-      {: .wp-note}
+      {: .note}
 
       **Co-located – Scientific and Industry Advisory Board yearly meeting**
 
