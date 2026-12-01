@@ -45,9 +45,9 @@
   .c-past__date { font-size: var(--fs-xs); color: var(--orange-soft); font-weight: 700; }
   .c-past__title { font-size: 1.1rem; font-weight: 700; line-height: 1.25; }
   .c-pastmore { margin: var(--s5) 0 0; font-size: var(--fs-sm); }
-  .c-related { padding-top: var(--s6); }
+  .c-related { padding-block: var(--s6) var(--section-pad); }
   .c-evs { padding-block: var(--s8) var(--section-pad); }
-  .c-evs__cols { display: grid; grid-template-columns: 1fr; gap: var(--s6); max-width: 900px; }
+  .c-evs__cols { display: grid; grid-template-columns: 1fr; gap: var(--s6); }
   .evlist { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border); }
   .evlist a { display: grid; grid-template-columns: 110px minmax(0, 1fr) auto; gap: var(--s3); align-items: baseline; padding: var(--s3) 0; border-bottom: 1px solid var(--border); color: var(--text); }
   .evlist a:hover .evlist__title { color: var(--orange-text); }
