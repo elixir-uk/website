@@ -13,6 +13,7 @@ speakerIds: [18663, 18652]
 end: 2024-10-07
 startTime: "11:00"
 endTime: "12:00"
+timezone: Europe/London
 registration: "https://elixiruknode.org/activities/uk-human-data-community/"
 recording: "https://youtu.be/zdjM90-LZ-Y"
 image: "https://elixiruknode.org/wp-content/uploads/2024/04/banner-connecting-dots-neural-networks.webp"

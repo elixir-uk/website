@@ -13,6 +13,7 @@ speakerIds: [22889]
 end: 2026-11-12
 startTime: "11:00"
 endTime: "12:00"
+timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2025/10/banner-nodes-connect-e1793349873137.webp"
 related:
   activities: ["bioinfocoreleaders"]

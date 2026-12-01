@@ -13,6 +13,7 @@ speakerIds: [18624, 18656, 22475]
 end: 2024-06-18
 startTime: "13:00"
 endTime: "15:00"
+timezone: Europe/London
 registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZwtfuihrz0pGNLVbpJi_5v85NktsmcZl2T3"
 image: "https://elixiruknode.org/wp-content/uploads/2024/06/banner-cell-bacteria-microbe.webp"
 related:

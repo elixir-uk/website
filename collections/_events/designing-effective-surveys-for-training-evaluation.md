@@ -12,6 +12,7 @@ country: "UK"
 speakerIds: [18624]
 startTime: "14:00"
 endTime: "15:00"
+timezone: Europe/London
 venue: "Online"
 image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-training-online.webp"
 related:

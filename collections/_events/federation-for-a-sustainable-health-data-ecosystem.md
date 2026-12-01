@@ -13,6 +13,7 @@ country: "UK"
 end: 2026-04-15
 startTime: "11:00"
 endTime: "12:00"
+timezone: Europe/London
 venue: "Online"
 recording: "https://youtu.be/274VBvOgrGQ"
 slides: "https://drive.google.com/file/d/1RR49tTtrh2DCUFoKyc68MpOA9f3HkZMA/view?usp=sharing"

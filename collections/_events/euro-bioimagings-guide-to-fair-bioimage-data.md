@@ -11,6 +11,7 @@ status: scheduled
 country: "UK"
 startTime: "11:00"
 endTime: "12:00"
+timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-microbes-2.webp"
 related:
   activities: ["uk-rdm-club"]

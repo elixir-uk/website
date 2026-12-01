@@ -13,6 +13,7 @@ country: "UK"
 speakerIds: [18755]
 startTime: "14:00"
 endTime: "15:00"
+timezone: Europe/London
 venue: "online"
 image: "https://elixiruknode.org/wp-content/uploads/2025/11/2025-elixir-uk-all-hands-15.webp"
 related:

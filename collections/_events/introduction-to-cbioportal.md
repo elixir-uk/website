@@ -13,6 +13,7 @@ speakerIds: [18645]
 end: 2024-03-21
 startTime: "12:30"
 endTime: "14:00"
+timezone: Europe/London
 registration: "https://us02web.zoom.us/meeting/register/tZAlcuurqTgoGdDvOsqhLvir7KlNrVsVVvrG#/registration"
 image: "https://elixiruknode.org/wp-content/uploads/2024/03/scientist-holding-a-dna-sample-with-the-results-on-2023-11-27-05-15-49-utc-1.webp"
 related:

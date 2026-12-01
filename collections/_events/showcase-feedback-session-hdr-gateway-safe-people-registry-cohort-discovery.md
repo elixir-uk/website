@@ -12,6 +12,7 @@ country: "UK"
 speakerIds: [18624]
 startTime: "11:00"
 endTime: "12:00"
+timezone: Europe/London
 venue: "online"
 recording: "https://youtu.be/nphNMU7hdVg"
 image: "https://elixiruknode.org/wp-content/uploads/2026/02/banner-secure-data-safe.webp"

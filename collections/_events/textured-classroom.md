@@ -13,6 +13,7 @@ country: "UK"
 speakerIds: [23634]
 startTime: "14:00"
 endTime: "15:00"
+timezone: Europe/London
 venue: "Online"
 image: "https://elixiruknode.org/wp-content/uploads/2026/04/banner_abstract-the-old-grunge-wall-for-background.webp"
 related:

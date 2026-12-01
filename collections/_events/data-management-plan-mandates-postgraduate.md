@@ -11,6 +11,7 @@ status: rescheduled
 country: "UK"
 startTime: "11:00"
 endTime: "12:00"
+timezone: Europe/London
 venue: "Online"
 recording: "https://youtu.be/RT_1AmEQg3o"
 image: "https://elixiruknode.org/wp-content/uploads/2025/04/banner-tech-data-abstract.jpg"

@@ -13,6 +13,7 @@ speakerIds: [18590, 18656]
 end: 2024-05-17
 startTime: "12:00"
 endTime: "14:00"
+timezone: Europe/London
 registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZIlc-mhqDwjE9eqsgE-WiD6TEBshic1sGDQ"
 image: "https://elixiruknode.org/wp-content/uploads/2024/04/stethoscope-on-charts-and-graphs-spreadsheet-paper-2023-11-27-05-31-53-utc.webp"
 related:

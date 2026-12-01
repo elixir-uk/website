@@ -11,6 +11,7 @@ status: scheduled
 country: "UK"
 startTime: "14:00"
 endTime: "15:00"
+timezone: Europe/London
 venue: "Online"
 registration: "https://elixiruknode.org/activities/uk-training-club/"
 recording: "https://youtu.be/g4wUMy4T5Nk"

@@ -12,6 +12,7 @@ status: scheduled
 country: "UK"
 startTime: "11:00"
 endTime: "12:00"
+timezone: Europe/London
 venue: "online"
 recording: "https://youtu.be/fbaVZJxKq9U"
 image: "https://elixiruknode.org/wp-content/uploads/2025/12/banner_circuit-board-and-ai-micro-processor-artificial-i.webp"

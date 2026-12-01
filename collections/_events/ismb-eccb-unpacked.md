@@ -12,6 +12,7 @@ country: "UK"
 speakerIds: [18756]
 startTime: "14:00"
 endTime: "15:00"
+timezone: Europe/London
 venue: "UK"
 image: "https://elixiruknode.org/wp-content/uploads/2025/07/banner-conference-stock.webp"
 related:

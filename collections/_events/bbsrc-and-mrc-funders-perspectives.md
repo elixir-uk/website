@@ -11,6 +11,7 @@ status: scheduled
 country: "UK"
 startTime: "15:00"
 endTime: "16:00"
+timezone: Europe/London
 registration: "https://elixiruknode.org/activities/uk-human-data-community/"
 image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-microphone.webp"
 related:

@@ -11,6 +11,7 @@ status: scheduled
 country: "UK"
 startTime: "14:00"
 endTime: "15:00"
+timezone: Europe/London
 venue: "online"
 slides: "https://docs.google.com/presentation/d/1XnioC2F4FlXkwo9KkKadph6iWgm4QLQamJByswNx9CY/edit?usp=sharing"
 image: "https://elixiruknode.org/wp-content/uploads/2023/04/stream-of-binary-matrix-code-numbers-on-the-screen-2023-11-27-05-34-02-utc-scaled.webp"

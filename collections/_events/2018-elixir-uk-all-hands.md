@@ -14,6 +14,7 @@ speakerIds: [18640]
 end: 2018-11-29
 startTime: "09:00"
 endTime: "17:30"
+timezone: Europe/London
 venue: "University of Birmingham"
 locality: "Birmingham"
 registration: "https://www.earlham.ac.uk/events/elixir-uk-all-hands-2018#Programme-2"

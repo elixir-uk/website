@@ -11,6 +11,7 @@ status: scheduled
 country: "UK"
 startTime: "11:00"
 endTime: "12:00"
+timezone: Europe/London
 venue: "Online"
 recording: "https://youtu.be/3zNECDf2eEI"
 slides: "https://doi.org/10.5281/zenodo.17036361"

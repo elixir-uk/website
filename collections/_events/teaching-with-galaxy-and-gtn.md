@@ -11,6 +11,7 @@ status: scheduled
 country: "UK"
 startTime: "14:00"
 endTime: "15:00"
+timezone: Europe/London
 venue: "Online"
 registration: "https://elixiruknode.org/activities/uk-training-club/"
 image: "https://elixiruknode.org/wp-content/uploads/2024/10/banner-person-responding-training-engage.webp"

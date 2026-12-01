@@ -13,6 +13,7 @@ speakerIds: [18603, 18656]
 end: 2024-06-06
 startTime: "11:00"
 endTime: "13:00"
+timezone: Europe/London
 registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZYkcuGppjksHNMfeAEfY7Ut1pPPczA7nLMx"
 image: "https://elixiruknode.org/wp-content/uploads/2024/05/banner-peatland-landscape-scaled.webp"
 related:

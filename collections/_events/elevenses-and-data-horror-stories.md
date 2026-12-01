@@ -12,6 +12,7 @@ country: "UK"
 speakerIds: [18733, 18632, 18620, 22889]
 startTime: "11:00"
 endTime: "12:00"
+timezone: Europe/London
 venue: "Online"
 registration: "https://elixiruknode.org/activities/uk-rdm-club/"
 recording: "https://youtu.be/zW32V3syfM0"

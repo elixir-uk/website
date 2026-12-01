@@ -11,6 +11,7 @@ status: rescheduled
 country: "UK"
 startTime: "11:00"
 endTime: "12:00"
+timezone: Europe/London
 venue: "Online"
 image: "https://elixiruknode.org/wp-content/uploads/2024/12/photo-lights-tunel.jpg"
 related:

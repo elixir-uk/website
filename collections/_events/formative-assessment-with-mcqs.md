@@ -13,6 +13,7 @@ country: "UK"
 speakerIds: [23634]
 startTime: "14:00"
 endTime: "15:00"
+timezone: Europe/London
 recording: "https://youtu.be/QcC-h6mYGJY"
 image: "https://elixiruknode.org/wp-content/uploads/2025/09/banner_male-hand-choosing-one-of-three-options-scaled.webp"
 related:

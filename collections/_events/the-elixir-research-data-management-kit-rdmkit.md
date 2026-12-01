@@ -12,6 +12,7 @@ country: "UK"
 speakerIds: [18649]
 startTime: "11:00"
 endTime: "12:00"
+timezone: Europe/London
 venue: "Online"
 image: "https://elixiruknode.org/wp-content/uploads/2021/06/data-center-with-multiple-rows-of-fully-operationa-2023-11-27-05-01-58-utc.webp"
 related:

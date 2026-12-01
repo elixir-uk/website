@@ -13,6 +13,7 @@ country: "UK"
 speakerIds: [23634]
 startTime: "14:00"
 endTime: "15:00"
+timezone: Europe/London
 venue: "Online"
 recording: "https://youtu.be/nFYztmRMUD0"
 image: "https://elixiruknode.org/wp-content/uploads/2024/02/2023-13-01-fellows-retreat-photo-13.webp"

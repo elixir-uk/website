@@ -14,6 +14,7 @@ speakerIds: [18663, 18755]
 end: 2026-04-16
 startTime: "11:00"
 endTime: "12:00"
+timezone: Europe/London
 venue: "Online"
 registration: "https://events.teams.microsoft.com/event/d387342c-8e0e-44eb-94e2-9354ff94deaa@e652efd4-5dac-41b6-a23d-764634c36cea"
 recording: "https://youtu.be/SOhDwBrZ3nY"

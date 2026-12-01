@@ -14,6 +14,7 @@ speakerIds: [18640]
 end: 2023-11-08
 startTime: "09:00"
 endTime: "17:00"
+timezone: Europe/London
 registration: "https://na.eventscloud.com/ereg/newreg.php?eventid=759164"
 image: "https://elixiruknode.org/wp-content/uploads/2024/02/all-hands-2023-group.webp"
 related:

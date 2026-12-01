@@ -14,6 +14,7 @@ speakerIds: [24956]
 end: 2026-05-05
 startTime: "11:00"
 endTime: "12:00"
+timezone: Europe/London
 venue: "Online"
 recording: "https://youtu.be/iiuNHLroH1w"
 image: "https://elixiruknode.org/wp-content/uploads/2026/04/ro-crate-wide.svg"

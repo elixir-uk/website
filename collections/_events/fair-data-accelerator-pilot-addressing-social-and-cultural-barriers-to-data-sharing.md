@@ -11,6 +11,7 @@ status: scheduled
 country: "UK"
 startTime: "11:00"
 endTime: "12:00"
+timezone: Europe/London
 venue: "online"
 recording: "https://youtu.be/aakc1EpylEs"
 image: "https://elixiruknode.org/wp-content/uploads/2024/05/banner-connections-2.webp"

@@ -12,6 +12,7 @@ country: "UK"
 speakerIds: [18649, 23404, 23401]
 startTime: "11:00"
 endTime: "12:00"
+timezone: Europe/London
 recording: "https://youtu.be/NIwDsWKpztA"
 image: "https://elixiruknode.org/wp-content/uploads/2025/01/banner-valentines-love.jpg"
 related:

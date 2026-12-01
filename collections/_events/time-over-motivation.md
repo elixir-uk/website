@@ -11,6 +11,7 @@ status: scheduled
 country: "UK"
 startTime: "14:00"
 endTime: "15:00"
+timezone: Europe/London
 recording: "https://youtu.be/MJcRf6x3kk8"
 image: "https://elixiruknode.org/wp-content/uploads/2025/01/banner-education-training.webp"
 related:

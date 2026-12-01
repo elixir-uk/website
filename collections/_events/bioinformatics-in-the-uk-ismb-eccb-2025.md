@@ -18,6 +18,7 @@ speakerIds:
 - 25097
 startTime: '11:20'
 endTime: '20:00'
+timezone: Europe/London
 venue: ACC Liverpool
 locality: Liverpool
 registration: https://www.iscb.org/ismbeccb2025/register

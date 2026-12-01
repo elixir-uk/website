@@ -11,6 +11,7 @@ status: scheduled
 country: "UK"
 startTime: "11:30"
 endTime: "12:30"
+timezone: Europe/London
 venue: "Online"
 image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-connections-multiple.webp"
 related:

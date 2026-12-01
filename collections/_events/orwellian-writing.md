@@ -13,6 +13,7 @@ country: "UK"
 speakerIds: [23634]
 startTime: "14:00"
 endTime: "15:00"
+timezone: Europe/London
 venue: "online"
 recording: "https://youtu.be/y9pE7DhqWqQ"
 slides: "https://docs.google.com/presentation/d/1LikqCTABgQnlcx7wiT6ISKeOn7BFJqRxk4mLC6RIjjw/edit?usp=sharing"

@@ -12,6 +12,7 @@ country: "UK"
 speakerIds: [18620]
 startTime: "11:00"
 endTime: "12:00"
+timezone: Europe/London
 venue: "Online"
 image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-abstract-stars.webp"
 related:

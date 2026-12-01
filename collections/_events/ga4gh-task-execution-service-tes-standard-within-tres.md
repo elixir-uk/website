@@ -11,6 +11,7 @@ status: scheduled
 country: "UK"
 startTime: "14:00"
 endTime: "14:00"
+timezone: Europe/London
 registration: "https://elixiruknode.org/activities/uk-human-data-community/"
 slides: "https://docs.google.com/presentation/d/1krB16B4p0ARK140Wr9vbYB0ipqvheMoveYetZbfObrc/edit?usp=sharing"
 image: "https://elixiruknode.org/wp-content/uploads/2021/06/data-center-with-multiple-rows-of-fully-operationa-2023-11-27-05-01-58-utc.webp"
