@@ -292,7 +292,9 @@ class Mapper:
         photo = text(r.get('Photo URL'))
         files = r.get('Profile photo') or []
         if files and isinstance(files[0], dict) and files[0].get('url'):
-            photo = (files[0].get('thumbnails') or {}).get('card_cover', {}).get('url') or files[0]['url']
+            photo = files[0]['url']  # the original; the build resizes it (Baserow's thumbnails are cropped)
+        elif 'elixiruknode.org' in photo and r.get('Public') and text(r.get('Consent status')) == 'Given':
+            REPORT.warn('people', f'{text(r.get("Name"))}: photo still comes from the old site – add it to "Profile photo"')
         elif 'drive.google.com' in photo:
             REPORT.warn('people', f'{text(r.get("Name"))}: Photo URL is a Google Drive link, which can\'t be shown – add the photo to "Profile photo"')
             photo = ''
