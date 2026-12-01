@@ -840,7 +840,7 @@ class Views:
 
     def opportunity(self, o):
         facts = [{'k': k, 'v': t(v)} for k, v in [
-            ('Deadline', self._when(o['deadline'])), ('Type', o['type']), ('Funder', o['funder']),
+            ('Deadline', self._when(o['deadline'])), ('Type', o['type']), ('Offered by', o['funder']),
             ('Funding', o['amount']), ('Duration', o['duration']), ('Frequency', o['frequency'])] if v]
         return {
             'title': t(o['title']), 'stop': needs_stop(o['title']),

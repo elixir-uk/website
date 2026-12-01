@@ -423,7 +423,7 @@ def opportunities(tables, mapper):
             'rowId': r['id'], 'wpId': wp, 'slug': slug, 'title': title,
             'type': text(r.get('Opportunity type')), 'deadline': deadline,
             'open': bool(deadline and deadline >= now),
-            'funder': funder_names(r.get('Funder')), 'amount': text(r.get('Funding amount')),
+            'funder': funder_names(r.get('Offered by') or r.get('Funder')), 'amount': text(r.get('Funding amount')),
             'duration': text(r.get('Funding duration')), 'frequency': text(r.get('Frequency')),
             'apply': text(r.get('Application form URL')),
             'image': text(r.get('Image URL')),
