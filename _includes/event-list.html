@@ -1,14 +1,15 @@
-{%- comment -%} Events: upcoming as date cards; past as a compact list by year, filterable by type. l: list from views.event_list {%- endcomment -%}
+{%- comment -%} Events: upcoming and past as the same date cards used for related events; past grouped by year and
+  filterable by type. l: list from views.event_list {%- endcomment -%}
 {%- assign _el = include.l -%}
 {%- if _el.upcoming.size > 0 %}
 <section class="section">
   <div class="container">
     <div class="section-head"><h2 class="section-title">Upcoming<span class="stop">.</span></h2></div>
-    <ul class="up">
+    <ul class="rc rc--event">
       {%- for _el_e in _el.upcoming %}
-      <li><a class="card upcard" href="{{ _el_e.href }}">
-        <span class="upcard__date"><span>{{ _el_e.month }}</span><b>{{ _el_e.day }}</b><span>{{ _el_e.weekday }}</span></span>
-        <span class="upcard__body"><span class="card__meta">{{ _el_e.type }}</span><span class="card__title">{{ _el_e.title }}</span><span class="upcard__where">{{ _el_e.where }}</span></span>
+      <li><a class="rc__card" href="{{ _el_e.href }}">
+        <span class="rc__date"><span>{{ _el_e.month }}</span><b>{{ _el_e.day }}</b><span>{{ _el_e.weekday }}</span></span>
+        <span class="rc__body"><span class="rc__meta">{{ _el_e.type }}</span><span class="rc__title">{{ _el_e.title }}</span><span class="rc__sub">{{ _el_e.where }}</span></span>
       </a></li>
       {%- endfor %}
     </ul>
@@ -26,12 +27,11 @@
     {%- for _el_y in _el.years %}
     <section class="year" data-year>
       <h3 class="year__h">{{ _el_y.year }}</h3>
-      <ul class="past">
+      <ul class="rc rc--event" data-past>
         {%- for _el_e in _el_y.items %}
-        <li data-type="{{ _el_e.type_slug }}"><a href="{{ _el_e.href }}">
-          <span class="past__date"><b>{{ _el_e.day }}</b>{{ _el_e.month }}</span>
-          <span class="past__main"><span class="past__title">{{ _el_e.title }}</span><span class="past__meta">{{ _el_e.type }} · {{ _el_e.where }}</span></span>
-          <span class="past__extra">{% if _el_e.recording %}<span class="rec">▶ Recording</span>{% endif %}{% if _el_e.slides %}<span class="rec">Slides</span>{% endif %}</span>
+        <li data-type="{{ _el_e.type_slug }}"><a class="rc__card" href="{{ _el_e.href }}">
+          <span class="rc__date"><span>{{ _el_e.month }}</span><b>{{ _el_e.day }}</b><span>{{ _el_y.year }}</span></span>
+          <span class="rc__body"><span class="rc__meta">{{ _el_e.type }}</span><span class="rc__title">{{ _el_e.title }}</span><span class="rc__sub">{{ _el_e.where }}{% if _el_e.recording %} · ▶ Recording{% endif %}{% if _el_e.slides %} · Slides{% endif %}</span></span>
         </a></li>
         {%- endfor %}
       </ul>

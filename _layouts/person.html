@@ -22,7 +22,7 @@ page_class: pg-person
     <ul class="pf-links">{% for l in v.links %}<li><a href="{{ l.href }}" rel="noopener"><span class="pf-ico" aria-hidden="true">{{ l.icon }}</span>{{ l.label }}</a></li>{% endfor %}</ul>
     {%- endif %}
     {%- if v.governance.size > 0 %}
-    <div class="pf-block"><p class="pf-sub">In ELIXIR-UK</p><ul class="pf-pills">{% for g in v.governance %}<li>{{ g }}</li>{% endfor %}</ul></div>
+    <div class="pf-block"><p class="pf-sub">In ELIXIR-UK</p><ul class="pf-pills">{% for g in v.governance %}<li><a href="{{ g.href }}">{{ g.name }}</a></li>{% endfor %}</ul></div>
     {%- endif %}
     {%- if v.leads.size > 0 %}
     <div class="pf-block">

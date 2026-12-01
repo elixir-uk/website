@@ -1,6 +1,6 @@
 // EventList
 const chips = document.querySelectorAll("[data-type]:is(button)");
-const rows = document.querySelectorAll(".past li");
+const rows = document.querySelectorAll("[data-past] li");
 chips.forEach((ch) => ch.addEventListener("click", () => {
   const t = ch.dataset.type ?? "";
   chips.forEach((c) => {

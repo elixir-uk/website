@@ -21,6 +21,8 @@
   .pf-sub { margin: 0 0 var(--s3); font-size: var(--fs-sm); font-weight: 700; letter-spacing: 0;  color: var(--orange-text); }
   .pf-pills { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
   .pf-pills li { font-size: var(--fs-xs); font-weight: 700; padding: 3px 9px; border-radius: 3px; background: var(--navy); color: var(--white); }
+  .pf-pills a { color: inherit; text-decoration: none; }
+  .pf-pills li:has(a:hover) { background: var(--orange-text); }
   .pf-leads { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s2); }
   .pf-leads a { display: flex; align-items: center; gap: var(--s3); font-weight: 700; font-size: var(--fs-sm); color: var(--navy); }
   .pf-leads .icon-disc { width: 40px; background: var(--grey-light); border: 0; }

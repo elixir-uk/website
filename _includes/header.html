@@ -52,7 +52,7 @@
                   <ul class="mega__events">
                     {%- for _hd_e in _hd.next_events %}
                     <li><a href="{{ _hd_e.href }}">
-                      <span class="mega__date"><b>{{ _hd_e.day }}</b>{{ _hd_e.month }}</span>
+                      <span class="mega__date"><span>{{ _hd_e.month }}</span><b>{{ _hd_e.day }}</b></span>
                       <span><span class="mega__desc">{{ _hd_e.type }} · {{ _hd_e.format }}</span><span class="mega__link">{{ _hd_e.title }}</span></span>
                     </a></li>
                     {%- endfor %}

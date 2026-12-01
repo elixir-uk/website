@@ -592,7 +592,9 @@ class Views:
         return {
             **self.person(p), 'photo': self.img.get(p['photo'], 'person'),
             'org': org and {'href': self.href(kind, org['slug']), 'name': t(org['name']), 'logo': self.img.get(org['logo'], 'logo')},
-            'links': links, 'governance': p['governance'],
+            'links': links,
+            # Each governance group links to the People page filtered to that group
+            'governance': [{'name': g, 'href': f'/people/?role={slugify(g)}'} for g in p['governance']],
             'leads': [{'href': f"/activities/{a['slug']}/", 'name': t(a['name']), 'icon': self.icon(a)} for a in leads],
             'bio': t(p['bio']) or None, 'tabs': tabs,
             'jsonld': {'@context': 'https://schema.org', '@type': 'Person', 'name': plain(p['name']), 'honorificPrefix': p['honorific'] or None,

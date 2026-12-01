@@ -43,8 +43,9 @@
   .mega__clubs .mega__link { font-size: var(--fs-sm); }
   .site-nav__mobile-link { display: none !important; }
   .mega__events a { flex-direction: row; align-items: flex-start; gap: var(--s4); }
-  .mega__date { flex: none; display: flex; flex-direction: column; align-items: center; width: 52px; padding: 4px 0; border-radius: 6px; background: var(--navy); color: var(--white); font-size: 11px; text-transform: uppercase; line-height: 1.1; }
-  .mega__date b { font-size: 1.3rem; font-weight: 900; }
+  .mega__date { flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center; width: 56px; padding: 6px 0; border-radius: 8px; background: var(--grey-light); color: var(--navy); line-height: 1.1; }
+  .mega__date span { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+  .mega__date b { font-size: 1.4rem; font-weight: 900; }
   .mega__events a > span:last-child { display: flex; flex-direction: column; gap: 2px; }
   .mega__feature--news { grid-column: span 3; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s5); }
   .mega__story { display: flex; flex-direction: column; gap: 6px; color: var(--text); }
