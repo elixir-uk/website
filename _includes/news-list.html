@@ -24,7 +24,7 @@
       {%- for _nl_n in _nl.items %}
       <li data-cat="{{ _nl_n.cat }}"{% if forloop.index > _nl.page %} hidden{% endif %}>
         <a class="ncard" href="{{ _nl_n.href }}">
-          <span class="ncard__media">{% if _nl_n.image %}{% include img.html img=_nl_n.image size="small" alt="" cls=nil loading="lazy" %}{% else %}<span class="ncard__ph" aria-hidden="true"></span>{% endif %}</span>
+          <span class="ncard__media tile">{% if _nl_n.image %}{% include img.html img=_nl_n.image size="small" alt="" cls="ph-img" loading="lazy" %}{% else %}<span class="ncard__ph" aria-hidden="true"></span>{% endif %}<span class="ph-slide"></span></span>
           <span class="card__meta">{{ _nl_n.category }} · {{ _nl_n.date }}</span>
           <span class="ncard__title">{{ _nl_n.title }}</span>
           {%- if _nl_n.sum %}<span class="ncard__sum">{{ _nl_n.sum }}</span>{% endif %}

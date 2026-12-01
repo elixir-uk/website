@@ -12,7 +12,7 @@ related:
 
 This photo is courtesy of The University of York
 
-The University of York has become the latest institution to join ELIXIR-UK, the UK Node of the European life sciences data infrastructure. York already has strong ties to ELIXIR-UK through three [Data Stewardship Training Fellows](/activities/fellowship/), ELIXIR-badged training and workshops, and two Software Sustainability Institute Fellows, and membership formalises a relationship that is already well established.
+The University of York has become the latest institution to join ELIXIR-UK, the UK Node of the European life sciences data infrastructure. York already has strong ties to ELIXIR-UK through three [Data Stewardship Training Fellows](/project/elixir-uk-dash/), ELIXIR-badged training and workshops, and two Software Sustainability Institute Fellows, and membership formalises a relationship that is already well established.
 
 York's membership is championed by Dr [Andrew Mason](/people/andrew-mason/) (Lecturer in Cancer Informatics, Jack Birch Unit for Molecular Carcinogenesis), supported by Prof James Chong, Head of the Department of Biology.
 

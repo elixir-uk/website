@@ -15,7 +15,7 @@
   .rc--story { grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
   .rc--story .rc__card { flex-direction: column; padding: 0; overflow: hidden; }
   .rc--story .rc__body { padding: var(--s4) var(--s5) var(--s5); }
-  .rc__img { display: block; aspect-ratio: 16 / 9; background: var(--grey-light); overflow: hidden; }
+  .rc__img { display: block; aspect-ratio: 21 / 9; background: var(--grey-light); overflow: hidden; }
   .rc__img img { width: 100%; height: 100%; object-fit: cover; }
   .rc__ph { display: block; height: 100%; background: linear-gradient(135deg, var(--navy), var(--blue)); }
 
