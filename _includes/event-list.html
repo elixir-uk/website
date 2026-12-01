@@ -35,6 +35,9 @@
       {%- include pfilter-multi.html name="act" label="Community or Club" all="All" options=_el.filter_acts key="slug" text="name" %}
       {%- include pfilter-multi.html name="mem" label="Member organisation" all="All members" options=_el.filter_mems key="slug" text="name" %}
       {%- include pfilter-multi.html name="extra" label="Materials" all="Any" options=site.data.event_extras key="slug" text="name" %}
+      {%- if _el.has_external_past %}
+      <label class="pfilter__check"><input type="checkbox" name="ext" value="1"> <span>Include events by other organisations</span></label>
+      {%- endif %}
       <p class="pfilter__status" aria-live="polite"><span data-efilter-status></span> <button type="reset" class="linkish" data-efilter-reset hidden>Clear filters</button></p>
     </form>
     <p class="pfilter__empty" data-efilter-empty hidden>No past events match these filters. <button type="button" class="linkish" data-efilter-clear>Clear filters</button></p>
@@ -43,10 +46,11 @@
       <h3 class="year__h">{{ _el_y.year }}</h3>
       <ul class="rc rc--event" data-past>
         {%- for _el_e in _el_y.items %}
-        <li data-type="{{ _el_e.type_slug }}" data-year="{{ _el_y.year }}" data-acts="{{ _el_e.acts }}" data-mems="{{ _el_e.mems }}" data-extras="{{ _el_e.extras }}"><a class="rc__card" href="{{ _el_e.href }}">
+        {%- if _el_e.href %}{% assign _el_tag = "a" %}{% else %}{% assign _el_tag = "div" %}{% endif %}
+        <li data-type="{{ _el_e.type_slug }}" data-year="{{ _el_y.year }}" data-acts="{{ _el_e.acts }}" data-mems="{{ _el_e.mems }}" data-extras="{{ _el_e.extras }}"{% if _el_e.external %} data-external hidden{% endif %}><{{ _el_tag }} class="rc__card{% if _el_e.external %} rc__card--ext{% endif %}"{% if _el_e.href %} href="{{ _el_e.href }}"{% if _el_e.external %} rel="noopener"{% endif %}{% endif %}>
           <span class="rc__date"><span>{{ _el_e.month }}</span><b{% if _el_e.day contains "–" %} class="is-range"{% endif %}>{{ _el_e.day }}</b><span>{{ _el_y.year }}</span></span>
-          <span class="rc__body"><span class="rc__meta">{{ _el_e.type }}</span><span class="rc__title">{{ _el_e.title }}</span><span class="rc__sub">{{ _el_e.where }}{% if _el_e.recording %} · ▶ Recording{% endif %}{% if _el_e.slides %} · Slides{% endif %}</span></span>
-        </a></li>
+          <span class="rc__body"><span class="rc__meta">{{ _el_e.type }}</span><span class="rc__title">{{ _el_e.title }}{% if _el_e.external and _el_e.href %} <span class="rc__ext" aria-label="(opens the organiser's website)">↗</span>{% endif %}</span>{% if _el_e.where != "" %}<span class="rc__sub">{{ _el_e.where }}{% if _el_e.recording %} · ▶ Recording{% endif %}{% if _el_e.slides %} · Slides{% endif %}</span>{% endif %}</span>
+        </{{ _el_tag }}></li>
         {%- endfor %}
       </ul>
     </section>

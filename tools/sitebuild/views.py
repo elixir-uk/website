@@ -644,7 +644,17 @@ class Views:
         past = sorted([e for e in items if not is_upcoming(e)], key=lambda e: e['start'], reverse=True)
         types, acts, mems = {}, {}, {}
         years = []
-        for e in past:
+        # Other organisations' past events go in the archive too, hidden until the reader asks for them
+        ext_past = sorted([x for x in (external or []) if (x['end'] or x['start']) < TODAY], key=lambda x: x['start'], reverse=True)
+        mixed = sorted([('ours', e) for e in past] + [('ext', x) for x in ext_past], key=lambda p: p[1]['start'], reverse=True)
+        for kind, e in mixed:
+            if kind == 'ext':
+                if not years or years[-1]['year'] != e['start'].year:
+                    years.append({'year': e['start'].year, 'items': []})
+                years[-1]['items'].append({'href': e['url'] or None, 'external': True, 'day': date_span(e['start'], e['end'])['day'], 'month': date_span(e['start'], e['end'])['month'],
+                                           'title': t(e['title']), 'type': t(f"Hosted by {e['host']}" if e['host'] else 'From the community'), 'type_slug': 'external',
+                                           'where': t(e['where']), 'recording': False, 'slides': False, 'acts': '', 'mems': '', 'extras': ''})
+                continue
             types[e['type']] = types.get(e['type'], 0) + 1
             links = self.g.links('events', e['slug'])
             a = [x for x in links.get('activities', []) if x in self.rec['activities']]
@@ -658,7 +668,7 @@ class Views:
             years[-1]['items'].append({'href': self.href('events', e['slug']), 'day': date_span(e['start'], e['end'])['day'], 'month': date_span(e['start'], e['end'])['month'], 'title': t(e['title']),
                                        'type': t(e['type']), 'type_slug': slugify(e['type']), 'where': fmt_where(e), 'recording': bool(e['recording']), 'slides': bool(e['slides']),
                                        # for the filters on the page
-                                       'acts': ' '.join(a), 'mems': ' '.join(m), 'extras': ' '.join(x for x, on in (('recording', e['recording']), ('slides', e['slides'])) if on)})
+                                       'acts': ' '.join(a), 'mems': ' '.join(m), 'extras': ' '.join(x for x, on in (('recording', e['recording']), ('slides', e['slides'])) if on), 'external': False})
         name = lambda kind, slug: plain(self.rec[kind][slug]['name'])
         return {
             'upcoming': self.upcoming_with_external(up, external or []),
@@ -666,6 +676,7 @@ class Views:
             'past_count': len(past), 'types': [{'name': k, 'slug': slugify(k), 'n': v} for k, v in sorted(types.items(), key=lambda x: -x[1])],
             'years': years,
             'filter_years': [{'slug': str(y['year']), 'name': str(y['year'])} for y in years],
+            'has_external_past': bool(ext_past),
             'filter_acts': [{'slug': x, 'name': name('activities', x)} for x in sorted(acts, key=lambda x: name('activities', x).lower())],
             'filter_mems': [{'slug': x, 'name': name('members', x)} for x in sorted(mems, key=lambda x: name('members', x).lower())],
         }

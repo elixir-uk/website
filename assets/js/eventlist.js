@@ -7,6 +7,7 @@ if (ef) {
   const rows = [...document.querySelectorAll("[data-past] li")];
   const years = [...document.querySelectorAll("[data-yeargroup]")];
   const q = ef.elements.namedItem("q");
+  const ext = ef.elements.namedItem("ext");
   const multis = [...ef.querySelectorAll("[data-multi]")];
   const names = multis.map((m) => m.dataset.multi);
   const statusEl = ef.querySelector("[data-efilter-status]");
@@ -37,7 +38,8 @@ if (ef) {
     let shown = 0;
     rows.forEach((r) => {
       const has = r.dataset.extras.split(" ");
-      const ok = (!s || text.get(r).includes(s))
+      const ok = (r.dataset.external === undefined || !!ext?.checked)
+        && (!s || text.get(r).includes(s))
         && Object.entries(values).every(([n, get]) => !v[n]?.length || v[n].some((x) => get(r).includes(x)))
         // Materials: each ticked box is required, so "recording" and "slides" together means both
         && (v.extra || []).every((x) => has.includes(x));
@@ -45,18 +47,21 @@ if (ef) {
       if (ok) shown += 1;
     });
     years.forEach((y) => { y.hidden = !y.querySelector("li:not([hidden])"); });
-    const active = !!s || names.some((n) => v[n].length);
-    statusEl.textContent = active ? `Showing ${shown} of ${rows.length} past events` : "";
+    const active = !!s || names.some((n) => v[n].length) || !!ext?.checked;
+    const total = rows.filter((r) => r.dataset.external === undefined || ext?.checked).length;
+    statusEl.textContent = active ? `Showing ${shown} of ${total} past events` : "";
     resetBtn.hidden = !active;
     if (emptyEl) emptyEl.hidden = shown > 0;
     const params = new URLSearchParams();
     if (q.value.trim()) params.set("q", q.value.trim());
     names.forEach((n) => { if (v[n].length) params.set(n, v[n].join(",")); });
+    if (ext?.checked) params.set("ext", "1");
     const qs = params.toString();
     history.replaceState(null, "", (qs ? `?${qs}` : location.pathname) + location.hash);
   };
   const start = new URLSearchParams(location.search);
   if (start.has("q")) q.value = start.get("q");
+  if (ext && start.get("ext") === "1") ext.checked = true;
   names.forEach((n) => (start.get(n) || "").split(",").filter(Boolean).forEach((val) => {
     ef.querySelectorAll(`input[name="${n}"]`).forEach((c) => { if (c.value === val) c.checked = true; });
   }));

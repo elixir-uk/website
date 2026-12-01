@@ -139,3 +139,5 @@
   .pfilter__multi fieldset label:hover { background: var(--navy-pale); }
   .pfilter__multi input[type='checkbox'] { width: 18px; height: 18px; margin: 0; accent-color: var(--navy); flex: none; }
 }
+.pfilter__check { flex: 1 1 100%; display: inline-flex; align-items: center; gap: var(--s2); font-size: var(--fs-sm); color: var(--navy); cursor: pointer; }
+  .pfilter__check input { width: 18px; height: 18px; margin: 0; accent-color: var(--navy); }
