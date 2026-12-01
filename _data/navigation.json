@@ -119,7 +119,7 @@
     "label": "News & stories",
     "href": "/news/",
     "mega": {
-      "intro": "What the Node, its members and communities are doing – and the opportunities open to them.",
+      "intro": "What the Node, its members and communities are doing.",
       "cta": {
         "label": "All news and stories",
         "href": "/news/"
@@ -136,20 +136,6 @@
               "label": "Quick updates",
               "href": "/news/updates/",
               "desc": "Short news from ELIXIR and the community"
-            }
-          ]
-        },
-        {
-          "heading": "Opportunities",
-          "links": [
-            {
-              "label": "Open opportunities",
-              "href": "/opportunities/",
-              "desc": "Calls, bursaries, fellowships and awards"
-            },
-            {
-              "label": "Submit an opportunity",
-              "href": "https://baserow.io/form/b52Lp3qwVMjQZvbNmxEP7joYOAyLWNZNeOPx6IrAhbY"
             }
           ]
         }
@@ -191,6 +177,10 @@
       ],
       "feature": "events"
     }
+  },
+  {
+    "label": "Opportunities",
+    "href": "/opportunities/"
   },
   {
     "label": "Join in",

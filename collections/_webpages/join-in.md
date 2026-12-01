@@ -1,58 +1,31 @@
 ---
 title: "Join in"
+layout: join-in
+description: "Ways to take part in ELIXIR-UK: stay informed, join a Club, get involved in ELIXIR Europe, find funding, share your work and bring your organisation in."
+intro: "There are many ways to take part, whether you're a researcher, data steward, trainer or infrastructure developer. Start with whichever fits."
+informed:
+  title: "Stay informed"
+  text: "Our weekly brief brings events, funding calls and news from ELIXIR-UK and the wider ELIXIR community to your inbox."
+  subscribe: "http://subscribepage.io/dcrSdS"
+clubs:
+  title: "Join a Club"
+  text: "Clubs bring together people who face the same issues you do and are willing to share what works. They meet online every month and at national events. Joining is free and open to anyone in the UK."
+europe:
+  title: "Get involved in ELIXIR Europe"
+  text: "ELIXIR's Communities and Focus Groups connect people across Europe around shared goals. The easiest way in is through us: talk to the UK people already involved, listed on each Community's page. If your interest is in an area where the UK has less presence, contact us and we'll help you make the connections."
+funding:
+  title: "Find funding and opportunities"
+  text: "Calls, bursaries, fellowships and awards from ELIXIR-UK, ELIXIR Europe and partners."
+share:
+  title: "Share your work"
+  profile: "https://baserow.io/form/CV_HrqbHE8JCj5Q4ph-zeRsgeHWcvmimfv-z6z-t6KQ"
+member:
+  title: "Bring your organisation in"
+  text: "You can join our Clubs without your organisation being a member, but only members can:"
+  benefits:
+    - "Apply for funding from ELIXIR Europe"
+    - "Apply for funding from ELIXIR-UK"
+    - "Put a service forward to be endorsed by ELIXIR"
+    - "Take part in national governance"
+help: "Not sure where to start? Contact the Coordination office and we'll guide you."
 ---
-
-![](/assets/wp/illustration-isometrics-mechanisms-like-extending-hand-join.svg)
-
-### Be part of ELIXIR-UK’s vibrant community
-
-There are many ways to connect with us and get involved. We welcome participants from across the UK’s diverse life sciences landscape – whether you’re a researcher, data steward, trainer, or infrastructure developer.
-
-### Stay informed
-
-**Subscribe to our newsletter**
-Get updates on upcoming events, training, funding opportunities, and news from ELIXIR-UK and the wider ELIXIR community.
-
-[Subcribe now](http://subscribepage.io/dcrSdS){: .btn}
-
----
-
-### Join our UK-based communities
-
-By joining a club, you’ll find people who face the same issues you do – and who are willing to share what works. Whether you’re just getting started or already driving change in your organisation, there’s a place for you here.
-
-Each group meets regularly online and at national events. These are spaces for informal exchange, co-creation, and lasting connections – not just mailing lists.
-
----
-
-### Gain access to the ELIXIR Europe Communities or Focus Groups
-
-**The easiest way in is through us.**
-ELIXIR’s Communities and Focus Groups connect researchers across Europe around shared goals – from human to training and metadata standards.
-
-If you're interested in joining one:
-
-- **Start by exploring our website** to see which [Communities](/activities/) ELIXIR-UK is most active in.
-- **Talk to one of our involved members** – they can help you understand how to contribute and where your work fits in. You can find this information in the Communities pages.
-- **If your interest lies in an area where we have less presence**, reach out to the ELIXIR-UK Node Coordination Office. We’ll support you in making connections and establishing a UK voice in that space.
-
-You can also browse the full list of ELIXIR Communities and Focus Groups on the ELIXIR Europe website. Contact details are usually listed at the bottom of each page.
-
----
-
-### Become a member organisation
-
-Check whether your institution is already an [ELIXIR-UK member](/members/). You can still join our communities without institutional membership, but only members can:
-
-- Access funding opportunities at the ELIXIR Europe level
-- Access funding opportunities from ELIXIR-UK
-- Apply to become an ELIXIR-endorsed service
-- Contribute to national governance
-
-[Find out more about the benefits](https://elixiruknode.org/about/new-members/){: .btn}
-
----
-
-### Need help?
-
-If you're not sure where to start, [contact us](/contact-us/), and we’ll guide you.

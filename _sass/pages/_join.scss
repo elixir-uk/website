@@ -1,0 +1,45 @@
+// Page: Join in – applies only on this page
+:where(.pg-join) {
+  .jn-jump { display: flex; flex-wrap: wrap; gap: var(--s2); padding-top: var(--s6); }
+  .jn-jump a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 var(--s4); border-radius: 999px; background: var(--grey-light); color: var(--navy); font-size: var(--fs-sm); font-weight: 700; }
+  .jn-jump a:hover { background: var(--navy); color: var(--white); }
+  .jn { padding-top: var(--s6); }
+  .jn__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s5); }
+  .jn-card { position: relative; display: flex; flex-direction: column; gap: var(--s3); padding: var(--s6); border: 1px solid var(--border); border-radius: 36px 10px; background: var(--white); scroll-margin-top: 100px; }
+  .jn-card--wide { grid-column: 1 / -1; }
+  .jn-card--dark { background: var(--navy); border-color: var(--navy); color: var(--on-dark); }
+  .jn-card p { margin: 0; }
+  .jn-card__n { font-size: var(--fs-xs); font-weight: 900; letter-spacing: 0.06em; color: var(--orange-text); }
+  .jn-card--dark .jn-card__n { color: var(--orange-soft); }
+  .jn-card__h { margin: 0; font-size: 1.5rem; }
+  .jn-card--dark .jn-card__h { color: var(--white); }
+  .jn-card__sub { font-size: var(--fs-sm); font-weight: 700; color: var(--navy); }
+  .jn-card__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3) var(--s5); margin-top: auto !important; padding-top: var(--s3); }
+  .jn-card--dark .more-link { color: var(--orange-soft); }
+  .jn-mini, .jn-list, .jn-ticks, .jn-tags, .jn-clubs { list-style: none; margin: 0; padding: 0; }
+  .jn-mini { display: grid; gap: var(--s2); font-size: var(--fs-sm); }
+  .jn-mini b { color: var(--orange-text); margin-right: var(--s2); }
+  .jn-list { display: grid; gap: var(--s2); }
+  .jn-list a { display: block; padding: var(--s3) var(--s4); border-radius: var(--radius-lg); background: var(--grey-light); color: var(--text); }
+  .jn-list a:hover { background: var(--navy-pale); color: var(--text); }
+  .jn-list b { display: block; color: var(--navy); }
+  .jn-ticks { display: grid; gap: var(--s2); }
+  .jn-ticks li { position: relative; padding-left: 1.6em; }
+  .jn-ticks li::before { content: "✓"; position: absolute; left: 0; color: var(--orange-soft); font-weight: 900; }
+  .jn-tags { display: flex; flex-wrap: wrap; gap: var(--s2); }
+  .jn-tags a { display: inline-flex; min-height: 34px; align-items: center; padding: 0 var(--s3); border-radius: 999px; border: 1px solid var(--border); font-size: var(--fs-sm); color: var(--navy); }
+  .jn-tags a:hover { border-color: var(--navy); }
+  .jn-big { display: flex; align-items: baseline; gap: var(--s3); }
+  .jn-big b { font-size: 3rem; font-weight: 900; line-height: 1; color: var(--navy); }
+  .jn-big span { color: var(--muted); }
+  .jn-clubs { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--s3); margin-top: var(--s2); }
+  .jn-clubs li { display: flex; align-items: center; gap: var(--s3); padding: var(--s3); border-radius: var(--radius-lg); background: var(--grey-light); }
+  .jn-club { flex: 1; display: flex; align-items: center; gap: var(--s3); min-width: 0; color: var(--text); }
+  .jn-club:hover b { color: var(--orange-text); }
+  .jn-club b { display: block; color: var(--navy); }
+  .jn-club span span { display: block; font-size: var(--fs-xs); line-height: 1.4; color: var(--muted); }
+  .jn-club .icon-disc { flex: none; width: 48px; height: 48px; }
+  .btn--sm { min-height: 36px; padding: 0 var(--s4); font-size: var(--fs-sm); }
+  .jn-help { margin: var(--s7) 0 0; font-size: var(--fs-lead); }
+  @media (max-width: 800px) { .jn__grid { grid-template-columns: 1fr; } }
+}

@@ -341,6 +341,21 @@ class Views:
             'past': [{'href': f"/activities/{r['slug']}/", 'name': t(r['name']), 'icon': self.icon(r), 'leading': 'Leading' in r['tags']} for r in self.past_acts],
         }
 
+    def join_in(self, opps):
+        # The live parts of /join-in/: each Club with its join link, open calls, the next events
+        clubs = sorted([r for r in self.d['activities'] if 'Club' in r['tags']], key=lambda r: plain(r['name']).lower())
+        leading = sorted([r for r in self.d['activities'] if 'Leading' in r['tags'] and 'Club' not in r['tags']], key=lambda r: plain(r['name']).lower())
+        up = sorted([e for e in self.events if is_upcoming(e) and e['status'] != 'cancelled'], key=lambda e: e['start'])
+        return {
+            'clubs': [{'href': f"/activities/{r['slug']}/", 'name': t(r['name']), 'icon': self.icon(r), 'join': r['joinLink'] or None,
+                       'text': t(r['excerpt'] or first_sentence(r['summary'], 140)) or None} for r in clubs],
+            'leading': [{'href': f"/activities/{r['slug']}/", 'name': t(r['name']), 'icon': self.icon(r)} for r in leading],
+            'open_calls': sum(1 for o in opps if o['open']),
+            'next_events': [{'href': self.href('events', e['slug']), 'title': t(e['title']), 'date': date_span(e['start'], e['end'])['short']} for e in up[:3]],
+            'members': len(self.d['members']),
+            'description': None, 'jsonld': None,
+        }
+
     def activity(self, r):
         links = self.g.links('activities', r['slug'])
         events = [self.events_by[s] for s in links.get('events', []) if s in self.events_by]
@@ -614,7 +629,19 @@ class Views:
             'items': [row(n) for n in rest], 'count': len(rest), 'page': 18,
             # Quick updates from the community: short items, most linking to someone else's page
             'updates': self.update_cards(updates or []),
+            'update_filters': self.updates_filters(self.update_cards(updates or []), updates or []),
         }
+
+    def updates_filters(self, cards, updates):
+        acts = sorted({a for u in updates for a in (u.get('activities') or [])}, key=lambda a: plain(self.rec['activities'][a]['name']).lower())
+        mems = sorted({m for u in updates for m in (u.get('members') or [])}, key=lambda m: plain(self.rec['members'][m]['name']).lower())
+        hosts = {}
+        for c in cards:
+            hosts[c['host']] = hosts.get(c['host'], 0) + 1
+        return {'years': [{'slug': y, 'name': y} for y in sorted({c['year'] for c in cards}, reverse=True)],
+                'acts': [{'slug': a, 'name': plain(self.rec['activities'][a]['name'])} for a in acts],
+                'mems': [{'slug': m, 'name': plain(self.rec['members'][m]['name'])} for m in mems],
+                'hosts': [{'slug': h, 'name': h} for h, n in sorted(hosts.items(), key=lambda x: (-x[1], x[0]))]}
 
     def update_cards(self, updates):
         # Each update gets its own address on /news/updates/ (#its-title), so search results and links land on it
@@ -625,7 +652,9 @@ class Views:
             while slug in seen:
                 slug, n = f'{base}-{n}', n + 1
             seen.add(slug)
+            host = urllib.parse.urlparse(u['link']).netloc.removeprefix('www.') if u['link'].startswith('http') else 'elixiruknode.org'
             out.append({'slug': slug, 'title': t(u['title']), 'date': date_parts(u['date'])['long'], 'iso': u['date'].isoformat(),
+                        'year': str(u['date'].year), 'acts': ' '.join(u.get('activities') or []), 'mems': ' '.join(u.get('members') or []), 'host': host,
                         'text': t(u['text']) or None, 'short': t(first_sentence(u['text'], 200)) or None,
                         'href': u['link'] or None, 'external': u['link'].startswith(('http://', 'https://'))})
         return out

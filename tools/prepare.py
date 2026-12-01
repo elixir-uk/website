@@ -103,6 +103,7 @@ def main():
         stub('people', p['id'], 'person', f"{p['honorific']} {p['name']}".strip())
     opps = tables['_opportunities']
     out['pages']['opportunities'] = v.opportunities_index(opps)
+    out['pages']['join_in'] = v.join_in(opps)
     out['opportunities'] = {}
     for o in opps:
         out['opportunities'][o['slug']] = v.opportunity(o)

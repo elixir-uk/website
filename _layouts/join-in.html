@@ -1,0 +1,82 @@
+---
+layout: base
+page_class: pg-join
+# Join in: one card for each way to take part. The words are in collections/_webpages/join-in.md;
+# the Clubs, the count of open calls and the next events come from the build (views.join_in).
+---
+{%- assign v = site.data.gen.pages.join_in -%}
+{% include page-header.html title=page.title intro=page.intro section=nil href=nil art="/assets/wp/illustration-isometrics-mechanisms-like-extending-hand-join.svg" count=nil count_label=nil size="lg" %}
+
+<nav class="container jn-jump" aria-label="Ways to take part">
+  <a href="#informed">{{ page.informed.title }}</a><a href="#clubs">{{ page.clubs.title }}</a><a href="#europe">{{ page.europe.title }}</a><a href="#funding">{{ page.funding.title }}</a><a href="#share">{{ page.share.title }}</a><a href="#member">{{ page.member.title }}</a>
+</nav>
+
+<section class="section jn" aria-label="Ways to take part">
+  <div class="container jn__grid">
+    <article class="jn-card" id="informed">
+      <p class="jn-card__n">1</p>
+      <h2 class="jn-card__h">{{ page.informed.title }}</h2>
+      <p>{{ page.informed.text }}</p>
+      {%- if v.next_events.size > 0 %}
+      <ul class="jn-mini">{% for e in v.next_events %}<li><a href="{{ e.href }}"><b>{{ e.date }}</b> {{ e.title }}</a></li>{% endfor %}</ul>
+      {%- endif %}
+      <p class="jn-card__actions"><a class="btn" href="{{ page.informed.subscribe }}" rel="noopener">Subscribe to the weekly brief</a> <a class="more-link" href="/events/">All events</a> <a class="more-link" href="/news/updates/">Quick updates</a></p>
+    </article>
+
+    <article class="jn-card jn-card--wide" id="clubs">
+      <p class="jn-card__n">2</p>
+      <h2 class="jn-card__h">{{ page.clubs.title }}</h2>
+      <p>{{ page.clubs.text }}</p>
+      <ul class="jn-clubs">
+        {%- for c in v.clubs %}
+        <li>
+          <a class="jn-club" href="{{ c.href }}">{% include icon-disc.html icon=c.icon lazy=true %}<span><b>{{ c.name }}</b>{% if c.text %}<span>{{ c.text }}</span>{% endif %}</span></a>
+          {%- if c.join %}<a class="btn btn--sm" href="{{ c.join }}" rel="noopener">Join</a>{% endif %}
+        </li>
+        {%- endfor %}
+      </ul>
+    </article>
+
+    <article class="jn-card" id="europe">
+      <p class="jn-card__n">3</p>
+      <h2 class="jn-card__h">{{ page.europe.title }}</h2>
+      <p>{{ page.europe.text }}</p>
+      {%- if v.leading.size > 0 %}
+      <p class="jn-card__sub">Communities the UK co-leads</p>
+      <ul class="jn-tags">{% for c in v.leading %}<li><a href="{{ c.href }}">{{ c.name }}</a></li>{% endfor %}</ul>
+      {%- endif %}
+      <p class="jn-card__actions"><a class="more-link" href="/activities/">All Communities and Focus Groups</a> <a class="more-link" href="/contact-us/">Contact us</a></p>
+    </article>
+
+    <article class="jn-card" id="funding">
+      <p class="jn-card__n">4</p>
+      <h2 class="jn-card__h">{{ page.funding.title }}</h2>
+      <p>{{ page.funding.text }}</p>
+      <p class="jn-big"><b>{{ v.open_calls }}</b> <span>{% if v.open_calls == 1 %}call open now{% else %}calls open now{% endif %}</span></p>
+      <p class="jn-card__actions"><a class="btn" href="/opportunities/">See opportunities</a></p>
+    </article>
+
+    <article class="jn-card" id="share">
+      <p class="jn-card__n">5</p>
+      <h2 class="jn-card__h">{{ page.share.title }}</h2>
+      <ul class="jn-list">
+        <li><a href="{{ page.share.profile }}" rel="noopener"><b>Add your profile</b> so others in the community can find you</a></li>
+        {%- if site.data.forms.advertise_event != "" %}<li><a href="{{ site.data.forms.advertise_event }}" rel="noopener"><b>Advertise your event</b> to the life-science data community</a></li>{% endif %}
+        {%- if site.data.forms.submit_opportunity != "" %}<li><a href="{{ site.data.forms.submit_opportunity }}" rel="noopener"><b>Submit an opportunity</b> for our website and weekly brief</a></li>{% endif %}
+        <li><a href="/call-for-services/"><b>Put a service forward</b> to be endorsed by ELIXIR-UK</a></li>
+        <li><a href="/contact-us/"><b>Tell us your news</b> for a story or a quick update</a></li>
+      </ul>
+    </article>
+
+    <article class="jn-card jn-card--dark" id="member">
+      <p class="jn-card__n">6</p>
+      <h2 class="jn-card__h">{{ page.member.title }}</h2>
+      <p>{{ v.members }} UK organisations are members. {{ page.member.text }}</p>
+      <ul class="jn-ticks">{% for b in page.member.benefits %}<li>{{ b }}</li>{% endfor %}</ul>
+      <p class="jn-card__actions"><a class="btn" href="/about/new-members/">Become a member</a> <a class="more-link" href="/members/">Is your organisation a member?</a></p>
+    </article>
+  </div>
+  <div class="container">
+    <p class="jn-help">{{ page.help }} <a href="/contact-us/">Contact us</a></p>
+  </div>
+</section>

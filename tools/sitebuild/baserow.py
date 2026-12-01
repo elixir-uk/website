@@ -458,7 +458,7 @@ def external_events(tables):
     return out
 
 
-def updates(tables):
+def updates(tables, mapper=None):
     """Public quick updates, newest first. Link is where the update points; without one it stays on the news page."""
     out = []
     for r in tables.get('updates', []):
@@ -466,8 +466,11 @@ def updates(tables):
         if not r.get('Public') or not d:
             continue
         link = text(r.get('Link'))
+        linked = lambda field, kind: [mapper.slugs[kind][i] for i in ids(r.get(field)) if mapper and i in mapper.shown[kind]]
         out.append({'id': r['id'], 'title': text(r.get('Title')), 'date': d, 'text': plain(html_text(r.get('Details'))),
-                    'link': link if link.startswith(('https://', 'http://', '/')) else ''})
+                    'link': link if link.startswith(('https://', 'http://', '/')) else '',
+                    'activities': linked('Activities', 'activities'), 'members': linked('Members', 'members'),
+                    'source': text(r.get('Source'))})
     return sorted(out, key=lambda u: u['date'], reverse=True)
 
 
@@ -486,7 +489,7 @@ def load():
     people = m.people()
     tables['_opportunities'] = opportunities(tables, m)
     tables['_external'] = external_events(tables)
-    tables['_updates'] = updates(tables)
+    tables['_updates'] = updates(tables, m)
     # Safeguard: a public project should show some UK involvement – a member, a person or an allocation row.
     # Rows kept only for comparison (other Nodes' projects) must stay unticked.
     allocated = {i for a in tables.get('allocations', []) for i in ids(a.get('Project'))}

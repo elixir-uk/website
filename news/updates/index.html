@@ -5,10 +5,21 @@ description: Short news from ELIXIR and the wider life-science data community, a
 # Every public row of Baserow's Updates table, newest first.
 ---
 {% include page-header.html title="Quick updates" intro="Short news from ELIXIR and the wider community, as shared in our weekly brief." section="News & stories" href="/news/" art=nil count=nil count_label=nil size="md" %}
+{%- assign f = site.data.gen.pages.news.update_filters -%}
 <section class="section">
   <div class="container">
+    <form class="pfilter" data-ufilter role="search" aria-label="Filter updates">
+      <label class="pfilter__field pfilter__field--search"><span>Search</span><input type="search" name="q" placeholder="Topic, organisation or keyword" autocomplete="off"></label>
+      {%- include pfilter-multi.html name="year" label="Year" all="Any year" options=f.years key="slug" text="name" %}
+      {%- include pfilter-multi.html name="host" label="From" all="Any website" options=f.hosts key="slug" text="name" %}
+      {%- include pfilter-multi.html name="act" label="Community or Club" all="All" options=f.acts key="slug" text="name" %}
+      {%- include pfilter-multi.html name="mem" label="Member organisation" all="All members" options=f.mems key="slug" text="name" %}
+      <p class="pfilter__status" aria-live="polite"><span data-ufilter-status></span> <button type="reset" class="linkish" data-ufilter-reset hidden>Clear filters</button></p>
+    </form>
+    <p class="pfilter__empty" data-ufilter-empty hidden>No updates match these filters. <button type="button" class="linkish" data-ufilter-clear>Clear filters</button></p>
     <div class="upd upd--page">
       {% include updates-list.html updates=site.data.gen.pages.news.updates limit=1000 full=true %}
     </div>
   </div>
 </section>
+<script type="module" src="/assets/js/updates.js"></script>
