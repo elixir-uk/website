@@ -32,8 +32,3 @@ if (grid && more) {
   render();
 }
 
-// Quick updates: the first six, then all on request
-document.querySelector("[data-upd-more]")?.addEventListener("click", (e) => {
-  document.querySelectorAll("[data-upd] li[hidden]").forEach((li) => { li.hidden = false; });
-  e.currentTarget.hidden = true;
-});

@@ -36,4 +36,5 @@
   .upd__name { font-weight: 700; color: var(--navy); line-height: 1.3; }
   a.upd__item:hover .upd__name { color: var(--orange-text); }
   .upd__text { font-size: var(--fs-sm); line-height: 1.5; color: var(--muted); }
-  .upd__more { margin-top: var(--s4); }
+  .upd__more { display: inline-flex; margin-top: var(--s4); }
+  .upd--page { margin: 0; }

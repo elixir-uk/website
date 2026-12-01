@@ -21,6 +21,18 @@ description: Open calls, bursaries and awards for ELIXIR-UK members and the UK l
   </div>
 </section>
 
+{%- if site.data.forms.submit_opportunity != "" %}
+<section class="section opps-submit-band">
+  <div class="container">
+    <a class="cta-box cta-box--dark opps-submit" href="{{ site.data.forms.submit_opportunity }}" rel="noopener">
+      <span class="cta-box__h">Do you have an opportunity that could interest the life sciences community?</span>
+      <span>Tell us about a call, bursary, fellowship or award and we'll consider sharing it here and in our weekly brief.</span>
+      <span class="more-link">Submit an opportunity</span>
+    </a>
+  </div>
+</section>
+{%- endif %}
+
 {%- if v.past.size > 0 %}
 <section class="section section--grey">
   <div class="container">

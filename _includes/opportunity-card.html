@@ -1,5 +1,6 @@
-{%- comment -%} One opportunity as a card. include.o: href, title, type, deadline, funder, amount, text {%- endcomment -%}
+{%- comment -%} One opportunity as a card. include.o: href, title, type, deadline, funder, amount, text, image {%- endcomment -%}
 <li><a class="card opp" href="{{ include.o.href }}">
+  {%- if include.o.image %}<span class="opp__art"><img src="{{ include.o.image }}" alt="" loading="lazy"></span>{% endif %}
   {%- if include.o.type %}<span class="card__meta">{{ include.o.type }}</span>{% endif %}
   <span class="card__title">{{ include.o.title }}</span>
   {%- if include.o.text %}<span class="opp__text">{{ include.o.text }}</span>{% endif %}

@@ -17,3 +17,12 @@
   .opp-closed { margin: 0 0 var(--s6); padding: var(--s3) var(--s5); font-size: var(--fs-sm); }
   .glance .btn { margin-top: var(--s5); }
 }
+
+// Illustration on the card, as on the old site; and the band asking for opportunities
+.opp__art { display: flex; align-items: center; justify-content: center; height: 140px; margin: calc(-1 * var(--s5)) calc(-1 * var(--s5)) var(--s4); padding: var(--s4); border-radius: var(--radius-lg) var(--radius-lg) 0 0; background: var(--navy-pale); }
+  .opp__art img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.opps-submit-band { padding-top: 0; }
+  .opps-submit { display: flex; flex-direction: column; gap: var(--s2); padding: var(--s6); border-radius: 22px 6px; background: var(--navy); color: var(--on-dark); }
+  .opps-submit:hover { color: var(--on-dark); background: var(--blue-dark); }
+  .opps-submit .cta-box__h { font-size: 1.35rem; font-weight: 900; line-height: 1.2; color: var(--white); }
+  .opps-submit .more-link { margin-top: var(--s3); color: var(--orange-soft); }

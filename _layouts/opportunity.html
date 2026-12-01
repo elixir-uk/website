@@ -6,7 +6,7 @@ page_class: pg-record pg-opportunity
 ---
 {%- assign v = site.data.gen.opportunities[page.slug] -%}
 <section class="banner rec-hero">
-  <div class="container rec-hero__grid">
+  <div class="container rec-hero__grid{% if v.art %} has-art{% endif %}">
     <div>
       {% include crumbs.html section="Opportunities" href="/opportunities/" current=v.title dark=true %}
       <p class="eyebrow-sm rec-hero__eyebrow">Opportunity · {{ v.status }}</p>
@@ -14,6 +14,7 @@ page_class: pg-record pg-opportunity
       {%- if v.lead_text %}<p class="rec-hero__lead">{{ v.lead_text }}</p>{% endif %}
       {%- if v.apply %}<div class="rec-hero__actions"><a class="btn" href="{{ v.apply }}" rel="noopener">Apply</a></div>{% endif %}
     </div>
+    {%- if v.art %}<img class="rec-hero__art" src="{{ v.art }}" alt="">{% endif %}
   </div>
 </section>
 

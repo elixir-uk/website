@@ -1,0 +1,12 @@
+---
+layout: base
+title: Quick updates
+description: Short news from ELIXIR and the wider life-science data community, as shared in the ELIXIR-UK weekly brief.
+# Every public row of Baserow's Updates table, newest first.
+---
+{% include page-header.html title="Quick updates" intro="Short news from ELIXIR and the wider community, as shared in our weekly brief." section="News & stories" href="/news/" art=nil count=nil count_label=nil size="md" %}
+<section class="section">
+  <div class="container upd upd--page">
+    {% include updates-list.html updates=site.data.gen.pages.news.updates limit=1000 %}
+  </div>
+</section>

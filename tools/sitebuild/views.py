@@ -787,7 +787,7 @@ class Views:
         return {'href': f"/opportunity/{o['slug']}/", 'title': t(o['title']), 'type': t(o['type']) or None,
                 'deadline': date_parts(o['deadline'].date())['long'] if o['deadline'] else None,
                 'funder': t(o['funder']) or None, 'amount': t(o['amount']) or None,
-                'text': t(o['excerpt'] or first_sentence(o['body'], 200)) or None}
+                'text': t(o['excerpt'] or first_sentence(o['body'], 200)) or None, 'image': o.get('image') or None}
 
     def opportunities_index(self, opps):
         far = TODAY.replace(year=TODAY.year + 100)
@@ -805,6 +805,7 @@ class Views:
             'status': 'Open' if o['open'] else 'Closed',
             'lead_text': t(o['excerpt']) or None,
             'apply': o['apply'] if o['open'] and o['apply'] else None,
+            'art': o.get('image') or None,
             'closed_text': None if o['open'] else ('This call closed on ' + date_parts(o['deadline'].date())['long'] + '.' if o['deadline'] else 'This call has closed.'),
             'body': o['body'] or None, 'facts': facts,
             'description': plain(o['excerpt']) or None,

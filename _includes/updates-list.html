@@ -1,0 +1,12 @@
+{%- comment -%} Quick updates as short cards. updates: list from views.news_list; limit: how many to show {%- endcomment -%}
+<ul class="upd__list">
+  {%- for _ul_u in include.updates limit: include.limit %}
+  <li>
+    {%- if _ul_u.href %}<a class="upd__item" href="{{ _ul_u.href }}"{% if _ul_u.external %} rel="noopener"{% endif %}>{% else %}<div class="upd__item">{% endif %}
+      <span class="upd__date">{{ _ul_u.date }}</span>
+      <span class="upd__name">{{ _ul_u.title }}{% if _ul_u.external %} <span class="rc__ext" aria-label="(opens another website)">↗</span>{% endif %}</span>
+      {%- if _ul_u.text %}<span class="upd__text">{{ _ul_u.text }}</span>{% endif %}
+    {%- if _ul_u.href %}</a>{% else %}</div>{% endif %}
+  </li>
+  {%- endfor %}
+</ul>

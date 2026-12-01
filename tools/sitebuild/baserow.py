@@ -426,6 +426,7 @@ def opportunities(tables, mapper):
             'funder': funder_names(r.get('Funder')), 'amount': text(r.get('Funding amount')),
             'duration': text(r.get('Funding duration')), 'frequency': text(r.get('Frequency')),
             'apply': text(r.get('Application form URL')),
+            'image': text(r.get('Image URL')),
             'excerpt': plain(text(r.get('Excerpt'))) if len(plain(text(r.get('Excerpt')))) <= EXCERPT_MAX else '', 'body': body,
             'related': mapper.related(r),
         })
