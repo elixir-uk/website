@@ -600,7 +600,7 @@ class Views:
                        'sameAs': [l['href'] for l in links], 'memberOf': {'@type': 'Organization', 'name': 'ELIXIR-UK'}},
         }
 
-    def news_list(self, items):
+    def news_list(self, items, updates=None):
         items = sorted(items, key=lambda n: n['date'], reverse=True)
         first, rest = (items[0], items[1:]) if items else (None, [])
         cats = {}
@@ -612,6 +612,9 @@ class Views:
             'feature': first and {**row(first), 'sum': t(first['excerpt'] or first['standfirst']) or None},
             'cats': [{'name': c, 'slug': slugify(c), 'n': n} for c, n in sorted(cats.items(), key=lambda x: -x[1])] if len({n['category'] for n in items}) > 1 else [],
             'items': [row(n) for n in rest], 'count': len(rest), 'page': 18,
+            # Quick updates from the community: short items, most linking to someone else's page
+            'updates': [{'title': t(u['title']), 'date': date_parts(u['date'])['long'], 'text': t(first_sentence(u['text'], 200)) or None,
+                         'href': u['link'] or None, 'external': u['link'].startswith(('http://', 'https://'))} for u in (updates or [])],
         }
 
     def story(self, n):

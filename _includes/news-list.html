@@ -14,6 +14,23 @@
       </span>
     </a>
     {%- endif %}
+    {%- if _nl.updates.size > 0 %}
+    <section class="upd" id="updates" aria-labelledby="upd-h">
+      <div class="upd__head"><h2 class="upd__title" id="upd-h">Quick updates<span class="stop">.</span></h2><p>Short news from ELIXIR and the wider community, as shared in our weekly brief.</p></div>
+      <ul class="upd__list" data-upd>
+        {%- for _nl_u in _nl.updates %}
+        <li{% if forloop.index > 6 %} hidden{% endif %}>
+          {%- if _nl_u.href %}<a class="upd__item" href="{{ _nl_u.href }}"{% if _nl_u.external %} rel="noopener"{% endif %}>{% else %}<div class="upd__item">{% endif %}
+            <span class="upd__date">{{ _nl_u.date }}</span>
+            <span class="upd__name">{{ _nl_u.title }}{% if _nl_u.external %} <span class="rc__ext" aria-label="(opens another website)">↗</span>{% endif %}</span>
+            {%- if _nl_u.text %}<span class="upd__text">{{ _nl_u.text }}</span>{% endif %}
+          {%- if _nl_u.href %}</a>{% else %}</div>{% endif %}
+        </li>
+        {%- endfor %}
+      </ul>
+      {%- if _nl.updates.size > 6 %}<button type="button" class="linkish upd__more" data-upd-more>Show all {{ _nl.updates.size }} updates</button>{% endif %}
+    </section>
+    {%- endif %}
     {%- if _nl.cats.size > 0 %}
     <div class="filters" role="group" aria-label="Filter by type">
       <button type="button" class="chip is-active" data-cat="" aria-pressed="true">All <span>{{ _nl.count }}</span></button>
