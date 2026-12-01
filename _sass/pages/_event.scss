@@ -12,9 +12,10 @@
   .ev-tags { display: flex; gap: 8px; flex-wrap: wrap; }
   .ev-title { font-size: clamp(2rem, 3.6vw, 3rem); margin: 18px 0 0; color: var(--white); }
   .ev-card { background: var(--white); color: var(--text); border-radius: 12px; padding: 28px; display: grid; grid-template-columns: auto 1fr; gap: 20px 22px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3); }
-  .ev-card__date { display: grid; justify-items: center; align-content: start; align-self: start; gap: 2px; min-width: 84px; padding: 12px 10px 14px; white-space: nowrap; border-radius: 10px; background: var(--orange); color: var(--on-orange); }
+  .ev-card__date { display: grid; justify-items: center; align-content: start; align-self: start; gap: 2px; width: 84px; padding: 12px 0 14px; white-space: nowrap; border-radius: 10px; background: var(--orange); color: var(--on-orange); }
   .ev-card__date span { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
   .ev-card__date strong { font-size: 40px; font-weight: 900; line-height: 1; }
+  .ev-card__date strong.is-range { font-size: 23px; padding: 8px 0; }
   .ev-card__body p { margin: 0 0 4px; font-size: 15px; }
   .ev-card__when { font-weight: 700; color: var(--navy); font-size: 17px !important; }
   .ev-card__actions { grid-column: 1 / -1; display: grid; gap: 10px; }

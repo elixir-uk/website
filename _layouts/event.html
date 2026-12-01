@@ -23,7 +23,7 @@ page_class: pg-event
     </div>
     <div class="ev-aside">
     <div class="ev-card">
-      <div class="ev-card__date"><span>{{ v.month }}</span><strong>{{ v.day }}</strong></div>
+      <div class="ev-card__date"><span>{{ v.month }}</span><strong{% if v.day contains "–" %} class="is-range"{% endif %}>{{ v.day }}</strong></div>
       <div class="ev-card__body">
         <p class="ev-card__when">{{ v.when_card }}</p>
         {%- if v.time %}<p>{{ v.time }}</p>{% endif %}

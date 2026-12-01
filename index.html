@@ -166,7 +166,7 @@ slug: home
     <ol class="coming__list">
       {%- for e in v.upcoming %}
       <li><a href="{{ e.href }}">
-        <span class="coming__date"><b>{{ e.day }}</b><span>{{ e.month }}</span></span>
+        <span class="coming__date"><b{% if e.day contains "–" %} class="is-range"{% endif %}>{{ e.day }}</b><span>{{ e.month }}</span></span>
         <span class="coming__body"><span class="coming__type">{{ e.type }}</span><span class="coming__title">{{ e.title }}</span></span>
         <span class="coming__go" aria-hidden="true">→</span>
       </a></li>

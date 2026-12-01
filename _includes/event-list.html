@@ -8,7 +8,7 @@
     <ul class="rc rc--event">
       {%- for _el_e in _el.upcoming %}
       <li><a class="rc__card" href="{{ _el_e.href }}">
-        <span class="rc__date"><span>{{ _el_e.month }}</span><b>{{ _el_e.day }}</b><span>{{ _el_e.weekday }}</span></span>
+        <span class="rc__date"><span>{{ _el_e.month }}</span><b{% if _el_e.day contains "–" %} class="is-range"{% endif %}>{{ _el_e.day }}</b><span>{{ _el_e.weekday }}</span></span>
         <span class="rc__body"><span class="rc__meta">{{ _el_e.type }}</span><span class="rc__title">{{ _el_e.title }}</span><span class="rc__sub">{{ _el_e.where }}</span></span>
       </a></li>
       {%- endfor %}
@@ -30,7 +30,7 @@
       <ul class="rc rc--event" data-past>
         {%- for _el_e in _el_y.items %}
         <li data-type="{{ _el_e.type_slug }}"><a class="rc__card" href="{{ _el_e.href }}">
-          <span class="rc__date"><span>{{ _el_e.month }}</span><b>{{ _el_e.day }}</b><span>{{ _el_y.year }}</span></span>
+          <span class="rc__date"><span>{{ _el_e.month }}</span><b{% if _el_e.day contains "–" %} class="is-range"{% endif %}>{{ _el_e.day }}</b><span>{{ _el_y.year }}</span></span>
           <span class="rc__body"><span class="rc__meta">{{ _el_e.type }}</span><span class="rc__title">{{ _el_e.title }}</span><span class="rc__sub">{{ _el_e.where }}{% if _el_e.recording %} · ▶ Recording{% endif %}{% if _el_e.slides %} · Slides{% endif %}</span></span>
         </a></li>
         {%- endfor %}
