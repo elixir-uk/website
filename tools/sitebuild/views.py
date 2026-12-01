@@ -642,20 +642,32 @@ class Views:
     def event_list(self, items):
         up = sorted([e for e in items if is_upcoming(e)], key=lambda e: e['start'])
         past = sorted([e for e in items if not is_upcoming(e)], key=lambda e: e['start'], reverse=True)
-        types = {}
-        for e in past:
-            types[e['type']] = types.get(e['type'], 0) + 1
+        types, acts, mems = {}, {}, {}
         years = []
         for e in past:
+            types[e['type']] = types.get(e['type'], 0) + 1
+            links = self.g.links('events', e['slug'])
+            a = [x for x in links.get('activities', []) if x in self.rec['activities']]
+            m = [x for x in links.get('members', []) if x in self.rec['members']]
+            for x in a:
+                acts[x] = acts.get(x, 0) + 1
+            for x in m:
+                mems[x] = mems.get(x, 0) + 1
             if not years or years[-1]['year'] != e['start'].year:
                 years.append({'year': e['start'].year, 'items': []})
             years[-1]['items'].append({'href': self.href('events', e['slug']), 'day': date_span(e['start'], e['end'])['day'], 'month': date_span(e['start'], e['end'])['month'], 'title': t(e['title']),
-                                       'type': t(e['type']), 'type_slug': slugify(e['type']), 'where': fmt_where(e), 'recording': bool(e['recording']), 'slides': bool(e['slides'])})
+                                       'type': t(e['type']), 'type_slug': slugify(e['type']), 'where': fmt_where(e), 'recording': bool(e['recording']), 'slides': bool(e['slides']),
+                                       # for the filters on the page
+                                       'acts': ' '.join(a), 'mems': ' '.join(m), 'extras': ' '.join(x for x, on in (('recording', e['recording']), ('slides', e['slides'])) if on)})
+        name = lambda kind, slug: plain(self.rec[kind][slug]['name'])
         return {
             'upcoming': [{'href': self.href('events', e['slug']), 'month': date_span(e['start'], e['end'])['month'], 'day': date_span(e['start'], e['end'])['day'], 'weekday': date_span(e['start'], e['end'])['weekday'],
                           'type': t(e['type']), 'title': t(e['title']), 'where': fmt_where(e) + (f" · {event_time(e['start'], e['startTime'], '', e.get('timezone'))}" if e['startTime'] else '')} for e in up],
             'past_count': len(past), 'types': [{'name': k, 'slug': slugify(k), 'n': v} for k, v in sorted(types.items(), key=lambda x: -x[1])],
             'years': years,
+            'filter_years': [{'slug': str(y['year']), 'name': str(y['year'])} for y in years],
+            'filter_acts': [{'slug': x, 'name': name('activities', x)} for x in sorted(acts, key=lambda x: name('activities', x).lower())],
+            'filter_mems': [{'slug': x, 'name': name('members', x)} for x in sorted(mems, key=lambda x: name('members', x).lower())],
         }
 
     def event(self, e):

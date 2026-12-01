@@ -1,5 +1,5 @@
 {%- comment -%} Events: upcoming and past as the same date cards used for related events; past grouped by year and
-  filterable by type. l: list from views.event_list {%- endcomment -%}
+  filterable by search, type, year, Community or Club, member and materials. l: list from views.event_list {%- endcomment -%}
 {%- assign _el = include.l -%}
 {%- if _el.upcoming.size > 0 %}
 <section class="section">
@@ -20,16 +20,22 @@
 <section class="section section--grey">
   <div class="container">
     <div class="section-head"><div><h2 class="section-title">Past events<span class="stop">.</span></h2><p>{{ _el.past_count }} events, with recordings and slides where we have them.</p></div></div>
-    <div class="filters" role="group" aria-label="Filter by type">
-      <button type="button" class="chip is-active" data-type="" aria-pressed="true">All <span>{{ _el.past_count }}</span></button>
-      {%- for _el_t in _el.types %}<button type="button" class="chip" data-type="{{ _el_t.slug }}" aria-pressed="false">{{ _el_t.name }} <span>{{ _el_t.n }}</span></button>{% endfor %}
-    </div>
+    <form class="pfilter" data-efilter role="search" aria-label="Filter past events">
+      <label class="pfilter__field pfilter__field--search"><span>Search</span><input type="search" name="q" placeholder="Event name, topic or place" autocomplete="off"></label>
+      {%- include pfilter-multi.html name="type" label="Type" all="All types" options=_el.types key="slug" text="name" %}
+      {%- include pfilter-multi.html name="year" label="Year" all="Any year" options=_el.filter_years key="slug" text="name" %}
+      {%- include pfilter-multi.html name="act" label="Community or Club" all="All" options=_el.filter_acts key="slug" text="name" %}
+      {%- include pfilter-multi.html name="mem" label="Member organisation" all="All members" options=_el.filter_mems key="slug" text="name" %}
+      {%- include pfilter-multi.html name="extra" label="Materials" all="Any" options=site.data.event_extras key="slug" text="name" %}
+      <p class="pfilter__status" aria-live="polite"><span data-efilter-status></span> <button type="reset" class="linkish" data-efilter-reset hidden>Clear filters</button></p>
+    </form>
+    <p class="pfilter__empty" data-efilter-empty hidden>No past events match these filters. <button type="button" class="linkish" data-efilter-clear>Clear filters</button></p>
     {%- for _el_y in _el.years %}
-    <section class="year" data-year>
+    <section class="year" data-yeargroup>
       <h3 class="year__h">{{ _el_y.year }}</h3>
       <ul class="rc rc--event" data-past>
         {%- for _el_e in _el_y.items %}
-        <li data-type="{{ _el_e.type_slug }}"><a class="rc__card" href="{{ _el_e.href }}">
+        <li data-type="{{ _el_e.type_slug }}" data-year="{{ _el_y.year }}" data-acts="{{ _el_e.acts }}" data-mems="{{ _el_e.mems }}" data-extras="{{ _el_e.extras }}"><a class="rc__card" href="{{ _el_e.href }}">
           <span class="rc__date"><span>{{ _el_e.month }}</span><b{% if _el_e.day contains "–" %} class="is-range"{% endif %}>{{ _el_e.day }}</b><span>{{ _el_y.year }}</span></span>
           <span class="rc__body"><span class="rc__meta">{{ _el_e.type }}</span><span class="rc__title">{{ _el_e.title }}</span><span class="rc__sub">{{ _el_e.where }}{% if _el_e.recording %} · ▶ Recording{% endif %}{% if _el_e.slides %} · Slides{% endif %}</span></span>
         </a></li>
