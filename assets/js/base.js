@@ -35,3 +35,20 @@ document.querySelectorAll("[data-wp-tabs]").forEach((box) => {
     });
   });
 });
+
+// Event times are printed in UK time (GMT or BST). Visitors whose own time zone is different also get the time
+// where they are, worked out by the browser: "10:00 AM GMT (11:00 AM your time)".
+{
+  const zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+  const sameAsUK = (d) => new Date(d).toLocaleString("en-GB", { timeZone: zone }) === new Date(d).toLocaleString("en-GB", { timeZone: "Europe/London" });
+  const clock = (d) => new Date(d).toLocaleTimeString("en-GB", { hour: "numeric", minute: "2-digit", hour12: true, timeZone: zone }).toUpperCase().replace(/\s+/g, " ");
+  document.querySelectorAll("time.t-local[datetime]").forEach((t) => {
+    const start = t.getAttribute("datetime");
+    if (!zone || sameAsUK(start)) return;
+    const end = t.dataset.end;
+    const local = document.createElement("span");
+    local.className = "t-local__mine";
+    local.textContent = ` (${clock(start)}${end ? " – " + clock(end) : ""} your time)`;
+    t.after(local);
+  });
+}

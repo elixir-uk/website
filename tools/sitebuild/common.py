@@ -123,6 +123,33 @@ def date_parts(d):
     }
 
 
+def event_time(d, start, end=''):
+    """An event's time as people at the Node write it: '10:00 AM GMT' or '2:00 – 3:30 PM BST'. GMT or BST is taken
+    from the date. Wrapped in <time> with the exact moment, so the page can add the visitor's own time if they
+    are outside the UK (assets/js/base.js)."""
+    if not (d and start):
+        return ''
+    from zoneinfo import ZoneInfo
+    london = ZoneInfo('Europe/London')
+
+    def at(hhmm):
+        h, m = (int(x) for x in hhmm.split(':')[:2])
+        return dt.datetime(d.year, d.month, d.day, h, m, tzinfo=london)
+
+    def clock(x, ampm=True):
+        return f"{x.hour % 12 or 12}:{x.minute:02d}" + (f" {'AM' if x.hour < 12 else 'PM'}" if ampm else '')
+    a = at(start)
+    zone = a.tzname()                                  # GMT or BST
+    text = clock(a)
+    attrs = f'datetime="{a.isoformat()}"'
+    if end:
+        b = at(end)
+        same = (a.hour < 12) == (b.hour < 12)
+        text = f"{clock(a, not same)} – {clock(b)}"
+        attrs += f' data-end="{b.isoformat()}"'
+    return f'<time class="t-local" {attrs}>{text} {zone}</time>'
+
+
 def _ssl_context():
     """Use certifi's certificates when installed: Python from python.org on a Mac has none of its own."""
     try:
