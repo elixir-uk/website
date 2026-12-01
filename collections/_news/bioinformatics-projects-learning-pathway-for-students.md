@@ -4,8 +4,8 @@ date: 2025-03-10
 standfirst: "New insights from public data!"
 excerpt: ""
 categories: Blog
-wpId: 23484
-image: "https://elixiruknode.org/wp-content/uploads/2018/03/banner-logic-connections.webp"
+oldId: 23484
+image: "/assets/uploads/banner-logic-connections.webp"
 related:
   activities: ["galaxy-community", "fellowship"]
   members: ["the-open-university"]
@@ -13,7 +13,7 @@ related:
 ---
 
 > First published on Galaxy Training on 3 March 2025. [See original blog post](https://gxy.io/GTN:N00107)
-{: .wp-note}
+{: .note}
 
 By [Wendi Bacon](/people/wendi-bacon/)
 
@@ -29,4 +29,4 @@ Here, we provide a learning pathway of tutorials that can guide students from le
 
 🎉A big thank you to the passionate team that put this together and to ELIXIR-UK for partially funding this effort!🎉
 
-![](https://elixiruknode.org/wp-content/uploads/2025/03/wab-lp-deconvolution.png)
+![](/assets/uploads/wab-lp-deconvolution.png)

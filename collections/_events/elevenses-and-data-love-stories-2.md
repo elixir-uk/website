@@ -5,14 +5,14 @@ end: "2026-02-03 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 24390
+oldId: 24390
 cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
 timezone: Europe/London
 venue: "Online"
-image: "https://elixiruknode.org/wp-content/uploads/2026/01/banner-valentines-day-1.webp"
+image: "/assets/uploads/banner-valentines-day-1.webp"
 related:
   activities: ["uk-rdm-club"]
 ---

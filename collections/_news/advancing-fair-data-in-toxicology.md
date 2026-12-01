@@ -4,8 +4,8 @@ date: 2025-05-08
 standfirst: "ELIXIR-UK demonstrates its commitment to advancing FAIR (Findable, Accessible, Interoperable, Reusable) data practices in toxicology by participating in and organising several workshops as part of the ELIXIR Toxicology C"
 excerpt: ""
 categories: News
-wpId: 23553
-image: "https://elixiruknode.org/wp-content/uploads/2025/05/photo-intoxicom-project-workshop-2025.webp"
+oldId: 23553
+image: "/assets/uploads/photo-intoxicom-project-workshop-2025.webp"
 related:
   members: ["university-of-birmingham", "university-of-bradford"]
   projects: ["integrating-the-toxicology-community-into-elixir"]

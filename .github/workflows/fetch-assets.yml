@@ -11,7 +11,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: List every WordPress file in use (repository and Baserow)
-        run: pip install -q -r tools/requirements.txt && python3 tools/list_wp_files.py
+        run: pip install -q -r tools/requirements.txt && python3 tools/list_old_site_files.py
         env:
           BASEROW_TOKEN: ${{ secrets.BASEROW_TOKEN }}
       - name: Keep profile photos out of the repository
@@ -25,7 +25,7 @@ jobs:
             f="assets/uploads/$(basename "$u")"
             [ -s "$f" ] && continue
             curl -fsSL --retry 2 -A "Mozilla/5.0" "$u" -o "$f" || echo "failed $u"
-          done < tools/wp-asset-list.txt
+          done < tools/old-site-files.txt
           ls assets/uploads | wc -l
           # Photos larger than the site ever shows are shrunk to 2000px, so the repository stays small
           sudo apt-get -qq install -y imagemagick webp >/dev/null 2>&1 || true
@@ -37,6 +37,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add -A assets/uploads tools/wp-asset-list.txt tools/wp-people-files.txt
+          git add -A assets/uploads tools/old-site-files.txt tools/people-files.txt
           git commit -m "Copy WordPress files into the site" || echo "nothing to commit"
           git push

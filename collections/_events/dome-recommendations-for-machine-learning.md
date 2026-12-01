@@ -5,7 +5,7 @@ end: "2024-01-24 15:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 23020
+oldId: 23020
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -14,7 +14,7 @@ speakerIds: [18652]
 timezone: Europe/London
 venue: "online"
 slides: "https://docs.google.com/presentation/d/1JDyxBqmbZe-ox0ODi19ugYnCAMjnTSWkn2btbTOFBYs/edit?usp=sharing"
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-code.webp"
+image: "/assets/uploads/banner-code.webp"
 related:
   activities: ["uk-human-data-community"]
   members: ["university-of-nottingham"]

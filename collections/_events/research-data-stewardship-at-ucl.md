@@ -5,7 +5,7 @@ end: "2025-03-04 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 23446
+oldId: 23446
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ country: "UK"
 timezone: Europe/London
 venue: "Online"
 recording: "https://www.youtube.com/watch?v=icLKa_QLZLg"
-image: "https://elixiruknode.org/wp-content/uploads/2025/02/banner-library-books.webp"
+image: "/assets/uploads/banner-library-books.webp"
 related:
   activities: ["uk-rdm-club"]
   news: ["a-day-in-the-life-of-a-ucl-research-data-steward"]

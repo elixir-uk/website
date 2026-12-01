@@ -4,7 +4,7 @@ start: "2026-07-01 10:00"
 type: "Hackathon"
 online: true
 format: online
-wpId: 25073
+oldId: 25073
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ programme: "https://docs.google.com/document/d/1jiTMGtxPMU_JHEe_32_ty2drT72Ip4In
 end: "2026-07-01 15:30"
 timezone: Europe/London
 registration: "https://forms.clickup.com/20526645/f/kjdhn-17852/WRBL9B39JQEWP02HAP"
-image: "https://elixiruknode.org/wp-content/uploads/2024/04/illustration-isometrics-mechanisms-like-extending-hand-join.svg"
+image: "/assets/uploads/illustration-isometrics-mechanisms-like-extending-hand-join.svg"
 related:
   activities: ["uk-rdm-club"]
   news: ["fair-in-action-bridge-building-the-practical-tools-rdm-professionals-need"]

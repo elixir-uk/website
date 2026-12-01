@@ -4,7 +4,7 @@ start: "2026-11-24 14:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 25521
+oldId: 25521
 standfirst: "Phil Reed (The University of Manchester) introduces BITS, an upcoming project that will make training materials easier to discover by improving how ELIXIR TeSS gathers training metadata, in collaboration with the Bioconductor training community."
 cost: 0
 currency: "GBP"
@@ -12,7 +12,7 @@ status: scheduled
 speakerIds: [22991]
 end: "2026-11-24 15:00"
 timezone: Europe/London
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-abstract-futuristic-lines.webp"
+image: "/assets/uploads/banner-abstract-futuristic-lines.webp"
 related:
   activities: ["uk-training-club"]
 ---

@@ -2,12 +2,12 @@
 title: "UK Human Data and Tech Club"
 ---
 
-<p class="has-large-font-size">Connecting UK human data research infrastructure</p>
+<p>Connecting UK human data research infrastructure</p>
 <p>Launched in 2023, the <strong>Human Data and Tech Club</strong> connects the UK human data research infrastructure and technology communities with ELIXIR and other European initiatives. It enables shared solutions, open science and impactful collaboration in health and human data research.</p>
 <p>This community, jointly convened by ELIXIR-UK and HDR UK, provides a space for connection and exchange on human and health data research infrastructure and technology in the UK and remains <strong>open to all</strong>.</p>
 <p>It brings together <strong>ELIXIR-UK</strong>’s experience in life science data infrastructure with perspectives from <strong>HDR UK</strong> and <strong>DARE UK</strong>’s health and human data research community and technical innovation.</p>
-<h3 class="wp-block-heading" id="what-to-expect">What to expect</h3>
-<div class="acc-group" id="gspb_accordion-id-gsbp-73e4238" itemscope="" itemtype="">
+<h3 id="what-to-expect">What to expect</h3>
+<div class="acc-group">
 <details class="acc"><summary>Discover tools, services and infrastructure</summary><div class="acc__body">
 <p>Learn about UK and European human data tools, platforms and services that support secure, FAIR and responsible research — including resources developed through ELIXIR, HDR UK and related initiatives.</p>
 </div></details>
@@ -24,9 +24,9 @@ title: "UK Human Data and Tech Club"
 <p>Identify opportunities to contribute to HDR UK, ELIXIR and European ongoing projects and new grant applications in the context of this community – including chances to shape ideas early and connect with potential collaborators.</p>
 </div></details>
 </div>
-<h3 class="wp-block-heading" id="who-is-this-for">Who is this for</h3>
+<h3 id="who-is-this-for">Who is this for</h3>
 <p>This community is for anyone interested in human data in the life sciences at all career stages, whether within ELIXIR-UK or outside. This includes, but is not limited to:</p>
-<ul class="wp-block-list">
+<ul>
 <li>Technical staff (e.g. data stewards, data custodians, bioinformaticians, software engineers)</li>
 <li>Methodologists (e.g. statisticians, epidemiologists)</li>
 <li>Students of human data subjects in the life sciences</li>

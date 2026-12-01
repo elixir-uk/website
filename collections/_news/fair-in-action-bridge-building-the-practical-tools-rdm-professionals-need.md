@@ -4,8 +4,8 @@ date: 2026-06-04
 standfirst: "Turning established FAIR resources into facilitator-ready materials for UK research organisations."
 excerpt: "FAIR-in-action Bridge is co-creating two FAIR playbooks and rolling them out across six UK research organisations to turn FAIR guidance into everyday practice."
 categories: News
-wpId: 25159
-image: "https://elixiruknode.org/wp-content/uploads/2025/06/banner-plann-notebook.jpg"
+oldId: 25159
+image: "/assets/uploads/banner-plann-notebook.jpg"
 related:
   collaborations: ["oxford-brookes-university"]
   events: ["fair-in-action-bridge-contentathon-1", "fair-in-action-bridge-contentathon-2", "fair-in-action-bridge-contentathon-3"]

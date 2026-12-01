@@ -5,14 +5,14 @@ end: "2026-01-21 12:30"
 type: "Community Call"
 online: true
 format: online
-wpId: 24387
+oldId: 24387
 cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
 timezone: Europe/London
 venue: "Online"
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-connections-multiple.webp"
+image: "/assets/uploads/banner-connections-multiple.webp"
 related:
   activities: ["uk-human-data-community"]
 ---

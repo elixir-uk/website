@@ -5,13 +5,13 @@ end: "2024-02-06 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 22957
+oldId: 22957
 cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
 timezone: Europe/London
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-creating-connections.webp"
+image: "/assets/uploads/banner-creating-connections.webp"
 related:
   activities: ["uk-rdm-club"]
   collaborations: ["biofair"]

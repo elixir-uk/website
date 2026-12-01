@@ -14,7 +14,7 @@ if (!("IntersectionObserver" in window)) {
   );
   els.forEach((el) => io.observe(el));
 }
-document.querySelectorAll("[data-wp-tabs]").forEach((box) => {
+document.querySelectorAll("[data-tabs]").forEach((box) => {
   const tabs = [...box.querySelectorAll("[role=tab]")];
   const show = (t) => tabs.forEach((b) => {
     const on = b === t;

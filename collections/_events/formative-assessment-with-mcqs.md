@@ -5,7 +5,7 @@ end: "2025-09-29 15:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 24053
+oldId: 24053
 standfirst: "This ELIXIR-UK Training Club call will focus on formative assessment and the use of multiple-choice questions (MCQs) in digital training materials. We’ll also cover community updates, including All Hands meeting preparation, onboarding new trainers and future training events."
 cost: 0
 currency: "GBP"
@@ -14,7 +14,7 @@ country: "UK"
 speakerIds: [23634]
 timezone: Europe/London
 recording: "https://youtu.be/QcC-h6mYGJY"
-image: "https://elixiruknode.org/wp-content/uploads/2025/09/banner_male-hand-choosing-one-of-three-options-scaled.webp"
+image: "/assets/uploads/banner_male-hand-choosing-one-of-three-options-scaled.webp"
 related:
   activities: ["uk-training-club"]
   members: ["university-of-liverpool"]

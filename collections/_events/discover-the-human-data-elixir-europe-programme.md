@@ -5,14 +5,14 @@ end: "2025-09-24 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 23114
+oldId: 23114
 cost: 0
 currency: "GBP"
 status: rescheduled
 country: "UK"
 timezone: Europe/London
 venue: "Online"
-image: "https://elixiruknode.org/wp-content/uploads/2024/12/photo-lights-tunel.jpg"
+image: "/assets/uploads/photo-lights-tunel.jpg"
 related:
   activities: ["uk-human-data-community"]
 ---

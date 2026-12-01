@@ -5,7 +5,7 @@ end: "2026-04-27 15:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 24942
+oldId: 24942
 standfirst: "Exploring friction in learning – when obstacles promote deeper understanding – through presentation and discussion with Matthew Gemmell."
 cost: 0
 currency: "GBP"
@@ -14,7 +14,7 @@ country: "UK"
 speakerIds: [23634]
 timezone: Europe/London
 venue: "Online"
-image: "https://elixiruknode.org/wp-content/uploads/2026/04/banner_abstract-the-old-grunge-wall-for-background.webp"
+image: "/assets/uploads/banner_abstract-the-old-grunge-wall-for-background.webp"
 related:
   activities: ["uk-training-club"]
   members: ["university-of-liverpool"]

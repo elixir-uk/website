@@ -4,8 +4,8 @@ date: 2025-03-11
 standfirst: "Advancing pathogen-host interaction research with enhanced data integration and accessibility"
 excerpt: ""
 categories: News
-wpId: 23478
-image: "https://elixiruknode.org/wp-content/uploads/2025/03/banner-vessels-microscope.webp"
+oldId: 23478
+image: "/assets/uploads/banner-vessels-microscope.webp"
 related:
   members: ["rothamsted-research"]
   services: ["phi-base"]

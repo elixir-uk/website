@@ -5,7 +5,7 @@ end: "2025-07-21 '20:00'"
 type: Conference
 online: false
 format: in-person
-wpId: 23453
+oldId: 23453
 cost: 0
 currency: GBP
 status: scheduled
@@ -21,7 +21,7 @@ timezone: Europe/London
 venue: ACC Liverpool
 locality: Liverpool
 registration: https://www.iscb.org/ismbeccb2025/register
-image: https://elixiruknode.org/wp-content/uploads/2025/03/banner-liverpool-front.webp
+image: /assets/uploads/banner-liverpool-front.webp
 blocks:
 - type: tabs
   items:
@@ -45,7 +45,7 @@ blocks:
       ### Track chairs
 
       ![](https://elixiruknode.org/wp-content/uploads/2024/01/profile-carole-goble.webp)ProfCarole GobleThe University of Manchester
-      ELIXIR-UK![](https://elixiruknode.org/wp-content/uploads/2025/03/profile-janet-thornton.jpg)DameJanet ThorntonEMBL-EBI
+      ELIXIR-UK![](/assets/uploads/profile-janet-thornton.jpg)DameJanet ThorntonEMBL-EBI
 
       ### Important information
 
@@ -254,8 +254,8 @@ blocks:
       End of day
   - title: Speakers
     body: |-
-      ![](https://elixiruknode.org/wp-content/uploads/2024/02/profile-emily-jefferson.webp)Emily JeffersonChief Technology Officer, HDR UK![](https://elixiruknode.org/wp-content/uploads/2025/03/profile-angela-wood.jpg)Angela WoodProfessor of Health Data Science, University of Cambridge and Associate Director of the BHF Data Science Centre![](https://elixiruknode.org/wp-content/uploads/2024/01/profile-paul-kersey.webp)Paul KerseyDeputy Director of Science – Research, Royal Botanic Gardens Kew![](https://elixiruknode.org/wp-content/uploads/2025/03/profile-arne-de-klerk.jpg)**Arne De Klerk**Bioinformatics Engineer and the Product Owner at KnetMiner, Rothamsted Research![](https://elixiruknode.org/wp-content/uploads/2025/03/profile-ellen-cameron.jpg)**Ellen Cameron**Postdoctoral Research Scientist, Earlham Institute![](https://elixiruknode.org/wp-content/uploads/2025/03/profile-laura-gardiner.webp)**Laura-Jayne Gardiner**Senior Research Scientist: AI and informatics for life sciences, IBM![](https://elixiruknode.org/wp-content/uploads/2025/03/profile-ian-buchan.webp)****Iain Buchan****W.H. Duncan Chair in Public Health Systems, Associate Pro Vice Chancellor for Innovation, University of Liverpool![](https://elixiruknode.org/wp-content/uploads/2025/03/profile-peter-harrison.png)Peter HarrisonDeputy CTO, Health Data Research UK (HDR UK)
-      ![](https://elixiruknode.org/wp-content/uploads/2024/01/profile-tim-beck.webp)******Tim Beck******Associate Professor in Federated Systems and Bioinformatics, University of Nottingham![](https://elixiruknode.org/wp-content/uploads/2025/03/profile-charles-gadd.jpeg)******Charles Gadd******Senior Postdoctoral Research Assistant, University of Oxford![](https://elixiruknode.org/wp-content/uploads/2025/03/profile-david-yuan.jpeg)David YuanGenomics Software Development Project Lead, Data Coordination Centre and Cloud Computing Manager, EMBL-EBI![](https://elixiruknode.org/wp-content/uploads/2025/03/profile-heba-sailem.jpeg)********Heba Sailem********Associate Professor in Federated Systems and Bioinformatics, University of Nottingham![](https://elixiruknode.org/wp-content/uploads/2025/03/profile-mo-lotfollahi.jpg)********Mo Lotfollahi********Group Leader, Artificial Intelligence for Cell Engineering Lab, Wellcome Sanger Institute![](https://elixiruknode.org/wp-content/uploads/2025/03/profile-carla-greco.jpeg)Carla GrecoSenior Bioinformatician, Basecamp Research![](https://elixiruknode.org/wp-content/uploads/2025/03/profile-arijit-patra.jpg)**********Arijit Patra**********Senior Principal Scientist, UCB![](https://elixiruknode.org/wp-content/uploads/2025/03/profile-steven-hill.jpeg)**********Steven Hill**********Lead Bioinformatician & Deputy Team Lead of the Bioinformatics & Biostatistics Team, Cancer Research UK National Biomarker Centre![](https://elixiruknode.org/wp-content/uploads/2025/03/profile-charlie-harrison.jpeg)**Charlie Harrison**Research Software Engineer - Artificial Intelligence in the Biosciences, Aberystwyth University![](https://elixiruknode.org/wp-content/uploads/2025/03/profile-gabriella-rustici.jpeg)**********Gabriella Rustici**********Head of R&D Data Science Skills and Partnerships, AstraZeneca![](https://elixiruknode.org/wp-content/uploads/2025/03/profile-harpreet-saini.jpeg)**********Harpreet Saini**********Senior Director, Bioinformatics, Astex Pharmaceuticals![](https://elixiruknode.org/wp-content/uploads/2025/03/profile-lucia-marucci.webp)**Lucia Marucci**Professor of Systems and Engineering Biology, University of Bristol![A picture of Eva Caamaño Gutierrez, ELIXIR-UK member at University of Liverpool](https://elixiruknode.org/wp-content/uploads/2024/03/profile-eva-caamano-gutierrez.jpeg)**********Eva Caamano Gutierrez**********Director of the Computational Biology Facility, University of Liverpool![](https://elixiruknode.org/wp-content/uploads/2024/01/profile-neil-hall.webp)**Neil Hall**Director, Earlham Institute, and Joint Head of Node, ELIXIR-UK![A profile picture of Urmi Trivedi, member of ELIXIR-UK](https://elixiruknode.org/wp-content/uploads/2024/04/profile-urmi-trivedi.webp)**Urmi Trivedi**Bioinformatics Team Lead, University of Edinburgh
+      ![](https://elixiruknode.org/wp-content/uploads/2024/02/profile-emily-jefferson.webp)Emily JeffersonChief Technology Officer, HDR UK![](/assets/uploads/profile-angela-wood.jpg)Angela WoodProfessor of Health Data Science, University of Cambridge and Associate Director of the BHF Data Science Centre![](https://elixiruknode.org/wp-content/uploads/2024/01/profile-paul-kersey.webp)Paul KerseyDeputy Director of Science – Research, Royal Botanic Gardens Kew![](/assets/uploads/profile-arne-de-klerk.jpg)**Arne De Klerk**Bioinformatics Engineer and the Product Owner at KnetMiner, Rothamsted Research![](/assets/uploads/profile-ellen-cameron.jpg)**Ellen Cameron**Postdoctoral Research Scientist, Earlham Institute![](/assets/uploads/profile-laura-gardiner.webp)**Laura-Jayne Gardiner**Senior Research Scientist: AI and informatics for life sciences, IBM![](/assets/uploads/profile-ian-buchan.webp)****Iain Buchan****W.H. Duncan Chair in Public Health Systems, Associate Pro Vice Chancellor for Innovation, University of Liverpool![](/assets/uploads/profile-peter-harrison.png)Peter HarrisonDeputy CTO, Health Data Research UK (HDR UK)
+      ![](https://elixiruknode.org/wp-content/uploads/2024/01/profile-tim-beck.webp)******Tim Beck******Associate Professor in Federated Systems and Bioinformatics, University of Nottingham![](/assets/uploads/profile-charles-gadd.jpeg)******Charles Gadd******Senior Postdoctoral Research Assistant, University of Oxford![](/assets/uploads/profile-david-yuan.jpeg)David YuanGenomics Software Development Project Lead, Data Coordination Centre and Cloud Computing Manager, EMBL-EBI![](/assets/uploads/profile-heba-sailem.jpeg)********Heba Sailem********Associate Professor in Federated Systems and Bioinformatics, University of Nottingham![](/assets/uploads/profile-mo-lotfollahi.jpg)********Mo Lotfollahi********Group Leader, Artificial Intelligence for Cell Engineering Lab, Wellcome Sanger Institute![](/assets/uploads/profile-carla-greco.jpeg)Carla GrecoSenior Bioinformatician, Basecamp Research![](/assets/uploads/profile-arijit-patra.jpg)**********Arijit Patra**********Senior Principal Scientist, UCB![](/assets/uploads/profile-steven-hill.jpeg)**********Steven Hill**********Lead Bioinformatician & Deputy Team Lead of the Bioinformatics & Biostatistics Team, Cancer Research UK National Biomarker Centre![](/assets/uploads/profile-charlie-harrison.jpeg)**Charlie Harrison**Research Software Engineer - Artificial Intelligence in the Biosciences, Aberystwyth University![](/assets/uploads/profile-gabriella-rustici.jpeg)**********Gabriella Rustici**********Head of R&D Data Science Skills and Partnerships, AstraZeneca![](/assets/uploads/profile-harpreet-saini.jpeg)**********Harpreet Saini**********Senior Director, Bioinformatics, Astex Pharmaceuticals![](/assets/uploads/profile-lucia-marucci.webp)**Lucia Marucci**Professor of Systems and Engineering Biology, University of Bristol![A picture of Eva Caamaño Gutierrez, ELIXIR-UK member at University of Liverpool](https://elixiruknode.org/wp-content/uploads/2024/03/profile-eva-caamano-gutierrez.jpeg)**********Eva Caamano Gutierrez**********Director of the Computational Biology Facility, University of Liverpool![](https://elixiruknode.org/wp-content/uploads/2024/01/profile-neil-hall.webp)**Neil Hall**Director, Earlham Institute, and Joint Head of Node, ELIXIR-UK![A profile picture of Urmi Trivedi, member of ELIXIR-UK](https://elixiruknode.org/wp-content/uploads/2024/04/profile-urmi-trivedi.webp)**Urmi Trivedi**Bioinformatics Team Lead, University of Edinburgh
   - title: Sponsors
     body: |-
       ## Platinum sponsors
@@ -264,15 +264,15 @@ blocks:
 
       ## Gold sponsors
 
-      [![](https://elixiruknode.org/wp-content/uploads/2025/03/azn_200x200.svg)](https://www.astrazeneca.co.uk/ "AstraZeneca UK")AstraZeneca UK[![](/assets/uploads/logo-biofair_3.svg)](https://biofair.uk/ "BioFAIR")BioFAIR[![](https://elixiruknode.org/wp-content/uploads/2025/03/ucb_logo_200x200.svg)](https://www.ucb.com/ "UCB")UCB
+      [![](/assets/uploads/azn_200x200.svg)](https://www.astrazeneca.co.uk/ "AstraZeneca UK")AstraZeneca UK[![](/assets/uploads/logo-biofair_3.svg)](https://biofair.uk/ "BioFAIR")BioFAIR[![](/assets/uploads/ucb_logo_200x200.svg)](https://www.ucb.com/ "UCB")UCB
 
       ## Silver sponsors
 
-      [![](https://elixiruknode.org/wp-content/uploads/2025/03/logo-sqaure_4.svg)](/ "ELIXIR-UK")ELIXIR-UK[![](/assets/uploads/logo-aibiouk.svg)](https://aibio.ac.uk/ "AIBIO-UK")AIBIO-UK
+      [![](/assets/uploads/logo-sqaure_4.svg)](/ "ELIXIR-UK")ELIXIR-UK[![](/assets/uploads/logo-aibiouk.svg)](https://aibio.ac.uk/ "AIBIO-UK")AIBIO-UK
 
       ## Bronze sponsors
 
-      [![](https://elixiruknode.org/wp-content/uploads/2025/03/logo-astex-pharmaceuticals_4.svg)](https://astx.com/ "Astex Pharmaceuticals")Astex Pharmaceuticals
+      [![](/assets/uploads/logo-astex-pharmaceuticals_4.svg)](https://astx.com/ "Astex Pharmaceuticals")Astex Pharmaceuticals
   - title: Posters
     body: |-
       1. Eva Wan, Tony Burdett and Ed Clark. **BioFAIR pathfinders: Driving adoption of FAIR solutions in UK life sciences**

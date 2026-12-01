@@ -28,7 +28,7 @@
     ]}
   ],
   "funding": {
-    "logo": "https://elixiruknode.org/wp-content/uploads/2025/08/logo-bbsrc-negative.svg",
+    "logo": "/assets/uploads/logo-bbsrc-negative.svg",
     "text": "ELIXIR-UK is supported by the Biotechnology and Biological Sciences Research Council – Current grant: BB/C001384/1."
   }
 }

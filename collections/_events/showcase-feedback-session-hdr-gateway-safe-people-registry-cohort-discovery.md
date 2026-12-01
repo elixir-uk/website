@@ -5,7 +5,7 @@ end: "2026-02-18 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 24455
+oldId: 24455
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -14,7 +14,7 @@ speakerIds: [18624]
 timezone: Europe/London
 venue: "online"
 recording: "https://youtu.be/nphNMU7hdVg"
-image: "https://elixiruknode.org/wp-content/uploads/2026/02/banner-secure-data-safe.webp"
+image: "/assets/uploads/banner-secure-data-safe.webp"
 related:
   activities: ["uk-human-data-community"]
   members: ["hdr-uk"]

@@ -4,7 +4,7 @@ start: "2024-06-27 12:00"
 type: "Short course"
 online: true
 format: online
-wpId: 22460
+oldId: 22460
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ speakerIds: [18620]
 end: "2024-06-27 13:30"
 timezone: Europe/London
 registration: "https://us02web.zoom.us/meeting/register/tZMsdeiorjsjHNYkNVMlj9zMZ7-L2E02VDr3"
-image: "https://elixiruknode.org/wp-content/uploads/2024/05/banner-connections-2.webp"
+image: "/assets/uploads/banner-connections-2.webp"
 related:
   members: ["university-oxford"]
   projects: ["elixir-uk-dash"]

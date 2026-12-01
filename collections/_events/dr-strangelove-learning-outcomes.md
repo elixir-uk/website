@@ -5,7 +5,7 @@ end: "2025-10-27 15:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 24184
+oldId: 24184
 standfirst: "Explore how SOLO and Bloom’s taxonomies can make learning outcomes meaningful in higher education. Join Matthew Gemmell for our next Training Club session."
 cost: 0
 currency: "GBP"
@@ -15,7 +15,7 @@ speakerIds: [23634]
 timezone: Europe/London
 venue: "Online"
 recording: "https://youtu.be/nFYztmRMUD0"
-image: "https://elixiruknode.org/wp-content/uploads/2024/02/2023-13-01-fellows-retreat-photo-13.webp"
+image: "/assets/uploads/2023-13-01-fellows-retreat-photo-13.webp"
 related:
   activities: ["uk-training-club"]
   members: ["university-of-liverpool"]

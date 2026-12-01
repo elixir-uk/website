@@ -4,8 +4,8 @@ date: 2024-06-25
 standfirst: "Queen Mary University of London has officially joined ELIXIR-UK. The application submitted by Queen Mary outlined a robust plan to contribute to ELIXIR-UK's mission to support life science research, focusing on interdisc"
 excerpt: ""
 categories: News
-wpId: 22489
-image: "https://elixiruknode.org/wp-content/uploads/2024/06/charterhousesqcampus.webp"
+oldId: 22489
+image: "/assets/uploads/charterhousesqcampus.webp"
 related:
   members: ["qmul"]
 ---
@@ -21,7 +21,7 @@ Queen Mary's commitment to promoting ELIXIR-UK visibility will be spearheaded by
 - The Digital Environment Research Institute (DERI) is a multidisciplinary hub for digital, data science, and AI research. DERI fosters innovation through regular seminars, workshops, and collaborations with academic and industry partners. As the primary interface between Queen Mary and The Alan Turing Institute, DERI is well-positioned to integrate and promote ELIXIR-UK's initiatives.
 - The Centre for Translational Bioinformatics (C4TB) within Queen Mary's Faculty of Medicine and Dentistry will facilitate interdisciplinary cooperation, supporting ELIXIR working groups by bridging computational biology with medical research.
 
-![Michael Barnes teaching in one of the DERI rooms at Queen Mary. ](https://elixiruknode.org/wp-content/uploads/2024/06/br1a2669-edited-1-scaled.webp)
+![Michael Barnes teaching in one of the DERI rooms at Queen Mary. ](/assets/uploads/br1a2669-edited-1-scaled.webp)
 
 Michael Barnes teaching in one of the DERI rooms at Queen Mary.
 

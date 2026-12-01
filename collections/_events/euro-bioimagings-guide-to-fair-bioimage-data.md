@@ -5,13 +5,13 @@ end: "2024-07-01 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 22963
+oldId: 22963
 cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
 timezone: Europe/London
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-microbes-2.webp"
+image: "/assets/uploads/banner-microbes-2.webp"
 related:
   activities: ["uk-rdm-club"]
   collaborations: ["euro-bioimaging-uk-node"]

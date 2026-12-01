@@ -5,7 +5,7 @@ end: "2025-05-28 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 23557
+oldId: 23557
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ country: "UK"
 speakerIds: [22889]
 timezone: Europe/London
 venue: "Online"
-image: "https://elixiruknode.org/wp-content/uploads/2025/05/banner-sticky-notes-1-2.webp"
+image: "/assets/uploads/banner-sticky-notes-1-2.webp"
 related:
   activities: ["uk-human-data-community"]
   members: ["university-of-liverpool"]

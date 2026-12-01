@@ -4,7 +4,7 @@ start: "2026-07-24 10:00"
 type: "Meeting"
 online: false
 format: in-person
-wpId: 25244
+oldId: 25244
 standfirst: "A day of community-driven bioinformatics hosted at the University of Bradford. Free to attend, open to anyone applying computational tools to the life sciences. ELIXIR-UK funds lunch and refreshments and will run a session on ELIXIR-UK services and activities."
 cost: 0
 currency: "GBP"
@@ -18,7 +18,7 @@ timezone: Europe/London
 venue: "Norcroft Centre, University of Bradford"
 locality: "Bradford"
 registration: "https://northernbug.github.io/northernbug16"
-image: "https://elixiruknode.org/wp-content/uploads/2024/02/aerial-shot-of-an-old-mill-in-the-city-of-bradford-2023-11-27-05-16-26-utc.webp"
+image: "/assets/uploads/aerial-shot-of-an-old-mill-in-the-city-of-bradford-2023-11-27-05-16-26-utc.webp"
 related:
   members: ["university-of-bradford"]
 ---

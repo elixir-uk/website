@@ -6,12 +6,12 @@ timezone: Europe/London
 type: "Community Call"
 online: true
 format: online
-wpId: 25541
+oldId: 25541
 cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-image: "https://elixiruknode.org/wp-content/uploads/2026/11/banner-abstract-background-of-gray-hexagons-with-blue.webp"
+image: "/assets/uploads/banner-abstract-background-of-gray-hexagons-with-blue.webp"
 related:
   activities: ["uk-rdm-club"]
   members: ["university-oxford"]
@@ -51,4 +51,4 @@ A short introduction to Bioconductor as a software ecosystem, infrastructure and
 - RDM professionals interested in the FAIRness and sustainability of research data infrastructure.
 
 > **New to Bioconductor? You’re exactly who we want in the room. You don’t need any knowledge of R – everything we look at is accessible through a browser, unless you want to dive a bit deeper.**
-{: .wp-note}
+{: .note}

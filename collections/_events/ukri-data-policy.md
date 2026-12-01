@@ -5,7 +5,7 @@ end: "2025-12-02 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 24314
+oldId: 24314
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ country: "UK"
 timezone: Europe/London
 venue: "Online"
 recording: "https://youtu.be/9US10UKxzJs"
-image: "https://elixiruknode.org/wp-content/uploads/2025/11/photo-all-hands-bbsrc.webp"
+image: "/assets/uploads/photo-all-hands-bbsrc.webp"
 related:
   activities: ["uk-rdm-club"]
 ---

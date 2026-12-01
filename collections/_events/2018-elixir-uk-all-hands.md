@@ -4,7 +4,7 @@ start: "2018-11-28 09:00"
 type: "Conference"
 online: false
 format: in-person
-wpId: 19741
+oldId: 19741
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -16,7 +16,7 @@ timezone: Europe/London
 venue: "University of Birmingham"
 locality: "Birmingham"
 registration: "https://www.earlham.ac.uk/events/elixir-uk-all-hands-2018#Programme-2"
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-all-hands.webp"
+image: "/assets/uploads/banner-all-hands.webp"
 related:
   members: ["university-of-birmingham"]
 ---

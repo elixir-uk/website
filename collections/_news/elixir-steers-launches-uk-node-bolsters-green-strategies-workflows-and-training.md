@@ -4,8 +4,8 @@ date: 2024-02-08
 standfirst: "On February 1st 2024, ELIXIR initiated the EU-funded ELIXIR-STEERS project, propelling European research infrastructure forward with a substantial €4M budget. This collaborative three-year initiative aims to enhance larg"
 excerpt: ""
 categories: News
-wpId: 19704
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-abstract-futuristic-lines.webp"
+oldId: 19704
+image: "/assets/uploads/banner-abstract-futuristic-lines.webp"
 related:
   activities: ["galaxy-community"]
   members: ["university-of-manchester"]

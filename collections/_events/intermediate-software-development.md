@@ -4,7 +4,7 @@ start: "2024-05-20 09:00"
 type: "Workshop"
 online: false
 format: in-person
-wpId: 21682
+oldId: 21682
 cost: 50
 currency: "GBP"
 status: cancelled
@@ -17,7 +17,7 @@ timezone: Europe/London
 venue: "University of Bradford"
 locality: "Bradford"
 registration: "https://na.eventscloud.com/researchdevelopment2024bradford"
-image: "https://elixiruknode.org/wp-content/uploads/2024/02/aerial-shot-of-an-old-mill-in-the-city-of-bradford-2023-11-27-05-16-26-utc.webp"
+image: "/assets/uploads/aerial-shot-of-an-old-mill-in-the-city-of-bradford-2023-11-27-05-16-26-utc.webp"
 related:
   members: ["earlham-institute", "university-of-bradford"]
   projects: ["elixir-uk-dash"]

@@ -5,7 +5,7 @@ end: "2023-12-18 15:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 22841
+oldId: 22841
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ country: "UK"
 timezone: Europe/London
 venue: "Online"
 registration: "https://elixiruknode.org/activities/uk-training-club/"
-image: "https://elixiruknode.org/wp-content/uploads/2024/10/banner-person-responding-training-engage.webp"
+image: "/assets/uploads/banner-person-responding-training-engage.webp"
 related:
   activities: ["uk-training-club"]
 ---

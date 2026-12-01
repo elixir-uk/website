@@ -5,7 +5,7 @@ end: "2025-03-24 15:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 23527
+oldId: 23527
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ country: "UK"
 speakerIds: [18624]
 timezone: Europe/London
 venue: "Online"
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-training-online.webp"
+image: "/assets/uploads/banner-training-online.webp"
 related:
   activities: ["uk-training-club"]
   members: ["the-open-university"]

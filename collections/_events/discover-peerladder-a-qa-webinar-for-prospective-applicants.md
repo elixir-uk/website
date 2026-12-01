@@ -4,7 +4,7 @@ start: "2026-04-16 11:00"
 type: "Webinar"
 online: true
 format: online
-wpId: 24529
+oldId: 24529
 standfirst: "Join us on Wednesday 16 April 2026 for a free virtual webinar about PeerLadder — a new peer-mentoring and leadership development programme for digital Research Technical Professionals (dRTPs) from underrepresented backgrounds. Hear from the team, get a walkthrough of the application process, and bring your questions. Applications close 27 April 2026."
 cost: 0
 currency: "GBP"
@@ -16,7 +16,7 @@ timezone: Europe/London
 venue: "Online"
 registration: "https://events.teams.microsoft.com/event/d387342c-8e0e-44eb-94e2-9354ff94deaa@e652efd4-5dac-41b6-a23d-764634c36cea"
 recording: "https://youtu.be/SOhDwBrZ3nY"
-image: "https://elixiruknode.org/wp-content/uploads/2026/03/illustration-isometrics-career-ladder.png"
+image: "/assets/uploads/illustration-isometrics-career-ladder.png"
 related:
   members: ["university-of-manchester", "earlham-institute", "open-life-science"]
 ---

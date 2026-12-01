@@ -42,7 +42,7 @@
     {%- endif %}
 
     {%- if include.kind == "projects" %}
-    <aside class="wp-note projects-note"><p>{{ site.data.funding.projects_note | smartify }}</p><p><a href="/about/funding/">How we are funded</a> · <a href="/opportunities/">Find opportunities</a></p></aside>
+    <aside class="note projects-note"><p>{{ site.data.funding.projects_note | smartify }}</p><p><a href="/about/funding/">How we are funded</a> · <a href="/opportunities/">Find opportunities</a></p></aside>
     <form class="pfilter" data-pfilter role="search" aria-label="Filter projects">
       <label class="pfilter__field pfilter__field--search"><span>Search</span><input type="search" id="pf-q" name="q" placeholder="Project name or topic" autocomplete="off"></label>
       {%- include pfilter-multi.html name="member" label="Member organisation" all="All members" options=_dl.filter_members key="slug" text="name" %}

@@ -4,7 +4,7 @@ start: "2026-11-25 10:00"
 type: Conference
 online: false
 format: in-person
-wpId: 24583
+oldId: 24583
 standfirst: Join the ELIXIR-UK community for our 2026 All Hands Meeting – our flagship annual event for life sciences research data management, open science, and infrastructure collaboration. Programme and registration details to follow.
 cost: 0
 currency: GBP
@@ -20,7 +20,7 @@ timezone: Europe/London
 venue: Bluecoat
 locality: Liverpool
 registration: https://forms.clickup.com/20526645/f/kjdhn-18212/NOUS06KMEG2UEN443J
-image: https://elixiruknode.org/wp-content/uploads/2025/11/2025-elixir-uk-all-hands-03.webp
+image: /assets/uploads/2025-elixir-uk-all-hands-03.webp
 related:
   members:
   - university-of-liverpool

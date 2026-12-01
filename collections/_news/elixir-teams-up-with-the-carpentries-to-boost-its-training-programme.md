@@ -4,8 +4,8 @@ date: 2018-08-20
 standfirst: "ELIXIR and The Carpentries initiative, a merged organization of Software Carpentry and Data Carpentry, have agreed to extend their collaboration in organising and delivering training in ELIXIR Nodes. As part of the colla"
 excerpt: ""
 categories: News
-wpId: 19547
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-training-keyboard.webp"
+oldId: 19547
+image: "/assets/uploads/banner-training-keyboard.webp"
 ---
 
 ELIXIR and [The Carpentries](https://carpentries.org/) initiative, a merged organization of Software Carpentry and Data Carpentry, have agreed to extend their collaboration in organising and delivering training in ELIXIR Nodes. As part of the collaboration, The Carpentries will organise close to 20 Software and Data Carpentry training workshops across ELIXIR Nodes, and two Instructor Training workshops to train a number of specialised instructors.

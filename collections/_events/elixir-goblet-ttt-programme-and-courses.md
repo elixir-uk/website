@@ -5,7 +5,7 @@ end: "2024-11-25 15:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 22964
+oldId: 22964
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -14,7 +14,7 @@ timezone: Europe/London
 venue: "Online"
 registration: "https://elixiruknode.org/activities/uk-training-club/"
 recording: "https://youtu.be/g4wUMy4T5Nk"
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-training-keyboard.webp"
+image: "/assets/uploads/banner-training-keyboard.webp"
 related:
   activities: ["uk-training-club"]
 ---

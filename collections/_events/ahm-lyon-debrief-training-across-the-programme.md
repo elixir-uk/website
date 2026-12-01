@@ -4,7 +4,7 @@ start: "2026-06-29 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 25156
+oldId: 25156
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -12,7 +12,7 @@ country: "UK"
 speakerIds: [18643, 18756, 22350]
 end: "2026-06-29 13:00"
 timezone: Europe/London
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-training-keyboard.webp"
+image: "/assets/uploads/banner-training-keyboard.webp"
 related:
   activities: ["uk-training-club"]
   members: ["university-of-bradford", "university-of-manchester", "university-of-cambridge"]

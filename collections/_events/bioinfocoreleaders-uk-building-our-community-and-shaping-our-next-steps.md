@@ -4,7 +4,7 @@ start: "2026-11-12 11:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 25524
+oldId: 25524
 standfirst: "Join bioinformatics core facility leaders and aspiring leaders from across the UK to discuss advocacy, community initiatives, working group updates, and future priorities. Connect with peers, share experiences, and help shape the future of the BioinfoCoreLeaders UK community"
 cost: 0
 currency: "GBP"
@@ -12,7 +12,7 @@ status: scheduled
 speakerIds: [22889]
 end: "2026-11-12 12:00"
 timezone: Europe/London
-image: "https://elixiruknode.org/wp-content/uploads/2025/10/banner-nodes-connect-e1793349873137.webp"
+image: "/assets/uploads/banner-nodes-connect-e1793349873137.webp"
 related:
   activities: ["bioinfocoreleaders"]
 ---

@@ -5,7 +5,7 @@ end: "2025-07-01 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 23633
+oldId: 23633
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ country: "UK"
 speakerIds: [18733, 18620]
 timezone: Europe/London
 recording: "https://youtu.be/1vUDXs9Xnv8"
-image: "https://elixiruknode.org/wp-content/uploads/2021/06/data-center-with-multiple-rows-of-fully-operationa-2023-11-27-05-01-58-utc.webp"
+image: "/assets/uploads/data-center-with-multiple-rows-of-fully-operationa-2023-11-27-05-01-58-utc.webp"
 related:
   activities: ["uk-rdm-club"]
   members: ["cardiff-university", "university-oxford"]

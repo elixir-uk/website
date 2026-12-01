@@ -4,8 +4,8 @@ date: 2020-10-05
 standfirst: "Last week Earlham Institute hosted the inaugural UK Conference of Bioinformatics and Computational Biology in association with ELIXIR-UK. This was originally planned to be a physical event; however, given the current sit"
 excerpt: ""
 categories: News
-wpId: 19568
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-online-meeting-conference.webp"
+oldId: 19568
+image: "/assets/uploads/banner-online-meeting-conference.webp"
 ---
 
 Last week Earlham Institute hosted the inaugural UK Conference of Bioinformatics and Computational Biology in association with ELIXIR-UK. This was originally planned to be a physical event; however, given the current situation, it was pivoted to a fully virtual conference.

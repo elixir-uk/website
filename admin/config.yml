@@ -82,7 +82,7 @@ collections:
             fields:
               - { label: Tabs, name: items, widget: list, summary: "{{fields.title}}", fields: [{ label: Tab name, name: title, widget: string }, { label: Text, name: body, widget: markdown }] }
       - { label: Text, name: body, widget: markdown, required: false }
-      - { label: WordPress id, name: wpId, widget: hidden, required: false }
+      - { label: Old site id, name: oldId, widget: hidden, required: false }
       - { label: Display, name: display, widget: hidden, required: false }
 
   - name: events
@@ -139,7 +139,7 @@ collections:
           - { label: Member organisations, name: members, widget: select, multiple: true, required: false, options: [""], options_from: members }
       - { label: Sections, name: blocks, widget: list, required: false, hint: "Only for events that need an accordion or tabs (e.g. a programme by day)", types: *blocks }
       - { label: Description, name: body, widget: markdown, required: false }
-      - { label: WordPress id, name: wpId, widget: hidden, required: false }
+      - { label: Old site id, name: oldId, widget: hidden, required: false }
       - { label: Online, name: online, widget: hidden, required: false }
       - { label: Currency, name: currency, widget: hidden, default: GBP }
       - { label: Display, name: display, widget: hidden, required: false }

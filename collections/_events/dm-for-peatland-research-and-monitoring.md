@@ -4,7 +4,7 @@ start: "2024-06-06 11:00"
 type: "Workshop"
 online: true
 format: online
-wpId: 22456
+oldId: 22456
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ speakerIds: [18603, 18656]
 end: "2024-06-06 13:00"
 timezone: Europe/London
 registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZYkcuGppjksHNMfeAEfY7Ut1pPPczA7nLMx"
-image: "https://elixiruknode.org/wp-content/uploads/2024/05/banner-peatland-landscape-scaled.webp"
+image: "/assets/uploads/banner-peatland-landscape-scaled.webp"
 related:
   collaborations: ["university-of-leeds"]
   members: ["university-of-bradford"]

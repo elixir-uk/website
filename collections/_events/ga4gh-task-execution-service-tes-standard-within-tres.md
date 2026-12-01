@@ -5,7 +5,7 @@ end: "2024-04-11 14:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 23013
+oldId: 23013
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ country: "UK"
 timezone: Europe/London
 registration: "https://elixiruknode.org/activities/uk-human-data-community/"
 slides: "https://docs.google.com/presentation/d/1krB16B4p0ARK140Wr9vbYB0ipqvheMoveYetZbfObrc/edit?usp=sharing"
-image: "https://elixiruknode.org/wp-content/uploads/2021/06/data-center-with-multiple-rows-of-fully-operationa-2023-11-27-05-01-58-utc.webp"
+image: "/assets/uploads/data-center-with-multiple-rows-of-fully-operationa-2023-11-27-05-01-58-utc.webp"
 related:
   activities: ["uk-human-data-community"]
   members: ["university-of-manchester", "university-of-nottingham"]

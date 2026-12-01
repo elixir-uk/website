@@ -4,8 +4,8 @@ date: 2022-06-29
 standfirst: "The concept of BioFAIR was developed by ELIXIR-UK ; what started as a pilot study proposal in 2020 led to us working with Technopolis Group to carry out a full Feasibility Study in 2021, and in turn to a successful joint"
 excerpt: ""
 categories: News
-wpId: 19617
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-abstract-futuristic-lines.webp"
+oldId: 19617
+image: "/assets/uploads/banner-abstract-futuristic-lines.webp"
 ---
 
 **The concept of BioFAIR was developed by ELIXIR-UK**; what started as a pilot study proposal in 2020 led to us working with [Technopolis Group](https://www.technopolis-group.com/) to carry out a full Feasibility Study in 2021, and in turn to a successful joint proposal for “BioFAIR; A data commons infrastructure for biological and biomedical sciences, to enhance the sharing, management and reuse of UKRI-supported data”

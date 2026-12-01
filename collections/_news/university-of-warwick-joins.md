@@ -4,8 +4,8 @@ date: 2025-12-08
 standfirst: "The University of Warwick has joined ELIXIR-UK, strengthening national bioinformatics and digital health support. Warwick contributes extensive training expertise, a growing Bioinformatics Clinic model, and international resources."
 excerpt: "The University of Warwick has joined ELIXIR-UK, strengthening national bioinformatics and digital health support. Warwick contributes extensive training expertise, a growing Bioinformatics Clinic model, and international resources."
 categories: News
-wpId: 24348
-image: "https://elixiruknode.org/wp-content/uploads/2025/12/photo-warwick-only.webp"
+oldId: 24348
+image: "/assets/uploads/photo-warwick-only.webp"
 related:
   members: ["university-of-warwick"]
 ---

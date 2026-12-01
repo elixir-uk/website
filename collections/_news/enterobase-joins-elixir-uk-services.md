@@ -4,8 +4,8 @@ date: 2026-09-23
 standfirst: "EnteroBase joins ELIXIR-UK Services to strengthen European bacterial pathogen genomics"
 excerpt: "EnteroBase, selected as ELIXIR-UK serive, a free, publicly accessible web platform for bacterial pathogen genomics, providing more than 1.8 million uniformly assembled and annotated genomes."
 categories: News
-wpId: 25333
-image: "https://elixiruknode.org/wp-content/uploads/2026/08/logo-service-enterobase.svg"
+oldId: 25333
+image: "/assets/uploads/logo-service-enterobase.svg"
 related:
   members: ["university-of-warwick"]
   services: ["enterobase"]
@@ -23,7 +23,7 @@ Sascha Ott, University of Warwick, said:
 
 > "Being recognised as an ELIXIR-UK Service reflects over a decade of development and strengthens EnteroBase's connections to the European data infrastructure that underpins pathogen surveillance."
 
-![](https://elixiruknode.org/wp-content/uploads/2026/09/gkae902figgra1.jpg)
+![](/assets/uploads/gkae902figgra1.jpg)
 
 ## **National reach, global standardisation**
 

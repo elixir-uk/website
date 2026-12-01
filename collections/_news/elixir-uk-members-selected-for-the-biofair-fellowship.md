@@ -4,8 +4,8 @@ date: 2025-12-03
 standfirst: "5 members of the ELIXIR-UK community have been selected for the inaugural national Fellowship supporting FAIR data and workflow practices across the UK. Their involvement reflects ELIXIR-UK’s growing role in strengthening reproducibility, interoperability and capability within UK life sciences."
 excerpt: "5 members of the ELIXIR-UK community have been selected for the inaugural national Fellowship supporting FAIR data and workflow practices across the UK. Their involvement reflects ELIXIR-UK’s growing role in strengthening reproducibility, interoperability and capability within UK life sciences."
 categories: News
-wpId: 24331
-image: "https://elixiruknode.org/wp-content/uploads/2025/12/banner-leader-fellow-people-1.webp"
+oldId: 24331
+image: "/assets/uploads/banner-leader-fellow-people-1.webp"
 related:
   collaborations: ["biofair"]
   members: ["cardiff-university", "the-open-university", "university-of-exeter", "earlham-institute", "quadram-institute"]

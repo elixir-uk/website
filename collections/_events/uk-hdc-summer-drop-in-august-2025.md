@@ -5,7 +5,7 @@ end: "2025-08-20 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 23811
+oldId: 23811
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ country: "UK"
 speakerIds: [18652, 18663]
 timezone: Europe/London
 venue: "Online"
-image: "https://elixiruknode.org/wp-content/uploads/2025/07/banner-hello-hi-orange.jpg"
+image: "/assets/uploads/banner-hello-hi-orange.jpg"
 related:
   activities: ["uk-human-data-community"]
 ---

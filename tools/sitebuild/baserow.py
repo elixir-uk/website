@@ -127,7 +127,7 @@ def number(x):
         return None
 
 
-def wp_slug(url):
+def old_slug(url):
     """The last part of a WordPress address: https://elixiruknode.org/members/cardiff-university/ -> cardiff-university"""
     path = urllib.parse.urlparse(text(url)).path.strip('/')
     return path.split('/')[-1] if path else ''
@@ -173,8 +173,8 @@ class Mapper:
                             ('activities', 'activities'), ('collaborations', 'collaborations'), ('area', 'area')]:
             self.slugs[kind] = {r['id']: self.slug(kind, r) for r in tables[table]}
         # Stories and events live in the repository: Baserow's Posts/Events rows are matched by WordPress address
-        self.slugs['news'] = {r['id']: wp_slug(r.get('WP URL')) for r in tables['posts'] if wp_slug(r.get('WP URL'))}
-        self.slugs['events'] = {r['id']: wp_slug(r.get('WP URL')) for r in tables['events'] if wp_slug(r.get('WP URL'))}
+        self.slugs['news'] = {r['id']: old_slug(r.get('WP URL')) for r in tables['posts'] if old_slug(r.get('WP URL'))}
+        self.slugs['events'] = {r['id']: old_slug(r.get('WP URL')) for r in tables['events'] if old_slug(r.get('WP URL'))}
         self.people_slugs = {r['id']: self.person_slug(r) for r in tables['people']}
         self.person_rows = {r['id']: r for r in tables['people']}
         self.shown_people = {r['id'] for r in tables['people'] if self.person_shown(r)}
@@ -185,10 +185,10 @@ class Mapper:
         return text(r.get(NAME_FIELD.get(kind, 'Name')))
 
     def slug(self, kind, r):
-        return wp_slug(r.get('WP URL')) or slugify(self.name(kind, r))
+        return old_slug(r.get('WP URL')) or slugify(self.name(kind, r))
 
     def person_slug(self, r):
-        return wp_slug(r.get('WP profile URL')) or slugify(text(r.get('Name')))
+        return old_slug(r.get('WP profile URL')) or slugify(text(r.get('Name')))
 
     @staticmethod
     def person_shown(r):
@@ -257,7 +257,7 @@ class Mapper:
                 if orgs:
                     related[okind] = sorted(set(orgs))
         return {
-            'rowId': r['id'], 'wpId': number(r.get('WP Post ID')), 'slug': slug, 'name': self.name(kind, r),
+            'rowId': r['id'], 'oldId': number(r.get('WP Post ID')), 'slug': slug, 'name': self.name(kind, r),
             'website': text(r.get('Project website' if kind == 'projects' else 'Website')),
             'logo': text(r.get('Logo URL')),
             'summary': excerpt or plain(description)[:220], 'excerpt': excerpt, 'body': body,
@@ -300,7 +300,7 @@ class Mapper:
         related = self.related(r)
         related.pop('people', None)
         return {
-            'id': self.person_slug(r), 'wpId': number(r.get('WP Post ID')), 'rowId': r['id'],
+            'id': self.person_slug(r), 'oldId': number(r.get('WP Post ID')), 'rowId': r['id'],
             'honorific': text(r.get('Prefix')),
             'name': re.sub(r'^(Dr|Prof|Professor)\.?\s+', '', text(r.get('Name')), flags=re.I),
             'leads': leads, 'email': None,
@@ -335,7 +335,7 @@ def heads_titled(people):
 # ---------------------------------------------------------------------------
 # Coordination office grants (About page, "How we are funded")
 # ---------------------------------------------------------------------------
-WP_OPP_IMAGES = json.loads((ROOT / '_data/wp-opportunity-images.json').read_text()) if (ROOT / '_data/wp-opportunity-images.json').exists() else {}
+OLD_OPP_IMAGES = json.loads((ROOT / '_data/opportunity-images.json').read_text()) if (ROOT / '_data/opportunity-images.json').exists() else {}
 
 
 def files(x):
@@ -417,8 +417,8 @@ def opportunities(tables, mapper):
         if not r.get('Public'):
             continue
         title = text(r.get('Title'))
-        wp = number(r.get('WP Post ID'))
-        slug = legacy.get(str(wp)) if wp else None
+        old_id = number(r.get('WP Post ID'))
+        slug = legacy.get(str(old_id)) if old_id else None
         slug = slug or slugify(title)
         if slug in seen:
             REPORT.error('Baserow opportunities', f'"{title}" and "{seen[slug]}" would share the address /opportunity/{slug}/ – rename one')
@@ -428,14 +428,14 @@ def opportunities(tables, mapper):
             deadline = dt.datetime.fromisoformat(text(r['Deadline to apply']).replace('Z', '+00:00')).astimezone(uk)
         body = long_text('opportunities', slug) or html_text(r.get('Initial description'))
         out.append({
-            'rowId': r['id'], 'wpId': wp, 'slug': slug, 'title': title,
+            'rowId': r['id'], 'oldId': old_id, 'slug': slug, 'title': title,
             'type': text(r.get('Opportunity type')), 'deadline': deadline,
             'open': bool(deadline and deadline >= now),
             'funder': funder_names(r.get('Offered by') or r.get('Funder')), 'amount': text(r.get('Funding amount')),
             'duration': text(r.get('Funding duration')), 'frequency': text(r.get('Frequency')),
             'apply': text(r.get('Application form URL')),
             # Baserow's Image file field; until it is filled, the picture the WordPress page had (copied into assets/uploads)
-            'image': (files(r.get('Image')) or [None])[0] or WP_OPP_IMAGES.get(str(wp or '')),
+            'image': (files(r.get('Image')) or [None])[0] or OLD_OPP_IMAGES.get(str(old_id or '')),
             'excerpt': plain(text(r.get('Excerpt'))) if len(plain(text(r.get('Excerpt')))) <= EXCERPT_MAX else '', 'body': body,
             'related': mapper.related(r),
         })

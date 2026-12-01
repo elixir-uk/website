@@ -4,8 +4,8 @@ date: 2024-12-18
 standfirst: "They highlighted the value of showcasing success stories, improving outreach, and engaging communities to ensure the adoption of resources and approaches."
 excerpt: ""
 categories: News
-wpId: 23128
-image: "https://elixiruknode.org/wp-content/uploads/2024/12/photo-2024-all-hands-uk.jpg"
+oldId: 23128
+image: "/assets/uploads/photo-2024-all-hands-uk.jpg"
 related:
   members: ["earlham-institute", "university-of-manchester", "university-oxford"]
 ---
@@ -34,5 +34,5 @@ Both meetings underscored the importance of collaboration, communication and ali
 
 They highlighted the value of showcasing success stories, improving outreach, and engaging communities to ensure the adoption of resources and approaches.
 
-![A photo of the ELIXIR Interoperability Platform in Manchester, UK](https://elixiruknode.org/wp-content/uploads/2024/12/photo-2024-all-hands-uk-1024x683.jpg)
-![A photo of the ELIXIR Tools Platform in Manchester, UK](https://elixiruknode.org/wp-content/uploads/2024/12/photo-2024-all-hands-uk-41-1024x768.jpg)
+![A photo of the ELIXIR Interoperability Platform in Manchester, UK](/assets/uploads/photo-2024-all-hands-uk-1024x683.jpg)
+![A photo of the ELIXIR Tools Platform in Manchester, UK](/assets/uploads/photo-2024-all-hands-uk-41-1024x768.jpg)

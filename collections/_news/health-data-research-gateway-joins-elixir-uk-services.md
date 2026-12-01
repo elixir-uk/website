@@ -4,8 +4,8 @@ date: 2025-10-22
 standfirst: "The Health Data Research Gateway joins ELIXIR-UK Services, linking UK health data to European research through FAIR, secure and federated access."
 excerpt: "The Health Data Research Gateway joins ELIXIR-UK Services, linking UK health data to European research through FAIR, secure and federated access."
 categories: News
-wpId: 24266
-image: "https://elixiruknode.org/wp-content/uploads/2025/10/banner-health-data-gateway-scaled.webp"
+oldId: 24266
+image: "/assets/uploads/banner-health-data-gateway-scaled.webp"
 related:
   members: ["hdr-uk"]
 ---

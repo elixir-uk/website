@@ -4,8 +4,8 @@ date: 2023-11-20
 standfirst: "On 7-8 November 2023, ELIXIR-UK convened nearly 50 members of the UK Node community at The Norwich City Football Ground for its annual All Hands meeting. Centered around the theme of fostering collaboration, active engag"
 excerpt: ""
 categories: News
-wpId: 19682
-image: "https://elixiruknode.org/wp-content/uploads/2024/02/all-hands-2023-group.webp"
+oldId: 19682
+image: "/assets/uploads/all-hands-2023-group.webp"
 related:
   activities: ["fellowship"]
   events: ["2023-elixir-uk-all-hands"]
@@ -29,7 +29,7 @@ Lively World Café sessions fostered small-group discussions at themed tables, e
 
 The first session covered ELIXIR 101, Data Management, the Health Data UK Community, Training in the UK, and Node Communications & Impact.
 
-[![](https://elixiruknode.org/wp-content/uploads/2023/11/uk-all-hands-2023-2-1024x771.webp)](https://elixiruknode.org/wp-content/uploads/2023/11/uk-all-hands-2023-2.webp)
+[![](/assets/uploads/uk-all-hands-2023-2-1024x771.webp)](/assets/uploads/uk-all-hands-2023-2.webp)
 
 The second one debated ideas generated from the meeting to develop action plans for, equality and diversity mentoring, PI engagement in research data practices, data harmonisation across sectors, funding approaches for sustainability and for an ELIXIR-UK “front door”, as many highlighted the need to explain ELlXIR simply and to have clear pathways to become involved.
 

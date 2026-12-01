@@ -5,7 +5,7 @@ end: "2025-07-02 12:30"
 type: "Workshop"
 online: true
 format: online
-wpId: 23638
+oldId: 23638
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -14,7 +14,7 @@ speakerIds: [18755, 18756]
 timezone: Europe/London
 venue: "UK"
 registration: "https://elixir-europe-org.zoom.us/meeting/register/C3qZCHJkRcmlO219tInYXA"
-image: "https://elixiruknode.org/wp-content/uploads/2025/01/banner-building-block.jpg"
+image: "/assets/uploads/banner-building-block.jpg"
 related:
   activities: ["impact-focus-group"]
   collaborations: ["embl"]

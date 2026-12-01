@@ -4,8 +4,8 @@ date: 2023-05-11
 standfirst: "In 2021, ELIXIR-UK contributed to the inquiry from the Science, Innovation and Technology Committee of the House of Commons, which allowed our members to come together and provide evidence gathered from our own work on t"
 excerpt: ""
 categories: News
-wpId: 19650
-image: "https://elixiruknode.org/wp-content/uploads/2023/05/westminster-abbey-and-big-ben-in-the-london-skylin-2023-11-27-05-28-46-utc.webp"
+oldId: 19650
+image: "/assets/uploads/westminster-abbey-and-big-ben-in-the-london-skylin-2023-11-27-05-28-46-utc.webp"
 ---
 
 In 2021, ELIXIR-UK contributed to the inquiry from the [Science, Innovation and Technology Committee](https://committees.parliament.uk/committee/135/science-and-technology-committee) of the House of Commons, which allowed our members to come together and provide evidence gathered from our own work on the issues of reproducibility and research integrity.

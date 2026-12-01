@@ -4,8 +4,8 @@ date: 2026-09-08
 standfirst: "Seventeen organisations sent someone to Liverpool in May to talk about problems they had each assumed were local. They were not. Eva Caamaño and Xènia Pérez Sitjà on how a set of informal conversations became a national community."
 excerpt: "Seventeen organisations sent someone to Liverpool in May to talk about problems they had each assumed were local. They were not. Eva Caamaño and Xènia Pérez Sitjà on how a set of informal conversations became a national community."
 categories: Blog
-wpId: 25362
-image: "https://elixiruknode.org/wp-content/uploads/2026/09/bioinfoconnecteventgroupshot19201280resized-4.webp"
+oldId: 25362
+image: "/assets/uploads/bioinfoconnecteventgroupshot19201280resized-4.webp"
 related:
   members: ["university-of-liverpool"]
 ---
@@ -43,7 +43,7 @@ Babraham Institute · BioFAIR · CRUK Cambridge Institute · CRUK Manchester Ins
 
 Newcastle University and the University of Exeter were supportive but could not attend. Birmingham and Glasgow have joined since. The list is still shorter and more concentrated than it should be, and widening it is the first thing on the agenda for September.
 
-![A map of the UK indicating the organisations that were represented at the first workshop of the bioinfocoreleaders Club of ELIXIR-UK](https://elixiruknode.org/wp-content/uploads/2026/09/map-bioinfocoreleaders-participants-826x1024.png)
+![A map of the UK indicating the organisations that were represented at the first workshop of the bioinfocoreleaders Club of ELIXIR-UK](/assets/uploads/map-bioinfocoreleaders-participants-826x1024.png)
 
 ### One number worth stating plainly
 

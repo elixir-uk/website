@@ -12,12 +12,12 @@
 </div>
   {%- elsif _b.type == "tabs" %}
   {%- capture _tid %}tabs{{ forloop.index }}{% endcapture %}
-<div class="wp-tabs" data-wp-tabs>
-  <div class="wp-tabs__nav" role="tablist">
+<div class="tabs" data-tabs>
+  <div class="tabs__nav" role="tablist">
     {%- for _it in _b.items %}<button type="button" role="tab" id="{{ _tid }}-t{{ forloop.index }}" aria-controls="{{ _tid }}-p{{ forloop.index }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}">{{ _it.title }}</button>{% endfor %}
   </div>
   {%- for _it in _b.items %}
-  <div role="tabpanel" id="{{ _tid }}-p{{ forloop.index }}" aria-labelledby="{{ _tid }}-t{{ forloop.index }}" tabindex="0"{% unless forloop.first %} hidden{% endunless %}><h2 class="wp-tabs__print">{{ _it.title }}</h2>{{ _it.body | markdownify }}</div>
+  <div role="tabpanel" id="{{ _tid }}-p{{ forloop.index }}" aria-labelledby="{{ _tid }}-t{{ forloop.index }}" tabindex="0"{% unless forloop.first %} hidden{% endunless %}><h2 class="tabs__print">{{ _it.title }}</h2>{{ _it.body | markdownify }}</div>
   {%- endfor %}
 </div>
   {%- endif %}

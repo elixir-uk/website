@@ -5,14 +5,14 @@ end: "2024-06-27 16:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 23012
+oldId: 23012
 cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
 timezone: Europe/London
 registration: "https://elixiruknode.org/activities/uk-human-data-community/"
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-microphone.webp"
+image: "/assets/uploads/banner-microphone.webp"
 related:
   activities: ["uk-human-data-community"]
   members: ["university-of-manchester", "university-of-nottingham"]

@@ -5,7 +5,7 @@ end: "2024-01-09 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 22953
+oldId: 22953
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ country: "UK"
 speakerIds: [18649]
 timezone: Europe/London
 venue: "Online"
-image: "https://elixiruknode.org/wp-content/uploads/2021/06/data-center-with-multiple-rows-of-fully-operationa-2023-11-27-05-01-58-utc.webp"
+image: "/assets/uploads/data-center-with-multiple-rows-of-fully-operationa-2023-11-27-05-01-58-utc.webp"
 related:
   activities: ["uk-rdm-club"]
   members: ["university-of-manchester"]

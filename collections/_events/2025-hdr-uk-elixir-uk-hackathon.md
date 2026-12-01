@@ -4,7 +4,7 @@ start: "2025-02-12 12:00"
 type: Hackathon
 online: false
 format: in-person
-wpId: 22554
+oldId: 22554
 cost: 0
 currency: GBP
 status: scheduled
@@ -16,7 +16,7 @@ timezone: Europe/London
 venue: Jubilee Hotel and Conferences
 locality: Nottingham
 registration: https://hdrukelixirhackathon.eventbrite.co.uk/
-image: https://elixiruknode.org/wp-content/uploads/2024/08/promo-bg-landscape-joint-hackathon-hdr-uk-elixir-uk.png
+image: /assets/uploads/promo-bg-landscape-joint-hackathon-hdr-uk-elixir-uk.png
 related:
   members:
   - hdr-uk

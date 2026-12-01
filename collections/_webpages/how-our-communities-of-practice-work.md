@@ -7,7 +7,7 @@ ELIXIR uses several terms for its groups – clubs, Platforms, Communities and F
 ELIXIR-UK members can join our UK clubs or ELIXIR’s Europe-wide groups. Here’s how they differ and how to get started.
 
 > Anyone can join, even if you don’t work at a member organisation. Funding, however, is limited to those who do – from travel bursaries to attend meetings to participation in funded projects.
-{: .wp-note}
+{: .note}
 
 ## **Find the right group**
 

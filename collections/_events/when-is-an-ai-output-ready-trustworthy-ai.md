@@ -4,7 +4,7 @@ start: "2026-07-07 11:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 25157
+oldId: 25157
 standfirst: "A perspective paper from the AIBIO-UK RR Working Group asks when an AI output is evidenced enough to support a real experimental action, and what that means for RDM."
 cost: 0
 currency: "GBP"
@@ -13,7 +13,7 @@ country: "UK"
 end: "2026-07-07 12:00"
 timezone: Europe/London
 recording: "https://youtu.be/CedrRLCE6h0"
-image: "https://elixiruknode.org/wp-content/uploads/2026/04/banner-silicon-semiconductor-wafer-with-integrated.webp"
+image: "/assets/uploads/banner-silicon-semiconductor-wafer-with-integrated.webp"
 related:
   activities: ["uk-rdm-club"]
 ---

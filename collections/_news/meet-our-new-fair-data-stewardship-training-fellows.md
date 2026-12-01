@@ -4,8 +4,8 @@ date: 2021-09-16
 standfirst: "Please join us in welcoming the first nine Fellows who have been selected for the ELIXIR-UK FAIR data stewardship training Fellowship 2021! We received a number of strong applications and our Fellows have been selected f"
 excerpt: ""
 categories: News
-wpId: 19606
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-circle-hands.webp"
+oldId: 19606
+image: "/assets/uploads/banner-circle-hands.webp"
 related:
   activities: ["fellowship"]
   members: ["university-of-manchester", "university-of-york", "university-of-southampton"]

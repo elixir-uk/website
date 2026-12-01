@@ -4,7 +4,7 @@ start: "2023-11-07 09:00"
 type: "Conference"
 online: false
 format: in-person
-wpId: 19757
+oldId: 19757
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -14,7 +14,7 @@ speakerIds: [18640]
 end: "2023-11-08 17:00"
 timezone: Europe/London
 registration: "https://na.eventscloud.com/ereg/newreg.php?eventid=759164"
-image: "https://elixiruknode.org/wp-content/uploads/2024/02/all-hands-2023-group.webp"
+image: "/assets/uploads/all-hands-2023-group.webp"
 related:
   members: ["earlham-institute"]
   news: ["elixir-uk-all-hands-2023-unveils-collaborative-and-promising-plans"]

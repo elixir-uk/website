@@ -5,7 +5,7 @@ end: "2025-07-28 15:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 23759
+oldId: 23759
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ country: "UK"
 speakerIds: [18756]
 timezone: Europe/London
 venue: "UK"
-image: "https://elixiruknode.org/wp-content/uploads/2025/07/banner-conference-stock.webp"
+image: "/assets/uploads/banner-conference-stock.webp"
 related:
   activities: ["uk-training-club"]
   members: ["university-of-bradford"]

@@ -5,13 +5,13 @@ end: "2025-10-07 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 24047
+oldId: 24047
 cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
 timezone: Europe/London
-image: "https://elixiruknode.org/wp-content/uploads/2025/09/banner-halloween.webp"
+image: "/assets/uploads/banner-halloween.webp"
 related:
   activities: ["uk-rdm-club"]
   members: ["ukceh"]

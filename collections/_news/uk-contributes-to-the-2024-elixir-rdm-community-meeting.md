@@ -4,8 +4,8 @@ date: 2024-12-18
 standfirst: "In December 2024, ELIXIR-UK members participated in a key meeting of the wider ELIXIR Europe RDM community , held in Luxembourg, thanks to colleagues from the Luxembourg National Data Service. The intensive week brought"
 excerpt: ""
 categories: News
-wpId: 23136
-image: "https://elixiruknode.org/wp-content/uploads/2024/12/photo-2024-rdm-community-luxembourg-2.jpg"
+oldId: 23136
+image: "/assets/uploads/photo-2024-rdm-community-luxembourg-2.jpg"
 related:
   members: ["earlham-institute", "university-of-manchester"]
 ---
@@ -20,6 +20,6 @@ In December 2024, ELIXIR-UK members participated in a key meeting of the wider E
 
 The meeting highlighted the collaborative nature of the RDM Community, bringing together expertise in research data management, interoperability, and data stewardship to tackle shared challenges. ELIXIR-UK members helped drive forward initiatives that will support the adoption of FAIR data principles, strengthen research data practices across ELIXIR Europe, and reap the benefits back home for the UK community.
 
-![ELIXIR-UK members at the RDM Community meeting in Luxembourg in 2024](https://elixiruknode.org/wp-content/uploads/2024/12/photo-2024-rdm-community-luxembourg-2-1024x683.jpg)
-![ELIXIR-UK members at the RDM Community meeting in Luxembourg in 2024](https://elixiruknode.org/wp-content/uploads/2024/12/photo-2024-rdm-community-luxembourg-1-1024x768.jpg)
-![ELIXIR-UK members at the RDM Community meeting in Luxembourg in 2024](https://elixiruknode.org/wp-content/uploads/2024/12/photo-2024-rdm-community-luxembourg-3-1024x683.jpg)
+![ELIXIR-UK members at the RDM Community meeting in Luxembourg in 2024](/assets/uploads/photo-2024-rdm-community-luxembourg-2-1024x683.jpg)
+![ELIXIR-UK members at the RDM Community meeting in Luxembourg in 2024](/assets/uploads/photo-2024-rdm-community-luxembourg-1-1024x768.jpg)
+![ELIXIR-UK members at the RDM Community meeting in Luxembourg in 2024](/assets/uploads/photo-2024-rdm-community-luxembourg-3-1024x683.jpg)

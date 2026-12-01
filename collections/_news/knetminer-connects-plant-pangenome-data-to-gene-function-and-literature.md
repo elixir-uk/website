@@ -4,8 +4,8 @@ date: 2026-09-23
 standfirst: "The KnetMiner team at Rothamsted has linked plant pangenome data from PLAZA to gene function, pathways and literature, letting researchers query both in one search"
 excerpt: "The KnetMiner team at Rothamsted has linked plant pangenome data from PLAZA to gene function, pathways and literature, letting researchers query both in one search"
 categories: News
-wpId: 25392
-image: "https://elixiruknode.org/wp-content/uploads/2026/09/abstract-knetminer-connections.webp"
+oldId: 25392
+image: "/assets/uploads/abstract-knetminer-connections.webp"
 related:
   collaborations: ["vib"]
   members: ["rothamsted-research"]
@@ -23,7 +23,7 @@ Presence/absence variation and gene synteny scores for *Arabidopsis*, rice, toma
 
 A salt-tolerance use case shows why it matters. Starting from a GWAS peak in *Arabidopsis*, the integrated graph reveals that the top candidate, CGL, is an accessory gene absent in several of the cultivars studied and weakly conserved in its pan-genomic context (synteny score 0.41) – a risky target for breeding. Its interacting partner MNS1 is present in all of them and highly conserved (0.93), with phenotype evidence linking it to root growth under salt stress. The integration lets a researcher ask harder questions and connect evidence that would otherwise stay scattered across separate resources.
 
-![KnetMiner knowledge graph linking the Arabidopsis gene CGL and its partner MNS1 to salt-tolerance traits, cultivars and a GWAS result](https://elixiruknode.org/wp-content/uploads/2026/09/epanknetminerelixir.png)
+![KnetMiner knowledge graph linking the Arabidopsis gene CGL and its partner MNS1 to salt-tolerance traits, cultivars and a GWAS result](/assets/uploads/epanknetminerelixir.png)
 
 [Keywan Hassani-Pak](/people/keywan-hassani-pak/), Head of Bioinformatics at [Rothamsted Research](/members/rothamsted-research/), said:
 

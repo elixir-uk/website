@@ -4,7 +4,7 @@ start: "2026-04-15 11:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 24535
+oldId: 24535
 standfirst: "The HDR UK Federated Analytics programme explores how federation can sustain health data research — including a live demo of federated querying using Five Safes TES."
 cost: 0
 currency: "GBP"
@@ -15,7 +15,7 @@ timezone: Europe/London
 venue: "Online"
 recording: "https://youtu.be/274VBvOgrGQ"
 slides: "https://drive.google.com/file/d/1RR49tTtrh2DCUFoKyc68MpOA9f3HkZMA/view?usp=sharing"
-image: "https://elixiruknode.org/wp-content/uploads/2026/04/banner-digital-societ-human-data-1.webp"
+image: "/assets/uploads/banner-digital-societ-human-data-1.webp"
 related:
   activities: ["uk-human-data-community"]
   members: ["hdr-uk"]

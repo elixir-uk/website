@@ -5,7 +5,7 @@ end: "2023-06-12 15:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 22868
+oldId: 22868
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ country: "UK"
 timezone: Europe/London
 registration: "https://elixiruknode.org/activities/uk-training-club/"
 recording: "https://youtu.be/drBPGeXfR6Y"
-image: "https://elixiruknode.org/wp-content/uploads/2024/10/banner-school-learn-education.webp"
+image: "/assets/uploads/banner-school-learn-education.webp"
 related:
   activities: ["uk-training-club"]
   members: ["university-of-bradford"]

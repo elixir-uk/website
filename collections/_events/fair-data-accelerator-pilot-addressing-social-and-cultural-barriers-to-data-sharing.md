@@ -5,7 +5,7 @@ end: "2024-12-03 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 23066
+oldId: 23066
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ country: "UK"
 timezone: Europe/London
 venue: "online"
 recording: "https://youtu.be/aakc1EpylEs"
-image: "https://elixiruknode.org/wp-content/uploads/2024/05/banner-connections-2.webp"
+image: "/assets/uploads/banner-connections-2.webp"
 related:
   activities: ["uk-rdm-club"]
   members: ["university-college-london"]

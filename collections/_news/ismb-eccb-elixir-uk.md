@@ -4,8 +4,8 @@ date: 2025-08-14
 standfirst: "A standout presence at the world’s largest bioinformatics forum, with 25+ ELIXIR-UK related talks and posters and a collaborative UK booth trail"
 excerpt: "ELIXIR-UK was highly visible at ISMB/ECCB 2025, with over 25 talks and posters, a UK booth trail, and co-leadership of the \"Bioinformatics in the UK\" track."
 categories: News
-wpId: 23866
-image: "https://elixiruknode.org/wp-content/uploads/2025/08/photo-2025-ismb-eccb-2-2.jpg"
+oldId: 23866
+image: "/assets/uploads/photo-2025-ismb-eccb-2-2.jpg"
 related:
   collaborations: ["biofair", "aibio-uk"]
   members: ["earlham-institute", "hdr-uk", "university-of-manchester"]
@@ -26,7 +26,7 @@ It spotlighted the role of national infrastructures, emerging tools and collabor
 >
 > **Carole Goble**, University of Manchester and ELIXIR-UK Joint Head of Node
 
-<figure class="wp-block-image size-large"><img alt="Carole Goble, ELIXIR-UK Head of Node, with Janet Thornton as co chairs of the Bioinformatics in the UK track in Liverpool at the ISMB/ECCB 2025" src="https://elixiruknode.org/wp-content/uploads/2025/08/photo-2025-ismb-eccb-1-2-1024x768.jpg"/><figcaption class="wp-element-caption">Janet Thornton and Carole Goble celebrating the success of the Binformatics in the UK Track</figcaption></figure>
+<figure><img alt="Carole Goble, ELIXIR-UK Head of Node, with Janet Thornton as co chairs of the Bioinformatics in the UK track in Liverpool at the ISMB/ECCB 2025" src="/assets/uploads/photo-2025-ismb-eccb-1-2-1024x768.jpg"/><figcaption>Janet Thornton and Carole Goble celebrating the success of the Binformatics in the UK Track</figcaption></figure>
 
 ## **UK talks and posters**
 
@@ -170,7 +170,7 @@ A standout moment came from our support of [KnetMiner](/service/knetminer/), whi
 >
 > **Arne De Klerk**, KnetMiner & Rothamsted Research
 
-<figure class="wp-block-image size-large"><img alt="Arne De Klerk (middle) with the ELIXIR-UK team leading the booth (Xenia Perez Sitja, Ariadna Miquel Clopes and Nicoal Soranzo) at the ISMB/ECCB 2025" src="https://elixiruknode.org/wp-content/uploads/2025/08/photo-2025-ismb-eccb-4-1024x768.jpg"/><figcaption class="wp-element-caption">Arne De Klerk (middle) with the ELIXIR-UK team leading the booth (Xenia Perez Sitja, Ariadna Miquel Clopes and Nicola Soranzo)</figcaption></figure>
+<figure><img alt="Arne De Klerk (middle) with the ELIXIR-UK team leading the booth (Xenia Perez Sitja, Ariadna Miquel Clopes and Nicoal Soranzo) at the ISMB/ECCB 2025" src="/assets/uploads/photo-2025-ismb-eccb-4-1024x768.jpg"/><figcaption>Arne De Klerk (middle) with the ELIXIR-UK team leading the booth (Xenia Perez Sitja, Ariadna Miquel Clopes and Nicola Soranzo)</figcaption></figure>
 
 ## **Empowering the new generation**
 

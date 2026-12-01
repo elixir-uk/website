@@ -5,7 +5,7 @@ end: "2026-03-23 15:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 24497
+oldId: 24497
 standfirst: "Explore how Galaxy training scales from global online events to hands-on BYOD approaches, supporting researchers from tutorials to analysing their own data."
 cost: 0
 currency: "GBP"
@@ -14,7 +14,7 @@ country: "UK"
 speakerIds: [24308]
 timezone: Europe/London
 venue: "Online"
-image: "https://elixiruknode.org/wp-content/uploads/2025/01/banner-education-training.webp"
+image: "/assets/uploads/banner-education-training.webp"
 related:
   activities: ["uk-training-club"]
   members: ["the-open-university"]

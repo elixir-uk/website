@@ -4,8 +4,8 @@ date: 2024-04-16
 standfirst: "Since 2016, when the FAIR Principles (Findable, Accessible, Interoperable, and Reusable) were first published to address data reusability, the concept has gone a long way towards becoming a well-established foundation fo"
 excerpt: ""
 categories: Articles
-wpId: 21802
-image: "https://elixiruknode.org/wp-content/uploads/2024/04/banner-connecting-dots-neural-networks.webp"
+oldId: 21802
+image: "/assets/uploads/banner-connecting-dots-neural-networks.webp"
 related:
   members: ["university-oxford"]
   services: ["fairsharing"]

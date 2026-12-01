@@ -5,14 +5,14 @@ end: "2025-07-16 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 23761
+oldId: 23761
 cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
 timezone: Europe/London
 venue: "UK"
-image: "https://elixiruknode.org/wp-content/uploads/2024/04/stethoscope-on-charts-and-graphs-spreadsheet-paper-2023-11-27-05-31-53-utc.webp"
+image: "/assets/uploads/stethoscope-on-charts-and-graphs-spreadsheet-paper-2023-11-27-05-31-53-utc.webp"
 related:
   activities: ["uk-human-data-community"]
   members: ["university-of-manchester"]

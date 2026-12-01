@@ -4,8 +4,8 @@ date: 2025-08-06
 standfirst: "ELIXIR-UK contributes to a joint strategy meeting with Pistoia Alliance, ELIXIR and EMBL-EBI to shape sustainable, cross-sector collaboration in the life sciences."
 excerpt: "ELIXIR-UK contributes to a joint strategy meeting with Pistoia Alliance, ELIXIR and EMBL-EBI to shape sustainable, cross-sector collaboration in the life sciences."
 categories: News
-wpId: 23862
-image: "https://elixiruknode.org/wp-content/uploads/2025/08/photo-2025-pistoia-embl-ebi-meeting.jpg"
+oldId: 23862
+image: "/assets/uploads/photo-2025-pistoia-embl-ebi-meeting.jpg"
 related:
   collaborations: ["biofair"]
   members: ["university-of-manchester"]

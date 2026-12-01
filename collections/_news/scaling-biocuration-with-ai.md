@@ -4,8 +4,8 @@ date: 2026-04-28
 standfirst: "ELIXIR-UK member Valerie Wood co-authors new paper on human-in-the-loop AI for biocuration"
 excerpt: "A new Bioinformatics Advances paper explores how human-in-the-loop AI can support literature curation for biological knowledgebases while keeping expert curators at the centre of the process. ELIXIR-UK member Valerie Wood, of the University of Cambridge, is among the authors."
 categories: News
-wpId: 24967
-image: "https://elixiruknode.org/wp-content/uploads/2026/04/banner-silicon-semiconductor-wafer-with-integrated.webp"
+oldId: 24967
+image: "/assets/uploads/banner-silicon-semiconductor-wafer-with-integrated.webp"
 related:
   members: ["university-of-cambridge"]
 ---
@@ -24,7 +24,7 @@ This aligns closely with ELIXIR-UK’s focus on people, training, and sustainabl
 
 ______________________
 
-![Cover image of Bioinformatics advances](https://elixiruknode.org/wp-content/uploads/2026/04/banner-bioinformatics-advances.png)
+![Cover image of Bioinformatics advances](/assets/uploads/banner-bioinformatics-advances.png)
 
 Valerie Wood, Matt Jeffryes, Andrew F Green, Matthias Blum, Sandra Orchard, Simona Panni, Federica Quaglia, Raul Rodriguez-Esteban, James Seager, Silvio C E Tosatto, Ulrike Wittig, Melissa Harrison, Empowering biological knowledgebases: advances in human-in-the-loop AI-driven literature curation, *Bioinformatics Advances*, Volume 6, Issue 1, 2026, vbag028, <https://doi.org/10.1093/bioadv/vbag028>
 

@@ -22,7 +22,7 @@ if not token:
     sys.exit('No BASEROW_IMAGES_TOKEN secret – nothing done.')
 H = {'Authorization': f'Token {token}'}
 
-images = json.loads((ROOT / '_data/wp-opportunity-images.json').read_text())
+images = json.loads((ROOT / '_data/opportunity-images.json').read_text())
 rows, page = [], 1
 while True:
     r = requests.get(f'{API}/api/database/rows/table/{TABLE}/', headers=H,
@@ -35,8 +35,8 @@ while True:
 
 done = skipped = 0
 for row in rows:
-    wp = str(int(float(row.get('WP Post ID') or 0))) if row.get('WP Post ID') else ''
-    src = images.get(wp)
+    old_id = str(int(float(row.get('WP Post ID') or 0))) if row.get('WP Post ID') else ''
+    src = images.get(old_id)
     if not src:
         continue
     title = row.get('Title') or row.get('Name') or row['id']

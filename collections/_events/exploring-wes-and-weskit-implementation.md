@@ -4,7 +4,7 @@ start: "2024-10-07 11:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 22734
+oldId: 22734
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -14,7 +14,7 @@ end: "2024-10-07 12:00"
 timezone: Europe/London
 registration: "https://elixiruknode.org/activities/uk-human-data-community/"
 recording: "https://youtu.be/zdjM90-LZ-Y"
-image: "https://elixiruknode.org/wp-content/uploads/2024/04/banner-connecting-dots-neural-networks.webp"
+image: "/assets/uploads/banner-connecting-dots-neural-networks.webp"
 related:
   activities: ["uk-human-data-community"]
   members: ["university-of-nottingham", "university-of-manchester"]

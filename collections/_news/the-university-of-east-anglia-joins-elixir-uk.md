@@ -4,8 +4,8 @@ date: 2021-02-08
 standfirst: "We are very pleased to announce that the University of East Anglia (UEA) has become the most recent organisation to join ELIXIR-UK, bringing our total number of member organisations to 19. You can view the full list of m"
 excerpt: ""
 categories: News
-wpId: 19578
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-handshake.webp"
+oldId: 19578
+image: "/assets/uploads/banner-handshake.webp"
 related:
   members: ["university-of-east-anglia"]
 ---

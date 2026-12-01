@@ -4,8 +4,8 @@ date: 2026-03-24
 standfirst: "UK members collaborate on ELIXIR's first internally funded RDM Community outputs."
 excerpt: "ELIXIR-UK members have collaborated on a landmark set of new RDM resources – the outcome of ELIXIR's first internally funded project for its European RDM Community."
 categories: News
-wpId: 24501
-image: "https://elixiruknode.org/wp-content/uploads/2026/03/2025-09_rdm-community-ghent-6.webp"
+oldId: 24501
+image: "/assets/uploads/2025-09_rdm-community-ghent-6.webp"
 related:
   activities: ["rdm-community"]
   members: ["earlham-institute", "university-of-manchester", "university-of-cambridge"]
@@ -45,26 +45,26 @@ Alongside these resources, a **[community framework](https://doi.org/10.5281/ze
 
 ## Find out more
 
-[![](https://elixiruknode.org/wp-content/uploads/2026/03/screenshot-d2.1-rdm-community.webp)](https://doi.org/10.5281/zenodo.17948834)
+[![](/assets/uploads/screenshot-d2.1-rdm-community.webp)](https://doi.org/10.5281/zenodo.17948834)
 
 Overview of ELIXIR services for management of research outputs
 
-[![](https://elixiruknode.org/wp-content/uploads/2026/03/screenshot-d2.2-rdm-community.webp)](https://doi.org/10.5281/zenodo.17949099)
+[![](/assets/uploads/screenshot-d2.2-rdm-community.webp)](https://doi.org/10.5281/zenodo.17949099)
 
 End report on body of knowledge
 
-[![](https://elixiruknode.org/wp-content/uploads/2026/03/screenshot-d2.3-rdm-community.webp)](https://doi.org/10.5281/zenodo.18481270)
+[![](/assets/uploads/screenshot-d2.3-rdm-community.webp)](https://doi.org/10.5281/zenodo.18481270)
 
 End report on FAIR training resources
 
-[![](https://elixiruknode.org/wp-content/uploads/2026/03/screenshot-d2.4-rdm-community.webp)](https://doi.org/10.5281/zenodo.18454311)
+[![](/assets/uploads/screenshot-d2.4-rdm-community.webp)](https://doi.org/10.5281/zenodo.18454311)
 
 End report on published learning paths in TeSS
 
-[![](https://elixiruknode.org/wp-content/uploads/2026/03/screenshot-d3.1-3.2-rdm-community.webp)](https://doi.org/10.5281/zenodo.18202900)
+[![](/assets/uploads/screenshot-d3.1-3.2-rdm-community.webp)](https://doi.org/10.5281/zenodo.18202900)
 
 First versions (MVP) of the knowledge handbook and the maturity model for RDM service providers
 
-[![](https://elixiruknode.org/wp-content/uploads/2026/03/screenshot-d3.3-rdm-community.webp)](https://doi.org/10.5281/zenodo.17979335)
+[![](/assets/uploads/screenshot-d3.3-rdm-community.webp)](https://doi.org/10.5281/zenodo.17979335)
 
 Requirements for data brokering system

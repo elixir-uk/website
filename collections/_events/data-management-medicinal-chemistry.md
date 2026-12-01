@@ -4,7 +4,7 @@ start: "2024-04-11 13:00"
 type: "Short course"
 online: true
 format: online
-wpId: 21685
+oldId: 21685
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ speakerIds: [21711, 18656]
 end: "2024-04-11 15:00"
 timezone: Europe/London
 registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZcsde-orjgiEtaABzdnAIXXiKJruIpgAB5N"
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/chemist-working-with-formulas-in-the-lab-2023-11-27-05-11-33-utc-1.webp"
+image: "/assets/uploads/chemist-working-with-formulas-in-the-lab-2023-11-27-05-11-33-utc-1.webp"
 related:
   activities: ["fellowship"]
   members: ["university-of-bradford", "university-of-edinburgh"]

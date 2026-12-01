@@ -39,7 +39,7 @@ class Graph:
             self._add('people', p['id'], p, p['related'], None, pending)
         # People are tagged by number, so no names are stored in content: their Baserow row id,
         # or for tags made before the switch, their old WordPress id
-        by_number = {**{str(p['wpId']): p['id'] for p in people if p.get('wpId')},
+        by_number = {**{str(p['oldId']): p['id'] for p in people if p.get('oldId')},
                      **{str(p['rowId']): p['id'] for p in people if p.get('rowId')}}
         dangling = defaultdict(list)
         for src, related in pending:

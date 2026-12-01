@@ -4,8 +4,8 @@ date: 2019-04-04
 standfirst: "FAIRsharing presents its community approach to mapping and tracking the development of data standards and policies across scientific fields. In an article published today in Nature Biotechnology, the team behind FAIRshar"
 excerpt: ""
 categories: News
-wpId: 19553
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-workshop-collaboration.webp"
+oldId: 19553
+image: "/assets/uploads/banner-workshop-collaboration.webp"
 ---
 
 [FAIRsharing](https://fairsharing.org) presents its community approach to mapping and tracking the development of data standards and policies across scientific fields. In an article published today in Nature Biotechnology, the team behind FAIRsharing, along with key representatives of its user community, describe how FAIRsharing helps address the ongoing challenges to establishing widely adopted community standards across all stages of the data management cycle.

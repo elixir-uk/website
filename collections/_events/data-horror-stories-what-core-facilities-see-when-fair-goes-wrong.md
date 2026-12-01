@@ -4,7 +4,7 @@ start: "2026-10-06 11:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 25415
+oldId: 25415
 standfirst: "Core facility leads from Warwick, York and Cambridge share what bad FAIR looks like from the inside, in the RDM Club's annual Halloween panel featuring BioinfoCoreLeaders Club"
 cost: 0
 currency: "GBP"
@@ -12,7 +12,7 @@ status: scheduled
 speakerIds: [22889, 24932]
 end: "2026-10-06 12:00"
 timezone: Europe/London
-image: "https://elixiruknode.org/wp-content/uploads/2026/09/banner-spooky-halloween-night-with-tombstone-and-moon.webp"
+image: "/assets/uploads/banner-spooky-halloween-night-with-tombstone-and-moon.webp"
 related:
   activities: ["uk-rdm-club"]
   members: ["university-of-liverpool"]

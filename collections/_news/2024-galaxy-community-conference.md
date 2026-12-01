@@ -4,8 +4,8 @@ date: 2024-09-03
 standfirst: "In June 2024, members of the ELIXIR-UK community, including key contributors like Wendi Bacon and Nicola Soranzo , participated in the 2024 Galaxy Community Conference (GCC2024) , the flagship annual event about the use"
 excerpt: ""
 categories: News
-wpId: 22714
-image: "https://elixiruknode.org/wp-content/uploads/2024/09/picture-2024-galaxy-conference-2.webp"
+oldId: 22714
+image: "/assets/uploads/picture-2024-galaxy-conference-2.webp"
 related:
   activities: ["galaxy-community"]
   members: ["earlham-institute", "the-open-university"]
@@ -31,12 +31,12 @@ Meanwhile, Nicola Soranzo co-organised and chaired the ELIXIR Galaxy Community F
 
 Nicola contributed his expertise during the lively community discussions at the conference BoFs “Small scale Galaxy Admins Community of Practice”, “The future of Galaxy in EOSC”, and “Galaxy's release process”.
 
-<figure class="wp-block-image size-large is-style-default"><img alt="Nicola Soranzo presenting a poster at the 2024 Galaxy Community Conference for ELIXIR-UK" src="https://elixiruknode.org/wp-content/uploads/2024/09/picture-2024-galaxy-conference-3-1024x768.webp"/><figcaption class="wp-element-caption">Nicola Soranzo presenting a poster at the 2024 Galaxy Community Conference. </figcaption></figure>
+<figure><img alt="Nicola Soranzo presenting a poster at the 2024 Galaxy Community Conference for ELIXIR-UK" src="/assets/uploads/picture-2024-galaxy-conference-3-1024x768.webp"/><figcaption>Nicola Soranzo presenting a poster at the 2024 Galaxy Community Conference. </figcaption></figure>
 
 The ELIXIR-UK community also contributed to the Galaxy CoFest, with Wendi Bacon leading a project to unify the single-cell subdomain across different continents. This initiative is nearing completion and will result in a unified subdomain site for single-cell analysis that operates seamlessly across multiple Galaxy servers. Nicola also led a hacking project to add Python 3.13 and NumPy 2.0 support to the main Galaxy codebase.
 
 Reflecting on the conference, the ELIXIR-UK community highlighted the collaborative spirit and the opportunity to see the impact of their work. A standout moment was the opportunity for Wendi Bacon to meet her virtual interns in person for the first time. These students presented their work, participated in networking events, and contributed to training sessions at the CoFest, showcasing the next generation of bioinformatics talent within the Galaxy community. Some of these interns, such as Morgan Howells and Julia Jakiela, have also been key collaborators of the ELIXIR-UK Data Stewardship Fellowship.
 
-<figure class="wp-block-image size-large"><img alt="A picture of several ELIXIR-UK members at the 2024 Galaxy Community Meeting. Wendi Bacon, on the bottom left; Julia Jakiela, fifth from the left; and Morgan Howels, fourth from the right." src="https://elixiruknode.org/wp-content/uploads/2024/09/picture-2024-galaxy-conference-1-1024x576.webp"/><figcaption class="wp-element-caption">A picture of several ELIXIR-UK members at the 2024 Galaxy Community Meeting. Wendi Bacon, on the bottom left; Julia Jakiela, fifth from the left; and Morgan Howels, fourth from the right.</figcaption></figure>
+<figure><img alt="A picture of several ELIXIR-UK members at the 2024 Galaxy Community Meeting. Wendi Bacon, on the bottom left; Julia Jakiela, fifth from the left; and Morgan Howels, fourth from the right." src="/assets/uploads/picture-2024-galaxy-conference-1-1024x576.webp"/><figcaption>A picture of several ELIXIR-UK members at the 2024 Galaxy Community Meeting. Wendi Bacon, on the bottom left; Julia Jakiela, fifth from the left; and Morgan Howels, fourth from the right.</figcaption></figure>
 
 The Node’s involvement in the Galaxy Conference demonstrated the ELIXIR-UK community’s commitment to fostering collaboration, promoting diversity, and advancing the Galaxy platform.

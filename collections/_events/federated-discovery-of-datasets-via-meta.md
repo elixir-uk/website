@@ -5,7 +5,7 @@ end: "2024-04-09 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 22961
+oldId: 22961
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ country: "UK"
 speakerIds: [18615]
 timezone: Europe/London
 venue: "Online"
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-abstract-big-bang.webp"
+image: "/assets/uploads/banner-abstract-big-bang.webp"
 related:
   activities: ["uk-rdm-club"]
   members: ["university-of-leicester", "hdr-uk"]

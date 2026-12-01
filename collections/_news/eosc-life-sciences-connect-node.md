@@ -4,8 +4,8 @@ date: 2025-10-28
 standfirst: "ELIXIR, Euro-BioImaging, Instruct-ERIC and EMBL launch the EOSC Life Sciences Connect Node to strengthen FAIR and interoperable data in life sciences."
 excerpt: "ELIXIR, Euro-BioImaging, Instruct-ERIC and EMBL launch the EOSC Life Sciences Connect Node to strengthen FAIR and interoperable data in life sciences."
 categories: News
-wpId: 24279
-image: "https://elixiruknode.org/wp-content/uploads/2025/10/banner-nodes-connect-e1793349873137.webp"
+oldId: 24279
+image: "/assets/uploads/banner-nodes-connect-e1793349873137.webp"
 ---
 
 The ELIXIR Consortium, Euro-BioImaging, Instruct-ERIC and EMBL have joined forces to establish the **EOSC Life Sciences Connect Node** – a candidate European Open Science Cloud (EOSC) node dedicated to improving access to data, tools and workflows across the life sciences.
@@ -19,4 +19,4 @@ UK partners involved in ELIXIR will contribute expertise, among others, in data 
 > *“By working together, within the framework of EOSC, we can make an even greater collective contribution to open science”,* said **Peter Maccallum**, Coordinator of the EOSC Life Sciences Connect Node.
 
 > [Read the full announcement on the ELIXIR Europe website](https://elixir-europe.org/news/EOSC-LSC-MoU)
-{: .wp-note}
+{: .note}

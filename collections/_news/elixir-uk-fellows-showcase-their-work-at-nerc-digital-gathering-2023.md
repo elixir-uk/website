@@ -4,8 +4,8 @@ date: 2023-08-07
 standfirst: "Fostering collaborations and upskilling the workforce: ELIXIR-UK Fellows shine. Two ELIXIR-UK Fellows, Gabriela López González from the University of Leeds and Richard Ostler from Rothamsted Research, were invited to spe"
 excerpt: ""
 categories: News
-wpId: 19665
-image: "https://elixiruknode.org/wp-content/uploads/2023/08/aerial-view-of-a-marigold-field-india.webp"
+oldId: 19665
+image: "/assets/uploads/aerial-view-of-a-marigold-field-india.webp"
 related:
   activities: ["fellowship"]
   projects: ["elixir-uk-dash"]
@@ -49,10 +49,10 @@ Find out more about the [ELIXIR-UK Fellowship](https://fellowship.elixiruknode.o
 
 Watch Gabriela’s and Richard’s talk.
 
-<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<figure class="video"><div class="video">
 https://youtu.be/GjPY-596mEk
-</div><figcaption class="wp-element-caption">DG23 Gabriela Lopez Gonzalez</figcaption></figure>
+</div><figcaption>DG23 Gabriela Lopez Gonzalez</figcaption></figure>
 
-<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<figure class="video"><div class="video">
 https://youtu.be/lM0z-SCfNkA
-</div><figcaption class="wp-element-caption">DG23 Richard Ostler</figcaption></figure>
+</div><figcaption>DG23 Richard Ostler</figcaption></figure>

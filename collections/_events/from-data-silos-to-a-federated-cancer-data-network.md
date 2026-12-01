@@ -5,7 +5,7 @@ end: "2026-03-18 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 24494
+oldId: 24494
 standfirst: "An overview of federated cancer data initiatives in Ireland, including national cancer data nodes, alignment with the European Health Data Space and participation in international standards such as OHDSI OMOP, HL7’s European common cancer model and the GDI minimal data model."
 cost: 0
 currency: "GBP"
@@ -14,7 +14,7 @@ country: "UK"
 timezone: Europe/London
 venue: "Online"
 recording: "https://youtu.be/HjB6yMy5EmI"
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/scientist-holding-a-dna-sample-with-the-results-on-2023-11-27-05-15-49-utc-1.webp"
+image: "/assets/uploads/scientist-holding-a-dna-sample-with-the-results-on-2023-11-27-05-15-49-utc-1.webp"
 related:
   activities: ["uk-human-data-community"]
 ---

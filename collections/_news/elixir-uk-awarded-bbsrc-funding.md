@@ -4,8 +4,8 @@ date: 2025-06-17
 standfirst: "~2M grant to strengthen the national life sciences data infrastructure, enabling FAIR AI-readiness and increasing the UK’s competitiveness in research"
 excerpt: ""
 categories: News
-wpId: 23587
-image: "https://elixiruknode.org/wp-content/uploads/2025/04/banner-tech-data-abstract.jpg"
+oldId: 23587
+image: "/assets/uploads/banner-tech-data-abstract.jpg"
 ---
 
 ELIXIR-UK has been awarded a five-year grant from the [Biotechnology and Biological Sciences Research Council (BBSRC)](https://www.ukri.org/councils/bbsrc/), part of UK Research and Innovation (UKRI). The new investment will enable the UK Node of ELIXIR to expand its engagement and support across its national network, ensuring individuals and institutions benefit fully from their membership.

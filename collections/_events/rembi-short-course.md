@@ -4,7 +4,7 @@ start: "2024-04-25 12:00"
 type: "Short course"
 online: true
 format: online
-wpId: 21687
+oldId: 21687
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ speakerIds: [18658, 21711, 18656]
 end: "2024-04-25 13:00"
 timezone: Europe/London
 registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZwrf-GqrzsrHNzSLNk7SVaab9xEirfitdRu"
-image: "https://elixiruknode.org/wp-content/uploads/2024/04/engineer-programming-the-machine-in-factory-with-l-2023-11-27-05-31-49-utc.webp"
+image: "/assets/uploads/engineer-programming-the-machine-in-factory-with-l-2023-11-27-05-31-49-utc.webp"
 related:
   members: ["university-of-bradford", "university-of-warwick"]
   projects: ["elixir-uk-dash"]
@@ -41,4 +41,4 @@ Should you have any questions, please contact us at [contact@elixiruknode.org](m
 
 This course is funded as part of the UKRI Innovation Scholars. Data Science Training in Health and Bioscience call (DaSH). (MR/V038966/1)
 
-[![A logo of UKRI (UK research and innovation)](https://elixiruknode.org/wp-content/uploads/2022/05/ukri-logo.svg)](https://elixiruknode.org/wp-content/uploads/2022/05/ukri-logo.svg)
+[![A logo of UKRI (UK research and innovation)](/assets/uploads/ukri-logo.svg)](/assets/uploads/ukri-logo.svg)

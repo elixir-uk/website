@@ -4,7 +4,7 @@ start: "2024-11-19 09:00"
 type: Conference
 online: false
 format: in-person
-wpId: 22754
+oldId: 22754
 standfirst: We are excited to welcome you to the ELIXIR-UK 2024 Annual All Hands Meeting, bringing together representatives from our 28 member institutions.
 cost: 0
 currency: GBP
@@ -30,7 +30,7 @@ timezone: Europe/London
 venue: Principality Stadium
 locality: 'Cardiff '
 registration: https://forms.clickup.com/20526645/f/kjdhn-14432/WBQO6S7ZXM7E2F9MPI
-image: https://elixiruknode.org/wp-content/uploads/2024/03/banner-all-hands.webp
+image: /assets/uploads/banner-all-hands.webp
 related:
   collaborations:
   - aibio-uk

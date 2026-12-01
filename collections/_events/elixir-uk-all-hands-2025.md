@@ -4,7 +4,7 @@ start: "2025-10-23 10:00"
 type: Conference
 online: false
 format: in-person
-wpId: 23736
+oldId: 23736
 cost: 0
 currency: GBP
 status: scheduled
@@ -27,7 +27,7 @@ end: "2025-10-24 14:00"
 timezone: Europe/London
 venue: Sandy Park Conference & Banqueting Centre
 locality: Exeter
-image: https://elixiruknode.org/wp-content/uploads/2024/11/photo-2024-all-hands-uk-18-scaled.jpg
+image: /assets/uploads/photo-2024-all-hands-uk-18-scaled.jpg
 related:
   members:
   - cardiff-university
@@ -250,5 +250,5 @@ blocks:
 
       ### Organising Committee
   - title: Sponsors
-    body: '[![](https://elixiruknode.org/wp-content/uploads/2025/07/logo-base-camp-research.svg)](https://basecamp-research.com/ "HDR UK")Basecamp Reseaerch'
+    body: '[![](/assets/uploads/logo-base-camp-research.svg)](https://basecamp-research.com/ "HDR UK")Basecamp Reseaerch'
 ---

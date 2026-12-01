@@ -50,7 +50,7 @@ Stories, events and pages are edited in [Decap CMS](https://decapcms.org) at `/a
 
 Text is Markdown. Where Markdown isn't enough:
 - a button: `[Fill in the form](https://…){: .btn}`
-- a note panel: a quote followed by `{: .wp-note}`
+- a note panel: a quote followed by `{: .note}`
 - accordions and tabs: **Sections** in the editor (`blocks:` in the file).
 
 People are tagged with a picker that shows names but stores numbers, so no names are kept in the repository.

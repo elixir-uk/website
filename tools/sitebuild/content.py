@@ -186,7 +186,7 @@ def load_news():
             'excerpt': c.text('excerpt'),
             'category': c.choice('categories', ['News', 'Blog', 'Articles'], 'News') if data.get('categories') else c.text('category', default='News'),
             'image': c.text('image') or None,
-            'wpId': data.get('wpId'),
+            'oldId': data.get('oldId'),
             'related': c.links('related'),
             'about': c.links('about'),
             'display': c.display(),
@@ -230,7 +230,7 @@ def load_events():
             'recording': c.text('recording') or None, 'slides': c.text('slides') or None,
             'image': c.text('image') or None,
             'speakerIds': [int(x) for x in (data.get('speakerIds') or []) if str(x).isdigit()],
-            'wpId': data.get('wpId'),
+            'oldId': data.get('oldId'),
             'related': c.links('related'), 'about': c.links('about'), 'display': c.display(),
             'blocks': c.blocks(),
         })

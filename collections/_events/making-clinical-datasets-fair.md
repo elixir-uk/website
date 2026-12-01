@@ -4,7 +4,7 @@ start: "2024-05-17 12:00"
 type: "Short course"
 online: true
 format: online
-wpId: 21866
+oldId: 21866
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ speakerIds: [18590, 18656]
 end: "2024-05-17 14:00"
 timezone: Europe/London
 registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZIlc-mhqDwjE9eqsgE-WiD6TEBshic1sGDQ"
-image: "https://elixiruknode.org/wp-content/uploads/2024/04/stethoscope-on-charts-and-graphs-spreadsheet-paper-2023-11-27-05-31-53-utc.webp"
+image: "/assets/uploads/stethoscope-on-charts-and-graphs-spreadsheet-paper-2023-11-27-05-31-53-utc.webp"
 related:
   members: ["qmul", "university-of-bradford"]
   projects: ["elixir-uk-dash"]

@@ -4,8 +4,8 @@ date: 2026-02-03
 standfirst: "HDR UK technology soft launch: Safe People Registry"
 excerpt: "The Safe People Registry is an open-source tool developed by HDR UK to support consistent assessment to access sensitive data. ELIXIR-UK highlights its relevance through community discussion and open development."
 categories: Articles
-wpId: 24430
-image: "https://elixiruknode.org/wp-content/uploads/2026/02/banner_safe-registry-soft-launch-1.webp"
+oldId: 24430
+image: "/assets/uploads/banner_safe-registry-soft-launch-1.webp"
 related:
   activities: ["uk-human-data-community"]
   events: ["showcase-feedback-session-hdr-gateway-safe-people-registry-cohort-discovery"]
@@ -16,11 +16,11 @@ Members of the [ELIXIR-UK Human Data Community](/activities/uk-human-data-commun
 
 The Safe People Registry provides a shared platform where individuals and their affiliated organisations can create profiles that bring together relevant information to support ‘safe people’ assessments.
 
-![](https://elixiruknode.org/wp-content/uploads/2026/02/banner_safe-registry-window-1024x576.webp)
+![](/assets/uploads/banner_safe-registry-window-1024x576.webp)
 
 It is designed to streamline processes used across Trusted Research Environments (TREs), Secure Data Environments (SDEs) and Safe Havens, reducing duplication and administrative burden for data custodians
 
-![](https://elixiruknode.org/wp-content/uploads/2026/02/illustration-safe-registry-hdr-uk-1-1024x576.webp)
+![](/assets/uploads/illustration-safe-registry-hdr-uk-1-1024x576.webp)
 
 ---
 

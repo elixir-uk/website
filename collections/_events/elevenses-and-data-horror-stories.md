@@ -5,7 +5,7 @@ end: "2024-10-01 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 22846
+oldId: 22846
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -15,7 +15,7 @@ timezone: Europe/London
 venue: "Online"
 registration: "https://elixiruknode.org/activities/uk-rdm-club/"
 recording: "https://youtu.be/zW32V3syfM0"
-image: "https://elixiruknode.org/wp-content/uploads/2024/10/banner-halloween-pumpkin-horror.webp"
+image: "/assets/uploads/banner-halloween-pumpkin-horror.webp"
 related:
   activities: ["uk-rdm-club"]
   members: ["cardiff-university", "rothamsted-research", "university-oxford", "university-of-liverpool"]

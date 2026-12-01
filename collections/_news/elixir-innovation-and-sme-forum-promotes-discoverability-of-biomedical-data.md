@@ -4,8 +4,8 @@ date: 2018-02-07
 standfirst: "The challenge of enabling optimal use and reuse of public research data, tools and training materials is a complex one and involves multiple stakeholders: consumers and users of data in academia and industry, operators o"
 excerpt: ""
 categories: News
-wpId: 19536
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-microphone.webp"
+oldId: 19536
+image: "/assets/uploads/banner-microphone.webp"
 ---
 
 The challenge of enabling optimal use and reuse of public research data, tools and training materials is a complex one and involves multiple stakeholders: consumers and users of data in academia and industry, operators of public databases and infrastructure service providers, scientific journals, funding agencies and others.

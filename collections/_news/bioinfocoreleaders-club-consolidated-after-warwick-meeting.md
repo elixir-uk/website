@@ -4,8 +4,8 @@ date: 2026-09-24
 standfirst: "BioinfoCoreLeaders Club, a national community for people leading bioinformatics and computational biology core facilities, was formally established at the University of Warwick on 10-11 September 2026. It is now an ELIXIR-UK-endorsed community, with four priority areas in development."
 excerpt: "BioinfoCoreLeaders Club, a national community for people leading bioinformatics and computational biology core facilities, was formally established at the University of Warwick on 10-11 September 2026. It is now an ELIXIR-UK-endorsed community, with four priority areas in development."
 categories: News
-wpId: 25430
-image: "https://elixiruknode.org/wp-content/uploads/2026/09/bioinfoconnecteventgroupshot19201280resized-4.webp"
+oldId: 25430
+image: "/assets/uploads/bioinfoconnecteventgroupshot19201280resized-4.webp"
 related:
   activities: ["bioinfocoreleaders"]
   members: ["university-of-warwick"]
@@ -19,7 +19,7 @@ The Warwick meeting established working groups with agreed meeting schedules and
 
 The community is open to all, and as such its mission is also to support aspiring leaders in this space. The programme was carefully designed to also include a research technical professional career promotion pathway led by representatives of the three beacon institutions for this: University of Liverpool, University of Warwick and University Collegue London; as well as a mentoring session  for peers and more junior staff, funded through a [grant from DisCouRSE](https://discourse-network.github.io/projects/1-58-bioinformatics-core-leaders/).
 
-![](https://elixiruknode.org/wp-content/uploads/2026/09/bioinformaticscoreleadersgroup_260910-1-1024x274.jpg)
+![](/assets/uploads/bioinformaticscoreleadersgroup_260910-1-1024x274.jpg)
 
 The community is now ELIXIR-UK-endorsed, giving core facility leaders a route to contribute evidence to national discussions on research infrastructure, workforce sustainability and the responsible use of AI.
 

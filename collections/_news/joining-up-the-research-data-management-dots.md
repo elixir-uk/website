@@ -4,8 +4,8 @@ date: 2024-12-23
 standfirst: "How improving connectivity among ELIXIR tools enables FAIR across the research data life cycle"
 excerpt: "How FAIRsharing and DSW are linking up within the ELIXIR data management ecosystem"
 categories: Blog
-wpId: 23141
-image: "https://elixiruknode.org/wp-content/uploads/2024/04/banner-connecting-dots-neural-networks.webp"
+oldId: 23141
+image: "/assets/uploads/banner-connecting-dots-neural-networks.webp"
 related:
   collaborations: ["czech-technical-university-in-prague"]
   members: ["university-oxford"]
@@ -23,7 +23,7 @@ When I began working with ELIXIR as a [FAIRsharing](https://fairsharing.org/) re
 
 To me, it is this connectivity – the relationships among the people as well as the services and tools – that is ELIXIR’s greatest strength. ELIXIR is a vital source of expertise and engagement that complements FAIRsharing’s needs, providing a pool of interested domain experts who are highly connected within their own communities. Even [Arnold Schwarzenegger believes](https://twitter.com/Schwarzenegger/status/863428100473933825) that every success is built through community. The community of digital objects and their relationships elevate research; this is why FAIR and open have gained so much traction, as they enable those relationships to be defined and identified. Researchers need the community to enact the research data lifecycle.
 
-[![The research data life cycle by Harvard education](https://elixiruknode.org/wp-content/uploads/2024/12/image-data-sharing-life-cycle-1.png "The research data life cycle, credit https://datamanagement.hms.harvard.edu/")](https://datamanagement.hms.harvard.edu/)
+[![The research data life cycle by Harvard education](/assets/uploads/image-data-sharing-life-cycle-1.png "The research data life cycle, credit https://datamanagement.hms.harvard.edu/")](https://datamanagement.hms.harvard.edu/)
 
 The research data life cycle, credit [datamanagement.hms.harvard.edu](https://datamanagement.hms.harvard.edu/).
 
@@ -40,7 +40,7 @@ Aspects that require a strong community:
 
 A Community protects against duplication of effort, creates a stable research environment, and ensures diversity of roles, people, and organisations. In short, researchers need a community to enact high-quality research; conferences, infrastructures, projects, and a wide array of common goals are just a few of the methods through which modern research communities engage.
 
-![Image depicting community connections between members, FAIRsharing and ELIXIR](https://elixiruknode.org/wp-content/uploads/2024/12/image-connections-fairsharing-1024x634.webp)
+![Image depicting community connections between members, FAIRsharing and ELIXIR](/assets/uploads/image-connections-fairsharing-1024x634.webp)
 
 Community engagement ensures diversity. A small subset of FAIRsharing Champions, together with just a few of the communities they are related to, shows how quickly rich connections form.
 
@@ -58,7 +58,7 @@ DMPs play the crucial role of outlining researchers' intentions in following bes
 
 To build effective DMPs, authors of those DMPs must be able to unambiguously and explicitly identify and name the community standards (e.g., terminologies, models, formats, minimal information requirements) and databases (repositories, knowledgebases) appropriate for describing and sharing their type of digital object (e.g., datasets, software, survey) within their discipline(s), as well as know the requirements of their funder’s policy. Given the wealth of standards and databases, knowing what to choose is often not accessible for researchers and those supporting them.
 
-![](https://elixiruknode.org/wp-content/uploads/2024/03/image-fairsharing-dsw-interaction-use-case.png)
+![](/assets/uploads/image-fairsharing-dsw-interaction-use-case.png)
 
 Data Stewardship Wizard uses FAIRsharing to provide as-you-type functionality to users who need to list the standards and databases relevant to their DMPs.
 
@@ -66,7 +66,7 @@ The current integration between the DSW and FAIRsharing provides as-you-type hin
 
 These features within DSW are enabled by the rich and curated description of standards, databases and policies in FAIRsharing, with tags by disciplines and interlinks according to their relations. For example, in a given discipline, specific representation models for datasets require one or more terminologies to describe the parts; these models and terminologies are essential for the submission of the dataset to one or more databases. Therefore knowing what set of standards to use and for which database is critical, and the relationships in FAIRsharing will provide the necessary interlinked content that will help the DSW users in a way that is not done by any DMP platform to date.
 
-![A diagram depicting how FAIRsharing feeds DSW to showcase standards, databases and policies in a seamless way](https://elixiruknode.org/wp-content/uploads/2024/12/image-fairsharing-dsw-interaction-use-case-2.png)
+![A diagram depicting how FAIRsharing feeds DSW to showcase standards, databases and policies in a seamless way](/assets/uploads/image-fairsharing-dsw-interaction-use-case-2.png)
 
 Data Stewardship Wizard’s new features use FAIRsharing to provide as-you-type hints for policies. Where these policies recommend specific standards and databases, that information will be available to users as they choose the resources associated with their DMP.
 

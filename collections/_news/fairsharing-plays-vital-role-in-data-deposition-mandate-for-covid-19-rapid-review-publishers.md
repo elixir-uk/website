@@ -4,8 +4,8 @@ date: 2021-01-22
 standfirst: "The C-19 Rapid Review Initiative is led by a group of scholarly communications organisations, including the Royal Society, OASPA and the ELIXIR-UK service FAIRsharing . The initiative was launched in April 2020 to maximi"
 excerpt: ""
 categories: News
-wpId: 19576
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-covid-19-left-side.webp"
+oldId: 19576
+image: "/assets/uploads/banner-covid-19-left-side.webp"
 related:
   services: ["fairsharing"]
 ---

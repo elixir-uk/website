@@ -4,8 +4,8 @@ date: 2025-03-08
 standfirst: "Empowering gender balance in science: stories from our community"
 excerpt: ""
 categories: Blog
-wpId: 23466
-image: "https://elixiruknode.org/wp-content/uploads/2025/03/banner-women.webp"
+oldId: 23466
+image: "/assets/uploads/banner-women.webp"
 ---
 
 As we mark International Women's Day on March 8th, we are proud to highlight the crucial role women play in leadership within our ELIXIR-UK Node. With [Prof Carole Goble](/people/carole-goble/) as Joint Head of Node, and the Steering and Management Committees and the Scientific Advisory Board that also reflect a strong gender balance, we celebrate this important day.

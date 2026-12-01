@@ -5,14 +5,14 @@ end: "2025-01-27 15:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 23379
+oldId: 23379
 cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
 timezone: Europe/London
 recording: "https://youtu.be/MJcRf6x3kk8"
-image: "https://elixiruknode.org/wp-content/uploads/2025/01/banner-education-training.webp"
+image: "/assets/uploads/banner-education-training.webp"
 related:
   activities: ["uk-training-club"]
   members: ["university-of-liverpool"]

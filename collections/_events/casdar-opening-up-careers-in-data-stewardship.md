@@ -5,7 +5,7 @@ end: "2025-09-02 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 23859
+oldId: 23859
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -14,7 +14,7 @@ timezone: Europe/London
 venue: "Online"
 recording: "https://youtu.be/3zNECDf2eEI"
 slides: "https://doi.org/10.5281/zenodo.17036361"
-image: "https://elixiruknode.org/wp-content/uploads/2025/08/banner-generic-group-people-minority.jpg"
+image: "/assets/uploads/banner-generic-group-people-minority.jpg"
 related:
   activities: ["uk-rdm-club"]
   members: ["university-of-southampton"]

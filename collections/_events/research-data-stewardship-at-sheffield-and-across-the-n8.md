@@ -5,7 +5,7 @@ end: "2025-11-04 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 24278
+oldId: 24278
 standfirst: "Sheffield is strengthening data stewardship across its research community. This RDM Club session shares lessons from a FAIR data pilot, mapping activities, and the new N8 Data Stewards Network."
 cost: 0
 currency: "GBP"
@@ -13,7 +13,7 @@ status: scheduled
 country: "UK"
 timezone: Europe/London
 venue: "Online"
-image: "https://elixiruknode.org/wp-content/uploads/2025/02/banner-library-books.webp"
+image: "/assets/uploads/banner-library-books.webp"
 related:
   activities: ["uk-rdm-club"]
   collaborations: ["university-of-sheffield"]

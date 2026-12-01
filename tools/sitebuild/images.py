@@ -16,13 +16,13 @@ from .common import REPORT, ROOT, fetch
 
 CACHE = ROOT / '.cache/images'
 OUT = ROOT / 'assets/img'
-LOCAL_WP = ROOT / 'assets/uploads'
+LOCAL_COPIES = ROOT / 'assets/uploads'
 SIZES = {               # name: (small width, large width)
     'photo': (640, 1600),
     'person': (160, 440),
     'logo': (400, 800),
 }
-_local_names = {p.name for p in LOCAL_WP.iterdir()} if LOCAL_WP.exists() else set()
+_local_names = {p.name for p in LOCAL_COPIES.iterdir()} if LOCAL_COPIES.exists() else set()
 
 
 def local_asset(src):

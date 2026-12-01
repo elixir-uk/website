@@ -5,7 +5,7 @@ end: "2025-02-04 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 23400
+oldId: 23400
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ country: "UK"
 speakerIds: [18649, 23404, 23401]
 timezone: Europe/London
 recording: "https://youtu.be/NIwDsWKpztA"
-image: "https://elixiruknode.org/wp-content/uploads/2025/01/banner-valentines-love.jpg"
+image: "/assets/uploads/banner-valentines-love.jpg"
 related:
   activities: ["uk-rdm-club"]
   members: ["cardiff-university", "university-of-manchester", "university-college-london"]

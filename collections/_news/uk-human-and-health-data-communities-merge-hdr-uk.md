@@ -4,8 +4,8 @@ date: 2026-02-24
 standfirst: "HDR UK joins forces with ELIXIR-UK to amplify voices and exchange knowledge"
 excerpt: "HDR UK joins ELIXIR-UK to amplify voices and exchange knowledge across the UK human data research infrastructure and health data landscapes."
 categories: News
-wpId: 24471
-image: "https://elixiruknode.org/wp-content/uploads/2026/02/banner-community-becomes-club.jpg"
+oldId: 24471
+image: "/assets/uploads/banner-community-becomes-club.jpg"
 related:
   activities: ["uk-human-data-community"]
   members: ["hdr-uk", "university-of-manchester", "university-of-nottingham"]

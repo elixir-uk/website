@@ -4,8 +4,8 @@ date: 2025-07-29
 standfirst: "Carole Goble joined Johan Gustafsson for a Workflow Community Talk to showcase WorkflowHub, supporting FAIR sharing and reuse of over 1,200 registered computational workflows worldwide."
 excerpt: "Carole Goble joined Johan Gustafsson for a Workflow Community Talk to showcase WorkflowHub, supporting FAIR sharing and reuse of over 1,200 registered computational workflows worldwide."
 categories: News
-wpId: 23806
-image: "https://elixiruknode.org/wp-content/uploads/2025/07/banner-workflow-hub-presentation-2025.png"
+oldId: 23806
+image: "/assets/uploads/banner-workflow-hub-presentation-2025.png"
 related:
   members: ["university-of-manchester"]
   services: ["workflowhub"]

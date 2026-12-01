@@ -5,7 +5,7 @@ end: "2024-05-07 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 22962
+oldId: 22962
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ country: "UK"
 speakerIds: [18653]
 timezone: Europe/London
 venue: "Online"
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-abstract-people.webp"
+image: "/assets/uploads/banner-abstract-people.webp"
 related:
   activities: ["uk-rdm-club", "fellowship"]
 ---

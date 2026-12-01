@@ -5,7 +5,7 @@ end: "2025-06-03 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 23550
+oldId: 23550
 cost: 0
 currency: "GBP"
 status: rescheduled
@@ -13,7 +13,7 @@ country: "UK"
 timezone: Europe/London
 venue: "Online"
 recording: "https://youtu.be/RT_1AmEQg3o"
-image: "https://elixiruknode.org/wp-content/uploads/2025/04/banner-tech-data-abstract.jpg"
+image: "/assets/uploads/banner-tech-data-abstract.jpg"
 related:
   activities: ["uk-rdm-club"]
 ---

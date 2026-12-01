@@ -5,7 +5,7 @@ end: "2026-01-26 15:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 24393
+oldId: 24393
 standfirst: "A practical session on writing clear, effective training materials, inspired by George Orwell’s Politics and the English Language. Through examples and activities, we explore clarity, metaphor, and simplicity in educational writing."
 cost: 0
 currency: "GBP"
@@ -16,7 +16,7 @@ timezone: Europe/London
 venue: "online"
 recording: "https://youtu.be/y9pE7DhqWqQ"
 slides: "https://docs.google.com/presentation/d/1LikqCTABgQnlcx7wiT6ISKeOn7BFJqRxk4mLC6RIjjw/edit?usp=sharing"
-image: "https://elixiruknode.org/wp-content/uploads/2026/01/banner-working-bag.webp"
+image: "/assets/uploads/banner-working-bag.webp"
 related:
   activities: ["uk-training-club"]
   members: ["university-of-liverpool"]

@@ -4,8 +4,8 @@ date: 2025-06-17
 standfirst: "A collaborative meeting deepening connections with other Nodes and RIs"
 excerpt: ""
 categories: News
-wpId: 23592
-image: "https://elixiruknode.org/wp-content/uploads/2025/06/photo-2025-all-hands-greece-10.jpg"
+oldId: 23592
+image: "/assets/uploads/photo-2025-all-hands-greece-10.jpg"
 related:
   collaborations: ["biofair"]
   members: ["earlham-institute", "university-of-manchester", "rothamsted-research", "university-of-nottingham", "university-of-bradford", "quadram-institute", "university-college-london", "cardiff-university", "university-oxford", "hdr-uk"]
@@ -19,15 +19,15 @@ More than 25 participants from the UK Node attended the meeting, alongside colle
 
 Workshops on enhancing RDM resources ([**Munazah Andrabi**)](/people/munazah-andrabi/), empowering knowledge sharing (**Xenia Perez-Sitja and Munazah Andrabi**), and mentorship programmes for female leaders in ELIXIR  (**[Xenia Perez-Sitja](/people/xenia-perez-sitja/)**) demonstrated our commitment to building inclusive and collaborative FAIR ecosystems.
 
-<figure class="wp-block-image alignright size-full is-resized"><img alt="Munazah Andrabi during the lively conversation at the Empowering Knowledge Sharing session during the 2025 ELIXIR All hands" src="https://elixiruknode.org/wp-content/uploads/2025/06/photo-2025-all-hands-greece-2.jpg"/><figcaption class="wp-element-caption">Munazah Andrabi during the lively conversation at the <em>Empowering Knowledge Sharing</em> session</figcaption></figure>
+<figure><img alt="Munazah Andrabi during the lively conversation at the Empowering Knowledge Sharing session during the 2025 ELIXIR All hands" src="/assets/uploads/photo-2025-all-hands-greece-2.jpg"/><figcaption>Munazah Andrabi during the lively conversation at the <em>Empowering Knowledge Sharing</em> session</figcaption></figure>
 
-<figure class="wp-block-image alignright size-full is-resized"><img alt="Xenia Perez Sitja (right) and Munazah Andrabi (middle) as part of the panel discussion during the 2025 ELIXIR All Hands" src="https://elixiruknode.org/wp-content/uploads/2025/06/photo-2025-all-hands-greece-6.jpg"/><figcaption class="wp-element-caption">Xenia Perez Sitja (right) and Munazah Andrabi (middle) as part of the panel discussion. </figcaption></figure>
+<figure><img alt="Xenia Perez Sitja (right) and Munazah Andrabi (middle) as part of the panel discussion during the 2025 ELIXIR All Hands" src="/assets/uploads/photo-2025-all-hands-greece-6.jpg"/><figcaption>Xenia Perez Sitja (right) and Munazah Andrabi (middle) as part of the panel discussion. </figcaption></figure>
 
 Several sessions brought together contributors to explore emerging technical priorities and advance shared research infrastructure: *Paving the way for Digital Twin Infrastructure Research (***[Sara Morsy](/people/sara-morsy/)),** *Data Annotation and Representation – a move towards reducing variability* (**Esmond Urwin, [Tim Beck](/people/tim-beck/)**), *The EVERSE project: establishing a framework for research software quality* (**Shoaib Sufi**) and *FNS-Harmony ontology: experiences and lessons learned* (**[Maria Traka](/people/maria-traka/)**).
 
-<figure class="wp-block-image alignright size-full is-resized"><img alt="Sara Morsey presenting during the Digital Twin Infrastructure Research session during the 2025 ELIXIR All Hands" src="https://elixiruknode.org/wp-content/uploads/2025/06/photo-2025-all-hands-greece-5.jpg"/><figcaption class="wp-element-caption">Sara Morsey presenting during the <em>Digital Twin Infrastructure Research </em>session</figcaption></figure>
+<figure><img alt="Sara Morsey presenting during the Digital Twin Infrastructure Research session during the 2025 ELIXIR All Hands" src="/assets/uploads/photo-2025-all-hands-greece-5.jpg"/><figcaption>Sara Morsey presenting during the <em>Digital Twin Infrastructure Research </em>session</figcaption></figure>
 
-<figure class="wp-block-image alignright size-full is-resized"><img alt="Shoaib Sufi presenting The EVERSE project: establishing a framework for research software quality during the ELIXIR All Hands 2025 " src="https://elixiruknode.org/wp-content/uploads/2025/06/photo-2025-all-hands-greece-7.jpg"/><figcaption class="wp-element-caption">Shoaib Sufi presenting<em> The EVERSE project: establishing a framework for research software quality</em> </figcaption></figure>
+<figure><img alt="Shoaib Sufi presenting The EVERSE project: establishing a framework for research software quality during the ELIXIR All Hands 2025 " src="/assets/uploads/photo-2025-all-hands-greece-7.jpg"/><figcaption>Shoaib Sufi presenting<em> The EVERSE project: establishing a framework for research software quality</em> </figcaption></figure>
 
 A workshop on *Connecting ELIXIR Communities* featured **Tony Burdett** in a coordination role, helping build synergies across ELIXIR.
 
@@ -47,8 +47,8 @@ Our participation reflected not only areas of national strength but, more import
 
 Pictures owned by ELIXIR Europe.
 
-<figure class="wp-block-image alignright size-full is-resized"><img alt="" src="https://elixiruknode.org/wp-content/uploads/2025/06/photo-2025-all-hands-greece-4.jpg"/><figcaption class="wp-element-caption"><a data-id="18632" data-type="people" href="/people/richard-ostler/">Richard Ostler</a> (middle) networking during the All Hands</figcaption></figure>
+<figure><img alt="" src="/assets/uploads/photo-2025-all-hands-greece-4.jpg"/><figcaption><a data-id="18632" data-type="people" href="/people/richard-ostler/">Richard Ostler</a> (middle) networking during the All Hands</figcaption></figure>
 
-<figure class="wp-block-image alignright size-full is-resized"><img alt="" src="https://elixiruknode.org/wp-content/uploads/2025/06/photo-2025-all-hands-greece-3.jpg"/><figcaption class="wp-element-caption"><a data-id="18624" data-type="people" href="/people/wendi-bacon/">Wendi Bacon</a> (HDR-UK) during a panel discussion about <em>Enriching the virtual biohackathon experience</em></figcaption></figure>
+<figure><img alt="" src="/assets/uploads/photo-2025-all-hands-greece-3.jpg"/><figcaption><a data-id="18624" data-type="people" href="/people/wendi-bacon/">Wendi Bacon</a> (HDR-UK) during a panel discussion about <em>Enriching the virtual biohackathon experience</em></figcaption></figure>
 
-![](https://elixiruknode.org/wp-content/uploads/2025/06/photo-2025-all-hands-greece-1.jpg)
+![](/assets/uploads/photo-2025-all-hands-greece-1.jpg)

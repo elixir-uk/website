@@ -4,7 +4,7 @@ start: "2024-03-21 12:30"
 type: "Short course"
 online: true
 format: online
-wpId: 21684
+oldId: 21684
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ speakerIds: [18645]
 end: "2024-03-21 14:00"
 timezone: Europe/London
 registration: "https://us02web.zoom.us/meeting/register/tZAlcuurqTgoGdDvOsqhLvir7KlNrVsVVvrG#/registration"
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/scientist-holding-a-dna-sample-with-the-results-on-2023-11-27-05-15-49-utc-1.webp"
+image: "/assets/uploads/scientist-holding-a-dna-sample-with-the-results-on-2023-11-27-05-15-49-utc-1.webp"
 related:
   members: ["university-of-bradford", "earlham-institute", "university-of-york"]
   projects: ["elixir-uk-dash"]
@@ -44,4 +44,4 @@ Should you have any questions, please contact us at [contact@elixiruknode.org](m
 
 This course is funded as part of the UKRI Innovation Scholars. Data Science Training in Health and Bioscience call (DaSH). (MR/V038966/1)
 
-[![A logo of UKRI (UK research and innovation)](https://elixiruknode.org/wp-content/uploads/2022/05/ukri-logo.svg)](https://elixiruknode.org/wp-content/uploads/2022/05/ukri-logo.svg)
+[![A logo of UKRI (UK research and innovation)](/assets/uploads/ukri-logo.svg)](/assets/uploads/ukri-logo.svg)

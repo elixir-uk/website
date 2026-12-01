@@ -5,7 +5,7 @@ end: "2026-04-14 12:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 24537
+oldId: 24537
 standfirst: "The RDM Club community call introduces the BioFAIR Pathfinder project and the new opportunities it brings for FAIR implementation, training, and advocacy at institutional level."
 cost: 0
 currency: "GBP"
@@ -14,7 +14,7 @@ country: "UK"
 speakerIds: [18733, 18755, 18649]
 timezone: Europe/London
 venue: "Online"
-image: "https://elixiruknode.org/wp-content/uploads/2024/10/logo-biofair.svg"
+image: "/assets/uploads/logo-biofair.svg"
 related:
   activities: ["uk-rdm-club"]
   members: ["cardiff-university", "earlham-institute", "university-of-manchester"]

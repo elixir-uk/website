@@ -4,8 +4,8 @@ date: 2020-12-14
 standfirst: "This year the ELIXIR-UK All Hands meeting looked a little different to usual, as it went virtual for the first time. Held on the 10 th and the 11 th of December, the first online meeting saw record attendance with over 7"
 excerpt: ""
 categories: News
-wpId: 19572
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-all-hands.webp"
+oldId: 19572
+image: "/assets/uploads/banner-all-hands.webp"
 ---
 
 This year the ELIXIR-UK All Hands meeting looked a little different to usual, as it went virtual for the first time. Held on the 10th and the 11th of December, the first online meeting saw record attendance with over 70 people registering.

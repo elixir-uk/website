@@ -4,7 +4,7 @@ start: "2026-06-02 11:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 25152
+oldId: 25152
 standfirst: "Charlie Harrison (AIBIO-UK) introduces AIRBDS-core, a new metric for quantifying the AI-readiness of life sciences data – with an open invitation to feed in before publication."
 cost: 0
 currency: "GBP"
@@ -12,7 +12,7 @@ status: scheduled
 country: "UK"
 end: "2026-06-02 12:00"
 timezone: Europe/London
-image: "https://elixiruknode.org/wp-content/uploads/2025/12/banner_circuit-board-and-ai-micro-processor-artificial-i.webp"
+image: "/assets/uploads/banner_circuit-board-and-ai-micro-processor-artificial-i.webp"
 related:
   activities: ["uk-rdm-club"]
   collaborations: ["aibio-uk"]

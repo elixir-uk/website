@@ -4,8 +4,8 @@ date: 2025-12-08
 standfirst: "A summary of panel discussions and World Café conversations exploring how AI is shaping research, skills and infrastructure across the UK"
 excerpt: "This report summarises the discussions from the AI panel and World Café sessions at the ELIXIR-UK All Hands 2025 meeting. The conversations capture community perspectives on the opportunities, risks and needs surrounding AI in research, offering background material to inform upcoming ELIXIR-UK strategy work."
 categories: Articles
-wpId: 24337
-image: "https://elixiruknode.org/wp-content/uploads/2025/12/banner_circuit-board-and-ai-micro-processor-artificial-i.webp"
+oldId: 24337
+image: "/assets/uploads/banner_circuit-board-and-ai-micro-processor-artificial-i.webp"
 related:
   collaborations: ["university-of-padova", "university-of-limerick"]
   events: ["elixir-uk-all-hands-2025", "open-and-sustainable-ai"]
@@ -69,7 +69,7 @@ Across all tables, several cross-cutting themes emerged:
 
 Below are the summaries of each table.
 
-![Munazah Andrabi at the ELIXIR-UK All hands meeting in Exeter 2025](https://elixiruknode.org/wp-content/uploads/2025/11/2025-elixir-uk-all-hands-16-1024x660.webp)
+![Munazah Andrabi at the ELIXIR-UK All hands meeting in Exeter 2025](/assets/uploads/2025-elixir-uk-all-hands-16-1024x660.webp)
 
 ### Bias in AI models
 
@@ -125,7 +125,7 @@ The insights from the panel and roundtables provided a clear springboard for dev
 
 As key stakeholders of ELIXIR Europe, ELIXIR-UK will feed these findings into the unified ELIXIR AI strategies at the European level via venues such as the newly formed [ELIXIR AI Ecosystem Focus Group](https://elixir-europe.org/focus-groups/ai-ecosystem). ELIXIR-UK members interested in contributing to this European-level work can join the mailing list linked at the bottom of the group’s webpage.
 
-![Eva Caamano Guitierrez at the ELIXIR-UK All hands meeting in Exeter 2025](https://elixiruknode.org/wp-content/uploads/2025/11/2025-elixir-uk-all-hands-02-1024x683.webp)
+![Eva Caamano Guitierrez at the ELIXIR-UK All hands meeting in Exeter 2025](/assets/uploads/2025-elixir-uk-all-hands-02-1024x683.webp)
 
 ---
 

@@ -4,8 +4,8 @@ date: 2024-01-29
 standfirst: "At the 2024 Festival of Genomics in London, ELIXIR-UK's two Joint Heads of Node, Carole Goble and Neil Hall, attended the event putting BioFAIR and the UK Node at the centre stage. Neil and Carole showcased ELIXIR-UK's c"
 excerpt: ""
 categories: News
-wpId: 19702
-image: "https://elixiruknode.org/wp-content/uploads/2024/01/2024-festival-genomics.webp"
+oldId: 19702
+image: "/assets/uploads/2024-festival-genomics.webp"
 ---
 
 At the 2024 Festival of Genomics in London, ELIXIR-UK's two Joint Heads of Node, Carole Goble and Neil Hall, attended the event putting [BioFAIR](https://biofair.uk/) and the UK Node at the centre stage.

@@ -5,7 +5,7 @@ end: "2025-02-24 15:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 23441
+oldId: 23441
 cost: 0
 currency: "GBP"
 status: scheduled
@@ -13,7 +13,7 @@ country: "UK"
 speakerIds: [23442]
 timezone: Europe/London
 recording: "https://youtu.be/voEeTgAoJ1c"
-image: "https://elixiruknode.org/wp-content/uploads/2025/02/banner-photo-snake.webp"
+image: "/assets/uploads/banner-photo-snake.webp"
 related:
   activities: ["uk-training-club"]
   members: ["university-of-edinburgh"]

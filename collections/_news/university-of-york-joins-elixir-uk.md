@@ -4,8 +4,8 @@ date: 2026-04-08
 standfirst: "Building on an already strong practice of data stewardship and open research"
 excerpt: "The University of York has become the latest institution to join ELIXIR-UK, formalising a relationship built on Data Stewardship Training Fellows, ELIXIR-badged workshops, and a university-wide commitment to training in research data skills and open research."
 categories: News
-wpId: 24578
-image: "https://elixiruknode.org/wp-content/uploads/2026/04/photo-uoy_biology-york-may-2017_alex-holland.jpg"
+oldId: 24578
+image: "/assets/uploads/photo-uoy_biology-york-may-2017_alex-holland.jpg"
 related:
   members: ["university-of-york"]
 ---

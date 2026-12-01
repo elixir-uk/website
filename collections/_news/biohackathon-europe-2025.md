@@ -4,8 +4,8 @@ date: 2025-12-02
 standfirst: Earlier this month, ELIXIR-UK contributors took part in BioHackathon Europe 2025, leading and supporting projects that advanced FAIR data, benchmarking, interoperability and sustainable workflow development across the ELIXIR ecosystem.
 excerpt: Earlier this month, ELIXIR-UK contributors took part in BioHackathon Europe 2025, leading and supporting projects that advanced FAIR data, benchmarking, interoperability and sustainable workflow development across the ELIXIR ecosystem.
 categories: News
-wpId: 24323
-image: https://elixiruknode.org/wp-content/uploads/2025/12/2025_photo-biohackathon-uk-group-scaled.webp
+oldId: 24323
+image: /assets/uploads/2025_photo-biohackathon-uk-group-scaled.webp
 related:
   members:
   - university-of-manchester
@@ -30,7 +30,7 @@ blocks:
 
     **Beyond the projects led by UK members, several others received key contributions from our community.** For instance, in harmonising and connecting existing tools to form a Research Data Management Ecosystem, with better integration of RDMkit, FAIRsharing and FAIRCookbook.
 
-    ![Biohackathon photo including ELIXIR-UK members](https://elixiruknode.org/wp-content/uploads/2025/12/2025_photo-biohackathon-group-1024x683.webp)
+    ![Biohackathon photo including ELIXIR-UK members](/assets/uploads/2025_photo-biohackathon-group-1024x683.webp)
 - type: accordion
   items:
   - title: 'Project 2: Advancing the ELIXIR Maturity Model for RDM providers with Node-level implementation guidance Leads: Marina Popleteeva, Mijke Jetten, Xènia Pérez Sitjà (ELIXIR-UK), Ivan Mičetić'

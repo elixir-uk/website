@@ -4,7 +4,7 @@ start: "2026-06-24 11:00"
 type: "Community Call"
 online: true
 format: online
-wpId: 25119
+oldId: 25119
 standfirst: "Members of the ELIXIR-UK Human Data & Tech Club are leading two workshops at the ELIXIR All Hands Meeting in Lyon this June – on health data standards and pan-European community collaboration. Join our community call to hear what happened."
 cost: 0
 currency: "GBP"
@@ -13,7 +13,7 @@ country: "UK"
 speakerIds: [18652, 18663, 18624]
 end: "2026-06-24 12:00"
 timezone: Europe/London
-image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-workshop-collaboration.webp"
+image: "/assets/uploads/banner-workshop-collaboration.webp"
 related:
   activities: ["uk-human-data-community"]
   members: ["university-of-nottingham", "university-of-manchester", "hdr-uk"]

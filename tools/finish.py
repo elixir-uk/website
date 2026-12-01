@@ -33,20 +33,20 @@ H2 = re.compile(r'<h2(?![^>]*\sid=)([^>]*)>(.*?)</h2>', re.S)
 VERSION = os.environ.get('GITHUB_RUN_ID') or str(int(__import__('time').time()))
 
 
-WP_FILE = re.compile(r'https?://(?:www\.)?elixiruknode\.org/wp-content/uploads/[^"\'\s)]*?/([^/"\'\s)?#]+)(?=["\'\s)?#])')
-LOCAL_WP = {p.name for p in (ROOT / 'assets/uploads').iterdir()} if (ROOT / 'assets/uploads').exists() else set()
+OLD_FILE = re.compile(r'https?://(?:www\.)?elixiruknode\.org/wp-content/uploads/[^"\'\s)]*?/([^/"\'\s)?#]+)(?=["\'\s)?#])')
+LOCAL_COPIES = {p.name for p in (ROOT / 'assets/uploads').iterdir()} if (ROOT / 'assets/uploads').exists() else set()
 
 
 def finish_page(html, stats):
     # Files copied from WordPress are served from the site itself, so nothing depends on WordPress
-    html = WP_FILE.sub(lambda m: f'/assets/uploads/{m.group(1)}' if m.group(1) in LOCAL_WP else m.group(0), html)
+    html = OLD_FILE.sub(lambda m: f'/assets/uploads/{m.group(1)}' if m.group(1) in LOCAL_COPIES else m.group(0), html)
     # A new address for the stylesheet and scripts on every build, so browsers don't keep an old copy
     html = re.sub(r'((?:href|src)="/assets/(?:css|js)/[^"?]+)"', rf'\1?v={VERSION}"', html)
     if BASEURL:
         html = ATTR.sub(lambda m: m.group(0) if m.group(2).startswith(BASEURL + '/') else f'{m.group(1)}="{BASEURL}{m.group(2)}"', html)
     html = H2.sub(lambda m: f'<h2{m.group(1)} id="{slugify(plain(m.group(2)))}">{m.group(2)}</h2>' if plain(m.group(2)) else m.group(0), html)
     for code, key in [('member_counter', 'members'), ('people_counter', 'people'), ('service_counter', 'services'), ('project_counter', 'projects')]:
-        html = html.replace(f'[{code}]', f'<span class="wp-stat">{stats[key]}</span>')
+        html = html.replace(f'[{code}]', f'<span class="stat">{stats[key]}</span>')
     return html
 
 
