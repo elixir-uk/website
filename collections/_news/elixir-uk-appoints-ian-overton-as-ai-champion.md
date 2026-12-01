@@ -6,6 +6,8 @@ excerpt: "ELIXIR-UK has appointed Ian Overton as AI Champion, with Huayu Xin as 
 categories: News
 wpId: 25546
 image: "https://elixiruknode.org/wp-content/uploads/2026/11/ai-champion-banner.png"
+related:
+  people: [272, 273]
 ---
 
 ELIXIR-UK has appointed Ian Overton (Queen’s University Belfast) as its AI Champion, with Huayu Xin (University of Edinburgh) as deputy. Together they will hold the UK seat on ELIXIR’s new AI for Life Sciences Working Group, speaking for the UK Node in a European group convened to position ELIXIR as a key enabler of trustworthy and impactful AI in the life sciences.
