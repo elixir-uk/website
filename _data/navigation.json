@@ -119,12 +119,41 @@
     "label": "News & stories",
     "href": "/news/",
     "mega": {
-      "intro": "What the Node, its members and communities are doing.",
+      "intro": "What the Node, its members and communities are doing – and the opportunities open to them.",
       "cta": {
         "label": "All news and stories",
         "href": "/news/"
       },
-      "columns": [],
+      "columns": [
+        {
+          "heading": "Read",
+          "links": [
+            {
+              "label": "All news and stories",
+              "href": "/news/"
+            },
+            {
+              "label": "Quick updates",
+              "href": "/news/updates/",
+              "desc": "Short news from ELIXIR and the community"
+            }
+          ]
+        },
+        {
+          "heading": "Opportunities",
+          "links": [
+            {
+              "label": "Open opportunities",
+              "href": "/opportunities/",
+              "desc": "Calls, bursaries, fellowships and awards"
+            },
+            {
+              "label": "Submit an opportunity",
+              "href": "https://baserow.io/form/b52Lp3qwVMjQZvbNmxEP7joYOAyLWNZNeOPx6IrAhbY"
+            }
+          ]
+        }
+      ],
       "feature": "news"
     }
   },
@@ -132,7 +161,7 @@
     "label": "Events",
     "href": "/events/",
     "mega": {
-      "intro": "Community Calls, workshops, hackathons and the All Hands meeting.",
+      "intro": "Community calls, workshops, hackathons and the All Hands meeting.",
       "cta": {
         "label": "All events",
         "href": "/events/"
@@ -142,7 +171,7 @@
           "heading": "By type",
           "links": [
             {
-              "label": "Community Calls",
+              "label": "Community calls",
               "href": "/events/type/community-call/"
             },
             {
