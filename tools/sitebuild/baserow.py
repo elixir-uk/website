@@ -299,7 +299,18 @@ class Mapper:
 
     def people(self):
         rows = [r for r in self.t['people'] if r['id'] in self.shown_people]
-        return [self.person(r) for r in rows]
+        return heads_titled([self.person(r) for r in rows])
+
+
+def heads_titled(people):
+    """Everyone in the Heads of Node governance group gets the same title first in their role line,
+    whatever their "UK Node Role" says: "Joint Head of Node" when there are several, "Head of Node" otherwise."""
+    heads = [p for p in people if 'Heads of Node' in p['governance']]
+    title = 'Joint Head of Node' if len(heads) > 1 else 'Head of Node'
+    for p in heads:
+        rest = [x.strip() for x in p['role'].split(',') if x.strip() and 'head of node' not in x.lower()]
+        p['role'] = ', '.join([title, *rest])
+    return people
 
 
 # ---------------------------------------------------------------------------

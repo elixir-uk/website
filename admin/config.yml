@@ -208,3 +208,16 @@ collections:
                 fields:
                   - { label: Label, name: label, widget: string }
                   - { label: Address, name: href, widget: string, hint: "e.g. /projects/" }
+      - name: people_page
+        label: People page
+        file: _data/people_page.yml
+        format: yml
+        fields:
+          - label: Note for people who are not listed
+            name: register
+            widget: object
+            fields:
+              - { label: Heading, name: title, widget: string }
+              - { label: Text, name: body, widget: text }
+              - { label: Button label, name: label, widget: string }
+              - { label: Button address, name: href, widget: string, hint: "A page on the site (e.g. /contact-us/) or a full form address" }

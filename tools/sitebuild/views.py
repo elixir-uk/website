@@ -560,11 +560,19 @@ class Views:
 
     def people_index(self):
         order = ['Heads of Node', 'Coordination office', 'Management Committee', 'Steering Committee', 'Scientific Development Group', 'Scientific and Industry Advisory Board']
-        ps = sorted(self.current, key=lambda p: surname_key(p['name']))
+        # Everyone except alumni: collaborators are listed too, and can be picked out with the filter
+        ps = sorted([p for p in self.people if p['status'] != 'Alumni'], key=lambda p: surname_key(p['name']))
+        kind = {'members': 'member', 'collaborations': 'collaborator'}
+        orgs = {'member': {}, 'collaborator': {}}
+        for p in ps:
+            if p['institutionSlug'] and p['institutionKind'] in kind:
+                orgs[kind[p['institutionKind']]][p['institutionSlug']] = t(p['institution'])
+        by_name = lambda d: [{'slug': k, 'name': n} for k, n in sorted(d.items(), key=lambda kv: plain(kv[1]).lower())]
         return {
-            'groups': [{'name': g, 'slug': slugify(g), 'n': sum(1 for p in ps if g in p['governance'])} for g in order if any(g in p['governance'] for p in ps)],
+            'groups': [{'name': g, 'slug': slugify(g)} for g in order if any(g in p['governance'] for p in ps)],
+            'orgs_member': by_name(orgs['member']), 'orgs_collaborator': by_name(orgs['collaborator']),
             'people': [{**self.person(p), 'q': t(f"{p['name']} {p['role']} {p['institution']}".lower()), 'g': ' '.join(slugify(x) for x in p['governance']),
-                        'gov': t(' · '.join(p['governance'])) or None} for p in ps],
+                        'org': p['institutionSlug'] or '', 'kind': kind.get(p['institutionKind'], '')} for p in ps],
         }
 
     def person_page(self, p):

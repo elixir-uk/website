@@ -1,0 +1,7 @@
+# People page (/people/) – the note under the list for people who are involved but not shown.
+# Edited in the CMS under Site settings › People page.
+register:
+  title: Involved in ELIXIR-UK but can't find yourself?
+  body: We only show people who have agreed to have a profile. Register yours and we'll add it once it's checked.
+  label: Register your profile
+  href: https://baserow.io/form/CV_HrqbHE8JCj5Q4ph-zeRsgeHWcvmimfv-z6z-t6KQ

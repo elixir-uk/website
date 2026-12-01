@@ -43,6 +43,8 @@ if (items.length) apply(decodeURIComponent(location.hash.slice(1)));
 // Projects: filter by search text, member organisation, current or past, year and funder, and show the result
 // as a list or a timeline. Groups and funder headings with nothing left are hidden. The choices are kept in the
 // address (?member=…&when=current&view=timeline) so a view can be shared.
+// Search ignores accents and case: "lopez" finds López
+const fold = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 const pf = document.querySelector("[data-pfilter]");
 if (pf) {
   const rows = [...document.querySelectorAll(".prow")];
@@ -57,7 +59,7 @@ if (pf) {
   const today = new Date();
   const day = (s) => (s ? new Date(`${s}T00:00:00`) : null);
   const info = new Map(rows.map((r) => [r, {
-    text: r.textContent.toLowerCase(),
+    text: fold(r.textContent),
     start: day(r.dataset.start), end: day(r.dataset.end),
     name: r.querySelector(".plist__name")?.textContent ?? "",
     href: r.querySelector("a")?.getAttribute("href") ?? "#",
@@ -132,7 +134,7 @@ if (pf) {
 
   const run = () => {
     const v = Object.fromEntries(fields.map((f) => [f.name, f.value.trim()]));
-    const q = (v.q || "").toLowerCase();
+    const q = fold(v.q || "");
     const year = Number(v.year) || 0;
     const shown = [];
     rows.forEach((r) => {

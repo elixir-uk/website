@@ -4,37 +4,41 @@ page_class: pg-people
 title: People
 description: The people behind ELIXIR-UK.
 # Current people only (alumni and collaborators keep their profiles but are not listed),
-# filterable by governance group and by name, role or organisation.
+# filterable by name, role in ELIXIR-UK (governance group), member or collaborator, and organisation.
 ---
 {%- assign v = site.data.gen.pages.people -%}
-{% include page-header.html title="People" intro="The people behind ELIXIR-UK. Profiles appear only with consent." section=nil href=nil art="/assets/wp/illustration-isometrics-team-rowing.svg" count=nil count_label=nil size="lg" %}
+{% include page-header.html title="People" intro="The people behind ELIXIR-UK." section=nil href=nil art="/assets/wp/illustration-isometrics-team-rowing.svg" count=nil count_label=nil size="lg" %}
 <section class="section">
   <div class="container">
-    <div class="tools">
-      <div class="search">
-        <label for="q" class="visually-hidden">Search people</label>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-        <input id="q" type="search" placeholder="Search by name, role or organisation" autocomplete="off">
-      </div>
-      <div class="filters" role="group" aria-label="Filter by role in ELIXIR-UK">
-        <button type="button" class="chip is-active" data-g="" aria-pressed="true">Everyone</button>
-        {%- for g in v.groups %}<button type="button" class="chip" data-g="{{ g.slug }}" aria-pressed="false">{{ g.name }} <span>{{ g.n }}</span></button>{% endfor %}
-      </div>
-      <p class="status" aria-live="polite"></p>
-    </div>
+    <form class="pfilter" data-people-filter role="search" aria-label="Filter people">
+      <label class="pfilter__field pfilter__field--search"><span>Search</span><input type="search" id="pp-q" name="q" placeholder="Name, role or organisation" autocomplete="off"></label>
+      <label class="pfilter__field"><span>Role in ELIXIR-UK</span><select id="pp-role" name="role"><option value="">Everyone</option>{% for g in v.groups %}<option value="{{ g.slug }}">{{ g.name }}</option>{% endfor %}</select></label>
+      <label class="pfilter__field"><span>Member or collaborator</span><select id="pp-kind" name="kind"><option value="">Both</option><option value="member">Member organisations</option><option value="collaborator">Collaborators</option></select></label>
+      <label class="pfilter__field"><span>Organisation</span><select id="pp-org" name="org"><option value="">All organisations</option>
+        {%- if v.orgs_member.size > 0 %}<optgroup label="Member organisations" data-kind="member">{% for o in v.orgs_member %}<option value="{{ o.slug }}">{{ o.name }}</option>{% endfor %}</optgroup>{% endif %}
+        {%- if v.orgs_collaborator.size > 0 %}<optgroup label="Collaborators" data-kind="collaborator">{% for o in v.orgs_collaborator %}<option value="{{ o.slug }}">{{ o.name }}</option>{% endfor %}</optgroup>{% endif %}
+      </select></label>
+      <p class="pfilter__status" aria-live="polite"><span data-people-status></span> <button type="reset" class="linkish" data-people-reset hidden>Clear filters</button></p>
+    </form>
     <ul class="people-grid">
       {%- for p in v.people %}
-      <li data-q="{{ p.q }}" data-g="{{ p.g }}">
+      <li data-q="{{ p.q }}" data-g="{{ p.g }}" data-org="{{ p.org }}" data-kind="{{ p.kind }}">
         <a class="person" href="{{ p.href }}">
           {% include avatar.html img=p.photo initials=p.initials alt="" size=136 logo=false ring="var(--white)" full=false eager=false %}
           <span class="person__name">{{ p.name }}</span>
           {%- if p.role != "" %}<span class="person__role">{{ p.role }}</span>{% endif %}
-          {%- if p.institution != "" %}<span class="person__inst">{{ p.institution }}</span>{% endif %}
-          {%- if p.gov %}<span class="person__gov">{{ p.gov }}</span>{% endif %}
+          {%- if p.institution != "" %}<span class="person__inst">{% if p.kind == "collaborator" %}<span class="visually-hidden">Collaborator: </span>{% endif %}{{ p.institution }}</span>{% endif %}
         </a>
       </li>
       {%- endfor %}
     </ul>
+    <p class="pfilter__empty" data-people-empty hidden>No one matches these filters. <button type="button" class="linkish" data-people-clear>Clear filters</button></p>
+    {%- assign _pr = site.data.people_page.register %}
+    <aside class="register" aria-labelledby="h-register">
+      <h2 id="h-register" class="register__h">{{ _pr.title | smartify }}</h2>
+      <p class="register__body">{{ _pr.body | smartify }}</p>
+      <a class="btn" href="{{ _pr.href }}">{{ _pr.label }}</a>
+    </aside>
   </div>
 </section>
 <script type="module" src="/assets/js/page-people.js"></script>
