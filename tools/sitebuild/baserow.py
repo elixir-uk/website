@@ -263,6 +263,9 @@ class Mapper:
             'tags': [x for x in tags if x], 'status': status, 'start': start, 'end': end, 'joinLink': join, 'funder': funder,
             'funders': funders, 'programme': programme,
             'funder_page': text(r.get('CORDIS link')) if kind == 'projects' else '',
+            'budget': _num(r.get('Total budget')) if kind == 'projects' else None,
+            'share': _num(r.get('ELIXIR-UK share')) if kind == 'projects' else None,
+            'currency': text(r.get('Budget currency')) if kind == 'projects' else '',
             'contact': text(r.get('Email')) if kind == 'activities' else '',
             'leadIds': [], 'peopleIds': [], 'leads': lead_people,
             'related': related,
@@ -331,6 +334,13 @@ def heads_titled(people):
 # ---------------------------------------------------------------------------
 # Coordination office grants (About page, "How we are funded")
 # ---------------------------------------------------------------------------
+def _num(x):
+    try:
+        return float(x) if x not in (None, '') else None
+    except (TypeError, ValueError):
+        return None
+
+
 def _money(s):
     try:
         return float(re.sub(r'[^0-9.]', '', text(s)) or 'x')
@@ -362,7 +372,7 @@ def grants(tables, notes):
         ends = [to_date(text(r.get('End date')) or None) for r in rs]
         starts, ends = [d for d in starts if d], [d for d in ends if d]
         first, last = (min(starts).year if starts else None), (max(ends).year if ends else None)
-        values = [_money(r.get('Budget')) for r in rs]
+        values = [_num(r.get('Total budget')) or _money(r.get('Budget')) for r in rs]
         total = round(sum(v for v in values if v)) if any(values) else None
         refs = sorted(text(r.get('Grant reference')) for r in rs if text(r.get('Grant reference')))
         site = next((text(r.get('Project website')) for r in rs if text(r.get('Project website'))), '')

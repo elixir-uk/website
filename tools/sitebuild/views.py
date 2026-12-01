@@ -448,6 +448,11 @@ class Views:
             facts.append({'k': 'Funded by', 'v': r['funder']})
         if kind == 'projects' and r.get('programme'):
             facts.append({'k': 'Programme', 'v': r['programme']})
+        if kind == 'projects' and r.get('budget'):
+            sym = {'EUR': '€', 'GBP': '£'}.get(r.get('currency'), '')
+            facts.append({'k': 'Total budget', 'v': f"{sym}{round(r['budget']):,}"})
+            if r.get('share'):
+                facts.append({'k': 'To ELIXIR-UK members', 'v': f"{sym}{round(r['share']):,}"})
         if 'Leading' in r['tags']:
             facts.append({'k': 'Role', 'v': 'Led or coordinated by ELIXIR-UK'})
         def funder_page(u):
