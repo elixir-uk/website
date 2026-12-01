@@ -446,6 +446,8 @@ class Views:
             facts.append({'k': 'Type', 'v': ' · '.join(x for x in r['tags'] if x not in HIDDEN_PROJECT_TAGS)})
         if kind == 'projects' and r.get('funder'):
             facts.append({'k': 'Funded by', 'v': r['funder']})
+        if kind == 'projects' and r.get('programme'):
+            facts.append({'k': 'Programme', 'v': r['programme']})
         if 'Leading' in r['tags']:
             facts.append({'k': 'Role', 'v': 'Led or coordinated by ELIXIR-UK'})
         art = HOME['areaIllustrations'].get(r['slug']) if kind == 'area' else None
@@ -492,34 +494,40 @@ class Views:
                         'years': year(r['start']) + (f"–{year(r['end'])}" if r['end'] and year(r['end']) != year(r['start']) else ''),
                         'members': ', '.join(names[:5]) + (f' and {len(names) - 5} more' if len(names) > 5 else ''),
                         # for the filters on the page
-                        'member_slugs': ' '.join(ms), 'from': r['start'].year if r['start'] else '',
-                        'to': (r['end'] or r['start']).year if (r['end'] or r['start']) else '', 'funder': r.get('funder') or '',
+                        'member_slugs': ' '.join(ms), 'funders': '|'.join(r.get('funders') or []), 'programme': r.get('programme') or '',
                         # exact dates for current/past and the timeline; no end date means it runs to the end of its start year
                         'start': r['start'].isoformat() if r['start'] else '',
                         'end': (r['end'] or dt.date(r['start'].year, 12, 31)).isoformat() if r['start'] else (r['end'].isoformat() if r['end'] else '')}
+            EUROPEAN = {'European Commission', 'EOSC (cascade funding)', 'IMI'}
             def kind_of(r):
-                if 'National Project' in r['tags']:
-                    return 'national'
-                if 'EU project' in r['tags']:
+                # The group follows the funder: ELIXIR's own budget, European funding, or UK funding
+                fs = set(r.get('funders') or [])
+                if 'ELIXIR' in fs:
+                    return 'elixir'
+                if fs & EUROPEAN:
                     return 'european'
-                return 'elixir' if 'ELIXIR Project' in r['tags'] else 'other'
-            def by_funder(rs):
-                # One sub-list per funding agency, biggest first; projects with no funder recorded come last
-                funders = {}
-                for r in rs:
-                    funders.setdefault(r.get('funder') or '', []).append(r)
-                order = sorted(funders, key=lambda f: (f == '', -len(funders[f]), f.lower()))
-                return [{'title': f or 'Funder not recorded', 'items': [item(r) for r in sorted(funders[f], key=by_start, reverse=True)]} for f in order]
+                return 'national' if fs else 'other'
+            def split_by(key, missing):
+                # One sub-list per funder or programme, biggest first; projects with none recorded come last
+                def go(rs):
+                    subs = {}
+                    for r in rs:
+                        subs.setdefault(key(r) or '', []).append(r)
+                    order = sorted(subs, key=lambda f: (f == '', -len(subs[f]), f.lower()))
+                    return [{'title': f or missing, 'items': [item(r) for r in sorted(subs[f], key=by_start, reverse=True)]} for f in order]
+                return go
+            by_funder = split_by(lambda r: r.get('funder'), 'Funder not recorded')
+            by_programme = split_by(lambda r: r.get('programme'), 'Programme not recorded')
             whole = lambda rs: [{'title': '', 'items': [item(r) for r in sorted(rs, key=by_start, reverse=True)]}]
             groups = [('national', 'National projects', 'UK projects with ELIXIR-UK members, by the agency that funds them.', by_funder),
-                      ('european', 'European projects', 'European projects with ELIXIR-UK members as partners, by the programme that funds them.', by_funder),
-                      ('other', 'Other projects', 'Projects funded another way.', whole),
-                      ('elixir', 'ELIXIR internal projects', 'Paid for from ELIXIR’s own budget, such as Commissioned Services.', whole)]
+                      ('european', 'European projects', 'European projects with ELIXIR-UK members as partners, by the programme that funds them.', by_programme),
+                      ('other', 'Other projects', 'Projects with no funder recorded yet.', whole),
+                      ('elixir', 'ELIXIR internal projects', 'Paid for from ELIXIR’s own budget, such as Commissioned Services.', by_programme)]
             for gid, title, text_, split in groups:
                 rs = [r for r in recs if kind_of(r) == gid]
                 if rs:
                     out['project_groups'].append({'id': gid, 'title': title, 'text': text_, 'n': len(rs), 'subs': split(rs)})
-            # Filter menus: members with projects (most first), years any project runs in (newest first), funders
+            # Filter menus: members with projects, funders and programmes
             items_ = [i for g in out['project_groups'] for s in g['subs'] for i in s['items']]
             counts = {}
             for i in items_:
@@ -527,9 +535,8 @@ class Views:
                     counts[s] = counts.get(s, 0) + 1
             out['filter_members'] = [{'slug': s, 'name': t(self.rec['members'][s]['name']), 'n': n}
                                      for s, n in sorted(counts.items(), key=lambda x: plain(self.rec['members'][x[0]]['name']).lower())]
-            ys = {y for i in items_ if i['from'] != '' for y in range(i['from'], i['to'] + 1)}
-            out['filter_years'] = sorted(ys, reverse=True)
-            out['filter_funders'] = sorted({i['funder'] for i in items_ if i['funder']}, key=str.lower)
+            out['filter_funders'] = sorted({f for i in items_ for f in i['funders'].split('|') if f}, key=str.lower)
+            out['filter_programmes'] = sorted({i['programme'] for i in items_ if i['programme']}, key=str.lower)
         return out
 
     def services_index(self):

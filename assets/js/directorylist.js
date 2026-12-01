@@ -40,7 +40,7 @@ chips.forEach((ch) => ch.addEventListener("click", () => {
 }));
 if (items.length) apply(decodeURIComponent(location.hash.slice(1)));
 
-// Projects: filter by search text, member organisation, current or past, year and funder, and show the result
+// Projects: filter by search text, member organisation, current or past, funder and programme, and show the result
 // as a list or a timeline. Groups and funder headings with nothing left are hidden. The choices are kept in the
 // address (?member=…&when=current&view=timeline) so a view can be shared.
 // Search ignores accents and case: "lopez" finds López
@@ -55,7 +55,7 @@ if (pf) {
   const resetBtn = pf.querySelector("[data-pfilter-reset]");
   const emptyEl = document.querySelector("[data-pfilter-empty]");
   const viewBtns = [...pf.querySelectorAll("[data-pview]")];
-  const fields = ["q", "member", "when", "year", "funder"].map((n) => pf.elements.namedItem(n)).filter(Boolean);
+  const fields = ["q", "member", "when", "funder", "programme"].map((n) => pf.elements.namedItem(n)).filter(Boolean);
   const today = new Date();
   const day = (s) => (s ? new Date(`${s}T00:00:00`) : null);
   const info = new Map(rows.map((r) => [r, {
@@ -135,15 +135,14 @@ if (pf) {
   const run = () => {
     const v = Object.fromEntries(fields.map((f) => [f.name, f.value.trim()]));
     const q = fold(v.q || "");
-    const year = Number(v.year) || 0;
     const shown = [];
     rows.forEach((r) => {
       const i = info.get(r);
       const ok = (!q || i.text.includes(q))
         && (!v.member || r.dataset.members.split(" ").includes(v.member))
         && (!v.when || when(i) === v.when)
-        && (!year || (Number(r.dataset.from) <= year && year <= Number(r.dataset.to)))
-        && (!v.funder || r.dataset.funder === v.funder);
+        && (!v.funder || r.dataset.funders.split("|").includes(v.funder))
+        && (!v.programme || r.dataset.programme === v.programme);
       r.hidden = !ok;
       if (ok) shown.push(r);
     });
