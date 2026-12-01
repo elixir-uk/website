@@ -1,6 +1,7 @@
 ---
 title: "FAIR Data Accelerator Pilot: addressing social and cultural barriers to data sharing "
-start: 2024-12-03
+start: "2024-12-03 11:00"
+end: "2024-12-03 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,8 +10,6 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 venue: "online"
 recording: "https://youtu.be/aakc1EpylEs"

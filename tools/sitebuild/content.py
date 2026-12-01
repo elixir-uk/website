@@ -58,6 +58,23 @@ class Check:
             REPORT.error(self.where, f'"{key}" should be a date such as 2026-11-25, not "{v}"')
             return None
 
+    def moment(self, key, required=False):
+        """A start or end as a date plus an optional time: '2026-11-25 10:00' or '2026-11-25'."""
+        v = self.data.get(key)
+        if isinstance(v, dt.datetime):
+            return v.date(), f'{v:%H:%M}'
+        text = '' if v is None else str(v).strip()
+        m = re.match(r'^(\d{4}-\d{2}-\d{2})(?:[ T](\d{1,2}:\d{2}))?', text)
+        if not text:
+            if required:
+                REPORT.error(self.where, f'"{key}" is required (a date and time such as 2026-11-25 10:00)')
+            return None, None
+        if not m:
+            REPORT.error(self.where, f'"{key}" should be a date and time such as 2026-11-25 10:00, not "{text}"')
+            return None, None
+        tm = m.group(2)
+        return to_date(m.group(1)), (tm.zfill(5) if tm else None)
+
     def timezone(self, key):
         """A named time zone such as Europe/Paris; UK time when left out."""
         v = str(self.data.get(key) or 'Europe/London').strip()
@@ -185,15 +202,23 @@ def load_events():
         if data is None:
             continue
         c = Check(f.relative_to(ROOT), data)
-        start = c.date('start', required=True) or dt.date(1970, 1, 1)
-        end = c.date('end')
+        # Start and end are each a date and a time ('2026-11-25 10:00'), as in WordPress. "All day" events have
+        # dates only. Older files with separate startTime/endTime still read correctly.
+        start, start_time = c.moment('start', required=True)
+        end, end_time = c.moment('end')
+        start = start or dt.date(1970, 1, 1)
+        all_day = bool(data.get('allDay'))
+        start_time = None if all_day else (start_time or c.time('startTime'))
+        end_time = None if all_day else (end_time or c.time('endTime'))
+        if end == start:
+            end = None
         if end and end < start:
             REPORT.error(c.where, f'"end" ({end}) is before "start" ({start})')
         out.append({
             'slug': f.stem, 'file': str(f.relative_to(ROOT)), 'body': body,
             'title': c.text('title', required=True),
             'start': start, 'end': end,
-            'startTime': c.time('startTime'), 'endTime': c.time('endTime'), 'timezone': c.timezone('timezone'),
+            'startTime': start_time, 'endTime': end_time, 'timezone': c.timezone('timezone'),
             'type': c.text('type', required=True, default='Event'),
             'format': c.choice('format', ['online', 'in-person', 'hybrid'], 'online'),
             'status': c.choice('status', ['scheduled', 'rescheduled', 'cancelled'], 'scheduled'),

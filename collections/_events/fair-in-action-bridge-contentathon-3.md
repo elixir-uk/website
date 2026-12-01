@@ -1,6 +1,6 @@
 ---
 title: "FAIR-in-action Bridge: how to communicate and advocate FAIR (Contentathon #3)"
-start: 2026-07-01
+start: "2026-07-01 10:00"
 type: "Hackathon"
 online: true
 format: online
@@ -10,9 +10,7 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 programme: "https://docs.google.com/document/d/1jiTMGtxPMU_JHEe_32_ty2drT72Ip4InP0TgEAuAlgo/edit?tab=t.8u9k94fr7rt6"
-end: 2026-07-01
-startTime: "10:00"
-endTime: "15:30"
+end: "2026-07-01 15:30"
 timezone: Europe/London
 registration: "https://forms.clickup.com/20526645/f/kjdhn-17852/WRBL9B39JQEWP02HAP"
 image: "https://elixiruknode.org/wp-content/uploads/2024/04/illustration-isometrics-mechanisms-like-extending-hand-join.svg"

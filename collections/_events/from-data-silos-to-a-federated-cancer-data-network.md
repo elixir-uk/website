@@ -1,6 +1,7 @@
 ---
 title: "From data silos to a federated cancer data network "
-start: 2026-03-18
+start: "2026-03-18 11:00"
+end: "2026-03-18 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -10,8 +11,6 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 venue: "Online"
 recording: "https://youtu.be/HjB6yMy5EmI"

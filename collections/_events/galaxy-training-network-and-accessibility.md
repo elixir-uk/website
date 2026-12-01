@@ -1,6 +1,7 @@
 ---
 title: "Galaxy Training Network and accessibility"
-start: 2023-06-12
+start: "2023-06-12 14:00"
+end: "2023-06-12 15:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,8 +10,6 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-startTime: "14:00"
-endTime: "15:00"
 timezone: Europe/London
 registration: "https://elixiruknode.org/activities/uk-training-club/"
 recording: "https://youtu.be/drBPGeXfR6Y"

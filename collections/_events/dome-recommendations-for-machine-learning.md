@@ -1,6 +1,7 @@
 ---
 title: "DOME recommendations for reporting machine learning–based analyses"
-start: 2024-01-24
+start: "2024-01-24 14:00"
+end: "2024-01-24 15:00"
 type: "Community Call"
 online: true
 format: online
@@ -10,8 +11,6 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [18652]
-startTime: "14:00"
-endTime: "15:00"
 timezone: Europe/London
 venue: "online"
 slides: "https://docs.google.com/presentation/d/1JDyxBqmbZe-ox0ODi19ugYnCAMjnTSWkn2btbTOFBYs/edit?usp=sharing"

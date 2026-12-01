@@ -1,6 +1,7 @@
 ---
 title: "Elevenses and data love stories"
-start: 2025-02-04
+start: "2025-02-04 11:00"
+end: "2025-02-04 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -10,8 +11,6 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [18649, 23404, 23401]
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 recording: "https://youtu.be/NIwDsWKpztA"
 image: "https://elixiruknode.org/wp-content/uploads/2025/01/banner-valentines-love.jpg"

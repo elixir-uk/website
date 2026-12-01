@@ -1,6 +1,7 @@
 ---
 title: "Co-creating a proposal for an ELIXIR Staff Exchange"
-start: 2025-11-24
+start: "2025-11-24 14:00"
+end: "2025-11-24 15:00"
 type: "Community Call"
 online: true
 format: online
@@ -11,8 +12,6 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [18755]
-startTime: "14:00"
-endTime: "15:00"
 timezone: Europe/London
 venue: "online"
 image: "https://elixiruknode.org/wp-content/uploads/2025/11/2025-elixir-uk-all-hands-15.webp"

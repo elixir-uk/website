@@ -1,6 +1,6 @@
 ---
 title: "2023 ELIXIR-UK All Hands"
-start: 2023-11-07
+start: "2023-11-07 09:00"
 type: "Conference"
 online: false
 format: in-person
@@ -11,9 +11,7 @@ status: scheduled
 country: "UK"
 programme: "https://www.earlham.ac.uk/events/elixir-uk-all-hands-2023"
 speakerIds: [18640]
-end: 2023-11-08
-startTime: "09:00"
-endTime: "17:00"
+end: "2023-11-08 17:00"
 timezone: Europe/London
 registration: "https://na.eventscloud.com/ereg/newreg.php?eventid=759164"
 image: "https://elixiruknode.org/wp-content/uploads/2024/02/all-hands-2023-group.webp"

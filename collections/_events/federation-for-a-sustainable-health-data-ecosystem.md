@@ -1,6 +1,6 @@
 ---
 title: "Federation for a sustainable health data ecosystem"
-start: 2026-04-15
+start: "2026-04-15 11:00"
 type: "Community Call"
 online: true
 format: online
@@ -10,9 +10,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-end: 2026-04-15
-startTime: "11:00"
-endTime: "12:00"
+end: "2026-04-15 12:00"
 timezone: Europe/London
 venue: "Online"
 recording: "https://youtu.be/274VBvOgrGQ"

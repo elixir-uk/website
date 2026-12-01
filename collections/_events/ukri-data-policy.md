@@ -1,6 +1,7 @@
 ---
 title: "The future UKRI Research Data Policy and its implications for the biosciences"
-start: 2025-12-02
+start: "2025-12-02 11:00"
+end: "2025-12-02 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,8 +10,6 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 venue: "Online"
 recording: "https://youtu.be/9US10UKxzJs"

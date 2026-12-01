@@ -1,6 +1,6 @@
 ---
 title: "ELIXIR training lesson template"
-start: 2024-06-03
+start: "2024-06-03 14:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,9 +9,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-end: 2024-06-03
-startTime: "14:00"
-endTime: "15:00"
+end: "2024-06-03 15:00"
 timezone: Europe/London
 registration: "https://elixiruknode.org/activities/uk-training-club/"
 image: "https://elixiruknode.org/wp-content/uploads/2024/10/banner-e-learning-laptop.webp"

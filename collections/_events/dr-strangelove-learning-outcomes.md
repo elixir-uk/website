@@ -1,6 +1,7 @@
 ---
 title: "Dr Strangelove or: how I learned to stop worrying and love the learning outcome"
-start: 2025-10-27
+start: "2025-10-27 14:00"
+end: "2025-10-27 15:00"
 type: "Community Call"
 online: true
 format: online
@@ -11,8 +12,6 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [23634]
-startTime: "14:00"
-endTime: "15:00"
 timezone: Europe/London
 venue: "Online"
 recording: "https://youtu.be/nFYztmRMUD0"

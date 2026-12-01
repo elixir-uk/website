@@ -1,6 +1,6 @@
 ---
 title: "How FAIRsharing helps you enable FAIR: focus on standards, repositories and policies"
-start: 2024-06-27
+start: "2024-06-27 12:00"
 type: "Short course"
 online: true
 format: online
@@ -10,9 +10,7 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [18620]
-end: 2024-06-27
-startTime: "12:00"
-endTime: "13:30"
+end: "2024-06-27 13:30"
 timezone: Europe/London
 registration: "https://us02web.zoom.us/meeting/register/tZMsdeiorjsjHNYkNVMlj9zMZ7-L2E02VDr3"
 image: "https://elixiruknode.org/wp-content/uploads/2024/05/banner-connections-2.webp"

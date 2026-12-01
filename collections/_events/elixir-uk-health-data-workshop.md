@@ -1,6 +1,6 @@
 ---
 title: "ELIXIR-UK health data workshop"
-start: 2021-06-21
+start: "2021-06-21 11:00"
 type: "Workshop"
 online: false
 format: in-person
@@ -10,9 +10,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 speakerIds: [18652, 18789, 18616, 18618, 18640, 18756]
-end: 2021-06-21
-startTime: "11:00"
-endTime: "17:00"
+end: "2021-06-21 17:00"
 timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-training-online.webp"
 related:

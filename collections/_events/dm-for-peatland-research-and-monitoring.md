@@ -1,6 +1,6 @@
 ---
 title: "Introduction to data management for peatland research and monitoring"
-start: 2024-06-06
+start: "2024-06-06 11:00"
 type: "Workshop"
 online: true
 format: online
@@ -10,9 +10,7 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [18603, 18656]
-end: 2024-06-06
-startTime: "11:00"
-endTime: "13:00"
+end: "2024-06-06 13:00"
 timezone: Europe/London
 registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZYkcuGppjksHNMfeAEfY7Ut1pPPczA7nLMx"
 image: "https://elixiruknode.org/wp-content/uploads/2024/05/banner-peatland-landscape-scaled.webp"

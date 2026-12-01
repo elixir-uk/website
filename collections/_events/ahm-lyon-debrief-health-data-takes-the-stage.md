@@ -1,6 +1,6 @@
 ---
 title: "AHM Lyon debrief: health data takes the stage"
-start: 2026-06-24
+start: "2026-06-24 11:00"
 type: "Community Call"
 online: true
 format: online
@@ -11,9 +11,7 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [18652, 18663, 18624]
-end: 2026-06-24
-startTime: "11:00"
-endTime: "12:00"
+end: "2026-06-24 12:00"
 timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-workshop-collaboration.webp"
 related:

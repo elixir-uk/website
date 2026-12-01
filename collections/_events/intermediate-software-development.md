@@ -1,6 +1,6 @@
 ---
 title: "Intermediate software development"
-start: 2024-05-20
+start: "2024-05-20 09:00"
 type: "Workshop"
 online: false
 format: in-person
@@ -12,9 +12,7 @@ street: "Richmond Rd"
 postcode: "BD7 1DP"
 country: "UK"
 speakerIds: [18644, 18621, 18656, 18619]
-end: 2024-05-24
-startTime: "09:00"
-endTime: "15:00"
+end: "2024-05-24 15:00"
 timezone: Europe/London
 venue: "University of Bradford"
 locality: "Bradford"

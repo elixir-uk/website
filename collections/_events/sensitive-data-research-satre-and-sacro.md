@@ -1,6 +1,6 @@
 ---
 title: "Standardising and safeguarding sensitive-data research: SATRE and SACRO"
-start: 2026-07-21
+start: "2026-07-21 10:00"
 type: "Community Call"
 online: true
 format: online
@@ -10,9 +10,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-end: 2026-07-21
-startTime: "10:00"
-endTime: "11:00"
+end: "2026-07-21 11:00"
 timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2026/04/banner-digital-societ-human-data-1.webp"
 related:

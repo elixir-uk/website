@@ -1,6 +1,6 @@
 ---
 title: "REMBI – Recommended Metadata for Biological Images"
-start: 2024-04-25
+start: "2024-04-25 12:00"
 type: "Short course"
 online: true
 format: online
@@ -10,9 +10,7 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [18658, 21711, 18656]
-end: 2024-04-25
-startTime: "12:00"
-endTime: "13:00"
+end: "2024-04-25 13:00"
 timezone: Europe/London
 registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZwrf-GqrzsrHNzSLNk7SVaab9xEirfitdRu"
 image: "https://elixiruknode.org/wp-content/uploads/2024/04/engineer-programming-the-machine-in-factory-with-l-2023-11-27-05-31-49-utc.webp"

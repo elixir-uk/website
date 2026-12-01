@@ -1,6 +1,7 @@
 ---
 title: "Summer drop-in session with the Human Data Community"
-start: 2025-08-20
+start: "2025-08-20 11:00"
+end: "2025-08-20 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -10,8 +11,6 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [18652, 18663]
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 venue: "Online"
 image: "https://elixiruknode.org/wp-content/uploads/2025/07/banner-hello-hi-orange.jpg"

@@ -1,6 +1,6 @@
 ---
 title: "FAIR-in-action Bridge: scoping the playbooks (Contentathon #1)"
-start: 2026-05-12
+start: "2026-05-12 10:00"
 type: "Hackathon"
 online: true
 format: online
@@ -9,9 +9,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-end: 2026-05-12
-startTime: "10:00"
-endTime: "12:00"
+end: "2026-05-12 12:00"
 timezone: Europe/London
 registration: "https://forms.clickup.com/20526645/f/kjdhn-17852/WRBL9B39JQEWP02HAP"
 image: "https://elixiruknode.org/wp-content/uploads/2025/06/banner-background-geometric.webp"

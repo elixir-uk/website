@@ -1,6 +1,7 @@
 ---
 title: "The ELIXIR-GOBLET Train-the-Trainer: programme and courses"
-start: 2024-11-25
+start: "2024-11-25 14:00"
+end: "2024-11-25 15:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,8 +10,6 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-startTime: "14:00"
-endTime: "15:00"
 timezone: Europe/London
 venue: "Online"
 registration: "https://elixiruknode.org/activities/uk-training-club/"

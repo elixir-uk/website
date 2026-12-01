@@ -1,6 +1,7 @@
 ---
 title: "BBSRC and MRC: funders’ perspectives"
-start: 2024-06-27
+start: "2024-06-27 15:00"
+end: "2024-06-27 16:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,8 +10,6 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-startTime: "15:00"
-endTime: "16:00"
 timezone: Europe/London
 registration: "https://elixiruknode.org/activities/uk-human-data-community/"
 image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-microphone.webp"

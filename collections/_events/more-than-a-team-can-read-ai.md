@@ -1,6 +1,6 @@
 ---
 title: "More than a team can read: AI as infrastructure for large-scale data"
-start: 2026-11-03
+start: "2026-11-03 11:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,9 +9,7 @@ standfirst: "When data outgrows what a human team can process, AI can turn unstr
 cost: 0
 currency: "GBP"
 status: scheduled
-end: 2026-11-03
-startTime: "11:00"
-endTime: "12:00"
+end: "2026-11-03 12:00"
 timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2026/10/photo-futuristic-technology-abstract-tunnel0-ai.webp"
 related:

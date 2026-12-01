@@ -1,6 +1,7 @@
 ---
 title: "Orwellian writing: training and the English language"
-start: 2026-01-26
+start: "2026-01-26 14:00"
+end: "2026-01-26 15:00"
 type: "Community Call"
 online: true
 format: online
@@ -11,8 +12,6 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [23634]
-startTime: "14:00"
-endTime: "15:00"
 timezone: Europe/London
 venue: "online"
 recording: "https://youtu.be/y9pE7DhqWqQ"

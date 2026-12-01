@@ -97,10 +97,9 @@ collections:
     sortable_fields: [start, title]
     fields:
       - { label: Title, name: title, widget: string }
-      - { label: Start date, name: start, widget: datetime, format: YYYY-MM-DD, date_format: YYYY-MM-DD, time_format: false }
-      - { label: End date, name: end, widget: datetime, format: YYYY-MM-DD, date_format: YYYY-MM-DD, time_format: false, required: false, hint: "Only for events over several days" }
-      - { label: Start time, name: startTime, widget: string, required: false, pattern: ['^([01]\d|2[0-3]):[0-5]\d$', "24-hour, as the clock reads where the event happens, e.g. 14:00"] }
-      - { label: End time, name: endTime, widget: string, required: false, pattern: ['^([01]\d|2[0-3]):[0-5]\d$', "24-hour, as the clock reads where the event happens, e.g. 15:30"] }
+      - { label: Start, name: start, widget: datetime, format: "YYYY-MM-DD HH:mm", date_format: "D MMMM YYYY", time_format: "HH:mm", hint: "Date and time the event starts, as the clock reads where it happens (24-hour)" }
+      - { label: End, name: end, widget: datetime, format: "YYYY-MM-DD HH:mm", date_format: "D MMMM YYYY", time_format: "HH:mm", required: false, hint: "Date and time it ends – a later date for events over several days" }
+      - { label: All day, name: allDay, widget: boolean, required: false, default: false, hint: "Tick only when there are no set times; the times above are then ignored" }
       - { label: Time zone, name: timezone, widget: select, required: false, default: Europe/London, hint: "Where the times above are clock times. Leave as UK for online events run from the UK. Summer time is worked out from the date.", options: [{ label: "UK and Ireland (GMT/BST)", value: Europe/London }, { label: "Portugal (WET/WEST)", value: Europe/Lisbon }, { label: "Central Europe – e.g. France, Germany, Spain, Italy, Netherlands, Sweden (CET/CEST)", value: Europe/Paris }, { label: "Eastern Europe – e.g. Finland, Greece, Estonia (EET/EEST)", value: Europe/Helsinki }, { label: "US Eastern (ET)", value: America/New_York }, { label: "US Pacific (PT)", value: America/Los_Angeles }, { label: "Universal time (UTC)", value: UTC }] }
       - { label: Type, name: type, widget: select, options: [Community Call, Workshop, Webinar, Conference, Short course, Hackathon, Meeting], hint: "Community Calls of a Club show 'Join the Club' as the way to take part" }
       - { label: Format, name: format, widget: select, options: [{ label: Online, value: online }, { label: In person, value: in-person }, { label: Hybrid, value: hybrid }], default: online }

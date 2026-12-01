@@ -1,6 +1,7 @@
 ---
 title: "'Driven by impact' online workshop"
-start: 2025-07-02
+start: "2025-07-02 10:00"
+end: "2025-07-02 12:30"
 type: "Workshop"
 online: true
 format: online
@@ -10,8 +11,6 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [18755, 18756]
-startTime: "10:00"
-endTime: "12:30"
 timezone: Europe/London
 venue: "UK"
 registration: "https://elixir-europe-org.zoom.us/meeting/register/C3qZCHJkRcmlO219tInYXA"

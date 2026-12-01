@@ -1,8 +1,7 @@
 ---
 title: "How FAIR is Bioconductor? Testing its data from publication to reuse"
-start: 2026-12-01
-startTime: "10:00"
-endTime: "12:00"
+start: "2026-12-01 10:00"
+end: "2026-12-01 12:00"
 timezone: Europe/London
 type: "Community Call"
 online: true

@@ -123,7 +123,27 @@ def date_parts(d):
     }
 
 
-def event_time(d, start, end='', zone='Europe/London'):
+def date_span(start, end=None):
+    """An event's dates for date blocks and lines of text, as one span when it runs over several days:
+    day '25–26', month 'Nov', long '25–26 November 2026', short '25–26 Nov 2026'. Single days are unchanged."""
+    p = date_parts(start)
+    if not end or end == start:
+        return p
+    q = date_parts(end)
+    if start.year != end.year:
+        long, short = f"{p['long']} – {q['long']}", f"{p['short']} – {q['short']}"
+        day, month = f"{start.day}–{end.day}", f"{start:%b}–{end:%b}"
+    elif start.month != end.month:
+        long, short = f"{start.day} {start:%B} – {end.day} {end:%B %Y}", f"{start.day} {start:%b} – {end.day} {end:%b %Y}"
+        day, month = f"{start.day}–{end.day}", f"{start:%b}–{end:%b}"
+    else:
+        long, short = f"{start.day}–{end.day} {end:%B %Y}", f"{start.day}–{end.day} {end:%b %Y}"
+        day, month = f"{start.day}–{end.day}", f"{start:%b}"
+    return {**p, 'day': day, 'month': month, 'long': long, 'short': short, 'full': long,
+            'weekday': f"{start:%a}–{end:%a}", 'year': str(end.year) if start.year == end.year else f"{start.year}–{end.year}"}
+
+
+def event_time(d, start, end='', zone='Europe/London', end_date=None):
     """An event's time as people at the Node write it: '10:00 AM GMT' or '2:00 – 3:30 PM BST', in the event's own
     time zone (CET for a meeting in Lyon). GMT or BST, CET or CEST, is taken from the date. Wrapped in <time> with the exact moment, so the page can add the visitor's own time if they
     are outside the UK (assets/js/base.js)."""
@@ -143,9 +163,13 @@ def event_time(d, start, end='', zone='Europe/London'):
     text = clock(a)
     attrs = f'datetime="{a.isoformat()}"'
     if end:
-        b = at(end)
-        same = (a.hour < 12) == (b.hour < 12)
-        text = f"{clock(a, not same)} – {clock(b)}"
+        b = at(end) if not end_date or end_date == d else dt.datetime(end_date.year, end_date.month, end_date.day,
+                                                                       *(int(x) for x in end.split(':')[:2]), tzinfo=london)
+        if b.date() != a.date():                       # runs over several days: say which day each time is on
+            text = f"{clock(a)} on {a.day} {a:%b} – {clock(b)} on {b.day} {b:%b}"
+        else:
+            same = (a.hour < 12) == (b.hour < 12)
+            text = f"{clock(a, not same)} – {clock(b)}"
         attrs += f' data-end="{b.isoformat()}"'
     return f'<time class="t-local" {attrs}>{text} {label}</time>'
 

@@ -1,6 +1,6 @@
 ---
 title: "Data horror stories: what core facilities see when FAIR goes wrong"
-start: 2026-10-06
+start: "2026-10-06 11:00"
 type: "Community Call"
 online: true
 format: online
@@ -10,9 +10,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 speakerIds: [22889, 24932]
-end: 2026-10-06
-startTime: "11:00"
-endTime: "12:00"
+end: "2026-10-06 12:00"
 timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2026/09/banner-spooky-halloween-night-with-tombstone-and-moon.webp"
 related:

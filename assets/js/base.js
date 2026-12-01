@@ -48,7 +48,11 @@ document.querySelectorAll("[data-wp-tabs]").forEach((box) => {
     const end = t.dataset.end;
     const local = document.createElement("span");
     local.className = "t-local__mine";
-    local.textContent = ` (${clock(start)}${end ? " – " + clock(end) : ""} your time)`;
+    const day = (d) => new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: zone });
+    const multi = end && day(start) !== day(end);
+    local.textContent = multi
+      ? ` (${clock(start)} on ${day(start)} – ${clock(end)} on ${day(end)} your time)`
+      : ` (${clock(start)}${end ? " – " + clock(end) : ""} your time)`;
     t.after(local);
   });
 }

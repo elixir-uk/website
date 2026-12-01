@@ -1,6 +1,7 @@
 ---
 title: "Human Data Community – 2026 priorities, partnerships and funding"
-start: 2026-01-21
+start: "2026-01-21 11:30"
+end: "2026-01-21 12:30"
 type: "Community Call"
 online: true
 format: online
@@ -9,8 +10,6 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-startTime: "11:30"
-endTime: "12:30"
 timezone: Europe/London
 venue: "Online"
 image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-connections-multiple.webp"

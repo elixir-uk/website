@@ -9,7 +9,7 @@ import re
 import urllib.parse
 from zoneinfo import ZoneInfo
 
-from .common import BASEURL, DATA, KINDS, TODAY, UK, date_parts, event_time, first_sentence, load_json, needs_stop, plain, slugify, surname_key, t
+from .common import BASEURL, DATA, KINDS, TODAY, UK, date_parts, date_span, event_time, first_sentence, load_json, needs_stop, plain, slugify, surname_key, t
 from .graph import LABELS, TAB_ORDER
 from .images import local_asset
 from .people import is_current
@@ -117,7 +117,7 @@ class Views:
             if not e:
                 return None
             return {'kind': kind, 'style': 'event', 'href': self.href('events', slug), 'title': t(e['title']), 'image': None, 'initials': '',
-                    'date': date_parts(e['start']), 'meta': t(f"{e['type']} · {'Hybrid' if e['format'] == 'hybrid' else 'Online' if e['format'] == 'online' else e['locality'] or 'In person'}"), 'text': None}
+                    'date': date_span(e['start'], e['end']), 'meta': t(f"{e['type']} · {'Hybrid' if e['format'] == 'hybrid' else 'Online' if e['format'] == 'online' else e['locality'] or 'In person'}"), 'text': None}
         if kind == 'people':
             p = self.people_by.get(slug)
             if not p or not is_current(p):
@@ -245,7 +245,7 @@ class Views:
             }, 'section_hrefs': [h for h in hrefs if h != '/']})
         return {
             'items': items,
-            'next_events': [{'href': self.href('events', e['slug']), 'day': str(e['start'].day), 'month': f"{e['start']:%b}", 'type': t(e['type']),
+            'next_events': [{'href': self.href('events', e['slug']), 'day': date_span(e['start'], e['end'])['day'], 'month': date_span(e['start'], e['end'])['month'], 'type': t(e['type']),
                              'format': {'in-person': 'In person', 'hybrid': 'Hybrid'}.get(e['format'], 'Online'), 'title': t(e['title'])} for e in self.upcoming[:3]],
             'latest': [{'href': self.href('news', n['slug']), 'image': self.img.get(n['image'], 'photo'), 'category': t(n['category']),
                         'date': date_parts(n['date'])['long'], 'title': t(n['title'])} for n in self.news_sorted[:3]],
@@ -276,7 +276,7 @@ class Views:
             'leads': [{'href': f"/activities/{a['slug']}/", 'name': t(a['name']), 'icon': self.icon(a), 'kind': 'ELIXIR-UK Club' if 'Club' in a['tags'] else 'ELIXIR Community'} for a in leads],
             'leads_abroad': sum(1 for a in leads if 'Club' not in a['tags']),
             'news': news,
-            'upcoming': [{'href': self.href('events', e['slug']), 'day': str(e['start'].day), 'month': f"{e['start']:%b}", 'type': t(e['type']) + (' · Online' if e['format'] == 'online' else ''), 'title': t(e['title'])} for e in self.upcoming[:4]],
+            'upcoming': [{'href': self.href('events', e['slug']), 'day': date_span(e['start'], e['end'])['day'], 'month': date_span(e['start'], e['end'])['month'], 'type': t(e['type']) + (' · Online' if e['format'] == 'online' else ''), 'title': t(e['title'])} for e in self.upcoming[:4]],
             'services_count': len(services),
             'services': [{'href': self.href('services', s['slug']), 'name': t(s['name']), 'logo': self.img.get(s['logo'], 'logo')} for s in services if s['logo']][:15],
             'jsonld': {'@context': 'https://schema.org', '@type': 'Organization', 'name': 'ELIXIR-UK', 'url': 'https://elixiruknode.org',
@@ -354,7 +354,7 @@ class Views:
         nxt = upcoming[0] if upcoming and not closed else None
         call = nxt and nxt['type'] == 'Community Call'
         lead_ids = {p['id'] for p in leads}
-        ev = lambda e: {'href': self.href('events', e['slug']), 'date': date_parts(e['start'])['short'], 'title': t(e['title']),
+        ev = lambda e: {'href': self.href('events', e['slug']), 'date': date_span(e['start'], e['end'])['short'], 'title': t(e['title']),
                         'meta': fmt_where(e) + (f" · {event_time(e['start'], e['startTime'], '', e.get('timezone'))}" if e['startTime'] else ''), 'recording': bool(e['recording'])}
         return {
             'name': t(r['name']), 'stop': needs_stop(r['name']), 'club': club, 'fellowship': fellowship,
@@ -368,7 +368,7 @@ class Views:
             'website': r['website'] if r['website'] and 'elixiruknode.org' not in r['website'] else None,
             'icon': self.icon(r),
             'next': nxt and {'href': self.href('events', nxt['slug']), 'label': 'Next call' if call else 'Next event',
-                             'when': date_parts(nxt['start'])['long'] + (f", {event_time(nxt['start'], nxt['startTime'], '', nxt.get('timezone'))}" if nxt['startTime'] else ''),
+                             'when': date_span(nxt['start'], nxt['end'])['long'] + (f", {event_time(nxt['start'], nxt['startTime'], '', nxt.get('timezone'))}" if nxt['startTime'] else ''),
                              'title': t(nxt['title']), 'go': 'Join in' if call else 'Register'},
             'fellows': [{**self.person(p), 'badge': 'Lead' if p['id'] in lead_ids else None} for p in leads + [o for o in others if o['id'] not in lead_ids]] if fellowship else [],
             'body': r['body'] or f"<p>{t(r['summary'])}</p>",
@@ -652,10 +652,10 @@ class Views:
         for e in past:
             if not years or years[-1]['year'] != e['start'].year:
                 years.append({'year': e['start'].year, 'items': []})
-            years[-1]['items'].append({'href': self.href('events', e['slug']), 'day': str(e['start'].day), 'month': f"{e['start']:%b}", 'title': t(e['title']),
+            years[-1]['items'].append({'href': self.href('events', e['slug']), 'day': date_span(e['start'], e['end'])['day'], 'month': date_span(e['start'], e['end'])['month'], 'title': t(e['title']),
                                        'type': t(e['type']), 'type_slug': slugify(e['type']), 'where': fmt_where(e), 'recording': bool(e['recording']), 'slides': bool(e['slides'])})
         return {
-            'upcoming': [{'href': self.href('events', e['slug']), 'month': f"{e['start']:%b}", 'day': str(e['start'].day), 'weekday': f"{e['start']:%a}",
+            'upcoming': [{'href': self.href('events', e['slug']), 'month': date_span(e['start'], e['end'])['month'], 'day': date_span(e['start'], e['end'])['day'], 'weekday': date_span(e['start'], e['end'])['weekday'],
                           'type': t(e['type']), 'title': t(e['title']), 'where': fmt_where(e) + (f" · {event_time(e['start'], e['startTime'], '', e.get('timezone'))}" if e['startTime'] else '')} for e in up],
             'past_count': len(past), 'types': [{'name': k, 'slug': slugify(k), 'n': v} for k, v in sorted(types.items(), key=lambda x: -x[1])],
             'years': years,
@@ -664,8 +664,8 @@ class Views:
     def event(self, e):
         past = not is_upcoming(e)
         multi = e['end'] and e['end'] != e['start']
-        when = f"{date_parts(e['start'])['long']} – {date_parts(e['end'])['long']}" if multi else date_parts(e['start'])['long']
-        time = event_time(e['start'], e['startTime'], e['endTime'], e.get('timezone')) or None
+        when = date_span(e['start'], e['end'])['long']
+        time = event_time(e['start'], e['startTime'], e['endTime'], e.get('timezone'), e['end']) or None
         formats = {'online': 'Online', 'in-person': 'In person', 'hybrid': 'Hybrid – in person and online'}
         place = ', '.join(x for x in [e['venue'], e['street'], e['locality'], e['postcode']] if x)
         where = None if e['format'] == 'online' else (place or None)
@@ -696,7 +696,7 @@ class Views:
         return {
             'blocks': e['blocks'], 'past': past, 'cancelled': cancelled, 'stop': needs_stop(e['title']), 'image': self.img.get(e['image'], 'photo'),
             'type': t(e['type']), 'type_slug': slugify(e['type']), 'format_label': formats[e['format']], 'online': e['format'] == 'online', 'hybrid': e['format'] == 'hybrid',
-            'month': f"{e['start']:%b}", 'day': str(e['start'].day), 'when': when, 'when_card': when if multi else date_parts(e['start'])['full'],
+            'month': date_span(e['start'], e['end'])['month'], 'day': date_span(e['start'], e['end'])['day'], 'when': when, 'when_card': when if multi else date_parts(e['start'])['full'],
             'time': time, 'where': t(where) if where else None, 'cost': cost,
             'where_card': 'Online' if e['format'] == 'online' else (t(where) + (' and online' if e['format'] == 'hybrid' else '') if where else formats[e['format']]),
             'cta': 'Join in' if call else 'Register', 'calendar': cal, 'join': join, 'standfirst': t(e['standfirst']) or None,

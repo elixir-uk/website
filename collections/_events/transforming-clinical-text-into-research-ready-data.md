@@ -1,6 +1,7 @@
 ---
 title: "Transforming clinical text into research-ready data: opportunities, risks and good practice"
-start: 2025-07-16
+start: "2025-07-16 11:00"
+end: "2025-07-16 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,8 +10,6 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 venue: "UK"
 image: "https://elixiruknode.org/wp-content/uploads/2024/04/stethoscope-on-charts-and-graphs-spreadsheet-paper-2023-11-27-05-31-53-utc.webp"

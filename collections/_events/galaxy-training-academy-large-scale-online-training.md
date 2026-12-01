@@ -1,6 +1,7 @@
 ---
 title: "From large-scale training to BYOD – extending Galaxy training in practice"
-start: 2026-03-23
+start: "2026-03-23 14:00"
+end: "2026-03-23 15:00"
 type: "Community Call"
 online: true
 format: online
@@ -11,8 +12,6 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [24308]
-startTime: "14:00"
-endTime: "15:00"
 timezone: Europe/London
 venue: "Online"
 image: "https://elixiruknode.org/wp-content/uploads/2025/01/banner-education-training.webp"

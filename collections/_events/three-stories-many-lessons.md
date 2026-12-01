@@ -1,6 +1,7 @@
 ---
 title: "Three stories, many lessons"
-start: 2025-05-28
+start: "2025-05-28 11:00"
+end: "2025-05-28 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -10,8 +11,6 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [22889]
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 venue: "Online"
 image: "https://elixiruknode.org/wp-content/uploads/2025/05/banner-sticky-notes-1-2.webp"

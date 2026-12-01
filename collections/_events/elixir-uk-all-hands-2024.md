@@ -1,6 +1,6 @@
 ---
 title: ELIXIR-UK All Hands 2024
-start: 2024-11-19
+start: "2024-11-19 09:00"
 type: Conference
 online: false
 format: in-person
@@ -25,9 +25,7 @@ speakerIds:
 - 18871
 - 18617
 - 23773
-end: 2024-11-20
-startTime: "09:00"
-endTime: "13:00"
+end: "2024-11-20 13:00"
 timezone: Europe/London
 venue: Principality Stadium
 locality: 'Cardiff '

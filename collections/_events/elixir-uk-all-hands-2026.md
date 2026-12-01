@@ -1,6 +1,6 @@
 ---
 title: ELIXIR-UK All Hands 2026
-start: 2026-11-25
+start: "2026-11-25 10:00"
 type: Conference
 online: false
 format: in-person
@@ -15,9 +15,7 @@ country: UK
 speakerIds:
 - 22889
 - 18640
-end: 2026-11-26
-startTime: "10:00"
-endTime: "14:00"
+end: "2026-11-26 14:00"
 timezone: Europe/London
 venue: Bluecoat
 locality: Liverpool

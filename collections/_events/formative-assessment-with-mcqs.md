@@ -1,6 +1,7 @@
 ---
 title: "Formative assessment with MCQs and community updates"
-start: 2025-09-29
+start: "2025-09-29 14:00"
+end: "2025-09-29 15:00"
 type: "Community Call"
 online: true
 format: online
@@ -11,8 +12,6 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [23634]
-startTime: "14:00"
-endTime: "15:00"
 timezone: Europe/London
 recording: "https://youtu.be/QcC-h6mYGJY"
 image: "https://elixiruknode.org/wp-content/uploads/2025/09/banner_male-hand-choosing-one-of-three-options-scaled.webp"

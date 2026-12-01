@@ -1,6 +1,7 @@
 ---
 title: "Discover the RDM Club BioFAIR Pathfinder project"
-start: 2026-04-14
+start: "2026-04-14 11:00"
+end: "2026-04-14 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -11,8 +12,6 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [18733, 18755, 18649]
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 venue: "Online"
 image: "https://elixiruknode.org/wp-content/uploads/2024/10/logo-biofair.svg"

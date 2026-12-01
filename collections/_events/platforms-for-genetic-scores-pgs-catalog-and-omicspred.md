@@ -1,6 +1,6 @@
 ---
 title: "Platforms for genetic scores: PGS Catalog and OmicsPred"
-start: 2026-10-21
+start: "2026-10-21 11:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,9 +9,7 @@ standfirst: "This UK Human Data & Tech Club community call will introduce two pl
 cost: 0
 currency: "GBP"
 status: scheduled
-end: 2026-10-21
-startTime: "11:00"
-endTime: "12:00"
+end: "2026-10-21 12:00"
 timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2026/04/banner-digital-societ-human-data-1.webp"
 related:

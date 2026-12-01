@@ -1,6 +1,7 @@
 ---
 title: " GA4GH Task Execution Service (TES) standard within TREs"
-start: 2024-04-11
+start: "2024-04-11 14:00"
+end: "2024-04-11 14:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,8 +10,6 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-startTime: "14:00"
-endTime: "14:00"
 timezone: Europe/London
 registration: "https://elixiruknode.org/activities/uk-human-data-community/"
 slides: "https://docs.google.com/presentation/d/1krB16B4p0ARK140Wr9vbYB0ipqvheMoveYetZbfObrc/edit?usp=sharing"

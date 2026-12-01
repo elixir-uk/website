@@ -1,6 +1,7 @@
 ---
 title: "Discovering BioFAIR"
-start: 2024-02-06
+start: "2024-02-06 11:00"
+end: "2024-02-06 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,8 +10,6 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-creating-connections.webp"
 related:

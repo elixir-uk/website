@@ -1,6 +1,6 @@
 ---
 title: ELIXIR-UK All Hands 2025
-start: 2025-10-23
+start: "2025-10-23 10:00"
 type: Conference
 online: false
 format: in-person
@@ -23,9 +23,7 @@ speakerIds:
 - 24306
 - 18640
 - 22889
-end: 2025-10-24
-startTime: "10:00"
-endTime: "14:00"
+end: "2025-10-24 14:00"
 timezone: Europe/London
 venue: Sandy Park Conference & Banqueting Centre
 locality: Exeter

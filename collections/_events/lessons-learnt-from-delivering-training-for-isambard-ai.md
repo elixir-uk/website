@@ -1,6 +1,6 @@
 ---
 title: "Lessons learnt from delivering training for Isambard-AI"
-start: 2026-10-28
+start: "2026-10-28 14:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,9 +9,7 @@ standfirst: "This workshop explores the practical challenges and successes of de
 cost: 0
 currency: "GBP"
 status: scheduled
-end: 2026-10-28
-startTime: "14:00"
-endTime: "15:00"
+end: "2026-10-28 15:00"
 timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2025/12/banner_circuit-board-and-ai-micro-processor-artificial-i.webp"
 related:

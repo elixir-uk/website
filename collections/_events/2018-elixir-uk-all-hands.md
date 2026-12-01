@@ -1,6 +1,6 @@
 ---
 title: "2018 ELIXIR UK All Hands"
-start: 2018-11-28
+start: "2018-11-28 09:00"
 type: "Conference"
 online: false
 format: in-person
@@ -11,9 +11,7 @@ status: scheduled
 country: "UK"
 programme: "https://www.earlham.ac.uk/events/elixir-uk-all-hands-2018#Programme-2"
 speakerIds: [18640]
-end: 2018-11-29
-startTime: "09:00"
-endTime: "17:30"
+end: "2018-11-29 17:30"
 timezone: Europe/London
 venue: "University of Birmingham"
 locality: "Birmingham"

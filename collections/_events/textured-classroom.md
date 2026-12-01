@@ -1,6 +1,7 @@
 ---
 title: "Textured classroom: Introducing friction to promote learning"
-start: 2026-04-27
+start: "2026-04-27 14:00"
+end: "2026-04-27 15:00"
 type: "Community Call"
 online: true
 format: online
@@ -11,8 +12,6 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [23634]
-startTime: "14:00"
-endTime: "15:00"
 timezone: Europe/London
 venue: "Online"
 image: "https://elixiruknode.org/wp-content/uploads/2026/04/banner_abstract-the-old-grunge-wall-for-background.webp"

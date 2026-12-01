@@ -1,6 +1,7 @@
 ---
 title: "Open and sustainable AI – models and datasets as key assets"
-start: 2026-03-03
+start: "2026-03-03 11:00"
+end: "2026-03-03 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -10,8 +11,6 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 venue: "online"
 recording: "https://youtu.be/fbaVZJxKq9U"

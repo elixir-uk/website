@@ -1,6 +1,6 @@
 ---
 title: "Introduction to cBioPortal"
-start: 2024-03-21
+start: "2024-03-21 12:30"
 type: "Short course"
 online: true
 format: online
@@ -10,9 +10,7 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [18645]
-end: 2024-03-21
-startTime: "12:30"
-endTime: "14:00"
+end: "2024-03-21 14:00"
 timezone: Europe/London
 registration: "https://us02web.zoom.us/meeting/register/tZAlcuurqTgoGdDvOsqhLvir7KlNrVsVVvrG#/registration"
 image: "https://elixiruknode.org/wp-content/uploads/2024/03/scientist-holding-a-dna-sample-with-the-results-on-2023-11-27-05-15-49-utc-1.webp"

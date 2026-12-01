@@ -1,6 +1,7 @@
 ---
 title: "Data management plan mandates for postgraduate researchers in UK HEIs"
-start: 2025-06-03
+start: "2025-06-03 11:00"
+end: "2025-06-03 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,8 +10,6 @@ cost: 0
 currency: "GBP"
 status: rescheduled
 country: "UK"
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 venue: "Online"
 recording: "https://youtu.be/RT_1AmEQg3o"

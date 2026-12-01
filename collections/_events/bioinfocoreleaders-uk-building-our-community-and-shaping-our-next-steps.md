@@ -1,6 +1,6 @@
 ---
 title: "BioinfoCoreLeaders UK: Building our community and shaping our next steps"
-start: 2026-11-12
+start: "2026-11-12 11:00"
 type: "Community Call"
 online: true
 format: online
@@ -10,9 +10,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 speakerIds: [22889]
-end: 2026-11-12
-startTime: "11:00"
-endTime: "12:00"
+end: "2026-11-12 12:00"
 timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2025/10/banner-nodes-connect-e1793349873137.webp"
 related:

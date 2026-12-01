@@ -1,6 +1,6 @@
 ---
 title: "Exploring WES and WESkit implementation"
-start: 2024-10-07
+start: "2024-10-07 11:00"
 type: "Community Call"
 online: true
 format: online
@@ -10,9 +10,7 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [18663, 18652]
-end: 2024-10-07
-startTime: "11:00"
-endTime: "12:00"
+end: "2024-10-07 12:00"
 timezone: Europe/London
 registration: "https://elixiruknode.org/activities/uk-human-data-community/"
 recording: "https://youtu.be/zdjM90-LZ-Y"

@@ -1,6 +1,6 @@
 ---
 title: "Automating FAIR training metadata pipelines - upcoming BITS project launch"
-start: 2026-11-24
+start: "2026-11-24 14:00"
 type: "Community Call"
 online: true
 format: online
@@ -10,9 +10,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 speakerIds: [22991]
-end: 2026-11-24
-startTime: "14:00"
-endTime: "15:00"
+end: "2026-11-24 15:00"
 timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-abstract-futuristic-lines.webp"
 related:

@@ -1,6 +1,7 @@
 ---
 title: Bioinformatics in the UK Track at ISMB / ECCB 2025
-start: 2025-07-21
+start: "2025-07-21 '11:20'"
+end: "2025-07-21 '20:00'"
 type: Conference
 online: false
 format: in-person
@@ -16,8 +17,6 @@ speakerIds:
 - 18641
 - 18985
 - 25097
-startTime: '11:20'
-endTime: '20:00'
 timezone: Europe/London
 venue: ACC Liverpool
 locality: Liverpool

@@ -1,6 +1,7 @@
 ---
 title: "Rescheduled – discover the human data ELIXIR Europe programme"
-start: 2025-09-24
+start: "2025-09-24 11:00"
+end: "2025-09-24 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,8 +10,6 @@ cost: 0
 currency: "GBP"
 status: rescheduled
 country: "UK"
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 venue: "Online"
 image: "https://elixiruknode.org/wp-content/uploads/2024/12/photo-lights-tunel.jpg"

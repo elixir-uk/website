@@ -1,6 +1,7 @@
 ---
 title: "Showcasing example data management plans with Data Stewardship Wizard"
-start: 2025-07-01
+start: "2025-07-01 11:00"
+end: "2025-07-01 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -10,8 +11,6 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [18733, 18620]
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 recording: "https://youtu.be/1vUDXs9Xnv8"
 image: "https://elixiruknode.org/wp-content/uploads/2021/06/data-center-with-multiple-rows-of-fully-operationa-2023-11-27-05-01-58-utc.webp"

@@ -1,6 +1,7 @@
 ---
 title: "Research data stewardship at Sheffield and across the N8"
-start: 2025-11-04
+start: "2025-11-04 11:00"
+end: "2025-11-04 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -10,8 +11,6 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 venue: "Online"
 image: "https://elixiruknode.org/wp-content/uploads/2025/02/banner-library-books.webp"

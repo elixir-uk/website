@@ -1,6 +1,7 @@
 ---
 title: "Make like a Snake! A learning path for reproducible and shareable analysis"
-start: 2025-02-24
+start: "2025-02-24 14:00"
+end: "2025-02-24 15:00"
 type: "Community Call"
 online: true
 format: online
@@ -10,8 +11,6 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [23442]
-startTime: "14:00"
-endTime: "15:00"
 timezone: Europe/London
 recording: "https://youtu.be/voEeTgAoJ1c"
 image: "https://elixiruknode.org/wp-content/uploads/2025/02/banner-photo-snake.webp"

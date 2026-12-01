@@ -1,6 +1,7 @@
 ---
 title: "Showcase & feedback session: HDR Gateway, Safe People Registry & Cohort Discovery"
-start: 2026-02-18
+start: "2026-02-18 11:00"
+end: "2026-02-18 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -10,8 +11,6 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [18624]
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 venue: "online"
 recording: "https://youtu.be/nphNMU7hdVg"

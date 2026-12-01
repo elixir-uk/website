@@ -1,6 +1,7 @@
 ---
 title: "EuroBioImaging's guide to FAIR bioimage data"
-start: 2024-07-01
+start: "2024-07-01 11:00"
+end: "2024-07-01 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,8 +10,6 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-microbes-2.webp"
 related:

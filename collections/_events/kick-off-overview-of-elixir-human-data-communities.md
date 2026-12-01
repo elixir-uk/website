@@ -1,6 +1,7 @@
 ---
 title: "Kick off & overview of ELIXIR Human Data Communities"
-start: 2023-12-01
+start: "2023-12-01 14:00"
+end: "2023-12-01 15:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,8 +10,6 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-startTime: "14:00"
-endTime: "15:00"
 timezone: Europe/London
 venue: "online"
 slides: "https://docs.google.com/presentation/d/1XnioC2F4FlXkwo9KkKadph6iWgm4QLQamJByswNx9CY/edit?usp=sharing"

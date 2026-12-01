@@ -1,6 +1,7 @@
 ---
 title: "CaSDaR – Opening up careers in data stewardship"
-start: 2025-09-02
+start: "2025-09-02 11:00"
+end: "2025-09-02 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,8 +10,6 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 venue: "Online"
 recording: "https://youtu.be/3zNECDf2eEI"

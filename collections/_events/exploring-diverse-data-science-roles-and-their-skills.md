@@ -1,6 +1,7 @@
 ---
 title: "Exploring diverse data science roles and their skills"
-start: 2024-05-07
+start: "2024-05-07 11:00"
+end: "2024-05-07 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -10,8 +11,6 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [18653]
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 venue: "Online"
 image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-abstract-people.webp"

@@ -1,6 +1,7 @@
 ---
 title: "Elevenses and data horror stories"
-start: 2025-10-07
+start: "2025-10-07 11:00"
+end: "2025-10-07 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,8 +10,6 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2025/09/banner-halloween.webp"
 related:

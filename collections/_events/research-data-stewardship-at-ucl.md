@@ -1,6 +1,7 @@
 ---
 title: "Research data stewardship at UCL"
-start: 2025-03-04
+start: "2025-03-04 11:00"
+end: "2025-03-04 12:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,8 +10,6 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-startTime: "11:00"
-endTime: "12:00"
 timezone: Europe/London
 venue: "Online"
 recording: "https://www.youtube.com/watch?v=icLKa_QLZLg"

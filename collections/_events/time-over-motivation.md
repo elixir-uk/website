@@ -1,6 +1,7 @@
 ---
 title: "Time over motivation: Engagement in synchronous vs asynchronous courses"
-start: 2025-01-27
+start: "2025-01-27 14:00"
+end: "2025-01-27 15:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,8 +10,6 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-startTime: "14:00"
-endTime: "15:00"
 timezone: Europe/London
 recording: "https://youtu.be/MJcRf6x3kk8"
 image: "https://elixiruknode.org/wp-content/uploads/2025/01/banner-education-training.webp"

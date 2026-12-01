@@ -1,6 +1,6 @@
 ---
 title: "Introducing RO-Crate: A better way to package research data"
-start: 2026-05-05
+start: "2026-05-05 11:00"
 type: "Community Call"
 online: true
 format: online
@@ -11,9 +11,7 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 speakerIds: [24956]
-end: 2026-05-05
-startTime: "11:00"
-endTime: "12:00"
+end: "2026-05-05 12:00"
 timezone: Europe/London
 venue: "Online"
 recording: "https://youtu.be/iiuNHLroH1w"

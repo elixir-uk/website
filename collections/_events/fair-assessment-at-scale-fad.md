@@ -1,6 +1,6 @@
 ---
 title: "FAIR assessment at scale: an introduction to bulk FAIR assessment for research data infrastructures"
-start: 2026-09-08
+start: "2026-09-08 11:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,9 +9,7 @@ standfirst: "Single-record FAIR checkers do not scale to institutional collectio
 cost: 0
 currency: "GBP"
 status: scheduled
-end: 2026-09-08
-startTime: "11:00"
-endTime: "12:00"
+end: "2026-09-08 12:00"
 timezone: Europe/London
 recording: "https://youtu.be/mC509vYTIhw"
 slides: "https://drive.google.com/file/d/1yG7jOTq6__AhsxuB4pv9_tQRnBuflw71/view?usp=drive_link"

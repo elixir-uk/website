@@ -1,6 +1,7 @@
 ---
 title: "Teaching with Galaxy and the Galaxy Training Network (GTN)"
-start: 2023-12-18
+start: "2023-12-18 14:00"
+end: "2023-12-18 15:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,8 +10,6 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-startTime: "14:00"
-endTime: "15:00"
 timezone: Europe/London
 venue: "Online"
 registration: "https://elixiruknode.org/activities/uk-training-club/"

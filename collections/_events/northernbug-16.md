@@ -1,6 +1,6 @@
 ---
 title: "NorthernBUG 16"
-start: 2026-07-24
+start: "2026-07-24 10:00"
 type: "Meeting"
 online: false
 format: in-person
@@ -13,9 +13,7 @@ street: "Richmond Road"
 postcode: "BD7 1DP"
 country: "UK"
 speakerIds: [18621, 18756, 18755]
-end: 2026-07-24
-startTime: "10:00"
-endTime: "17:00"
+end: "2026-07-24 17:00"
 timezone: Europe/London
 venue: "Norcroft Centre, University of Bradford"
 locality: "Bradford"

@@ -1,6 +1,6 @@
 ---
 title: "Workshop: Are your PowerPoints legal?"
-start: 2026-09-29
+start: "2026-09-29 14:00"
 type: "Community Call"
 online: true
 format: online
@@ -9,9 +9,7 @@ standfirst: "A hands-on workshop on making slide decks and posters accessible â€
 cost: 0
 currency: "GBP"
 status: scheduled
-end: 2026-09-29
-startTime: "14:00"
-endTime: "15:00"
+end: "2026-09-29 15:00"
 timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2026/09/qtq80-jfc6yd.jpeg"
 related:
