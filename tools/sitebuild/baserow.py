@@ -101,6 +101,15 @@ def labels(x):
     return [i.get('value') for i in (x or []) if isinstance(i, dict) and i.get('value')]
 
 
+def funder_names(x):
+    """Funder is a multiple select on Projects (a project can have more than one, e.g. European Commission and
+    IMI) and text elsewhere; either way it reads as one line: 'European Commission and IMI'."""
+    if isinstance(x, list):
+        names = labels(x)
+        return ' and '.join([', '.join(names[:-1]), names[-1]]) if len(names) > 1 else (names[0] if names else '')
+    return text(x)
+
+
 def ids(x):
     return [i['id'] for i in (x or []) if isinstance(i, dict) and 'id' in i]
 
@@ -226,7 +235,7 @@ class Mapper:
         elif kind == 'projects':
             tags = labels(r.get('Types of project')) + ([text(r.get('Status of project'))] if text(r.get('Status of project')) else [])
             start, end = to_date(text(r.get('Start date')) or None), to_date(text(r.get('End date')) or None)
-            funder = text(r.get('Funder'))
+            funder = funder_names(r.get('Funder'))
         elif kind == 'activities':
             tags = labels(r.get('Types of activity')) + ([text(r.get('Engagement level'))] if text(r.get('Engagement level')) else []) + labels(r.get('Activity themes'))
             status = text(r.get('Activity status')) or 'Active'
@@ -352,7 +361,7 @@ def grants(tables, notes):
         total = round(sum(v for v in values if v)) if any(values) else None
         refs = sorted(text(r.get('Grant reference')) for r in rs if text(r.get('Grant reference')))
         site = next((text(r.get('Project website')) for r in rs if text(r.get('Project website'))), '')
-        funders = sorted({text(r.get('Funder')) for r in rs if text(r.get('Funder'))})
+        funders = sorted({funder_names(r.get('Funder')) for r in rs if funder_names(r.get('Funder'))})
         title = key if len(items) > 1 else items[0][0]
         out.append({
             'years': '–'.join(str(y) for y in dict.fromkeys([first, last]) if y),
@@ -398,7 +407,7 @@ def opportunities(tables, mapper):
             'rowId': r['id'], 'wpId': wp, 'slug': slug, 'title': title,
             'type': text(r.get('Opportunity type')), 'deadline': deadline,
             'open': bool(deadline and deadline >= now),
-            'funder': text(r.get('Funder')), 'amount': text(r.get('Funding amount')),
+            'funder': funder_names(r.get('Funder')), 'amount': text(r.get('Funding amount')),
             'duration': text(r.get('Funding duration')), 'frequency': text(r.get('Frequency')),
             'apply': text(r.get('Application form URL')),
             'excerpt': plain(text(r.get('Excerpt'))) if len(plain(text(r.get('Excerpt')))) <= EXCERPT_MAX else '', 'body': body,
