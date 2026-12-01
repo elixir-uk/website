@@ -825,11 +825,15 @@ class Views:
             return None
         return f"{date_parts(d.date())['full']}, {d:%H:%M}"
 
+    def opp_image(self, o):
+        # Resized and copied by the build (images.py), so the page never loads it from Baserow or WordPress
+        return self.img.get(o.get('image'), 'logo') if o.get('image') else None
+
     def opportunity_card(self, o):
         return {'href': f"/opportunity/{o['slug']}/", 'title': t(o['title']), 'type': t(o['type']) or None,
                 'deadline': date_parts(o['deadline'].date())['long'] if o['deadline'] else None,
                 'funder': t(o['funder']) or None, 'amount': t(o['amount']) or None,
-                'text': t(o['excerpt'] or first_sentence(o['body'], 200)) or None, 'image': o.get('image') or None}
+                'text': t(o['excerpt'] or first_sentence(o['body'], 200)) or None, 'image': self.opp_image(o)}
 
     def opportunities_index(self, opps):
         far = TODAY.replace(year=TODAY.year + 100)
@@ -847,7 +851,7 @@ class Views:
             'status': 'Open' if o['open'] else 'Closed',
             'lead_text': t(o['excerpt']) or None,
             'apply': o['apply'] if o['open'] and o['apply'] else None,
-            'art': o.get('image') or None,
+            'art': self.opp_image(o),
             'closed_text': None if o['open'] else ('This call closed on ' + date_parts(o['deadline'].date())['long'] + '.' if o['deadline'] else 'This call has closed.'),
             'body': o['body'] or None, 'facts': facts,
             'description': plain(o['excerpt']) or None,

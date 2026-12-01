@@ -14,7 +14,7 @@ page_class: pg-record pg-opportunity
       {%- if v.lead_text %}<p class="rec-hero__lead">{{ v.lead_text }}</p>{% endif %}
       {%- if v.apply %}<div class="rec-hero__actions"><a class="btn" href="{{ v.apply }}" rel="noopener">Apply</a></div>{% endif %}
     </div>
-    {%- if v.art %}<img class="rec-hero__art" src="{{ v.art }}" alt="">{% endif %}
+    {%- if v.art %}<img class="rec-hero__art" src="{{ v.art.large.src }}" alt="">{% endif %}
   </div>
 </section>
 

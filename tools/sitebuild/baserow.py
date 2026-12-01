@@ -335,6 +335,14 @@ def heads_titled(people):
 # ---------------------------------------------------------------------------
 # Coordination office grants (About page, "How we are funded")
 # ---------------------------------------------------------------------------
+WP_OPP_IMAGES = json.loads((ROOT / '_data/wp-opportunity-images.json').read_text()) if (ROOT / '_data/wp-opportunity-images.json').exists() else {}
+
+
+def files(x):
+    """A Baserow file field -> the files' web addresses."""
+    return [f.get('url') for f in (x or []) if isinstance(f, dict) and f.get('url')]
+
+
 def _num(x):
     try:
         return float(x) if x not in (None, '') else None
@@ -426,7 +434,8 @@ def opportunities(tables, mapper):
             'funder': funder_names(r.get('Offered by') or r.get('Funder')), 'amount': text(r.get('Funding amount')),
             'duration': text(r.get('Funding duration')), 'frequency': text(r.get('Frequency')),
             'apply': text(r.get('Application form URL')),
-            'image': text(r.get('Image URL')),
+            # Baserow's Image file field; until it is filled, the picture the WordPress page had (copied into assets/wp)
+            'image': (files(r.get('Image')) or [None])[0] or WP_OPP_IMAGES.get(str(wp or '')),
             'excerpt': plain(text(r.get('Excerpt'))) if len(plain(text(r.get('Excerpt')))) <= EXCERPT_MAX else '', 'body': body,
             'related': mapper.related(r),
         })
