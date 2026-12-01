@@ -20,7 +20,8 @@ for folder in ['collections', '_records', '_data', '_includes', '_layouts', '_we
 for p in ROOT.glob('*.md'):
     found |= set(WP.findall(p.read_text(errors='ignore')))
 tables = read_tables() or {}
-found |= set(WP.findall(json.dumps(tables, ensure_ascii=False)))
+# People's files are personal data and never copied (tools/remove_people_photos.py)
+found |= set(WP.findall(json.dumps({k: v for k, v in tables.items() if k != 'people'}, ensure_ascii=False)))
 found = {re.sub(r'[.,;:]+$', '', u) for u in found}
 listed = ROOT / 'tools/wp-asset-list.txt'
 old = set(listed.read_text().split()) if listed.exists() else set()

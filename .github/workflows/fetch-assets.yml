@@ -14,6 +14,10 @@ jobs:
         run: pip install -q -r tools/requirements.txt && python3 tools/list_wp_files.py
         env:
           BASEROW_TOKEN: ${{ secrets.BASEROW_TOKEN }}
+      - name: Keep profile photos out of the repository
+        run: python3 tools/remove_people_photos.py
+        env:
+          BASEROW_TOKEN: ${{ secrets.BASEROW_TOKEN }}
       - name: Download assets
         run: |
           mkdir -p assets/wp
@@ -28,11 +32,12 @@ jobs:
           find assets/wp -type f \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' -o -iname '*.webp' \) -size +400k \
             -exec mogrify -resize '2000x2000>' -quality 82 {} \; || true
           du -sh assets/wp
+          python3 tools/remove_people_photos.py
           npx -y svgo@3 -q -f assets/wp --multipass || true
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add assets/wp tools/wp-asset-list.txt
+          git add -A assets/wp tools/wp-asset-list.txt tools/wp-people-files.txt
           git commit -m "Copy WordPress files into the site" || echo "nothing to commit"
           git push
