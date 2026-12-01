@@ -32,10 +32,11 @@ TABLES = {
 }
 RECORDS = ROOT / '_records'
 NAME_FIX = {'Management Cmte': 'Management Committee', 'Steering Cmte': 'Steering Committee'}
-# Baserow link field -> the site's kind of record
+# Baserow link field -> the site's kind of record. People's "Activities" field is the other side of
+# "Interested people", which is for the Coordination office only, so it is never read.
 LINKS = {
     'Related Members': 'members', 'Related Services': 'services', 'Related Projects': 'projects',
-    'Related Activities': 'activities', 'Activities': 'activities', 'Related Collaborators': 'collaborations',
+    'Related Activities': 'activities', 'Related Collaborators': 'collaborations',
     'Related Thematic areas': 'area', 'Related Posts': 'news', 'Related Events': 'events', 'Related People': 'people',
 }
 
