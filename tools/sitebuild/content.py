@@ -58,6 +58,17 @@ class Check:
             REPORT.error(self.where, f'"{key}" should be a date such as 2026-11-25, not "{v}"')
             return None
 
+    def timezone(self, key):
+        """A named time zone such as Europe/Paris; UK time when left out."""
+        v = str(self.data.get(key) or 'Europe/London').strip()
+        try:
+            from zoneinfo import ZoneInfo
+            ZoneInfo(v)
+        except Exception:
+            REPORT.error(self.where, f'"{key}" should be a time zone name such as Europe/London or Europe/Paris, not "{v}"')
+            return 'Europe/London'
+        return v
+
     def time(self, key):
         v = self.data.get(key)
         if v in (None, ''):
@@ -182,7 +193,7 @@ def load_events():
             'slug': f.stem, 'file': str(f.relative_to(ROOT)), 'body': body,
             'title': c.text('title', required=True),
             'start': start, 'end': end,
-            'startTime': c.time('startTime'), 'endTime': c.time('endTime'),
+            'startTime': c.time('startTime'), 'endTime': c.time('endTime'), 'timezone': c.timezone('timezone'),
             'type': c.text('type', required=True, default='Event'),
             'format': c.choice('format', ['online', 'in-person', 'hybrid'], 'online'),
             'status': c.choice('status', ['scheduled', 'rescheduled', 'cancelled'], 'scheduled'),

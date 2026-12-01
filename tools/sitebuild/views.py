@@ -7,6 +7,7 @@ import datetime as dt
 import math
 import re
 import urllib.parse
+from zoneinfo import ZoneInfo
 
 from .common import BASEURL, DATA, KINDS, TODAY, UK, date_parts, event_time, first_sentence, load_json, needs_stop, plain, slugify, surname_key, t
 from .graph import LABELS, TAB_ORDER
@@ -354,7 +355,7 @@ class Views:
         call = nxt and nxt['type'] == 'Community Call'
         lead_ids = {p['id'] for p in leads}
         ev = lambda e: {'href': self.href('events', e['slug']), 'date': date_parts(e['start'])['short'], 'title': t(e['title']),
-                        'meta': fmt_where(e) + (f" · {event_time(e['start'], e['startTime'])}" if e['startTime'] else ''), 'recording': bool(e['recording'])}
+                        'meta': fmt_where(e) + (f" · {event_time(e['start'], e['startTime'], '', e.get('timezone'))}" if e['startTime'] else ''), 'recording': bool(e['recording'])}
         return {
             'name': t(r['name']), 'stop': needs_stop(r['name']), 'club': club, 'fellowship': fellowship,
             'kind_label': {'Club': 'ELIXIR-UK Club', 'Community': 'ELIXIR Europe', 'Focus Group': 'ELIXIR Europe', 'Platform': 'ELIXIR Europe', 'Fellowship': 'ELIXIR-UK Fellowship'}[kind],
@@ -367,7 +368,7 @@ class Views:
             'website': r['website'] if r['website'] and 'elixiruknode.org' not in r['website'] else None,
             'icon': self.icon(r),
             'next': nxt and {'href': self.href('events', nxt['slug']), 'label': 'Next call' if call else 'Next event',
-                             'when': date_parts(nxt['start'])['long'] + (f", {event_time(nxt['start'], nxt['startTime'])}" if nxt['startTime'] else ''),
+                             'when': date_parts(nxt['start'])['long'] + (f", {event_time(nxt['start'], nxt['startTime'], '', nxt.get('timezone'))}" if nxt['startTime'] else ''),
                              'title': t(nxt['title']), 'go': 'Join in' if call else 'Register'},
             'fellows': [{**self.person(p), 'badge': 'Lead' if p['id'] in lead_ids else None} for p in leads + [o for o in others if o['id'] not in lead_ids]] if fellowship else [],
             'body': r['body'] or f"<p>{t(r['summary'])}</p>",
@@ -655,7 +656,7 @@ class Views:
                                        'type': t(e['type']), 'type_slug': slugify(e['type']), 'where': fmt_where(e), 'recording': bool(e['recording']), 'slides': bool(e['slides'])})
         return {
             'upcoming': [{'href': self.href('events', e['slug']), 'month': f"{e['start']:%b}", 'day': str(e['start'].day), 'weekday': f"{e['start']:%a}",
-                          'type': t(e['type']), 'title': t(e['title']), 'where': fmt_where(e) + (f" · {event_time(e['start'], e['startTime'])}" if e['startTime'] else '')} for e in up],
+                          'type': t(e['type']), 'title': t(e['title']), 'where': fmt_where(e) + (f" · {event_time(e['start'], e['startTime'], '', e.get('timezone'))}" if e['startTime'] else '')} for e in up],
             'past_count': len(past), 'types': [{'name': k, 'slug': slugify(k), 'n': v} for k, v in sorted(types.items(), key=lambda x: -x[1])],
             'years': years,
         }
@@ -664,7 +665,7 @@ class Views:
         past = not is_upcoming(e)
         multi = e['end'] and e['end'] != e['start']
         when = f"{date_parts(e['start'])['long']} – {date_parts(e['end'])['long']}" if multi else date_parts(e['start'])['long']
-        time = event_time(e['start'], e['startTime'], e['endTime']) or None
+        time = event_time(e['start'], e['startTime'], e['endTime'], e.get('timezone')) or None
         formats = {'online': 'Online', 'in-person': 'In person', 'hybrid': 'Hybrid – in person and online'}
         place = ', '.join(x for x in [e['venue'], e['street'], e['locality'], e['postcode']] if x)
         where = None if e['format'] == 'online' else (place or None)
@@ -682,12 +683,12 @@ class Views:
             if not tm:
                 return d.isoformat()
             h, m = map(int, tm.split(':'))
-            return dt.datetime(d.year, d.month, d.day, h, m, tzinfo=UK).isoformat()
+            return dt.datetime(d.year, d.month, d.day, h, m, tzinfo=ZoneInfo(e.get('timezone') or 'Europe/London')).isoformat()
         ymd = lambda d: d.strftime('%Y%m%d')
         hm = lambda tm: tm.replace(':', '') + '00'
         end_d = e['end'] or e['start']
         dates = f"{ymd(e['start'])}T{hm(e['startTime'])}/{ymd(end_d)}T{hm(e['endTime'] or e['startTime'])}" if e['startTime'] else f"{ymd(e['start'])}/{ymd(end_d + dt.timedelta(days=1))}"
-        cal = f"https://calendar.google.com/calendar/render?action=TEMPLATE&text={urllib.parse.quote(plain(e['title']))}&dates={dates}&ctz=Europe/London" + (f"&location={urllib.parse.quote(where)}" if where else '')
+        cal = f"https://calendar.google.com/calendar/render?action=TEMPLATE&text={urllib.parse.quote(plain(e['title']))}&dates={dates}&ctz={e.get('timezone') or 'Europe/London'}" + (f"&location={urllib.parse.quote(where)}" if where else '')
         virtual = {'@type': 'VirtualLocation', 'url': e['registration'] or f"https://elixiruknode.org/events/{e['slug']}/"}
         physical = {'@type': 'Place', 'name': e['venue'] or e['locality'] or None, 'address': {'@type': 'PostalAddress', 'streetAddress': e['street'] or None,
                     'addressLocality': e['locality'] or None, 'postalCode': e['postcode'] or None, 'addressCountry': e['country'] or 'GB'}}

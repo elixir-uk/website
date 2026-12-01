@@ -123,14 +123,14 @@ def date_parts(d):
     }
 
 
-def event_time(d, start, end=''):
-    """An event's time as people at the Node write it: '10:00 AM GMT' or '2:00 – 3:30 PM BST'. GMT or BST is taken
-    from the date. Wrapped in <time> with the exact moment, so the page can add the visitor's own time if they
+def event_time(d, start, end='', zone='Europe/London'):
+    """An event's time as people at the Node write it: '10:00 AM GMT' or '2:00 – 3:30 PM BST', in the event's own
+    time zone (CET for a meeting in Lyon). GMT or BST, CET or CEST, is taken from the date. Wrapped in <time> with the exact moment, so the page can add the visitor's own time if they
     are outside the UK (assets/js/base.js)."""
     if not (d and start):
         return ''
     from zoneinfo import ZoneInfo
-    london = ZoneInfo('Europe/London')
+    london = ZoneInfo(zone or 'Europe/London')
 
     def at(hhmm):
         h, m = (int(x) for x in hhmm.split(':')[:2])
@@ -139,7 +139,7 @@ def event_time(d, start, end=''):
     def clock(x, ampm=True):
         return f"{x.hour % 12 or 12}:{x.minute:02d}" + (f" {'AM' if x.hour < 12 else 'PM'}" if ampm else '')
     a = at(start)
-    zone = a.tzname()                                  # GMT or BST
+    label = a.tzname()                                 # GMT, BST, CET…
     text = clock(a)
     attrs = f'datetime="{a.isoformat()}"'
     if end:
@@ -147,7 +147,7 @@ def event_time(d, start, end=''):
         same = (a.hour < 12) == (b.hour < 12)
         text = f"{clock(a, not same)} – {clock(b)}"
         attrs += f' data-end="{b.isoformat()}"'
-    return f'<time class="t-local" {attrs}>{text} {zone}</time>'
+    return f'<time class="t-local" {attrs}>{text} {label}</time>'
 
 
 def _ssl_context():
