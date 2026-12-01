@@ -1,3 +1,5 @@
 # Baserow forms the site links to. Leave a value empty to hide its link.
 advertise_event: ""                    # other organisations ask us to advertise their event
 submit_opportunity: "https://baserow.io/form/b52Lp3qwVMjQZvbNmxEP7joYOAyLWNZNeOPx6IrAhbY"
+submit_news: ""                        # tell us your news – a form on the Updates table
+membership: ""                         # become a member – a form on Membership applications
