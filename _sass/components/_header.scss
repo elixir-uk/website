@@ -20,7 +20,7 @@
   .is-cta > .site-nav__top:hover { background: var(--white); color: var(--navy); }
 
   /* Mega panel */
-  .mega { position: absolute; left: 0; right: 0; top: 100%; background: var(--white); color: var(--text); border-top: 3px solid var(--orange); box-shadow: 0 30px 60px rgb(1 29 49 / 0.25); opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity 0.2s var(--ease), transform 0.2s var(--ease), visibility 0.2s; }
+  .mega { position: absolute; left: 0; right: 0; top: 100%; background: var(--white); color: var(--text); border-top: 3px solid var(--orange); box-shadow: 0 30px 60px rgb(2 52 82 / 0.25); opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity 0.2s var(--ease), transform 0.2s var(--ease), visibility 0.2s; }
   .is-open > .mega { opacity: 1; visibility: visible; transform: none; }
   .mega__grid { display: grid; grid-template-columns: minmax(220px, 1.1fr) repeat(auto-fit, minmax(180px, 1fr)); gap: var(--s7); padding-block: var(--s7) var(--s8); }
   .mega__intro { padding-right: var(--s5); border-right: 1px solid var(--border); }
@@ -57,7 +57,7 @@
   .mega__map:hover { color: var(--white); }
   .mega__map .ukmap { width: 110px; flex: none; }
   .mega__map b { display: block; font-size: 2.4rem; font-weight: 900; color: var(--white); line-height: 1; }
-  .mega-scrim { position: fixed; inset: 0; top: auto; height: 100vh; z-index: -1; background: rgb(1 29 49 / 0.45); }
+  .mega-scrim { position: fixed; inset: 0; top: auto; height: 100vh; z-index: -1; background: rgb(2 52 82 / 0.45); }
   .mega-scrim:not([hidden]) { top: 0; }
 
   .site-header__toggle { display: none; }
