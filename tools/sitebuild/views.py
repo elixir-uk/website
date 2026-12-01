@@ -377,7 +377,7 @@ class Views:
             # Related records of every kind except organisations and people (they come through the leads) and
             # events (they have their own section above)
             'tabs': self.tabs('activities', r['slug'], r['display'], skip=('events', 'people', 'members', 'collaborations'), heading='Related'),
-            'events_heading': 'Community Calls' if club else 'Events',
+            'events_heading': 'Community calls' if club else 'Events',
             'has_events': len(events) > 0,
             'upcoming': [ev(e) for e in upcoming], 'past': [ev(e) for e in past],
             'none_text': 'Nothing scheduled yet' + (' – join to hear about the next one.' if r['joinLink'] else '.'),
