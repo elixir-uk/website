@@ -357,7 +357,7 @@ class Views:
                         'meta': fmt_where(e) + (f" · {e['startTime']}" if e['startTime'] else ''), 'recording': bool(e['recording'])}
         return {
             'name': t(r['name']), 'stop': needs_stop(r['name']), 'club': club, 'fellowship': fellowship,
-            'kind_label': {'Club': 'ELIXIR-UK Club', 'Community': 'ELIXIR Community', 'Focus Group': 'ELIXIR Focus Group', 'Platform': 'ELIXIR Platform', 'Fellowship': 'ELIXIR-UK Fellowship'}[kind],
+            'kind_label': {'Club': 'ELIXIR-UK Club', 'Community': 'ELIXIR Europe', 'Focus Group': 'ELIXIR Europe', 'Platform': 'ELIXIR Europe', 'Fellowship': 'ELIXIR-UK Fellowship'}[kind],
             'leading': 'Leading' in r['tags'],
             'closed': f"This {kind.lower()} has closed. Its page stays as a record of the UK’s part in it." if closed else None,
             'lead_text': t(r['excerpt'] or first_sentence(r['summary'], 260)) or None,
