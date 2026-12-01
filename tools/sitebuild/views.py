@@ -373,9 +373,9 @@ class Views:
             'body': r['body'] or f"<p>{t(r['summary'])}</p>",
             'leads': [self.person(p) for p in leads],
             'others': [self.person(p) for p in others],
-            'stories': self.cards('news', links.get('news', [])),
-            'stories_heading': 'Stories from the ' + ('Club' if club else 'Fellowship' if fellowship else 'community'),
-            'tabs': self.tabs('activities', r['slug'], r['display'], skip=('news', 'events', 'people'), heading='Also linked'),
+            # Related records of every kind except organisations and people (they come through the leads) and
+            # events (they have their own section above)
+            'tabs': self.tabs('activities', r['slug'], r['display'], skip=('events', 'people', 'members', 'collaborations'), heading='Related'),
             'events_heading': 'Community Calls' if club else 'Events',
             'has_events': len(events) > 0,
             'upcoming': [ev(e) for e in upcoming], 'past': [ev(e) for e in past],

@@ -69,19 +69,6 @@ page_class: pg-activity
   {%- endif %}{% endunless %}
 </section>
 
-{%- if v.stories.size > 0 %}
-<section class="section c-stories" aria-labelledby="st-h">
-  <div class="container">
-    <div class="section-head"><h2 class="section-title" id="st-h">{{ v.stories_heading }}<span class="stop">.</span></h2></div>
-    {% include related-cards.html cards=v.stories limit=3 %}
-  </div>
-</section>
-{%- endif %}
-
-<section class="container c-related">
-  {% include smart-tabs.html tabs=v.tabs bio=nil %}
-</section>
-
 {%- if v.has_events %}
 <section class="container c-evs" aria-labelledby="ev-h">
   <div class="section-head"><h2 class="section-title" id="ev-h">{{ v.events_heading }}<span class="stop">.</span></h2><a class="more-link" href="/events/">All events</a></div>
@@ -93,15 +80,18 @@ page_class: pg-activity
       {%- else %}<p class="c-none">{{ v.none_text }}</p>{% endif %}
     </div>
     {%- if v.past.size > 0 %}
-    <div>
-      <h3 class="c-sub">Past</h3>
-      <ul class="evlist">{% for e in v.past %}<li{% if forloop.index > 8 %} hidden{% endif %}><a href="{{ e.href }}"><span class="evlist__date">{{ e.date }}</span><span class="evlist__title">{{ e.title }}</span>{% if e.recording %}<span class="evlist__rec">▶ Recording</span>{% endif %}</a></li>{% endfor %}</ul>
-      {%- if v.past.size > 8 %}<button type="button" class="c-more" data-more-people>Show all {{ v.past.size }}</button>{% endif %}
-    </div>
+    <details class="c-past">
+      <summary class="c-sub">Past {% if v.club %}calls{% else %}events{% endif %}</summary>
+      <ul class="evlist">{% for e in v.past %}<li><a href="{{ e.href }}"><span class="evlist__date">{{ e.date }}</span><span class="evlist__title">{{ e.title }}</span>{% if e.recording %}<span class="evlist__rec">▶ Recording</span>{% endif %}</a></li>{% endfor %}</ul>
+    </details>
     {%- endif %}
   </div>
 </section>
 {%- endif %}
+
+<section class="container c-related">
+  {% include smart-tabs.html tabs=v.tabs bio=nil %}
+</section>
 
 {%- if v.join %}
 <section class="banner c-join-band">
