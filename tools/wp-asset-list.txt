@@ -136,6 +136,7 @@ https://elixiruknode.org/wp-content/uploads/2024/02/BioEduSum23.webp
 https://elixiruknode.org/wp-content/uploads/2024/02/aerial-shot-of-an-old-mill-in-the-city-of-bradford-2023-11-27-05-16-26-utc.webp
 https://elixiruknode.org/wp-content/uploads/2024/02/all-hands-2023-group.webp
 https://elixiruknode.org/wp-content/uploads/2024/02/banner-2022-fellows.webp
+https://elixiruknode.org/wp-content/uploads/2024/02/banner-swansea-front-1.webp
 https://elixiruknode.org/wp-content/uploads/2024/02/elieixr-all-hands-dublin-2023.webp
 https://elixiruknode.org/wp-content/uploads/2024/02/europe-map-dots.svg
 https://elixiruknode.org/wp-content/uploads/2024/02/fellowship-activities-mural-1024x473.webp
@@ -454,6 +455,7 @@ https://elixiruknode.org/wp-content/uploads/2025/08/logo-bbsrc-negative.svg
 https://elixiruknode.org/wp-content/uploads/2025/08/nfscs-banner-application-form.webp
 https://elixiruknode.org/wp-content/uploads/2025/08/nfscs-banner-call-guidance.webp
 https://elixiruknode.org/wp-content/uploads/2025/08/photo-2025-ismb-eccb-1-2-1024x768.jpg
+https://elixiruknode.org/wp-content/uploads/2025/08/photo-2025-ismb-eccb-1-2.jpg
 https://elixiruknode.org/wp-content/uploads/2025/08/photo-2025-ismb-eccb-2-2.jpg
 https://elixiruknode.org/wp-content/uploads/2025/08/photo-2025-ismb-eccb-4-1024x768.jpg
 https://elixiruknode.org/wp-content/uploads/2025/08/photo-2025-pistoia-embl-ebi-meeting.jpg
@@ -469,6 +471,7 @@ https://elixiruknode.org/wp-content/uploads/2025/10/2025-09_casdar-launch-3-1024
 https://elixiruknode.org/wp-content/uploads/2025/10/banner-health-data-gateway-scaled.webp
 https://elixiruknode.org/wp-content/uploads/2025/10/banner-isometrics-data.svg
 https://elixiruknode.org/wp-content/uploads/2025/10/banner-nodes-connect-e1793349873137.webp
+https://elixiruknode.org/wp-content/uploads/2025/10/banner-nodes-connect.webp
 https://elixiruknode.org/wp-content/uploads/2025/10/profiel-peter-harrison.png
 https://elixiruknode.org/wp-content/uploads/2025/11/2025-elixir-uk-all-hands-02-1024x683.webp
 https://elixiruknode.org/wp-content/uploads/2025/11/2025-elixir-uk-all-hands-03.webp
@@ -561,3 +564,5 @@ https://elixiruknode.org/wp-content/uploads/2026/10/photo-futuristic-technology-
 https://elixiruknode.org/wp-content/uploads/2026/10/profile-richard-stark.webp
 https://elixiruknode.org/wp-content/uploads/2026/11/ai-champion-banner.png
 https://elixiruknode.org/wp-content/uploads/2026/11/banner-abstract-background-of-gray-hexagons-with-blue.webp
+https://elixiruknode.org/wp-content/uploads/2026/11/logo-service-hdr-gateway.svg
+https://elixiruknode.org/wp-content/uploads/2026/11/profile_joe-maguire.webp
