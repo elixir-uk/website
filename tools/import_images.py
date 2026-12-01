@@ -1,7 +1,7 @@
 """One-off: put each opportunity's picture into Baserow's Image field.
 
 Run by hand from the Actions tab (workflow "Import images into Baserow"). Needs a Baserow token that can
-update rows, given as BASEROW_WRITE_TOKEN. Only fills empty Image cells, so a picture already there is never
+update rows, stored as the GitHub secret BASEROW_IMAGES_TOKEN. Only fills empty Image cells, so a picture already there is never
 replaced. Pictures are taken from the copies on the test site (assets/wp), not from WordPress.
 """
 import json
@@ -19,7 +19,7 @@ TABLE = 1075471          # Opportunities
 DRY = os.environ.get('DRY_RUN', 'true') == 'true'
 token = os.environ.get('BASEROW_WRITE_TOKEN')
 if not token:
-    sys.exit('No BASEROW_WRITE_TOKEN secret – nothing done.')
+    sys.exit('No BASEROW_IMAGES_TOKEN secret – nothing done.')
 H = {'Authorization': f'Token {token}'}
 
 images = json.loads((ROOT / '_data/wp-opportunity-images.json').read_text())

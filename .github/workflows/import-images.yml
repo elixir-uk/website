@@ -16,5 +16,5 @@ jobs:
       - run: pip install requests
       - run: python3 tools/import_images.py
         env:
-          BASEROW_WRITE_TOKEN: ${{ secrets.BASEROW_WRITE_TOKEN }}
+          BASEROW_WRITE_TOKEN: ${{ secrets.BASEROW_IMAGES_TOKEN }}
           DRY_RUN: ${{ inputs.dry_run }}
