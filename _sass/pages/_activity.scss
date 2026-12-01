@@ -23,7 +23,6 @@
   .c-box ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
   .c-box__title { margin: 0 0 var(--s3); font-size: var(--fs-sm); font-weight: 700; letter-spacing: 0;  color: var(--navy); }
   .c-box__title span { color: var(--orange-text); margin-left: 4px; }
-  .c-mail { display: block; margin: -2px 0 var(--s2) 68px; font-size: var(--fs-xs); font-weight: 700; color: var(--blue-dark); word-break: break-all; }
   .c-more { margin-top: var(--s3); font: inherit; font-size: var(--fs-sm); font-weight: 700; color: var(--blue-dark); background: none; border: 0; padding: 0; cursor: pointer; }
   .f-people { padding-top: var(--s8); }
   .f-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--s2) var(--s5); }

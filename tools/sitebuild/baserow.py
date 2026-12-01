@@ -249,6 +249,7 @@ class Mapper:
             'logo': text(r.get('Logo URL')),
             'summary': excerpt or plain(description)[:220], 'excerpt': excerpt, 'body': body,
             'tags': [x for x in tags if x], 'status': status, 'start': start, 'end': end, 'joinLink': join, 'funder': funder,
+            'contact': text(r.get('Email')) if kind == 'activities' else '',
             'leadIds': [], 'peopleIds': [], 'leads': lead_people,
             'related': related,
             'display': {'hide': [], 'show': []}, 'about': {},

@@ -15,6 +15,7 @@ page_class: pg-activity
       {%- if v.closed %}<p class="c-closed">{{ v.closed }}</p>{% endif %}
       <div class="c-hero__actions">
         {%- if v.join %}<a class="btn" href="{{ v.join }}" rel="noopener">{{ v.join_label }}</a>{% endif %}
+        {%- if v.contact %}<a class="btn btn--line" href="mailto:{{ v.contact }}">Email the leads</a>{% endif %}
         {%- if v.website %}<a class="btn btn--line" href="{{ v.website }}" rel="noopener">Visit website</a>{% endif %}
       </div>
     </div>
@@ -57,7 +58,6 @@ page_class: pg-activity
         {%- for p in v.leads %}
         <li>
           {% include person-line.html p=p size=56 ring="var(--grey-light)" badge=nil %}
-          {%- if v.club and p.email %}<a class="c-mail" href="mailto:{{ p.email }}">{{ p.email }}</a>{% endif %}
         </li>
         {%- endfor %}
       </ul>

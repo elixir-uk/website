@@ -362,6 +362,8 @@ class Views:
             'closed': f"This {kind.lower()} has closed. Its page stays as a record of the UK’s part in it." if closed else None,
             'lead_text': t(r['excerpt'] or first_sentence(r['summary'], 260)) or None,
             'join': None if closed else (r['joinLink'] or None),
+            # The group's own leads or coordinators list (Activities "Email"); never a person's address
+            'contact': None if closed else (r.get('contact') or None),
             'website': r['website'] if r['website'] and 'elixiruknode.org' not in r['website'] else None,
             'icon': self.icon(r),
             'next': nxt and {'href': self.href('events', nxt['slug']), 'label': 'Next call' if call else 'Next event',
@@ -369,7 +371,7 @@ class Views:
                              'title': t(nxt['title']), 'go': 'Join in' if call else 'Register'},
             'fellows': [{**self.person(p), 'badge': 'Lead' if p['id'] in lead_ids else None} for p in leads + [o for o in others if o['id'] not in lead_ids]] if fellowship else [],
             'body': r['body'] or f"<p>{t(r['summary'])}</p>",
-            'leads': [self.person(p, email=club) for p in leads],
+            'leads': [self.person(p) for p in leads],
             'others': [self.person(p) for p in others],
             'stories': self.cards('news', links.get('news', [])),
             'stories_heading': 'Stories from the ' + ('Club' if club else 'Fellowship' if fellowship else 'community'),
