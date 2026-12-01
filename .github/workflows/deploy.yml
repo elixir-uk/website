@@ -26,6 +26,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      BASEURL: /website         # the test site lives at elixir-uk.github.io/website – empty on the real domain
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -53,7 +55,7 @@ jobs:
           # Records and people come from Baserow (read-only token). The build stops if it can't be read.
           BASEROW_TOKEN: ${{ secrets.BASEROW_TOKEN }}
       - name: 2. Build the pages
-        run: bundle exec jekyll build --trace
+        run: bundle exec jekyll build --trace --baseurl "$BASEURL"
         env:
           JEKYLL_ENV: production
       - name: 3. Check the built site and build the search index

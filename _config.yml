@@ -1,7 +1,7 @@
 # ELIXIR-UK website – Jekyll settings
 title: ELIXIR-UK
 url: "https://elixir-uk.github.io"
-baseurl: "/website"           # "" on the real domain
+baseurl: ""                   # the test site's /website is added by the deploy workflow (BASEURL)
 
 # Search engines: only the real site is indexed. The test site tells them to stay away,
 # so it can never compete with elixiruknode.org. Set to true on the real domain.

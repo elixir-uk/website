@@ -18,8 +18,8 @@ Run locally:
 pip install -r tools/requirements.txt
 bundle install
 export BASEROW_TOKEN=…                      # never commit the token
-BASEURL= python3 tools/prepare.py && bundle exec jekyll serve --baseurl ""   # http://127.0.0.1:4000/
-# Locally there's no /website base path: finish.py adds it only on GitHub.
+python3 tools/prepare.py && bundle exec jekyll serve   # http://127.0.0.1:4000/
+# Locally there's no /website base path: the deploy workflow sets BASEURL=/website for the test site.
 ```
 
 `PEOPLE_SOURCE=sample` uses invented people for offline work only. Never publish or commit anything built with it.

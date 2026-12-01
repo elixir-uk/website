@@ -63,6 +63,8 @@ The picker's lists come from `/assets/cms-index.json`, which the build publishes
 - Anything that moves goes in `_redirects` (`/old/ /new/ 301`), which Cloudflare Pages reads.
 - The build writes `sitemap.xml` and `robots.txt`. `indexable: false` in `_config.yml` keeps the test site out of
   search engines; set it to `true` on the real domain.
+- The test site lives under `/website`, set by `BASEURL` in `.github/workflows/deploy.yml`. On the real domain,
+  empty it there. `_config.yml` has no base path, so a local preview works at http://127.0.0.1:4000/.
 
 ## When Baserow changes reach the site
 
@@ -74,7 +76,7 @@ The site rebuilds every night at 03:17 (UK winter time) with whatever Baserow ho
 pip install -r tools/requirements.txt
 bundle install
 export BASEROW_TOKEN=…                            # a read-only Baserow database token – never commit it
-BASEURL= python3 tools/prepare.py && bundle exec jekyll serve --baseurl ""   # then open http://127.0.0.1:4000/
+python3 tools/prepare.py && bundle exec jekyll serve   # then open http://127.0.0.1:4000/
 # PEOPLE_SOURCE=sample …                          # invented people, only for working offline
 ```
 
