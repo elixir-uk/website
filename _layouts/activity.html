@@ -80,10 +80,11 @@ page_class: pg-activity
       {%- else %}<p class="c-none">{{ v.none_text }}</p>{% endif %}
     </div>
     {%- if v.past.size > 0 %}
-    <details class="c-past">
-      <summary class="c-sub">Past {% if v.club %}calls{% else %}events{% endif %}</summary>
-      <ul class="evlist">{% for e in v.past %}<li><a href="{{ e.href }}"><span class="evlist__date">{{ e.date }}</span><span class="evlist__title">{{ e.title }}</span>{% if e.recording %}<span class="evlist__rec">▶ Recording</span>{% endif %}</a></li>{% endfor %}</ul>
-    </details>
+    <div class="c-past">
+      <h3 class="c-sub">Past {% if v.club %}calls{% else %}events{% endif %}</h3>
+      <button type="button" class="c-more" data-past-toggle aria-expanded="false" aria-controls="past-list">Show {{ v.past.size }} past {% if v.club %}calls{% else %}events{% endif %}</button>
+      <ul class="evlist" id="past-list" hidden>{% for e in v.past %}<li><a href="{{ e.href }}"><span class="evlist__date">{{ e.date }}</span><span class="evlist__title">{{ e.title }}</span><span class="evlist__meta">{% if e.recording %}▶ Recording{% else %}{{ e.meta }}{% endif %}</span></a></li>{% endfor %}</ul>
+    </div>
     {%- endif %}
   </div>
 </section>
