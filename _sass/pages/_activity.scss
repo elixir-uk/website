@@ -46,7 +46,8 @@
   .c-past__title { font-size: 1.1rem; font-weight: 700; line-height: 1.25; }
   .c-pastmore { margin: var(--s5) 0 0; font-size: var(--fs-sm); }
   .c-related { padding-block: var(--s6) var(--section-pad); }
-  .c-evs { padding-block: var(--s8) var(--section-pad); }
+  /* A grey band across the full width sets the calls apart from the page above and Related below */
+  .c-evs { padding-block: var(--section-pad); background: var(--grey-light); box-shadow: 0 0 0 100vmax var(--grey-light); clip-path: inset(0 -100vmax); margin-bottom: var(--s6); }
   .c-evs__cols { display: grid; grid-template-columns: 1fr; gap: var(--s6); }
   .evlist { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border); }
   .evlist a { display: grid; grid-template-columns: 110px minmax(0, 1fr) auto; gap: var(--s3); align-items: baseline; padding: var(--s3) 0; border-bottom: 1px solid var(--border); color: var(--text); }
