@@ -7,6 +7,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: List every WordPress file in use (repository and Baserow)
+        run: pip install -q -r tools/requirements.txt && python3 tools/list_wp_files.py
+        env:
+          BASEROW_TOKEN: ${{ secrets.BASEROW_TOKEN }}
       - name: Download assets
         run: |
           mkdir -p assets/wp
@@ -26,6 +33,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add assets/wp
+          git add assets/wp tools/wp-asset-list.txt
           git commit -m "Copy WordPress files into the site" || echo "nothing to commit"
           git push
