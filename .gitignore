@@ -23,3 +23,6 @@ dist/
 .astro/
 __pycache__/
 assets/cms-index.json
+
+# RSS feeds for the newsletter – written by tools/prepare.py
+feeds/

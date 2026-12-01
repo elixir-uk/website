@@ -29,6 +29,7 @@ TABLES = {
     'people': 1077918, 'members': 1077919, 'opportunities': 1075471, 'collaborations': 1092322,
     'activities': 1092323, 'projects': 1092324, 'services': 1092325, 'events': 1092326,
     'area': 1092327, 'posts': 1092328, 'allocations': 1092806,
+    'external_events': 1092707, 'updates': 1092706,
 }
 RECORDS = ROOT / '_records'
 NAME_FIX = {'Management Cmte': 'Management Committee', 'Steering Cmte': 'Steering Committee'}
@@ -434,6 +435,46 @@ def opportunities(tables, mapper):
     return out
 
 
+# ---------------------------------------------------------------------------
+# External events (other organisations' events we advertise) and quick updates from the community
+# ---------------------------------------------------------------------------
+def external_events(tables):
+    """Public rows with a date. They link to the organiser's own page; we never make a page for them."""
+    out = []
+    for r in tables.get('external_events', []):
+        start = to_date(text(r.get('Date')) or None)
+        if not r.get('Public') or not start:
+            continue
+        end = to_date(text(r.get('End date')) or None)
+        url = text(r.get('URL'))
+        out.append({'title': text(r.get('Title')), 'start': start, 'end': end if end and end != start else None,
+                    'timezone': text(r.get('Time zone')) or 'Europe/London', 'host': text(r.get('Host / organiser')),
+                    'where': text(r.get('Location / format')), 'url': url if url.startswith(('https://', 'http://')) else '',
+                    'summary': first_line(html_text(r.get('Details')))})
+    missing = [e['title'] for e in out if not e['url']]
+    if missing:
+        REPORT.warn('Baserow external events', 'public but no web address, so they can\'t be linked: ' + '; '.join(missing))
+    return out
+
+
+def updates(tables):
+    """Public quick updates, newest first. Link is where the update points; without one it stays on the news page."""
+    out = []
+    for r in tables.get('updates', []):
+        d = to_date(text(r.get('Date')) or None)
+        if not r.get('Public') or not d:
+            continue
+        link = text(r.get('Link'))
+        out.append({'id': r['id'], 'title': text(r.get('Title')), 'date': d, 'text': plain(html_text(r.get('Details'))),
+                    'link': link if link.startswith(('https://', 'http://', '/')) else ''})
+    return sorted(out, key=lambda u: u['date'], reverse=True)
+
+
+def first_line(s, limit=200):
+    s = plain(s)
+    return s if len(s) <= limit else s[:limit].rsplit(' ', 1)[0] + '…'
+
+
 def load():
     """(directory, people, tables) from Baserow, or (None, None, None) if it can't be read."""
     tables = read_tables()
@@ -443,6 +484,8 @@ def load():
     directory = {kind: m.records(kind) for kind in ['services', 'members', 'projects', 'activities', 'collaborations', 'area']}
     people = m.people()
     tables['_opportunities'] = opportunities(tables, m)
+    tables['_external'] = external_events(tables)
+    tables['_updates'] = updates(tables)
     # Safeguard: a public project should show some UK involvement – a member, a person or an allocation row.
     # Rows kept only for comparison (other Nodes' projects) must stay unticked.
     allocated = {i for a in tables.get('allocations', []) for i in ids(a.get('Project'))}

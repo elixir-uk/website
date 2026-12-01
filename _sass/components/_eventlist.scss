@@ -10,3 +10,12 @@
     .year { grid-template-columns: 1fr; }
     .year__h { position: static; }
   }
+
+// Upcoming: switch between all events and ours only; other organisations' events are marked
+.ev-switch { display: flex; padding: 3px; border-radius: 999px; background: var(--white); border: 1px solid #cbd6de; }
+  .ev-switch button { min-height: 38px; padding: 0 var(--s4); border: 0; border-radius: 999px; background: none; font: inherit; font-size: var(--fs-sm); font-weight: 700; color: var(--navy); cursor: pointer; }
+  .ev-switch button[aria-pressed='true'] { background: var(--navy); color: var(--white); }
+  .ev-switch button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.rc__card--ext .rc__date { background: var(--white); border: 1px dashed #cbd6de; }
+.rc__ext { color: var(--orange-text); font-weight: 700; }
+.ev-advertise { margin: var(--s5) 0 0; font-size: var(--fs-sm); }

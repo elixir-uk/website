@@ -4,15 +4,23 @@
 {%- if _el.upcoming.size > 0 %}
 <section class="section">
   <div class="container">
-    <div class="section-head"><h2 class="section-title">Upcoming<span class="stop">.</span></h2></div>
-    <ul class="rc rc--event">
+    <div class="section-head"><h2 class="section-title">Upcoming<span class="stop">.</span></h2>
+      {%- if _el.has_external %}
+      <div class="ev-switch" role="group" aria-label="Show"><button type="button" data-evswitch="all" aria-pressed="true">All upcoming</button><button type="button" data-evswitch="ours" aria-pressed="false">ELIXIR-UK events only</button></div>
+      {%- endif %}
+    </div>
+    <ul class="rc rc--event" data-upcoming>
       {%- for _el_e in _el.upcoming %}
-      <li><a class="rc__card" href="{{ _el_e.href }}">
+      {%- if _el_e.href %}{% assign _el_tag = "a" %}{% else %}{% assign _el_tag = "div" %}{% endif %}
+      <li{% if _el_e.external %} data-external{% endif %}><{{ _el_tag }} class="rc__card{% if _el_e.external %} rc__card--ext{% endif %}"{% if _el_e.href %} href="{{ _el_e.href }}"{% if _el_e.external %} rel="noopener"{% endif %}{% endif %}>
         <span class="rc__date"><span>{{ _el_e.month }}</span><b{% if _el_e.day contains "–" %} class="is-range"{% endif %}>{{ _el_e.day }}</b><span>{{ _el_e.weekday }}</span></span>
-        <span class="rc__body"><span class="rc__meta">{{ _el_e.type }}</span><span class="rc__title">{{ _el_e.title }}</span><span class="rc__sub">{{ _el_e.where }}</span></span>
-      </a></li>
+        <span class="rc__body"><span class="rc__meta">{{ _el_e.type }}</span><span class="rc__title">{{ _el_e.title }}{% if _el_e.external and _el_e.href %} <span class="rc__ext" aria-label="(opens the organiser's website)">↗</span>{% endif %}</span>{% if _el_e.where != "" %}<span class="rc__sub">{{ _el_e.where }}</span>{% endif %}</span>
+      </{{ _el_tag }}></li>
       {%- endfor %}
     </ul>
+    {%- if site.data.event_settings.advertise_form != "" %}
+    <p class="ev-advertise">Running an event for the life-science data community? <a href="{{ site.data.event_settings.advertise_form }}" rel="noopener">Ask us to advertise it</a>.</p>
+    {%- endif %}
   </div>
 </section>
 {%- endif %}

@@ -18,6 +18,9 @@ page_class: ""
 {%- if page.title %}{% capture full_title %}{{ page.title }} | {{ site.data.site.name }}{% endcapture %}{% else %}{% capture full_title %}{{ site.data.site.name }} | {{ site.data.site.tagline }}{% endcapture %}{% endif -%}
 <html lang="en-GB">
   <head>
+    <link rel="alternate" type="application/rss+xml" title="ELIXIR-UK news and updates" href="/feeds/news.xml">
+    <link rel="alternate" type="application/rss+xml" title="ELIXIR-UK upcoming events" href="/feeds/events.xml">
+    <link rel="alternate" type="application/rss+xml" title="ELIXIR-UK opportunities" href="/feeds/opportunities.xml">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ full_title | escape }}</title>

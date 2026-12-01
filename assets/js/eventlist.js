@@ -66,3 +66,11 @@ if (ef) {
   document.querySelector("[data-efilter-clear]")?.addEventListener("click", () => ef.reset());
   run();
 }
+
+// Upcoming: show everything, or only ELIXIR-UK's own events
+const evSwitch = document.querySelectorAll("[data-evswitch]");
+evSwitch.forEach((b) => b.addEventListener("click", () => {
+  const ours = b.dataset.evswitch === "ours";
+  evSwitch.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+  document.querySelectorAll("[data-upcoming] [data-external]").forEach((li) => { li.hidden = ours; });
+}));

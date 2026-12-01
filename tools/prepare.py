@@ -59,7 +59,7 @@ def main():
     out = {'site': {'grants': baserow.grants(tables, funding.get('grant_notes')), 'header': v.header(), 'map': v.ukmap(), 'orbit': v.orbit(), 'stats': stats, 'baseurl': BASEURL}}
     out['pages'] = {
         'home': v.home(stats), 'about': v.about(stats), 'activities': v.activities_index(), 'services': v.services_index(),
-        'people': v.people_index(), 'news': v.news_list(news), 'events': v.event_list(events),
+        'people': v.people_index(), 'news': v.news_list(news), 'events': v.event_list(events, tables['_external']),
         **{k: v.directory_list(k) for k in ['members', 'projects', 'collaborations', 'area']},
     }
     for vm in out['pages'].values():
@@ -119,6 +119,10 @@ def main():
         slug = slugify(typ)
         out['eventtypes'][slug] = {**v.event_list([e for e in events if e['type'] == typ]), 'name': typ, 'description': None, 'jsonld': None}
         stub('eventtypes', slug, 'event-list', typ)
+
+    from sitebuild import feeds
+    from sitebuild.common import TODAY
+    feeds.write(v, news, events, tables['_external'], opps, tables['_updates'], TODAY)
 
     images.process()
     write_json(ROOT / 'assets/cms-index.json', v.cms_index())

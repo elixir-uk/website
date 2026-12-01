@@ -639,7 +639,7 @@ class Views:
                        'image': n['image'], 'description': plain(n['standfirst']) or None, 'publisher': {'@type': 'Organization', 'name': 'ELIXIR-UK'}},
         }
 
-    def event_list(self, items):
+    def event_list(self, items, external=None):
         up = sorted([e for e in items if is_upcoming(e)], key=lambda e: e['start'])
         past = sorted([e for e in items if not is_upcoming(e)], key=lambda e: e['start'], reverse=True)
         types, acts, mems = {}, {}, {}
@@ -661,14 +661,30 @@ class Views:
                                        'acts': ' '.join(a), 'mems': ' '.join(m), 'extras': ' '.join(x for x, on in (('recording', e['recording']), ('slides', e['slides'])) if on)})
         name = lambda kind, slug: plain(self.rec[kind][slug]['name'])
         return {
-            'upcoming': [{'href': self.href('events', e['slug']), 'month': date_span(e['start'], e['end'])['month'], 'day': date_span(e['start'], e['end'])['day'], 'weekday': date_span(e['start'], e['end'])['weekday'],
-                          'type': t(e['type']), 'title': t(e['title']), 'where': fmt_where(e) + (f" · {event_time(e['start'], e['startTime'], '', e.get('timezone'))}" if e['startTime'] else '')} for e in up],
+            'upcoming': self.upcoming_with_external(up, external or []),
+            'has_external': any(is_upcoming(x) for x in (external or [])),
             'past_count': len(past), 'types': [{'name': k, 'slug': slugify(k), 'n': v} for k, v in sorted(types.items(), key=lambda x: -x[1])],
             'years': years,
             'filter_years': [{'slug': str(y['year']), 'name': str(y['year'])} for y in years],
             'filter_acts': [{'slug': x, 'name': name('activities', x)} for x in sorted(acts, key=lambda x: name('activities', x).lower())],
             'filter_mems': [{'slug': x, 'name': name('members', x)} for x in sorted(mems, key=lambda x: name('members', x).lower())],
         }
+
+    def upcoming_with_external(self, up, external):
+        # Our upcoming events and other organisations' events we advertise, in one list by date.
+        # External ones link straight to the organiser and say who hosts them.
+        ours = [{'href': self.href('events', e['slug']), 'external': False, 'start': e['start'],
+                 'month': date_span(e['start'], e['end'])['month'], 'day': date_span(e['start'], e['end'])['day'], 'weekday': date_span(e['start'], e['end'])['weekday'],
+                 'type': t(e['type']), 'title': t(e['title']),
+                 'where': fmt_where(e) + (f" · {event_time(e['start'], e['startTime'], '', e.get('timezone'))}" if e['startTime'] else '')} for e in up]
+        theirs = [{'href': x['url'] or None, 'external': True, 'start': x['start'],
+                   'month': date_span(x['start'], x['end'])['month'], 'day': date_span(x['start'], x['end'])['day'], 'weekday': date_span(x['start'], x['end'])['weekday'],
+                   'type': t(f"Hosted by {x['host']}" if x['host'] else 'From the community'), 'title': t(x['title']), 'where': t(x['where'])}
+                  for x in external if (x['end'] or x['start']) >= TODAY]
+        rows = sorted(ours + theirs, key=lambda r: r['start'])
+        for r in rows:
+            r.pop('start')
+        return rows
 
     def event(self, e):
         past = not is_upcoming(e)
