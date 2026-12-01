@@ -18,6 +18,7 @@ page_class: pg-record
       {%- endif %}
       <div class="rec-hero__actions">
         {%- if v.website %}<a class="btn" href="{{ v.website }}" rel="noopener">Visit website</a>{% endif %}
+        {%- if v.funder_page %}<a class="btn btn--ghost" href="{{ v.funder_page.href }}" rel="noopener">{{ v.funder_page.label }}</a>{% endif %}
         {%- if v.join %}<a class="btn btn--ghost" href="{{ v.join }}" rel="noopener">Join in</a>{% endif %}
       </div>
     </div>

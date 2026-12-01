@@ -450,6 +450,12 @@ class Views:
             facts.append({'k': 'Programme', 'v': r['programme']})
         if 'Leading' in r['tags']:
             facts.append({'k': 'Role', 'v': 'Led or coordinated by ELIXIR-UK'})
+        def funder_page(u):
+            # The funder's own record of the project, named after where it lives
+            if not u:
+                return None
+            label = 'View on CORDIS' if 'cordis.europa.eu' in u else 'View on Gateway to Research' if 'gtr.ukri.org' in u else 'View funder page'
+            return {'href': u, 'label': label}
         art = HOME['areaIllustrations'].get(r['slug']) if kind == 'area' else None
         schema = {'services': 'SoftwareApplication', 'collaborations': 'Organization', 'projects': 'ResearchProject', 'area': 'Thing'}[kind]
         return {
@@ -459,6 +465,7 @@ class Views:
             'lead_text': t(r['excerpt'] or (first_sentence(r['summary'], 240) if not r['body'] else '')) or None,
             'recognitions': [{'slug': slugify(x['tag']), 'short': x['short'], 'text': x['text']} for x in recognitions],
             'website': r['website'] or None, 'join': r['joinLink'] or None,
+            'funder_page': funder_page(r.get('funder_page')),
             'art': asset(art), 'logo': self.img.get(r['logo'], 'logo'),
             'body': r['body'] or None, 'summary': t(r['summary']) or 'No description yet.',
             'facts': facts, 'is_service': kind == 'services',

@@ -262,6 +262,7 @@ class Mapper:
             'summary': excerpt or plain(description)[:220], 'excerpt': excerpt, 'body': body,
             'tags': [x for x in tags if x], 'status': status, 'start': start, 'end': end, 'joinLink': join, 'funder': funder,
             'funders': funders, 'programme': programme,
+            'funder_page': text(r.get('CORDIS link')) if kind == 'projects' else '',
             'contact': text(r.get('Email')) if kind == 'activities' else '',
             'leadIds': [], 'peopleIds': [], 'leads': lead_people,
             'related': related,
