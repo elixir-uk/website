@@ -1,8 +1,9 @@
 ---
 layout: base
 page_class: pg-activity
-# Community page: icon, excerpt and join link; next call; the description; everyone involved – leads first,
-# then members, each person once; stories; other related records; events. The Fellowship lists its people first.
+# Community page: icon, excerpt, join and email buttons; next call; the description; the leads and how to email
+# them (others involved show on their own profiles, not here); stories; other related records; events.
+# The Fellowship lists its people first.
 ---
 {%- assign v = site.data.gen.activities[page.slug] -%}
 <section class="c-hero">
@@ -49,11 +50,11 @@ page_class: pg-activity
 
 <section class="container c-body">
   <div class="prose c-copy" data-content>{{ v.body }}</div>
-  {%- unless v.fellowship %}{% if v.leads.size > 0 or v.others.size > 0 %}
-  <aside class="c-side" aria-label="People">
-    {%- if v.leads.size > 0 %}
+  {%- unless v.fellowship %}{% if v.leads.size > 0 or v.contact %}
+  <aside class="c-side" aria-label="Leads">
     <div class="c-box">
-      <p class="c-box__title">{% if v.leads.size == 1 %}Lead{% else %}Leads{% endif %} <span>{{ v.leads.size }}</span></p>
+      {%- if v.leads.size > 0 %}
+      <p class="c-box__title">{% if v.leads.size == 1 %}Lead{% else %}Leads{% endif %}</p>
       <ul>
         {%- for p in v.leads %}
         <li>
@@ -61,17 +62,9 @@ page_class: pg-activity
         </li>
         {%- endfor %}
       </ul>
+      {%- endif %}
+      {%- if v.contact %}<p class="c-contact">To get in touch, email the leads at <a href="mailto:{{ v.contact }}">{{ v.contact }}</a>.</p>{% endif %}
     </div>
-    {%- endif %}
-    {%- if v.others.size > 0 %}
-    <div class="c-box">
-      <p class="c-box__title">{% if v.leads.size > 0 %}Also involved{% else %}People involved{% endif %} <span>{{ v.others.size }}</span></p>
-      <ul class="c-others">
-        {%- for p in v.others %}<li{% if forloop.index > 12 %} hidden{% endif %}>{% include person-line.html p=p size=44 ring="var(--grey-light)" badge=nil %}</li>{% endfor %}
-      </ul>
-      {%- if v.others.size > 12 %}<button type="button" class="c-more" data-more-people>Show all {{ v.others.size }}</button>{% endif %}
-    </div>
-    {%- endif %}
   </aside>
   {%- endif %}{% endunless %}
 </section>
