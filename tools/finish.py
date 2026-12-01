@@ -34,12 +34,12 @@ VERSION = os.environ.get('GITHUB_RUN_ID') or str(int(__import__('time').time()))
 
 
 WP_FILE = re.compile(r'https?://(?:www\.)?elixiruknode\.org/wp-content/uploads/[^"\'\s)]*?/([^/"\'\s)?#]+)(?=["\'\s)?#])')
-LOCAL_WP = {p.name for p in (ROOT / 'assets/wp').iterdir()} if (ROOT / 'assets/wp').exists() else set()
+LOCAL_WP = {p.name for p in (ROOT / 'assets/uploads').iterdir()} if (ROOT / 'assets/uploads').exists() else set()
 
 
 def finish_page(html, stats):
     # Files copied from WordPress are served from the site itself, so nothing depends on WordPress
-    html = WP_FILE.sub(lambda m: f'/assets/wp/{m.group(1)}' if m.group(1) in LOCAL_WP else m.group(0), html)
+    html = WP_FILE.sub(lambda m: f'/assets/uploads/{m.group(1)}' if m.group(1) in LOCAL_WP else m.group(0), html)
     # A new address for the stylesheet and scripts on every build, so browsers don't keep an old copy
     html = re.sub(r'((?:href|src)="/assets/(?:css|js)/[^"?]+)"', rf'\1?v={VERSION}"', html)
     if BASEURL:

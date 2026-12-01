@@ -20,23 +20,23 @@ jobs:
           BASEROW_TOKEN: ${{ secrets.BASEROW_TOKEN }}
       - name: Download assets
         run: |
-          mkdir -p assets/wp
+          mkdir -p assets/uploads
           while read -r u; do
-            f="assets/wp/$(basename "$u")"
+            f="assets/uploads/$(basename "$u")"
             [ -s "$f" ] && continue
             curl -fsSL --retry 2 -A "Mozilla/5.0" "$u" -o "$f" || echo "failed $u"
           done < tools/wp-asset-list.txt
-          ls assets/wp | wc -l
+          ls assets/uploads | wc -l
           # Photos larger than the site ever shows are shrunk to 2000px, so the repository stays small
           sudo apt-get -qq install -y imagemagick webp >/dev/null 2>&1 || true
-          find assets/wp -type f \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' -o -iname '*.webp' \) -size +400k \
+          find assets/uploads -type f \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' -o -iname '*.webp' \) -size +400k \
             -exec mogrify -resize '2000x2000>' -quality 82 {} \; || true
-          du -sh assets/wp
-          npx -y svgo@3 -q -f assets/wp --multipass || true
+          du -sh assets/uploads
+          npx -y svgo@3 -q -f assets/uploads --multipass || true
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add -A assets/wp tools/wp-asset-list.txt tools/wp-people-files.txt
+          git add -A assets/uploads tools/wp-asset-list.txt tools/wp-people-files.txt
           git commit -m "Copy WordPress files into the site" || echo "nothing to commit"
           git push

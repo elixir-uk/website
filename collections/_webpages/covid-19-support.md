@@ -2,7 +2,7 @@
 title: "Our support to COVID-19 research"
 ---
 
-![](/assets/wp/icon-covid19.svg)
+![](/assets/uploads/icon-covid19.svg)
 
 When the COVID-19 pandemic hit the UK in March 2020, many of our members, services and projects started to pivot their resources to help with research efforts to combat the virus. Below we detail how ELIXIR-UK has responded to the pandemic.
 

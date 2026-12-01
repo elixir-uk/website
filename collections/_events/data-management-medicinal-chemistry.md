@@ -47,4 +47,4 @@ Should you have any questions, please contact us at [contact@elixiruknode.org](m
 
 This course is funded as part of the UKRI Innovation Scholars. Data Science Training in Health and Bioscience call (DaSH). (MR/V038966/1)
 
-[![](/assets/wp/UK_Research_and_Innovation_logo.svg)](/assets/wp/UK_Research_and_Innovation_logo.svg)
+[![](/assets/uploads/UK_Research_and_Innovation_logo.svg)](/assets/uploads/UK_Research_and_Innovation_logo.svg)

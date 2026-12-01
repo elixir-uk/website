@@ -38,7 +38,7 @@ def initials(name):
 
 
 def asset(file):
-    return f'/assets/wp/{file}' if file else None
+    return f'/assets/uploads/{file}' if file else None
 
 
 def fmt_where(e):

@@ -127,7 +127,7 @@ This includes shared monitoring of EHDS implementing acts and TEHDAS2 outputs, d
 
 Several Nodes described unclear divisions of responsibility between ELIXIR and other research infrastructures (BBMRI, EATRIS, EuroBioImaging) operating in the same national space. Workshop 1 raised a related point about ELIXIR’s mandate in the health/clinical space. A clearer ELIXIR-wide framework for how these infrastructures interrelate, and for how ELIXIR positions its role in standards advocacy, would help Nodes navigate this internally and externally.
 
-![](/assets/wp/elixir-health-data-collaboration-areas.svg)
+![](/assets/uploads/elixir-health-data-collaboration-areas.svg)
 
 ## Recommended next steps
 

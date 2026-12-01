@@ -9,7 +9,7 @@ What it does:
 - animated counters      -> the final figure
 - info boxes             -> <aside class="wp-note"> panels
 - links to old WordPress addresses -> the new addresses; links with no page here -> the live WordPress site
-- uploads already copied into assets/wp -> the local copy
+- uploads already copied into assets/uploads -> the local copy
 - content files renamed .md -> .html, so no Markdown processor touches the HTML
 
 Run from the repository root:  python3 tools/migrate_wordpress_html.py
@@ -21,7 +21,7 @@ import re
 from bs4 import BeautifulSoup
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-LOCAL = {p.name for p in (ROOT / 'assets/wp').iterdir()}
+LOCAL = {p.name for p in (ROOT / 'assets/uploads').iterdir()}
 RENAME = {'service': 'services', 'project': 'projects', 'collaborator': 'collaborations', 'event': 'events',
           'stories': 'news', 'blog': 'news', 'uncategorized': 'news', 'news-and-stories': 'news', 'activity': 'activities'}
 KINDS = ['services', 'members', 'projects', 'activities', 'collaborations', 'area']
@@ -89,7 +89,7 @@ def fix_link(m):
         return m.group(0)
     if path.startswith('/wp-content/'):
         name = path.rsplit('/', 1)[-1]
-        return f'{attr}="/assets/wp/{name}{rest}"' if name in LOCAL else f'{attr}="https://elixiruknode.org{path}{rest}"'
+        return f'{attr}="/assets/uploads/{name}{rest}"' if name in LOCAL else f'{attr}="https://elixiruknode.org{path}{rest}"'
     p = path if path.endswith('/') else path + '/'
     seg = [s for s in p.split('/') if s]
     if len(seg) == 2 and seg[0] in RENAME:

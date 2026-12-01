@@ -2,7 +2,7 @@
 
 Run by hand from the Actions tab (workflow "Import images into Baserow"). Needs a Baserow token that can
 update rows, stored as the GitHub secret BASEROW_IMAGES_TOKEN. Only fills empty Image cells, so a picture already there is never
-replaced. Pictures are taken from the copies on the test site (assets/wp), not from WordPress.
+replaced. Pictures are taken from the copies on the test site (assets/uploads), not from WordPress.
 """
 import json
 import os
@@ -14,7 +14,7 @@ import requests
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 API = os.environ.get('BASEROW_URL', 'https://api.baserow.io').rstrip('/')
-SITE = 'https://elixir-uk.github.io/website/assets/wp/'
+SITE = 'https://elixir-uk.github.io/website/assets/uploads/'
 TABLE = 1075471          # Opportunities
 DRY = os.environ.get('DRY_RUN', 'true') == 'true'
 token = os.environ.get('BASEROW_WRITE_TOKEN')

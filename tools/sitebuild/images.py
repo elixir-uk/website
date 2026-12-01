@@ -2,7 +2,7 @@
 
 Photos are downloaded once (cached in .cache/images), resized and converted to WebP in assets/img,
 and given their real width and height, so the browser keeps their proportions and nothing is squashed.
-SVGs and files already copied into assets/wp are served as they are.
+SVGs and files already copied into assets/uploads are served as they are.
 If an image cannot be fetched, the original address is used and the problem is listed in the build summary.
 """
 import concurrent.futures as cf
@@ -16,7 +16,7 @@ from .common import REPORT, ROOT, fetch
 
 CACHE = ROOT / '.cache/images'
 OUT = ROOT / 'assets/img'
-LOCAL_WP = ROOT / 'assets/wp'
+LOCAL_WP = ROOT / 'assets/uploads'
 SIZES = {               # name: (small width, large width)
     'photo': (640, 1600),
     'person': (160, 440),
@@ -26,12 +26,12 @@ _local_names = {p.name for p in LOCAL_WP.iterdir()} if LOCAL_WP.exists() else se
 
 
 def local_asset(src):
-    """A WordPress upload that has been copied into assets/wp -> its local address."""
+    """A WordPress upload that has been copied into assets/uploads -> its local address."""
     if not src:
         return src
     m = re.search(r'elixiruknode\.org/wp-content/uploads/.+/([^/?#]+)$', src)
     if m and m.group(1) in _local_names:
-        return f'/assets/wp/{m.group(1)}'
+        return f'/assets/uploads/{m.group(1)}'
     return src
 
 

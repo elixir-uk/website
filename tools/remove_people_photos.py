@@ -1,4 +1,4 @@
-"""Takes every file linked from a People row out of assets/wp and keeps it off the copy list.
+"""Takes every file linked from a People row out of assets/uploads and keeps it off the copy list.
 Profile photos are personal data: they live in Baserow only, never in the repository.
 Prints the file names it removed. Reads Baserow with the read-only BASEROW_TOKEN.
 """
@@ -19,10 +19,10 @@ names = {re.sub(r'[.,;:]+$', '', u).rsplit('/', 1)[-1] for u in WP.findall(json.
 excluded = ROOT / 'tools/wp-people-files.txt'
 old = set(excluded.read_text().split()) if excluded.exists() else set()
 excluded.write_text('\n'.join(sorted(old | names)) + '\n')
-removed = [n for n in sorted(names) if (ROOT / 'assets/wp' / n).exists()]
+removed = [n for n in sorted(names) if (ROOT / 'assets/uploads' / n).exists()]
 for n in removed:
-    (ROOT / 'assets/wp' / n).unlink()
+    (ROOT / 'assets/uploads' / n).unlink()
 listed = ROOT / 'tools/wp-asset-list.txt'
 listed.write_text('\n'.join(u for u in listed.read_text().split() if u.rsplit('/', 1)[-1] not in names) + '\n')
-print(f'{len(names)} files linked from People; {len(removed)} removed from assets/wp:')
+print(f'{len(names)} files linked from People; {len(removed)} removed from assets/uploads:')
 print('\n'.join(removed))

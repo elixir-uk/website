@@ -434,7 +434,7 @@ def opportunities(tables, mapper):
             'funder': funder_names(r.get('Offered by') or r.get('Funder')), 'amount': text(r.get('Funding amount')),
             'duration': text(r.get('Funding duration')), 'frequency': text(r.get('Frequency')),
             'apply': text(r.get('Application form URL')),
-            # Baserow's Image file field; until it is filled, the picture the WordPress page had (copied into assets/wp)
+            # Baserow's Image file field; until it is filled, the picture the WordPress page had (copied into assets/uploads)
             'image': (files(r.get('Image')) or [None])[0] or WP_OPP_IMAGES.get(str(wp or '')),
             'excerpt': plain(text(r.get('Excerpt'))) if len(plain(text(r.get('Excerpt')))) <= EXCERPT_MAX else '', 'body': body,
             'related': mapper.related(r),

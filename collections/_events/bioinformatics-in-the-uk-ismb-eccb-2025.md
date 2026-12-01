@@ -260,15 +260,15 @@ blocks:
     body: |-
       ## Platinum sponsors
 
-      [![](/assets/wp/member-logo-hdr-uk.svg)](https://www.hdruk.ac.uk/ "HDR UK")HDR UK
+      [![](/assets/uploads/member-logo-hdr-uk.svg)](https://www.hdruk.ac.uk/ "HDR UK")HDR UK
 
       ## Gold sponsors
 
-      [![](https://elixiruknode.org/wp-content/uploads/2025/03/azn_200x200.svg)](https://www.astrazeneca.co.uk/ "AstraZeneca UK")AstraZeneca UK[![](/assets/wp/logo-biofair_3.svg)](https://biofair.uk/ "BioFAIR")BioFAIR[![](https://elixiruknode.org/wp-content/uploads/2025/03/ucb_logo_200x200.svg)](https://www.ucb.com/ "UCB")UCB
+      [![](https://elixiruknode.org/wp-content/uploads/2025/03/azn_200x200.svg)](https://www.astrazeneca.co.uk/ "AstraZeneca UK")AstraZeneca UK[![](/assets/uploads/logo-biofair_3.svg)](https://biofair.uk/ "BioFAIR")BioFAIR[![](https://elixiruknode.org/wp-content/uploads/2025/03/ucb_logo_200x200.svg)](https://www.ucb.com/ "UCB")UCB
 
       ## Silver sponsors
 
-      [![](https://elixiruknode.org/wp-content/uploads/2025/03/logo-sqaure_4.svg)](/ "ELIXIR-UK")ELIXIR-UK[![](/assets/wp/logo-aibiouk.svg)](https://aibio.ac.uk/ "AIBIO-UK")AIBIO-UK
+      [![](https://elixiruknode.org/wp-content/uploads/2025/03/logo-sqaure_4.svg)](/ "ELIXIR-UK")ELIXIR-UK[![](/assets/uploads/logo-aibiouk.svg)](https://aibio.ac.uk/ "AIBIO-UK")AIBIO-UK
 
       ## Bronze sponsors
 
