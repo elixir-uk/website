@@ -495,39 +495,15 @@ class Views:
                         'members': ', '.join(names[:5]) + (f' and {len(names) - 5} more' if len(names) > 5 else ''),
                         # for the filters on the page
                         'member_slugs': ' '.join(ms), 'funders': '|'.join(r.get('funders') or []), 'programme': r.get('programme') or '',
+                        'funding': ' · '.join(x for x in (r.get('funder') or '', r.get('programme') or '') if x),
                         'year_list': ' '.join(str(y) for y in range(r['start'].year, (r['end'] or r['start']).year + 1)) if r['start'] else '',
                         # exact dates for current/past and the timeline; no end date means it runs to the end of its start year
                         'start': r['start'].isoformat() if r['start'] else '',
                         'end': (r['end'] or dt.date(r['start'].year, 12, 31)).isoformat() if r['start'] else (r['end'].isoformat() if r['end'] else '')}
-            EUROPEAN = {'European Commission', 'EOSC (cascade funding)', 'IMI'}
-            def kind_of(r):
-                # The group follows the funder: ELIXIR's own budget, European funding, or UK funding
-                fs = set(r.get('funders') or [])
-                if 'ELIXIR' in fs:
-                    return 'elixir'
-                if fs & EUROPEAN:
-                    return 'european'
-                return 'national' if fs else 'other'
-            def split_by(key, missing):
-                # One sub-list per funder or programme, biggest first; projects with none recorded come last
-                def go(rs):
-                    subs = {}
-                    for r in rs:
-                        subs.setdefault(key(r) or '', []).append(r)
-                    order = sorted(subs, key=lambda f: (f == '', -len(subs[f]), f.lower()))
-                    return [{'title': f or missing, 'items': [item(r) for r in sorted(subs[f], key=by_start, reverse=True)]} for f in order]
-                return go
-            by_funder = split_by(lambda r: r.get('funder'), 'Funder not recorded')
-            by_programme = split_by(lambda r: r.get('programme'), 'Programme not recorded')
-            whole = lambda rs: [{'title': '', 'items': [item(r) for r in sorted(rs, key=by_start, reverse=True)]}]
-            groups = [('national', 'National projects', 'UK projects with ELIXIR-UK members, by the agency that funds them.', by_funder),
-                      ('european', 'European projects', 'European projects with ELIXIR-UK members as partners, by the programme that funds them.', by_programme),
-                      ('other', 'Other projects', 'Projects with no funder recorded yet.', whole),
-                      ('elixir', 'ELIXIR internal projects', 'Paid for from ELIXIR’s own budget, such as Commissioned Services.', by_programme)]
-            for gid, title, text_, split in groups:
-                rs = [r for r in recs if kind_of(r) == gid]
-                if rs:
-                    out['project_groups'].append({'id': gid, 'title': title, 'text': text_, 'n': len(rs), 'subs': split(rs)})
+            # One list, newest first; projects with no dates go last
+            if recs:
+                out['project_groups'].append({'id': 'all', 'title': '', 'text': '', 'n': len(recs),
+                                              'subs': [{'title': '', 'items': [item(r) for r in sorted(recs, key=by_start, reverse=True)]}]})
             # Filter menus: members with projects, funders and programmes
             items_ = [i for g in out['project_groups'] for s in g['subs'] for i in s['items']]
             counts = {}

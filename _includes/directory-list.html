@@ -53,10 +53,12 @@
       <div class="pfilter__view" role="group" aria-label="Show as"><button type="button" data-pview="list" aria-pressed="true">List</button><button type="button" data-pview="timeline" aria-pressed="false">Timeline</button></div>
       <p class="pfilter__status" aria-live="polite"><span data-pfilter-status></span> <button type="reset" class="linkish" data-pfilter-reset hidden>Clear filters</button></p>
     </form>
+    {%- if _dl.project_groups.size > 1 %}
     <nav class="jump" aria-label="Project groups">{% for _dl_g in _dl.project_groups %}<a href="#{{ _dl_g.id }}" data-pgroup-link="{{ _dl_g.id }}">{{ _dl_g.title }}</a>{% endfor %}</nav>
+    {%- endif %}
     {%- for _dl_g in _dl.project_groups %}
-    <section class="group" id="{{ _dl_g.id }}" aria-labelledby="h-{{ _dl_g.id }}">
-      <header class="group__head"><h2 id="h-{{ _dl_g.id }}">{{ _dl_g.title }}</h2><p>{{ _dl_g.text }}</p></header>
+    <section class="group" id="{{ _dl_g.id }}"{% if _dl_g.title != "" %} aria-labelledby="h-{{ _dl_g.id }}"{% else %} aria-label="Projects"{% endif %}>
+      {%- if _dl_g.title != "" %}<header class="group__head"><h2 id="h-{{ _dl_g.id }}">{{ _dl_g.title }}</h2><p>{{ _dl_g.text }}</p></header>{% endif %}
       {%- for _dl_s in _dl_g.subs %}
       <div class="plist__sub">
       {%- if _dl_s.title != "" %}<h3 class="plist__funder">{{ _dl_s.title }}</h3>{% endif %}
@@ -64,7 +66,7 @@
         {%- for _dl_r in _dl_s.items %}
         <li class="prow" data-members="{{ _dl_r.member_slugs }}" data-funders="{{ _dl_r.funders | escape }}" data-programme="{{ _dl_r.programme | escape }}" data-years="{{ _dl_r.year_list }}" data-start="{{ _dl_r.start }}" data-end="{{ _dl_r.end }}"><a href="{{ _dl_r.href }}" class="plist__row">
           <span class="plist__years">{{ _dl_r.years }}</span>
-          <span class="plist__main"><span class="plist__name">{{ _dl_r.name }}</span>{% if _dl_r.sum %}<span class="plist__sum">{{ _dl_r.sum }}</span>{% endif %}{% if _dl_r.members != "" %}<span class="plist__members"><b>Members funded:</b> {{ _dl_r.members }}</span>{% endif %}</span>
+          <span class="plist__main"><span class="plist__name">{{ _dl_r.name }}</span>{% if _dl_r.sum %}<span class="plist__sum">{{ _dl_r.sum }}</span>{% endif %}{% if _dl_r.funding != "" %}<span class="plist__members"><b>Funded by:</b> {{ _dl_r.funding }}</span>{% endif %}{% if _dl_r.members != "" %}<span class="plist__members"><b>Members funded:</b> {{ _dl_r.members }}</span>{% endif %}</span>
         </a></li>
         {%- endfor %}
       </ul>
