@@ -5,7 +5,7 @@ standfirst: "Galaxy is an open-source FAIR data analysis platform that enables r
 excerpt: ""
 categories: News
 oldId: 19645
-image: "/assets/uploads/stream-of-binary-matrix-code-numbers-on-the-screen-2023-11-27-05-34-02-utc-scaled.webp"
+image: "/assets/uploads/stream-of-binary-matrix-code-numbers-on-the-screen-2023-11-27-05-34-02-utc.webp"
 related:
   activities: ["galaxy-community"]
   members: ["university-of-manchester"]

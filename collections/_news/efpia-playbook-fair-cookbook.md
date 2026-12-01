@@ -5,7 +5,7 @@ standfirst: "An important highlight for a service of the ELIXIR-UK Node, co-run 
 excerpt: ""
 categories: News
 oldId: 22731
-image: "/assets/uploads/photo-datasharing-playbook-imi-ihi-scaled.webp"
+image: "/assets/uploads/photo-datasharing-playbook-imi-ihi.webp"
 related:
   members: ["university-oxford"]
 ---

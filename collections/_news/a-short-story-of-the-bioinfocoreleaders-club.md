@@ -43,7 +43,7 @@ Babraham Institute · BioFAIR · CRUK Cambridge Institute · CRUK Manchester Ins
 
 Newcastle University and the University of Exeter were supportive but could not attend. Birmingham and Glasgow have joined since. The list is still shorter and more concentrated than it should be, and widening it is the first thing on the agenda for September.
 
-![A map of the UK indicating the organisations that were represented at the first workshop of the bioinfocoreleaders Club of ELIXIR-UK](/assets/uploads/map-bioinfocoreleaders-participants-826x1024.png)
+![A map of the UK indicating the organisations that were represented at the first workshop of the bioinfocoreleaders Club of ELIXIR-UK](/assets/uploads/map-bioinfocoreleaders-participants.png)
 
 ### One number worth stating plainly
 

@@ -17,13 +17,13 @@ On **18 September 2025**, the UK’s **Research Data Stewardship** community gat
 
 Research Data Management (**RDM**) in biosciences is among the most advanced, providing insights that can guide other sectors. Representing **ELIXIR-UK**, **[Robert Andrews](/people/robert-andrews/)** contributed to the opening panel, advising the CaSDaR coordination team on building national data stewardship capacity. **[Xenia Perez Sitja](/people/xenia-perez-sitja/)** shared ELIXIR-UK’s experience in establishing local **Data Steward networks** and **training initiatives**, demonstrating how frameworks, competence models, and handbooks from **ELIXIR-UK** and **ELIXIR Europe** can inform UK-wide strategies. Both are members of the **CaSDaR Managing Board** and will continue to guide the project’s development while representing ELIXIR-UK members.
 
-<figure><img alt="ELIXIR-UK members at the CaSDaR launch: Robert Andrews" src="/assets/uploads/2025-09_casdar-launch-3-1024x682.webp"/><figcaption>Robert Andrews: contributing to the community conversations at the CaSDaR launch event</figcaption></figure>
+<figure><img alt="ELIXIR-UK members at the CaSDaR launch: Robert Andrews" src="/assets/uploads/2025-09_casdar-launch-3.webp"/><figcaption>Robert Andrews: contributing to the community conversations at the CaSDaR launch event</figcaption></figure>
 
 #### Collaboration across the UK data community
 
 The programme featured insights from multiple UK organisations, including many that are ELIXIR-UK members: **UKCEH, UCL, the University of Manchester, and the OLS/Turing Institute**. The event highlighted the importance of **professional recognition**, sustainable **career pathways for Data Stewards** and collaborative knowledge sharing. CaSDaR also launched its first **funding call** to support new **data stewardship activities**.
 
-<figure><img alt="ELIXIR-UK members at the CaSDaR launch" src="/assets/uploads/2025-09_casdar-launch-1024x634.webp"/><figcaption>ELIXIR-UK members at the CaSDaR launch: UKCEH (Shona Ferguson, Matthew Nichols, Hannah Dean,  Rick Stuart, David Leaver), UCL (Nick Owen), OLS/Turing Institute (Emma Karoune), University of Manchester (Phil Reed, Ramiro Bravo), Xenia Perez Sitja (Earlham Institute), Robert Andrews (Cardiff University). </figcaption></figure>
+<figure><img alt="ELIXIR-UK members at the CaSDaR launch" src="/assets/uploads/2025-09_casdar-launch.webp"/><figcaption>ELIXIR-UK members at the CaSDaR launch: UKCEH (Shona Ferguson, Matthew Nichols, Hannah Dean,  Rick Stuart, David Leaver), UCL (Nick Owen), OLS/Turing Institute (Emma Karoune), University of Manchester (Phil Reed, Ramiro Bravo), Xenia Perez Sitja (Earlham Institute), Robert Andrews (Cardiff University). </figcaption></figure>
 
 #### ELIXIR-UK’s ongoing commitment
 

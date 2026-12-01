@@ -10,7 +10,7 @@ currency: "GBP"
 status: scheduled
 end: "2026-11-18 12:00"
 timezone: Europe/London
-image: "/assets/uploads/stream-of-binary-matrix-code-numbers-on-the-screen-2023-11-27-05-34-02-utc-scaled.webp"
+image: "/assets/uploads/stream-of-binary-matrix-code-numbers-on-the-screen-2023-11-27-05-34-02-utc.webp"
 related:
   activities: ["uk-human-data-community"]
 ---

@@ -40,7 +40,7 @@ Aspects that require a strong community:
 
 A Community protects against duplication of effort, creates a stable research environment, and ensures diversity of roles, people, and organisations. In short, researchers need a community to enact high-quality research; conferences, infrastructures, projects, and a wide array of common goals are just a few of the methods through which modern research communities engage.
 
-![Image depicting community connections between members, FAIRsharing and ELIXIR](/assets/uploads/image-connections-fairsharing-1024x634.webp)
+![Image depicting community connections between members, FAIRsharing and ELIXIR](/assets/uploads/image-connections-fairsharing.webp)
 
 Community engagement ensures diversity. A small subset of FAIRsharing Champions, together with just a few of the communities they are related to, shows how quickly rich connections form.
 

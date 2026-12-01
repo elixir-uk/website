@@ -5,7 +5,7 @@ standfirst: "Katarzyna Kamieniecka, a member of the ELIXIR-UK Fellowship Program
 excerpt: ""
 categories: News
 oldId: 19663
-image: "/assets/uploads/top-view-online-training-written-on-sticky-note-on-2023-11-27-05-37-15-utc-scaled.webp"
+image: "/assets/uploads/top-view-online-training-written-on-sticky-note-on-2023-11-27-05-37-15-utc.webp"
 related:
   activities: ["fellowship", "galaxy-community"]
   projects: ["elixir-uk-dash"]

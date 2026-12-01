@@ -24,6 +24,7 @@ jobs:
           while read -r u; do
             f="assets/uploads/$(basename "$u")"
             [ -s "$f" ] && continue
+            [ -s "assets/uploads/$(python3 -c 'import sys; sys.path.insert(0,"tools"); from sitebuild.common import clean_file_name as c; print(c(sys.argv[1]))' "$(basename "$u")")" ] && continue
             curl -fsSL --retry 2 -A "Mozilla/5.0" "$u" -o "$f" || echo "failed $u"
           done < tools/old-site-files.txt
           ls assets/uploads | wc -l
@@ -32,6 +33,7 @@ jobs:
           find assets/uploads -type f \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' -o -iname '*.webp' \) -size +400k \
             -exec mogrify -resize '2000x2000>' -quality 82 {} \; || true
           du -sh assets/uploads
+          python3 tools/tidy_file_names.py
           npx -y svgo@3 -q -f assets/uploads --multipass || true
       - name: Commit
         run: |

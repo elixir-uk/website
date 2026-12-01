@@ -21,7 +21,7 @@ Queen Mary's commitment to promoting ELIXIR-UK visibility will be spearheaded by
 - The Digital Environment Research Institute (DERI) is a multidisciplinary hub for digital, data science, and AI research. DERI fosters innovation through regular seminars, workshops, and collaborations with academic and industry partners. As the primary interface between Queen Mary and The Alan Turing Institute, DERI is well-positioned to integrate and promote ELIXIR-UK's initiatives.
 - The Centre for Translational Bioinformatics (C4TB) within Queen Mary's Faculty of Medicine and Dentistry will facilitate interdisciplinary cooperation, supporting ELIXIR working groups by bridging computational biology with medical research.
 
-![Michael Barnes teaching in one of the DERI rooms at Queen Mary. ](/assets/uploads/br1a2669-edited-1-scaled.webp)
+![Michael Barnes teaching in one of the DERI rooms at Queen Mary. ](/assets/uploads/br1a2669-edited-1.webp)
 
 Michael Barnes teaching in one of the DERI rooms at Queen Mary.
 

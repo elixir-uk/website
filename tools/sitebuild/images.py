@@ -12,7 +12,7 @@ import re
 
 from PIL import Image
 
-from .common import REPORT, ROOT, fetch
+from .common import REPORT, ROOT, clean_file_name, fetch
 
 CACHE = ROOT / '.cache/images'
 OUT = ROOT / 'assets/img'
@@ -26,12 +26,13 @@ _local_names = {p.name for p in LOCAL_COPIES.iterdir()} if LOCAL_COPIES.exists()
 
 
 def local_asset(src):
-    """A WordPress upload that has been copied into assets/uploads -> its local address."""
+    """An old-site upload that has been copied into assets/uploads -> its local address."""
     if not src:
         return src
     m = re.search(r'elixiruknode\.org/wp-content/uploads/.+/([^/?#]+)$', src)
-    if m and m.group(1) in _local_names:
-        return f'/assets/uploads/{m.group(1)}'
+    name = clean_file_name(m.group(1)) if m else None
+    if name and name in _local_names:
+        return f'/assets/uploads/{name}'
     return src
 
 

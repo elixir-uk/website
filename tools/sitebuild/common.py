@@ -191,3 +191,11 @@ def fetch(url, timeout=30):
     req = urllib.request.Request(url, headers={'User-Agent': 'elixir-uk-site-build'})
     with urllib.request.urlopen(req, timeout=timeout, context=SSL) as r:
         return r.read()
+
+
+_SIZE_ENDING = re.compile(r'(-\d{2,4}x\d{2,4}|-scaled|@\d+x|-e\d{10,13})+(?=\.[A-Za-z0-9]+$)')
+
+
+def clean_file_name(name):
+    """A file name without the size endings the old site added (-1024x683, -scaled, @1000x)."""
+    return _SIZE_ENDING.sub('', name)

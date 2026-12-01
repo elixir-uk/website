@@ -29,7 +29,7 @@ Lively World Café sessions fostered small-group discussions at themed tables, e
 
 The first session covered ELIXIR 101, Data Management, the Health Data UK Community, Training in the UK, and Node Communications & Impact.
 
-[![](/assets/uploads/uk-all-hands-2023-2-1024x771.webp)](/assets/uploads/uk-all-hands-2023-2.webp)
+[![](/assets/uploads/uk-all-hands-2023-2.webp)](/assets/uploads/uk-all-hands-2023-2.webp)
 
 The second one debated ideas generated from the meeting to develop action plans for, equality and diversity mentoring, PI engagement in research data practices, data harmonisation across sectors, funding approaches for sustainability and for an ELIXIR-UK “front door”, as many highlighted the need to explain ELlXIR simply and to have clear pathways to become involved.
 

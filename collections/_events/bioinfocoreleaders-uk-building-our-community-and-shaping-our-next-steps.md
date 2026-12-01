@@ -12,7 +12,7 @@ status: scheduled
 speakerIds: [22889]
 end: "2026-11-12 12:00"
 timezone: Europe/London
-image: "/assets/uploads/banner-nodes-connect-e1793349873137.webp"
+image: "/assets/uploads/banner-nodes-connect.webp"
 related:
   activities: ["bioinfocoreleaders"]
 ---

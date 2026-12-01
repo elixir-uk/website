@@ -26,13 +26,13 @@ With a focus on generating impact and long-lasting connections, UK Node members 
 
 International collaboration was a significant focus, with Gerry Reilly, Interim Director of [BioFAIR](https://biofair.uk/), and Eva Wan, Project Manager of BioFAIR, presenting on "Collaborative pathways for BioFAIR UK, ELIXIR, and European Life Science." This workshop discussed collaboration between national infrastructure projects, featuring presentations from collaborators at the [Australian BioCommons](https://www.biocommons.org.au/) and [RSpace](https://www.researchspace.com/).
 
-<figure><img alt="" src="/assets/uploads/53802018008_13eb6792c2_o-2-1024x683.webp"/><figcaption>A picture of the BioFAIR workshop at the All Hands 2024</figcaption></figure>
+<figure><img alt="" src="/assets/uploads/53802018008_13eb6792c2_o-2.webp"/><figcaption>A picture of the BioFAIR workshop at the All Hands 2024</figcaption></figure>
 
 In the area of international collaboration, the team at the University of Oxford had a strong presence, highlighted by Dr [Allyson Lister](/people/allyson-lister/), who co-led a workshop on "Strengthening ELIXIR Nodes, Platforms, and Communities using the Global Open Research Commons International Model." Meanwhile, Prof [Susanna-Assunta Sansone](/people/susanna-assunta-sansone/) participated in a panel discussion about ELIXIR’s impact through international partnerships, emphasising the importance of building connections and collaborations on a global scale.
 
 ### AI and text mining
 
-<figure><img alt="Dr Val Wood at the AHM discussing AI in biocuration" src="/assets/uploads/53802195645_714efe789d_o-2-1024x683.webp"/><figcaption>Dr Val Wood talking about AI in biocuration</figcaption></figure>
+<figure><img alt="Dr Val Wood at the AHM discussing AI in biocuration" src="/assets/uploads/53802195645_714efe789d_o-2.webp"/><figcaption>Dr Val Wood talking about AI in biocuration</figcaption></figure>
 
 Artificial intelligence and text mining were prominently featured. Dr Valerie Wood, University of Cambridge, presented "Supporting biocuration with AI and LLMs," unveiling what curators need in this evolving landscape, while Dr [Tim Beck](/people/tim-beck/), University of Nottingham,  led a workshop on "Text mining to support systematic literature reviews," discussing scalable curation.
 
@@ -58,11 +58,11 @@ In the realm of training and education, ELIXIR-UK had a strong representation. 
 
 [ELIXIR Training eSupport System (TeSS)](https://tess.elixir-europe.org/), one of the UK Node's flagship services, also took centre stage. Dr [Munazah Andrabi](/people/munazah-andrabi/), University of Manchester, led a roundtable discussion on TeSS, while Prof Carole Goble, University of Manchester,  spoke in the plenary room on federated service delivery to emphasise the importance of TeSS for ELIXIR members and the wider life sciences community.
 
-<figure><img alt="Carole Goble at the All Hands meeting of ELIXIR in 2024" src="/assets/uploads/53802017283_e7c8fbbd40_o-2-1024x683.webp"/><figcaption>Prof Carole Goble (left) with the ELIXIR Belgium Head of Node, Frederik Coppens (right)</figcaption></figure>
+<figure><img alt="Carole Goble at the All Hands meeting of ELIXIR in 2024" src="/assets/uploads/53802017283_e7c8fbbd40_o-2.webp"/><figcaption>Prof Carole Goble (left) with the ELIXIR Belgium Head of Node, Frederik Coppens (right)</figcaption></figure>
 
 ### Diversity and inclusion
 
-<figure><img alt="Aaliyah Providence and Yuk Chiu Ku from the Earlham Institute at the ELIXIR All Hands 2024" src="/assets/uploads/53802100269_35748cde2e_o-2-1024x683.webp"/><figcaption><strong>Yuk Chiu Ku </strong>(left) and <strong>Aaliyah Providence</strong> (right), from the Earlham Institute, during the plenary session</figcaption></figure>
+<figure><img alt="Aaliyah Providence and Yuk Chiu Ku from the Earlham Institute at the ELIXIR All Hands 2024" src="/assets/uploads/53802100269_35748cde2e_o-2.webp"/><figcaption><strong>Yuk Chiu Ku </strong>(left) and <strong>Aaliyah Providence</strong> (right), from the Earlham Institute, during the plenary session</figcaption></figure>
 
 The UK Node addressed diversity and inclusion through a workshop co-led by Karega Pauline from [OLS](/members/open-life-science/). Titled "Using ally skills to create teams that are more diverse, more inclusive, and feel safer in ELIXIR," this session introduced attendees to ally skills to address the growing need for safer collaborative environments in the expanding ELIXIR network.
 
@@ -74,7 +74,7 @@ In addition, during the ELIXIR Cloud session, Dr Stian Soiland-Reyes showcased [
 
 Dr [Emily Jefferson](/people/emily-jefferson/), [HDR-UK](/members/hdr-uk/),  expanded on health data and the enhancement of ELIXIR infrastructure with her presentation on "Federated analytics on clinical data across trusted research environments."
 
-<figure><img alt="A picture of Tim Beck and Nicola Soranzo at the 2024 ELIXIR All Hands meeting" src="/assets/uploads/53802020943_03b6bac300_o-2-1024x683.webp"/><figcaption>Tim Beck (left) and Nicola Soranzo (right) discussing the sessions during a conference break</figcaption></figure>
+<figure><img alt="A picture of Tim Beck and Nicola Soranzo at the 2024 ELIXIR All Hands meeting" src="/assets/uploads/53802020943_03b6bac300_o-2.webp"/><figcaption>Tim Beck (left) and Nicola Soranzo (right) discussing the sessions during a conference break</figcaption></figure>
 
 ---
 
@@ -86,4 +86,4 @@ For more information about the ELIXIR All Hands meeting, visit the [ELIXIR Europ
 
 Pictures from Mikael Wallerstedt, owned by ELIXIR Europe.
 
-![The official picture of all participants at the 2024 ELIXIR All Hands](/assets/uploads/53801772726_2247b2051e_o-2-1024x620.webp)
+![The official picture of all participants at the 2024 ELIXIR All Hands](/assets/uploads/53801772726_2247b2051e_o-2.webp)

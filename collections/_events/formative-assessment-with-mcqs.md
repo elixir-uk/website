@@ -14,7 +14,7 @@ country: "UK"
 speakerIds: [23634]
 timezone: Europe/London
 recording: "https://youtu.be/QcC-h6mYGJY"
-image: "/assets/uploads/banner_male-hand-choosing-one-of-three-options-scaled.webp"
+image: "/assets/uploads/banner_male-hand-choosing-one-of-three-options.webp"
 related:
   activities: ["uk-training-club"]
   members: ["university-of-liverpool"]

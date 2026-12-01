@@ -69,7 +69,7 @@ Across all tables, several cross-cutting themes emerged:
 
 Below are the summaries of each table.
 
-![Munazah Andrabi at the ELIXIR-UK All hands meeting in Exeter 2025](/assets/uploads/2025-elixir-uk-all-hands-16-1024x660.webp)
+![Munazah Andrabi at the ELIXIR-UK All hands meeting in Exeter 2025](/assets/uploads/2025-elixir-uk-all-hands-16.webp)
 
 ### Bias in AI models
 
@@ -125,7 +125,7 @@ The insights from the panel and roundtables provided a clear springboard for dev
 
 As key stakeholders of ELIXIR Europe, ELIXIR-UK will feed these findings into the unified ELIXIR AI strategies at the European level via venues such as the newly formed [ELIXIR AI Ecosystem Focus Group](https://elixir-europe.org/focus-groups/ai-ecosystem). ELIXIR-UK members interested in contributing to this European-level work can join the mailing list linked at the bottom of the group’s webpage.
 
-![Eva Caamano Guitierrez at the ELIXIR-UK All hands meeting in Exeter 2025](/assets/uploads/2025-elixir-uk-all-hands-02-1024x683.webp)
+![Eva Caamano Guitierrez at the ELIXIR-UK All hands meeting in Exeter 2025](/assets/uploads/2025-elixir-uk-all-hands-02.webp)
 
 ---
 

@@ -5,7 +5,7 @@ standfirst: "The Health Data Research Gateway joins ELIXIR-UK Services, linking 
 excerpt: "The Health Data Research Gateway joins ELIXIR-UK Services, linking UK health data to European research through FAIR, secure and federated access."
 categories: News
 oldId: 24266
-image: "/assets/uploads/banner-health-data-gateway-scaled.webp"
+image: "/assets/uploads/banner-health-data-gateway.webp"
 related:
   members: ["hdr-uk"]
 ---

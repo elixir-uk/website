@@ -16,11 +16,11 @@ Members of the [ELIXIR-UK Human Data Community](/activities/uk-human-data-commun
 
 The Safe People Registry provides a shared platform where individuals and their affiliated organisations can create profiles that bring together relevant information to support ‘safe people’ assessments.
 
-![](/assets/uploads/banner_safe-registry-window-1024x576.webp)
+![](/assets/uploads/banner_safe-registry-window.webp)
 
 It is designed to streamline processes used across Trusted Research Environments (TREs), Secure Data Environments (SDEs) and Safe Havens, reducing duplication and administrative burden for data custodians
 
-![](/assets/uploads/illustration-safe-registry-hdr-uk-1-1024x576.webp)
+![](/assets/uploads/illustration-safe-registry-hdr-uk-1.webp)
 
 ---
 

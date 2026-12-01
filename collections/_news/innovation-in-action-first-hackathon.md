@@ -19,17 +19,17 @@ The Hackathon officially kicked off with a warm welcome from [Tim Beck](/people/
 <figure>
 <figure><img alt="" src="/assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-01-2-edited.webp"/><figcaption>Tim Beck</figcaption></figure>
 <figure><img alt="" src="/assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-03-2-edited.webp"/><figcaption>Carole Goble</figcaption></figure>
-<figure><img alt="" src="/assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-04-2-1024x682.webp"/><figcaption>Emily Jefferson</figcaption></figure>
+<figure><img alt="" src="/assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-04-2.webp"/><figcaption>Emily Jefferson</figcaption></figure>
 </figure>
 
 Following the opening remarks, project leads took the stage for flash presentations, delivering three-minute pitches to showcase their ideas and attract collaborators. The Hackathon projects, shaped around HDR UK and ELIXIR-UK’s technical priorities, ranged from refining data pipelines to improving interoperability and building new analytical tools to accelerate scientific discovery. Sparked by shared purpose, curiosity, and excitement, attendees explored their options – connections ensued, teams formed, and the first hacking sessions began!
 
-<figure><img alt="" src="/assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-13-2-1024x682.webp"/><figcaption><a data-id="18624" data-type="people" href="/people/wendi-bacon/">Wendi Bacon</a>, pitching her project on the first day</figcaption></figure>
+<figure><img alt="" src="/assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-13-2.webp"/><figcaption><a data-id="18624" data-type="people" href="/people/wendi-bacon/">Wendi Bacon</a>, pitching her project on the first day</figcaption></figure>
 
 Day two saw teams deep in development, breaking only for a short project update (and sustenance, of course). As ideas took shape, participants strategised new approaches, refined their work, shared progress, and tackled technical challenges together. Evenings were equally engaging, with a lively quiz night and an escape room challenge adding to the experience.
 
-![](/assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-23-1024x682.webp)
-![](/assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-34-1024x682.webp)
+![](/assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-23.webp)
+![](/assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-34.webp)
 
 By the final morning, excitement built as teams got ready to showcase their project outputs in seven-minute final presentations – a culmination of intense effort and collaboration. The Hackathon wrapped up with inspiring closing remarks from Tim and a final group lunch, leaving participants with new connections, fresh insights, and projects with real potential to drive innovation in health data and life sciences.
 
@@ -37,9 +37,9 @@ By the final morning, excitement built as teams got ready to showcase their proj
 >
 > [Tim Beck](/people/tim-beck/), University of Nottingham
 
-![](/assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-35-1024x682.webp)
-![](/assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-39-1024x682.webp)
-![](/assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-19-2-1-1024x682.webp)
+![](/assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-35.webp)
+![](/assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-39.webp)
+![](/assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-19-2-1.webp)
 
 With live demos, impromptu brainstorming sessions, and real-time problem-solving, the Hackathon highlighted the power of collaboration in tackling technical challenges in health data science. Attendees brought a diverse range of skills and expertise, gaining hands-on experience, building cross-sector partnerships, and forming connections across disciplines.
 

@@ -27,7 +27,7 @@ end: "2025-10-24 14:00"
 timezone: Europe/London
 venue: Sandy Park Conference & Banqueting Centre
 locality: Exeter
-image: /assets/uploads/photo-2024-all-hands-uk-18-scaled.jpg
+image: /assets/uploads/photo-2024-all-hands-uk-18.jpg
 related:
   members:
   - cardiff-university

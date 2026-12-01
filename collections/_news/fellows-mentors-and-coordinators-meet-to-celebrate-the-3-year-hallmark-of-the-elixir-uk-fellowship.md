@@ -47,7 +47,7 @@ For more information, visit the [ELIXIR-UK Fellowship webpage](https://fellowshi
 
 ## Additional resources
 
-[![](/assets/uploads/fellowship-activities-mural-1024x473.webp)](/assets/uploads/fellowship-activities-mural-scaled.webp)
+[![](/assets/uploads/fellowship-activities-mural.webp)](/assets/uploads/fellowship-activities-mural.webp)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8367242.svg)](https://doi.org/10.5281/zenodo.8367242)
 
 Presentations from Carole Goble, Joint Head of Node, Robert Andrews, a co-lead and Krzysztof Poterlowicz, the Principal Investigator of the ELIXIR-UK DaSH project.

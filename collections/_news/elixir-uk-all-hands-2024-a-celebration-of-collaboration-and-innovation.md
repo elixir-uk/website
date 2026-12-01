@@ -5,7 +5,7 @@ standfirst: "With representation from the Welsh Government, BBSRC, and MRC as fu
 excerpt: ""
 categories: News
 oldId: 23068
-image: "/assets/uploads/photo-2024-all-hands-uk-17-scaled.jpg"
+image: "/assets/uploads/photo-2024-all-hands-uk-17.jpg"
 related:
   collaborations: ["euro-bioimaging-uk-node", "aibio-uk", "phenomuk", "biofair"]
   members: ["cardiff-university"]
@@ -19,7 +19,7 @@ The meeting opened with inspiring talks from long-standing ELIXIR-UK members. [S
 
 New members energised the event by presenting their first contributions and aspirations within the network. [Nicos Angelopoulos](/people/nicos-angelopoulos/) (Pirbright Institute), [Simon Thompson](/people/simon-thompson/) (Swansea University), Peter Harrison and [Emily Jefferson](/people/emily-jefferson/) ([HDR UK](/members/hdr-uk/)), and Jamie Harrison ([University of Exeter](/members/university-of-exeter/)) demonstrated the vibrancy and appeal of joining ELIXIR-UK.
 
-![](/assets/uploads/photo-2024-all-hands-uk-35-1024x683.jpg)
+![](/assets/uploads/photo-2024-all-hands-uk-35.jpg)
 
 A set of poster presentations at the end of the first day further showcased the relentless and successful efforts of our community.
 
@@ -27,9 +27,9 @@ A set of poster presentations at the end of the first day further showcased the 
 
 An important theme this year was forging partnerships with sister networks and Distributed Research Infrastructures (DRIs). Chaired by [Susanna Sansone](/people/susanna-assunta-sansone/), the panel included external speakers Kenneth Ho and Todd Fallesen ([Euro-BioImaging UK Node](https://www.eurobioimaging.eu/)), Lucia Marucci ([AIBIO-UK](https://aibio.ac.uk/)), and Tony Pridmore ([PhenomUK](https://phenomuk.org/)). These collaborations are already bearing fruit, with plans for a joint workshop in March 2025 with AIBIO-UK promising to deepen cross-disciplinary engagement.
 
-![](/assets/uploads/photo-2024-all-hands-uk-23-1024x683.jpg)
-![](/assets/uploads/photo-2024-all-hands-uk-20-1024x683.jpg)
-![](/assets/uploads/photo-2024-all-hands-uk-21-1024x683.jpg)
+![](/assets/uploads/photo-2024-all-hands-uk-23.jpg)
+![](/assets/uploads/photo-2024-all-hands-uk-20.jpg)
+![](/assets/uploads/photo-2024-all-hands-uk-21.jpg)
 
 ### Discussing our symbiotic relationship with BioFAIR
 
@@ -51,10 +51,10 @@ The meeting was opened by [Robert Andrews](/people/robert-andrews/) (as host), a
 
 **With representation from the Welsh Government, BBSRC, and MRC as our funders, ELIXIR-UK All Hands 2024 reaffirmed our network’s central role in shaping the future of life sciences research infrastructure in the UK.**
 
-![](/assets/uploads/photo-2024-all-hands-uk-11-1024x687.jpg)
-![](/assets/uploads/photo-2024-all-hands-uk-15-1024x683.jpg)
-![](/assets/uploads/photo-2024-all-hands-uk-16-1024x683.jpg)
-![](/assets/uploads/photo-2024-all-hands-uk-13-1024x683.jpg)
-![](/assets/uploads/photo-2024-all-hands-uk-09-1024x683.jpg)
-![](/assets/uploads/photo-2024-all-hands-uk-08-1024x683.jpg)
-![Carole Goble initiating the ELIXIR-UK All Hands 2024](/assets/uploads/photo-2024-all-hands-uk-37-1024x683.jpg)
+![](/assets/uploads/photo-2024-all-hands-uk-11.jpg)
+![](/assets/uploads/photo-2024-all-hands-uk-15.jpg)
+![](/assets/uploads/photo-2024-all-hands-uk-16.jpg)
+![](/assets/uploads/photo-2024-all-hands-uk-13.jpg)
+![](/assets/uploads/photo-2024-all-hands-uk-09.jpg)
+![](/assets/uploads/photo-2024-all-hands-uk-08.jpg)
+![Carole Goble initiating the ELIXIR-UK All Hands 2024](/assets/uploads/photo-2024-all-hands-uk-37.jpg)

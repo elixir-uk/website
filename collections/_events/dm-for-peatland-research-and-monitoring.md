@@ -13,7 +13,7 @@ speakerIds: [18603, 18656]
 end: "2024-06-06 13:00"
 timezone: Europe/London
 registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZYkcuGppjksHNMfeAEfY7Ut1pPPczA7nLMx"
-image: "/assets/uploads/banner-peatland-landscape-scaled.webp"
+image: "/assets/uploads/banner-peatland-landscape.webp"
 related:
   collaborations: ["university-of-leeds"]
   members: ["university-of-bradford"]

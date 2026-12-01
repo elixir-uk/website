@@ -13,7 +13,7 @@ country: "UK"
 timezone: Europe/London
 venue: "online"
 slides: "https://docs.google.com/presentation/d/1XnioC2F4FlXkwo9KkKadph6iWgm4QLQamJByswNx9CY/edit?usp=sharing"
-image: "/assets/uploads/stream-of-binary-matrix-code-numbers-on-the-screen-2023-11-27-05-34-02-utc-scaled.webp"
+image: "/assets/uploads/stream-of-binary-matrix-code-numbers-on-the-screen-2023-11-27-05-34-02-utc.webp"
 related:
   activities: ["uk-human-data-community"]
 ---

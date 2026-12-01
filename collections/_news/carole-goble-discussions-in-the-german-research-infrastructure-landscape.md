@@ -14,13 +14,13 @@ related:
 
 From 7–9 October, Carole delivered a keynote talk at the [**FONDA Fall Retreat**](https://fonda.hu-berlin.de/) **in Potsdam, Germany,** where members met to share progress across subprojects, present PhD research posters, and hear invited talks from leading voices in workflow science.
 
-![Carole Goble, ELIXIR-UK, at FONDA event, Germany in 2025](/assets/uploads/2025-photo-carole-fonda-germany-1024x683.webp)
+![Carole Goble, ELIXIR-UK, at FONDA event, Germany in 2025](/assets/uploads/2025-photo-carole-fonda-germany.webp)
 
 FONDA investigates methods to increase productivity in the development, execution, and maintenance of data analysis workflows for large scientific datasets, aiming to establish new abstractions, models, and algorithms for future workflow infrastructures.
 
 Later in November, she joined the **executive table** at [**Data Infrastructures – Connected & Resilient AI Enablers at Falling Walls**](https://falling-walls.com/de/programme/data-infrastructures-connected-resilient-ai-enablers-invitation-only), a **by-invitation-only session** hosted by the **German National Research Data Infrastructure (NFDI)**.
 
-![](/assets/uploads/2025-photo-falling-walls-germany-2-1024x768.webp)
+![](/assets/uploads/2025-photo-falling-walls-germany-2.webp)
 
 The table brought together high-profile experts from science, industry and policy to discuss how research data infrastructures support AI innovation, and the legal, technical and social conditions needed to ensure resilience and digital sovereignty.
 

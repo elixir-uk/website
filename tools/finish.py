@@ -23,7 +23,7 @@ from collections import defaultdict
 from bs4 import BeautifulSoup
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from sitebuild.common import BASEURL, CONFIG, GEN, ROOT, plain, slugify  # noqa: E402
+from sitebuild.common import BASEURL, CONFIG, GEN, ROOT, clean_file_name, plain, slugify  # noqa: E402
 
 SITE = ROOT / '_site'
 ATTR = re.compile(r'\b(href|src|poster|action)="(/(?!/)[^"]*)"')
@@ -39,7 +39,7 @@ LOCAL_COPIES = {p.name for p in (ROOT / 'assets/uploads').iterdir()} if (ROOT / 
 
 def finish_page(html, stats):
     # Files copied from WordPress are served from the site itself, so nothing depends on WordPress
-    html = OLD_FILE.sub(lambda m: f'/assets/uploads/{m.group(1)}' if m.group(1) in LOCAL_COPIES else m.group(0), html)
+    html = OLD_FILE.sub(lambda m: f'/assets/uploads/{clean_file_name(m.group(1))}' if clean_file_name(m.group(1)) in LOCAL_COPIES else m.group(0), html)
     # A new address for the stylesheet and scripts on every build, so browsers don't keep an old copy
     html = re.sub(r'((?:href|src)="/assets/(?:css|js)/[^"?]+)"', rf'\1?v={VERSION}"', html)
     if BASEURL:

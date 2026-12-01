@@ -34,5 +34,5 @@ Both meetings underscored the importance of collaboration, communication and ali
 
 They highlighted the value of showcasing success stories, improving outreach, and engaging communities to ensure the adoption of resources and approaches.
 
-![A photo of the ELIXIR Interoperability Platform in Manchester, UK](/assets/uploads/photo-2024-all-hands-uk-1024x683.jpg)
-![A photo of the ELIXIR Tools Platform in Manchester, UK](/assets/uploads/photo-2024-all-hands-uk-41-1024x768.jpg)
+![A photo of the ELIXIR Interoperability Platform in Manchester, UK](/assets/uploads/photo-2024-all-hands-uk.jpg)
+![A photo of the ELIXIR Tools Platform in Manchester, UK](/assets/uploads/photo-2024-all-hands-uk-41.jpg)
