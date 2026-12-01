@@ -58,6 +58,16 @@ class Images:
     def _one(self, key, slot):
         src, kind = key
         local = local_asset(src)
+        if local.lower().split('?')[0].endswith('.svg') and local.startswith('http'):
+            # A remote SVG (Baserow serves SVGs as plain downloads, which an <img> won't show): copy it here
+            out = OUT / f"{hashlib.sha1(src.encode()).hexdigest()[:16]}.svg"
+            if not out.exists():
+                try:
+                    out.write_bytes(fetch(src))
+                except Exception as e:
+                    REPORT.warn(src, f'image could not be downloaded ({e}); using the original address')
+                    return
+            local = f'/assets/img/{out.name}'
         if local.lower().endswith('.svg') or (local != src):
             # SVGs and repo copies: served as they are; rasters get their real size
             for v in ('small', 'large'):
