@@ -15,9 +15,9 @@
     </a>
     {%- endif %}
     {%- if _nl.updates.size > 0 %}
-    <section class="upd" id="updates" aria-labelledby="upd-h">
+    <section class="upd" id="updates" aria-labelledby="upd-h" data-pagefind-ignore>
       <div class="upd__head"><h2 class="upd__title" id="upd-h">Quick updates<span class="stop">.</span></h2><p>Short news from ELIXIR and the wider community, as shared in our weekly brief.</p></div>
-      {% include updates-list.html updates=_nl.updates limit=6 %}
+      {% include updates-list.html updates=_nl.updates limit=6 full=false %}
       <a class="more-link upd__more" href="/news/updates/">All updates</a>
     </section>
     {%- endif %}

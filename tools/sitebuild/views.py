@@ -613,9 +613,22 @@ class Views:
             'cats': [{'name': c, 'slug': slugify(c), 'n': n} for c, n in sorted(cats.items(), key=lambda x: -x[1])] if len({n['category'] for n in items}) > 1 else [],
             'items': [row(n) for n in rest], 'count': len(rest), 'page': 18,
             # Quick updates from the community: short items, most linking to someone else's page
-            'updates': [{'title': t(u['title']), 'date': date_parts(u['date'])['long'], 'text': t(first_sentence(u['text'], 200)) or None,
-                         'href': u['link'] or None, 'external': u['link'].startswith(('http://', 'https://'))} for u in (updates or [])],
+            'updates': self.update_cards(updates or []),
         }
+
+    def update_cards(self, updates):
+        # Each update gets its own address on /news/updates/ (#its-title), so search results and links land on it
+        seen, out = set(), []
+        for u in updates:
+            slug = base = slugify(u['title'])[:60].strip('-') or f"update-{u['id']}"
+            n = 2
+            while slug in seen:
+                slug, n = f'{base}-{n}', n + 1
+            seen.add(slug)
+            out.append({'slug': slug, 'title': t(u['title']), 'date': date_parts(u['date'])['long'], 'iso': u['date'].isoformat(),
+                        'text': t(u['text']) or None, 'short': t(first_sentence(u['text'], 200)) or None,
+                        'href': u['link'] or None, 'external': u['link'].startswith(('http://', 'https://'))})
+        return out
 
     def story(self, n):
         links = self.g.shown('news', n['slug'], n['display'])

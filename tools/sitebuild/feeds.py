@@ -72,8 +72,8 @@ def write(v, news, events, external, opps, updates, today):
         img = v.img.get(n['image'], 'photo')
         src = (img or {}).get('large', {}).get('src') if img else None
         rows.append((n['date'], item(n['title'], v.href('news', n['slug']), n['standfirst'] or n['excerpt'] or '', n['date'], src, n['category'])))
-    for u in updates:
-        link = u['link'] or '/news/updates/'
+    for u, card in zip(updates, v.update_cards(updates)):
+        link = u['link'] or f"/news/updates/#{card['slug']}"
         rows.append((u['date'], item(u['title'], link, u['text'], u['date'], None, 'Update', guid=f"elixir-uk-update-{u['id']}")))
     rows.sort(key=lambda r: r[0], reverse=True)
     channel('news', 'ELIXIR-UK news and updates', 'Stories and quick updates from ELIXIR-UK and its community.', [r[1] for r in rows[:40]])
