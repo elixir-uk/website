@@ -1,0 +1,15 @@
+{%- comment -%} A filter where several options can be ticked. Options are plain values, or records whose key and text are named. {%- endcomment -%}
+{%- if include.options.size > 0 %}
+<div class="pfilter__field pfilter__multi" data-multi="{{ include.name }}">
+  <span id="pf-{{ include.name }}-label">{{ include.label }}</span>
+  <details>
+    <summary aria-labelledby="pf-{{ include.name }}-label pf-{{ include.name }}-value"><span id="pf-{{ include.name }}-value" data-multi-value data-all="{{ include.all }}">{{ include.all }}</span></summary>
+    <fieldset aria-labelledby="pf-{{ include.name }}-label">
+      {%- for _pm_o in include.options %}
+      {%- if include.key %}{% assign _pm_v = _pm_o[include.key] %}{% assign _pm_t = _pm_o[include.text] %}{% else %}{% assign _pm_v = _pm_o %}{% assign _pm_t = _pm_o %}{% endif %}
+      <label><input type="checkbox" name="{{ include.name }}" value="{{ _pm_v | escape }}"> <span>{{ _pm_t }}</span></label>
+      {%- endfor %}
+    </fieldset>
+  </details>
+</div>
+{%- endif %}

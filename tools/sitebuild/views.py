@@ -495,6 +495,7 @@ class Views:
                         'members': ', '.join(names[:5]) + (f' and {len(names) - 5} more' if len(names) > 5 else ''),
                         # for the filters on the page
                         'member_slugs': ' '.join(ms), 'funders': '|'.join(r.get('funders') or []), 'programme': r.get('programme') or '',
+                        'year_list': ' '.join(str(y) for y in range(r['start'].year, (r['end'] or r['start']).year + 1)) if r['start'] else '',
                         # exact dates for current/past and the timeline; no end date means it runs to the end of its start year
                         'start': r['start'].isoformat() if r['start'] else '',
                         'end': (r['end'] or dt.date(r['start'].year, 12, 31)).isoformat() if r['start'] else (r['end'].isoformat() if r['end'] else '')}
@@ -537,6 +538,7 @@ class Views:
                                      for s, n in sorted(counts.items(), key=lambda x: plain(self.rec['members'][x[0]]['name']).lower())]
             out['filter_funders'] = sorted({f for i in items_ for f in i['funders'].split('|') if f}, key=str.lower)
             out['filter_programmes'] = sorted({i['programme'] for i in items_ if i['programme']}, key=str.lower)
+            out['filter_years'] = sorted({int(y) for i in items_ for y in i['year_list'].split()}, reverse=True)
         return out
 
     def services_index(self):

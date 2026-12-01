@@ -45,14 +45,11 @@
     <aside class="wp-note projects-note"><p>{{ site.data.funding.projects_note | smartify }}</p><p><a href="/about/funding/">How we are funded</a> · <a href="/opportunities/">Find opportunities</a></p></aside>
     <form class="pfilter" data-pfilter role="search" aria-label="Filter projects">
       <label class="pfilter__field pfilter__field--search"><span>Search</span><input type="search" id="pf-q" name="q" placeholder="Project name or topic" autocomplete="off"></label>
-      <label class="pfilter__field"><span>Member organisation</span><select id="pf-member" name="member"><option value="">All members</option>{% for _dl_m in _dl.filter_members %}<option value="{{ _dl_m.slug }}">{{ _dl_m.name }}</option>{% endfor %}</select></label>
-      <label class="pfilter__field"><span>Current or past</span><select id="pf-when" name="when"><option value="">All projects</option><option value="current">Current</option><option value="upcoming">Starting soon</option><option value="past">Past</option></select></label>
-      {%- if _dl.filter_funders.size > 0 %}
-      <label class="pfilter__field"><span>Funder</span><select id="pf-funder" name="funder"><option value="">All funders</option>{% for _dl_f in _dl.filter_funders %}<option value="{{ _dl_f }}">{{ _dl_f }}</option>{% endfor %}</select></label>
-      {%- endif %}
-      {%- if _dl.filter_programmes.size > 0 %}
-      <label class="pfilter__field"><span>Programme</span><select id="pf-programme" name="programme"><option value="">All programmes</option>{% for _dl_p in _dl.filter_programmes %}<option value="{{ _dl_p }}">{{ _dl_p }}</option>{% endfor %}</select></label>
-      {%- endif %}
+      {%- include pfilter-multi.html name="member" label="Member organisation" all="All members" options=_dl.filter_members key="slug" text="name" %}
+      {%- include pfilter-multi.html name="when" label="Current or past" all="All projects" options=site.data.project_when key="slug" text="name" %}
+      {%- include pfilter-multi.html name="year" label="Running in" all="Any year" options=_dl.filter_years key=nil text=nil %}
+      {%- include pfilter-multi.html name="funder" label="Funder" all="All funders" options=_dl.filter_funders key=nil text=nil %}
+      {%- include pfilter-multi.html name="programme" label="Programme" all="All programmes" options=_dl.filter_programmes key=nil text=nil %}
       <div class="pfilter__view" role="group" aria-label="Show as"><button type="button" data-pview="list" aria-pressed="true">List</button><button type="button" data-pview="timeline" aria-pressed="false">Timeline</button></div>
       <p class="pfilter__status" aria-live="polite"><span data-pfilter-status></span> <button type="reset" class="linkish" data-pfilter-reset hidden>Clear filters</button></p>
     </form>
@@ -65,7 +62,7 @@
       {%- if _dl_s.title != "" %}<h3 class="plist__funder">{{ _dl_s.title }}</h3>{% endif %}
       <ul class="plist">
         {%- for _dl_r in _dl_s.items %}
-        <li class="prow" data-members="{{ _dl_r.member_slugs }}" data-funders="{{ _dl_r.funders | escape }}" data-programme="{{ _dl_r.programme | escape }}" data-start="{{ _dl_r.start }}" data-end="{{ _dl_r.end }}"><a href="{{ _dl_r.href }}" class="plist__row">
+        <li class="prow" data-members="{{ _dl_r.member_slugs }}" data-funders="{{ _dl_r.funders | escape }}" data-programme="{{ _dl_r.programme | escape }}" data-years="{{ _dl_r.year_list }}" data-start="{{ _dl_r.start }}" data-end="{{ _dl_r.end }}"><a href="{{ _dl_r.href }}" class="plist__row">
           <span class="plist__years">{{ _dl_r.years }}</span>
           <span class="plist__main"><span class="plist__name">{{ _dl_r.name }}</span>{% if _dl_r.sum %}<span class="plist__sum">{{ _dl_r.sum }}</span>{% endif %}{% if _dl_r.members != "" %}<span class="plist__members"><b>Members funded:</b> {{ _dl_r.members }}</span>{% endif %}</span>
         </a></li>

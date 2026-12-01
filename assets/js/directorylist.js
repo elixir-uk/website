@@ -40,9 +40,9 @@ chips.forEach((ch) => ch.addEventListener("click", () => {
 }));
 if (items.length) apply(decodeURIComponent(location.hash.slice(1)));
 
-// Projects: filter by search text, member organisation, current or past, funder and programme, and show the result
+// Projects: filter by search text and by ticking member organisations, current or past, years, funders and programmes, and show the result
 // as a list or a timeline. Groups and funder headings with nothing left are hidden. The choices are kept in the
-// address (?member=…&when=current&view=timeline) so a view can be shared.
+// address (?member=a,b&year=2024,2025&view=timeline) so a view can be shared.
 // Search ignores accents and case: "lopez" finds López
 const fold = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 const pf = document.querySelector("[data-pfilter]");
@@ -55,7 +55,10 @@ if (pf) {
   const resetBtn = pf.querySelector("[data-pfilter-reset]");
   const emptyEl = document.querySelector("[data-pfilter-empty]");
   const viewBtns = [...pf.querySelectorAll("[data-pview]")];
-  const fields = ["q", "member", "when", "funder", "programme"].map((n) => pf.elements.namedItem(n)).filter(Boolean);
+  const q = pf.elements.namedItem("q");
+  const multis = [...pf.querySelectorAll("[data-multi]")];
+  const names = multis.map((m) => m.dataset.multi);
+  const ticked = (n) => [...pf.querySelectorAll(`input[name="${n}"]:checked`)].map((c) => c.value);
   const today = new Date();
   const day = (s) => (s ? new Date(`${s}T00:00:00`) : null);
   const info = new Map(rows.map((r) => [r, {
@@ -68,8 +71,22 @@ if (pf) {
   }]));
   const when = (i) => (!i.start ? "" : i.start > today ? "upcoming" : i.end && i.end < today ? "past" : "current");
   // Offer "Starting soon" only when something is starting soon
-  const soon = pf.querySelector('option[value="upcoming"]');
-  if (soon && !rows.some((r) => when(info.get(r)) === "upcoming")) soon.remove();
+  const soon = pf.querySelector('input[name="when"][value="upcoming"]');
+  if (soon && !rows.some((r) => when(info.get(r)) === "upcoming")) soon.closest("label").remove();
+  // Several boxes can be ticked in each filter: a project shows if it matches any of them,
+  // and it has to match every filter that has something ticked
+  const any = (picked, values) => !picked.length || picked.some((v) => values.includes(v));
+  const label = (m) => {
+    const out = m.querySelector("[data-multi-value]");
+    const on = [...m.querySelectorAll("input:checked")];
+    out.textContent = !on.length ? out.dataset.all : on.length === 1 ? on[0].nextElementSibling.textContent : `${on.length} selected`;
+  };
+  // Close a list when the visitor clicks elsewhere or presses Escape
+  document.addEventListener("click", (e) => multis.forEach((m) => { if (!m.contains(e.target)) m.querySelector("details").open = false; }));
+  pf.addEventListener("keydown", (e) => {
+    const d = e.target.closest("details");
+    if (e.key === "Escape" && d?.open) { d.open = false; d.querySelector("summary").focus(); }
+  });
   let view = "list";
 
   const drawTimeline = (shown) => {
@@ -133,16 +150,18 @@ if (pf) {
   };
 
   const run = () => {
-    const v = Object.fromEntries(fields.map((f) => [f.name, f.value.trim()]));
-    const q = fold(v.q || "");
+    const v = Object.fromEntries(names.map((n) => [n, ticked(n)]));
+    const text = fold(q.value.trim());
+    multis.forEach(label);
     const shown = [];
     rows.forEach((r) => {
       const i = info.get(r);
-      const ok = (!q || i.text.includes(q))
-        && (!v.member || r.dataset.members.split(" ").includes(v.member))
-        && (!v.when || when(i) === v.when)
-        && (!v.funder || r.dataset.funders.split("|").includes(v.funder))
-        && (!v.programme || r.dataset.programme === v.programme);
+      const ok = (!text || i.text.includes(text))
+        && any(v.member || [], r.dataset.members.split(" "))
+        && any(v.when || [], [when(i)])
+        && any(v.year || [], r.dataset.years.split(" "))
+        && any(v.funder || [], r.dataset.funders.split("|"))
+        && any(v.programme || [], [r.dataset.programme]);
       r.hidden = !ok;
       if (ok) shown.push(r);
     });
@@ -161,18 +180,22 @@ if (pf) {
     tl.hidden = view !== "timeline";
     if (view === "timeline") drawTimeline(shown);
     viewBtns.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.pview === view)));
-    const active = fields.some((f) => f.value);
+    const active = !!text || names.some((n) => v[n].length);
     statusEl.textContent = active ? `Showing ${shown.length} of ${rows.length} projects` : "";
     resetBtn.hidden = !active;
     if (emptyEl) emptyEl.hidden = shown.length > 0;
     const params = new URLSearchParams();
-    fields.forEach((f) => { if (f.value) params.set(f.name, f.value); });
+    if (q.value.trim()) params.set("q", q.value.trim());
+    names.forEach((n) => { if (v[n].length) params.set(n, v[n].join(",")); });
     if (view === "timeline") params.set("view", "timeline");
     const qs = params.toString();
     history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
   };
   const start = new URLSearchParams(location.search);
-  fields.forEach((f) => { if (start.has(f.name)) f.value = start.get(f.name); });
+  if (start.has("q")) q.value = start.get("q");
+  names.forEach((n) => (start.get(n) || "").split(",").filter(Boolean).forEach((val) => {
+    pf.querySelectorAll(`input[name="${n}"]`).forEach((c) => { if (c.value === val) c.checked = true; });
+  }));
   if (start.get("view") === "timeline") view = "timeline";
   viewBtns.forEach((b) => b.addEventListener("click", () => { view = b.dataset.pview; run(); }));
   pf.addEventListener("input", run);
