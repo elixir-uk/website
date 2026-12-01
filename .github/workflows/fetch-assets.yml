@@ -32,7 +32,6 @@ jobs:
           find assets/wp -type f \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' -o -iname '*.webp' \) -size +400k \
             -exec mogrify -resize '2000x2000>' -quality 82 {} \; || true
           du -sh assets/wp
-          python3 tools/remove_people_photos.py
           npx -y svgo@3 -q -f assets/wp --multipass || true
       - name: Commit
         run: |
