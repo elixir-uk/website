@@ -1,5 +1,5 @@
 # Old addresses that moved, one per line: old new 301
-# Read by Cloudflare Pages (up to 2,000 lines). tools/finish.py checks every WordPress address
+# tools/finish.py turns each line into a page that forwards to the new address, and checks every WordPress address
 # (tools/wordpress-urls.txt) either still works or is listed here.
 /news-and-stories/                               /news/            301
 /type-of-opportunity/service-call/               /call-for-services/  301

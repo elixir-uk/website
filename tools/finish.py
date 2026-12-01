@@ -83,6 +83,18 @@ def main():
             continue
         lost.append(line)
 
+    # GitHub Pages can't send real redirects, so each moved address gets a small page that forwards
+    # visitors (and tells search engines the new address is the one to keep)
+    for old, new in moved.items():
+        out = SITE / old.strip('/') / 'index.html'
+        if old.endswith('/') and not out.exists():
+            to = BASEURL + new
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(f'<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>Moved</title>'
+                           f'<link rel="canonical" href="{root}{new}"><meta name="robots" content="noindex">'
+                           f'<meta http-equiv="refresh" content="0; url={to}"></head>'
+                           f'<body><p>This page has moved to <a href="{to}">{root}{new}</a>.</p></body></html>\n')
+
     errors, warnings = defaultdict(set), defaultdict(set)
     leftovers = []
     for p in pages:

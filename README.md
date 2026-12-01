@@ -60,7 +60,7 @@ The picker's lists come from `/assets/cms-index.json`, which the build publishes
 
 - Every page keeps its WordPress address (`/event/…`, `/service/…`, `/news/2025/…`). The build checks all of
   them against `tools/wordpress-urls.txt` and stops if one goes missing.
-- Anything that moves goes in `_redirects` (`/old/ /new/ 301`), which Cloudflare Pages reads.
+- Anything that moves goes in `_redirects` (`/old/ /new/ 301`), which the build turns into pages that forward to the new address.
 - The build writes `sitemap.xml` and `robots.txt`. `indexable: false` in `_config.yml` keeps the test site out of
   search engines; set it to `true` on the real domain.
 - The test site lives under `/website`, set by `BASEURL` in `.github/workflows/deploy.yml`. On the real domain,

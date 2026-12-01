@@ -54,7 +54,7 @@ defaults:
 sass:
   style: compressed
 
-# _redirects: old addresses that moved, one per line ("/old/ /new/ 301"); read by Cloudflare Pages
+# _redirects: old addresses that moved, one per line ("/old/ /new/ 301"); turned into forwarding pages by tools/finish.py
 include:
   - _redirects
 
