@@ -1,5 +1,5 @@
 ---
-title: "Lessons Learnt from Delivering Training for Isambard-AI "
+title: "Lessons learnt from delivering training for Isambard-AI"
 start: 2026-10-28
 type: "Community Call"
 online: true

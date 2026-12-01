@@ -1,5 +1,5 @@
 ---
-title: "Showcasing example Data Management Plans with Data Stewardship Wizard"
+title: "Showcasing example data management plans with Data Stewardship Wizard"
 start: 2025-07-01
 type: "Community Call"
 online: true

@@ -11,6 +11,9 @@ status: scheduled
 country: "UK"
 speakerIds: [18643, 18756, 22350]
 end: 2026-06-29
+startTime: "12:00"
+endTime: "13:00"
+timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-training-keyboard.webp"
 related:
   activities: ["uk-training-club"]

@@ -11,6 +11,9 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 end: 2026-07-07
+startTime: "11:00"
+endTime: "12:00"
+timezone: Europe/London
 recording: "https://youtu.be/CedrRLCE6h0"
 image: "https://elixiruknode.org/wp-content/uploads/2026/04/banner-silicon-semiconductor-wafer-with-integrated.webp"
 related:

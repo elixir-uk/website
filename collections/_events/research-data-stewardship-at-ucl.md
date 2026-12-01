@@ -1,5 +1,5 @@
 ---
-title: "Research Data Stewardship at UCL"
+title: "Research data stewardship at UCL"
 start: 2025-03-04
 type: "Community Call"
 online: true

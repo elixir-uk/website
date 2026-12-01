@@ -1,5 +1,5 @@
 ---
-title: "ELIXIR-UK All Hands 2024: A Celebration of Collaboration and Innovation"
+title: "ELIXIR-UK All Hands 2024: a celebration of collaboration and innovation"
 date: 2024-11-28
 standfirst: "With representation from the Welsh Government, BBSRC, and MRC as funders, ELIXIR-UK All Hands 2024 reaffirmed the network’s central role in shaping the future of life sciences research infrastructure in the UK."
 excerpt: ""

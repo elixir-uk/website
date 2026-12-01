@@ -12,6 +12,9 @@ status: scheduled
 country: "UK"
 speakerIds: [18652, 18663, 18624]
 end: 2026-06-24
+startTime: "11:00"
+endTime: "12:00"
+timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-workshop-collaboration.webp"
 related:
   activities: ["uk-human-data-community"]

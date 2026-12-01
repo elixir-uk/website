@@ -10,6 +10,9 @@ cost: 0
 currency: "GBP"
 status: scheduled
 end: 2026-10-21
+startTime: "11:00"
+endTime: "12:00"
+timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2026/04/banner-digital-societ-human-data-1.webp"
 related:
   activities: ["uk-human-data-community"]

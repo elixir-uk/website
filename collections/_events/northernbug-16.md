@@ -14,6 +14,9 @@ postcode: "BD7 1DP"
 country: "UK"
 speakerIds: [18621, 18756, 18755]
 end: 2026-07-24
+startTime: "10:00"
+endTime: "17:00"
+timezone: Europe/London
 venue: "Norcroft Centre, University of Bradford"
 locality: "Bradford"
 registration: "https://northernbug.github.io/northernbug16"

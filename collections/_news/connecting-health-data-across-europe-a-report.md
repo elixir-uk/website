@@ -1,5 +1,5 @@
 ---
-title: "Connecting health data across Europe: A report from two health data workshops at the ELIXIR All Hands Meeting 2026"
+title: "Connecting health data across Europe: a report from two health data workshops at the ELIXIR All Hands 2026"
 date: 2026-09-16
 standfirst: "Two ELIXIR All Hands 2026 workshops covering 19 Nodes and two Observer countries. The main barriers to health data progress are not technical. Six areas for collaboration and four recommendations, including a coordinated ELIXIR response to the European Health Data Space."
 excerpt: "Two ELIXIR All Hands 2026 workshops covering 19 Nodes and two Observer countries. The main barriers to health data progress are not technical. Six areas for collaboration and four recommendations, including a coordinated ELIXIR response to the European Health Data Space."

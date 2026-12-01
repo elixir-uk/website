@@ -10,6 +10,9 @@ cost: 0
 currency: "GBP"
 status: scheduled
 end: 2026-09-29
+startTime: "14:00"
+endTime: "15:00"
+timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2026/09/qtq80-jfc6yd.jpeg"
 related:
   activities: ["uk-training-club"]

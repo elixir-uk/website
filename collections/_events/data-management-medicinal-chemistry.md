@@ -1,5 +1,5 @@
 ---
-title: "Data management in Medicinal Chemistry"
+title: "Data management in medicinal chemistry"
 start: 2024-04-11
 type: "Short course"
 online: true
@@ -11,6 +11,9 @@ status: scheduled
 country: "UK"
 speakerIds: [21711, 18656]
 end: 2024-04-11
+startTime: "13:00"
+endTime: "15:00"
+timezone: Europe/London
 registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZcsde-orjgiEtaABzdnAIXXiKJruIpgAB5N"
 image: "https://elixiruknode.org/wp-content/uploads/2024/03/chemist-working-with-formulas-in-the-lab-2023-11-27-05-11-33-utc-1.webp"
 related:

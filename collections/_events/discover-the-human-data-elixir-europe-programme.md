@@ -1,5 +1,5 @@
 ---
-title: "Rescheduled – Discover the human data ELIXIR Europe Programme"
+title: "Rescheduled – discover the human data ELIXIR Europe programme"
 start: 2025-09-24
 type: "Community Call"
 online: true

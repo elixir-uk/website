@@ -1,5 +1,5 @@
 ---
-title: "EuroBioImaging's Guide to FAIR BioImage Data"
+title: "EuroBioImaging's guide to FAIR bioimage data"
 start: 2024-07-01
 type: "Community Call"
 online: true

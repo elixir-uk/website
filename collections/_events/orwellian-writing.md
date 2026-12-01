@@ -1,5 +1,5 @@
 ---
-title: "Orwellian writing: Training and the English language"
+title: "Orwellian writing: training and the English language"
 start: 2026-01-26
 type: "Community Call"
 online: true

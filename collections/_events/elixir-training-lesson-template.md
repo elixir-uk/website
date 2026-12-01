@@ -1,5 +1,5 @@
 ---
-title: "ELIXIR Training Lesson template"
+title: "ELIXIR training lesson template"
 start: 2024-06-03
 type: "Community Call"
 online: true

@@ -1,5 +1,5 @@
 ---
-title: "Dr Strangelove or: How I learned to stop worrying and love the Learning Outcome"
+title: "Dr Strangelove or: how I learned to stop worrying and love the learning outcome"
 start: 2025-10-27
 type: "Community Call"
 online: true

@@ -1,5 +1,5 @@
 ---
-title: "ISMB/ECCB Unpacked: Conference debrief and digest"
+title: "ISMB/ECCB unpacked: conference debrief and digest"
 start: 2025-07-28
 type: "Community Call"
 online: true

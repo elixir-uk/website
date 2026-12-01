@@ -1,5 +1,5 @@
 ---
-title: "AIRBDS: Quantifying AI-readiness in bioscience data"
+title: "AIRBDS: quantifying AI-readiness in bioscience data"
 start: 2026-06-02
 type: "Community Call"
 online: true
@@ -11,6 +11,9 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 end: 2026-06-02
+startTime: "11:00"
+endTime: "12:00"
+timezone: Europe/London
 image: "https://elixiruknode.org/wp-content/uploads/2025/12/banner_circuit-board-and-ai-micro-processor-artificial-i.webp"
 related:
   activities: ["uk-rdm-club"]

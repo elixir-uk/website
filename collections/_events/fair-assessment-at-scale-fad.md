@@ -10,6 +10,9 @@ cost: 0
 currency: "GBP"
 status: scheduled
 end: 2026-09-08
+startTime: "11:00"
+endTime: "12:00"
+timezone: Europe/London
 recording: "https://youtu.be/mC509vYTIhw"
 slides: "https://drive.google.com/file/d/1yG7jOTq6__AhsxuB4pv9_tQRnBuflw71/view?usp=drive_link"
 image: "https://elixiruknode.org/wp-content/uploads/2024/03/banner-abstract-stars.webp"

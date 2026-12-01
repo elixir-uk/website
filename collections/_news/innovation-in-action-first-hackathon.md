@@ -1,5 +1,5 @@
 ---
-title: "Innovation in action: Behind the scenes at the first HDR UK & ELIXIR-UK Joint Hackathon"
+title: "Innovation in action: behind the scenes at the first HDR UK & ELIXIR-UK joint hackathon"
 date: 2025-02-19
 standfirst: "Organising the first Joint Hackathon at the intersection of health data and life sciences"
 excerpt: ""

@@ -1,5 +1,5 @@
 ---
-title: "Data Management Plan mandates for postgraduate researchers in UK HEIs"
+title: "Data management plan mandates for postgraduate researchers in UK HEIs"
 start: 2025-06-03
 type: "Community Call"
 online: true

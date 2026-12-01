@@ -24,6 +24,9 @@ speakerIds:
 - 18640
 - 22889
 end: 2025-10-24
+startTime: "10:00"
+endTime: "14:00"
+timezone: Europe/London
 venue: Sandy Park Conference & Banqueting Centre
 locality: Exeter
 image: https://elixiruknode.org/wp-content/uploads/2024/11/photo-2024-all-hands-uk-18-scaled.jpg

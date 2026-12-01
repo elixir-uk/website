@@ -1,5 +1,5 @@
 ---
-title: "FAIR-in-action Bridge: How to approach FAIRification (Contentathon #2)"
+title: "FAIR-in-action Bridge: how to approach FAIRification (Contentathon #2)"
 start: 2026-05-28
 type: "Hackathon"
 online: true
@@ -10,6 +10,9 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 end: 2026-05-28
+startTime: "09:00"
+endTime: "17:00"
+timezone: Europe/London
 registration: "https://forms.clickup.com/20526645/f/kjdhn-17852/WRBL9B39JQEWP02HAP"
 image: "https://elixiruknode.org/wp-content/uploads/2025/10/banner-isometrics-data.svg"
 related:

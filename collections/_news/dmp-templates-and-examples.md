@@ -1,5 +1,5 @@
 ---
-title: "ELIXIR-UK expands Data Management Planning support with templates and practical examples"
+title: "ELIXIR-UK expands data management planning support with templates and practical examples"
 date: 2025-10-01
 standfirst: "ELIXIR-UK has released a suite of practical, machine-actionable DMP templates and citable examples from UK projects, supporting researchers, data stewards, and managers in building efficient, funder-compliant Data Management Plans."
 excerpt: "ELIXIR-UK has released a suite of practical, machine-actionable DMP templates and citable examples from UK projects, supporting researchers, data stewards, and managers in building efficient, funder-compliant Data Management Plans."

@@ -16,6 +16,9 @@ speakerIds:
 - 22889
 - 18640
 end: 2026-11-26
+startTime: "10:00"
+endTime: "14:00"
+timezone: Europe/London
 venue: Bluecoat
 locality: Liverpool
 registration: https://forms.clickup.com/20526645/f/kjdhn-18212/NOUS06KMEG2UEN443J

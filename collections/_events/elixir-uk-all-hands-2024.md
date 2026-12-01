@@ -26,6 +26,9 @@ speakerIds:
 - 18617
 - 23773
 end: 2024-11-20
+startTime: "09:00"
+endTime: "13:00"
+timezone: Europe/London
 venue: Principality Stadium
 locality: 'Cardiff '
 registration: https://forms.clickup.com/20526645/f/kjdhn-14432/WBQO6S7ZXM7E2F9MPI

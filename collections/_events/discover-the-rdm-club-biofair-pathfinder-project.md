@@ -1,5 +1,5 @@
 ---
-title: "Discover the RDM Club BioFAIR Pathfinder Project"
+title: "Discover the RDM Club BioFAIR Pathfinder project"
 start: 2026-04-14
 type: "Community Call"
 online: true

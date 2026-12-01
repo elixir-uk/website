@@ -1,5 +1,5 @@
 ---
-title: First Joint Hackathon of HDR UK & ELIXIR-UK
+title: "First joint hackathon of HDR UK & ELIXIR-UK"
 start: 2025-02-12
 type: Hackathon
 online: false
@@ -12,6 +12,9 @@ street: Triumph Road, Jubilee Conference Centre
 postcode: NG7 2TU
 country: UK
 end: 2025-02-14
+startTime: "12:00"
+endTime: "13:00"
+timezone: Europe/London
 venue: Jubilee Hotel and Conferences
 locality: Nottingham
 registration: https://hdrukelixirhackathon.eventbrite.co.uk/

@@ -1,5 +1,5 @@
 ---
-title: "Exploring WES and WESkit Implementation"
+title: "Exploring WES and WESkit implementation"
 start: 2024-10-07
 type: "Community Call"
 online: true

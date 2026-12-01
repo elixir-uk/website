@@ -1,5 +1,5 @@
 ---
-title: "Bioinformatics Projects Learning Pathway for Students"
+title: "Bioinformatics projects learning pathway for students"
 date: 2025-03-10
 standfirst: "New insights from public data!"
 excerpt: ""
