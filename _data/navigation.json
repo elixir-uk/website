@@ -64,17 +64,20 @@
       },
       "columns": [
         {
-          "heading": "Services",
+          "heading": "What we offer",
           "links": [
             {
               "label": "Endorsed services",
-              "href": "/services/",
-              "desc": "Open-access resources selected by the Node"
+              "href": "/services/"
+            },
+            {
+              "label": "Opportunities",
+              "href": "/opportunities/",
+              "desc": "Calls, bursaries, fellowships and awards"
             },
             {
               "label": "Call for services",
-              "href": "/call-for-services/",
-              "desc": "Get your service endorsed"
+              "href": "/call-for-services/"
             }
           ]
         },
@@ -177,10 +180,6 @@
       ],
       "feature": "events"
     }
-  },
-  {
-    "label": "Opportunities",
-    "href": "/opportunities/"
   },
   {
     "label": "Join in",
