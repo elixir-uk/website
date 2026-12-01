@@ -113,8 +113,9 @@ if (pf) {
     groups.forEach((g) => {
       const mine = dated.filter((r) => info.get(r).group === g);
       if (!mine.length) return;
-      inner.append(el("h2", "ptl__group", g.querySelector("h2")?.textContent.trim() ?? ""));
-      mine.sort((a, b) => info.get(a).start - info.get(b).start).forEach((r) => {
+      const title = g.querySelector("h2")?.textContent.trim();
+      if (title) inner.append(el("h2", "ptl__group", title));
+      mine.sort((a, b) => info.get(b).start - info.get(a).start).forEach((r) => {
         const i = info.get(r);
         const row = el("div", "ptl__row");
         const label = el("a", "ptl__name", i.name);
