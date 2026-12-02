@@ -9,7 +9,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [18620]
+speakers: [10]
 end: "2024-06-27 13:30"
 timezone: Europe/London
 registration: "https://us02web.zoom.us/meeting/register/tZMsdeiorjsjHNYkNVMlj9zMZ7-L2E02VDr3"

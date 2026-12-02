@@ -10,7 +10,7 @@ currency: "GBP"
 status: scheduled
 country: "UK"
 programme: "https://www.earlham.ac.uk/events/elixir-uk-all-hands-2023"
-speakerIds: [18640]
+speakers: [18]
 end: "2023-11-08 17:00"
 timezone: Europe/London
 registration: "https://na.eventscloud.com/ereg/newreg.php?eventid=759164"

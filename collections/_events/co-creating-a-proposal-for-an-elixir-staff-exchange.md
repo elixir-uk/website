@@ -11,7 +11,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [18755]
+speakers: [117]
 timezone: Europe/London
 venue: "online"
 image: "/assets/uploads/2025-elixir-uk-all-hands-15.webp"

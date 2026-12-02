@@ -10,7 +10,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [18755, 18756]
+speakers: [117, 60]
 timezone: Europe/London
 venue: "UK"
 registration: "https://elixir-europe-org.zoom.us/meeting/register/C3qZCHJkRcmlO219tInYXA"

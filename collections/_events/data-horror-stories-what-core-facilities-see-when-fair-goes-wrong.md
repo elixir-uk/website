@@ -9,7 +9,7 @@ standfirst: "Core facility leads from Warwick, York and Cambridge share what bad
 cost: 0
 currency: "GBP"
 status: scheduled
-speakerIds: [22889, 24932]
+speakers: [33, 7]
 end: "2026-10-06 12:00"
 timezone: Europe/London
 image: "/assets/uploads/banner-spooky-halloween-night-with-tombstone-and-moon.webp"

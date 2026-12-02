@@ -9,7 +9,7 @@ standfirst: "Phil Reed (The University of Manchester) introduces BITS, an upcomi
 cost: 0
 currency: "GBP"
 status: scheduled
-speakerIds: [22991]
+speakers: [85]
 end: "2026-11-24 15:00"
 timezone: Europe/London
 image: "/assets/uploads/banner-abstract-futuristic-lines.webp"

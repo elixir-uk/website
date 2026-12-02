@@ -10,7 +10,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [18652, 18663]
+speakers: [107, 99]
 timezone: Europe/London
 venue: "Online"
 image: "/assets/uploads/banner-hello-hi-orange.jpg"

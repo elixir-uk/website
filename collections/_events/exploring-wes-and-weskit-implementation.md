@@ -9,7 +9,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [18663, 18652]
+speakers: [99, 107]
 end: "2024-10-07 12:00"
 timezone: Europe/London
 registration: "https://elixiruknode.org/activities/uk-human-data-community/"

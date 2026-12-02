@@ -9,7 +9,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [18643, 18756, 22350]
+speakers: [9, 60, 112]
 end: "2026-06-29 13:00"
 timezone: Europe/London
 image: "/assets/uploads/banner-training-keyboard.webp"

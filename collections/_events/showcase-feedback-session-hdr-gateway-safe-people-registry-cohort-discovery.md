@@ -10,7 +10,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [18624]
+speakers: [116]
 timezone: Europe/London
 venue: "online"
 recording: "https://youtu.be/nphNMU7hdVg"

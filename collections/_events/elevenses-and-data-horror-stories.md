@@ -10,7 +10,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [18733, 18632, 18620, 22889]
+speakers: [92, 90, 10, 33]
 timezone: Europe/London
 venue: "Online"
 registration: "https://elixiruknode.org/activities/uk-rdm-club/"

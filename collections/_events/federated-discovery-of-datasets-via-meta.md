@@ -10,7 +10,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [18615]
+speakers: [15]
 timezone: Europe/London
 venue: "Online"
 image: "/assets/uploads/banner-abstract-big-bang.webp"

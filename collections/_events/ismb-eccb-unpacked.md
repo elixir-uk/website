@@ -10,7 +10,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [18756]
+speakers: [60]
 timezone: Europe/London
 venue: "UK"
 image: "/assets/uploads/banner-conference-stock.webp"

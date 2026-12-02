@@ -10,7 +10,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [18649, 23404, 23401]
+speakers: [75, 78, 63]
 timezone: Europe/London
 recording: "https://youtu.be/NIwDsWKpztA"
 image: "/assets/uploads/banner-valentines-love.jpg"

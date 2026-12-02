@@ -10,7 +10,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [18652, 18663, 18624]
+speakers: [107, 99, 116]
 end: "2026-06-24 12:00"
 timezone: Europe/London
 image: "/assets/uploads/banner-workshop-collaboration.webp"

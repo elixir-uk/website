@@ -11,7 +11,7 @@ status: cancelled
 street: "Richmond Rd"
 postcode: "BD7 1DP"
 country: "UK"
-speakerIds: [18644, 18621, 18656, 18619]
+speakers: [79, 57, 54, 69]
 end: "2024-05-24 15:00"
 timezone: Europe/London
 venue: "University of Bradford"

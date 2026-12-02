@@ -10,7 +10,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [22889]
+speakers: [33]
 timezone: Europe/London
 venue: "Online"
 image: "/assets/uploads/banner-sticky-notes-1-2.webp"

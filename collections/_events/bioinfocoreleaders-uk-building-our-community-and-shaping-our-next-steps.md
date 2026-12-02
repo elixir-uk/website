@@ -9,7 +9,7 @@ standfirst: "Join bioinformatics core facility leaders and aspiring leaders from
 cost: 0
 currency: "GBP"
 status: scheduled
-speakerIds: [22889]
+speakers: [33]
 end: "2026-11-12 12:00"
 timezone: Europe/London
 image: "/assets/uploads/banner-nodes-connect.webp"

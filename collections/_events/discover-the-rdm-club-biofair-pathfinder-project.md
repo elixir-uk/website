@@ -11,7 +11,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [18733, 18755, 18649]
+speakers: [92, 117, 75]
 timezone: Europe/London
 venue: "Online"
 image: "/assets/uploads/logo-biofair.svg"

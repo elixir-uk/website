@@ -11,7 +11,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [23634]
+speakers: [70]
 timezone: Europe/London
 recording: "https://youtu.be/QcC-h6mYGJY"
 image: "/assets/uploads/banner_male-hand-choosing-one-of-three-options.webp"

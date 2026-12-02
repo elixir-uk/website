@@ -9,7 +9,7 @@ standfirst: "This workshop is the first step in forming a UK health data communi
 cost: 0
 currency: "GBP"
 status: scheduled
-speakerIds: [18652, 18789, 18616, 18618, 18640, 18756]
+speakers: [107, 86, 77, 18, 60]
 end: "2021-06-21 17:00"
 timezone: Europe/London
 image: "/assets/uploads/banner-training-online.webp"

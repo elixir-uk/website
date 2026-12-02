@@ -11,7 +11,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [24308]
+speakers: [68]
 timezone: Europe/London
 venue: "Online"
 image: "/assets/uploads/banner-education-training.webp"

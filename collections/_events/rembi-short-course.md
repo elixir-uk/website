@@ -9,7 +9,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [18658, 21711, 18656]
+speakers: [61, 53, 54]
 end: "2024-04-25 13:00"
 timezone: Europe/London
 registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZwrf-GqrzsrHNzSLNk7SVaab9xEirfitdRu"

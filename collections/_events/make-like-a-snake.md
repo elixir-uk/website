@@ -10,7 +10,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [23442]
+speakers: [108]
 timezone: Europe/London
 recording: "https://youtu.be/voEeTgAoJ1c"
 image: "/assets/uploads/banner-photo-snake.webp"

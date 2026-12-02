@@ -10,7 +10,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [18663, 18755]
+speakers: [99, 117]
 end: "2026-04-16 12:00"
 timezone: Europe/London
 venue: "Online"

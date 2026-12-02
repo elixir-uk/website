@@ -12,7 +12,7 @@ status: scheduled
 street: "Richmond Road"
 postcode: "BD7 1DP"
 country: "UK"
-speakerIds: [18621, 18756, 18755]
+speakers: [57, 60, 117]
 end: "2026-07-24 17:00"
 timezone: Europe/London
 venue: "Norcroft Centre, University of Bradford"

@@ -10,7 +10,7 @@ cost: 0
 currency: "GBP"
 status: scheduled
 country: "UK"
-speakerIds: [18733, 18620]
+speakers: [92, 10]
 timezone: Europe/London
 recording: "https://youtu.be/1vUDXs9Xnv8"
 image: "/assets/uploads/data-center-with-multiple-rows-of-fully-operationa-2023-11-27-05-01-58-utc.webp"
