@@ -4,7 +4,6 @@ date: 2019-07-30
 standfirst: "ELIXIR has published a report presenting the different ways in which ELIXIR Nodes support the industry. It features a series of success stories highlighting industry-academia collaboration across ELIXIR. The success stor"
 excerpt: ""
 categories: News
-oldId: 19557
 image: "/assets/uploads/banner-handshake.webp"
 ---
 

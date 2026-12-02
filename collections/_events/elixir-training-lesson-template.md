@@ -4,7 +4,6 @@ start: "2024-06-03 14:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 22766
 cost: 0
 currency: "GBP"
 status: scheduled

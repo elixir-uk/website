@@ -5,7 +5,6 @@ end: "2026-03-03 12:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 24467
 standfirst: "A practical introduction to Open and Sustainable AI – community guidelines for reusable and sustainable AI assets."
 cost: 0
 currency: "GBP"

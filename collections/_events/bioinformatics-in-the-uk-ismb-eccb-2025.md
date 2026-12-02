@@ -5,7 +5,6 @@ end: "2025-07-21 '20:00'"
 type: Conference
 online: false
 format: in-person
-oldId: 23453
 cost: 0
 currency: GBP
 status: scheduled

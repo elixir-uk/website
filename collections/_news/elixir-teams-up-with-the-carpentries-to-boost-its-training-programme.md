@@ -4,7 +4,6 @@ date: 2018-08-20
 standfirst: "ELIXIR and The Carpentries initiative, a merged organization of Software Carpentry and Data Carpentry, have agreed to extend their collaboration in organising and delivering training in ELIXIR Nodes. As part of the colla"
 excerpt: ""
 categories: News
-oldId: 19547
 image: "/assets/uploads/banner-training-keyboard.webp"
 ---
 

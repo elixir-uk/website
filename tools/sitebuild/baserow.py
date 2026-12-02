@@ -257,7 +257,7 @@ class Mapper:
                 if orgs:
                     related[okind] = sorted(set(orgs))
         return {
-            'rowId': r['id'], 'oldId': number(r.get('WP Post ID')), 'slug': slug, 'name': self.name(kind, r),
+            'rowId': r['id'], 'slug': slug, 'name': self.name(kind, r),
             'website': text(r.get('Project website' if kind == 'projects' else 'Website')),
             'logo': text(r.get('Logo URL')),
             'summary': excerpt or plain(description)[:220], 'excerpt': excerpt, 'body': body,
@@ -268,7 +268,7 @@ class Mapper:
             'share': _num(r.get('ELIXIR-UK share')) if kind == 'projects' else None,
             'currency': text(r.get('Budget currency')) if kind == 'projects' else '',
             'contact': text(r.get('Email')) if kind == 'activities' else '',
-            'leadIds': [], 'peopleIds': [], 'leads': lead_people,
+            'leads': lead_people,
             'related': related,
             'display': {'hide': [], 'show': []}, 'about': {},
         }
@@ -302,7 +302,7 @@ class Mapper:
         related = self.related(r)
         related.pop('people', None)
         return {
-            'id': self.person_slug(r), 'oldId': number(r.get('WP Post ID')), 'rowId': r['id'],
+            'id': self.person_slug(r), 'rowId': r['id'],
             'honorific': text(r.get('Prefix')),
             'name': re.sub(r'^(Dr|Prof|Professor)\.?\s+', '', text(r.get('Name')), flags=re.I),
             'leads': leads, 'email': None,
@@ -430,7 +430,7 @@ def opportunities(tables, mapper):
             deadline = dt.datetime.fromisoformat(text(r['Deadline to apply']).replace('Z', '+00:00')).astimezone(uk)
         body = long_text('opportunities', slug) or html_text(r.get('Initial description'))
         out.append({
-            'rowId': r['id'], 'oldId': old_id, 'slug': slug, 'title': title,
+            'rowId': r['id'], 'slug': slug, 'title': title,
             'type': text(r.get('Opportunity type')), 'deadline': deadline,
             'open': bool(deadline and deadline >= now),
             'funder': funder_names(r.get('Offered by') or r.get('Funder')), 'amount': text(r.get('Funding amount')),

@@ -4,7 +4,6 @@ date: 2025-06-17
 standfirst: "~2M grant to strengthen the national life sciences data infrastructure, enabling FAIR AI-readiness and increasing the UK’s competitiveness in research"
 excerpt: ""
 categories: News
-oldId: 23587
 image: "/assets/uploads/banner-tech-data-abstract.jpg"
 ---
 

@@ -4,7 +4,6 @@ date: 2025-06-27
 standfirst: "A FAIRytale by Richard Ostler – a personal story about good data governance and data controllership from someone who understands the researcher’s perspectives and frustrations"
 excerpt: "How a data steward tailored DSW to specific datatypes and workflows at Rothamsted Research"
 categories: Blog
-oldId: 23677
 image: "/assets/uploads/banner-working-on-schema.webp"
 related:
   activities: ["fellowship"]

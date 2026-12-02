@@ -5,7 +5,6 @@ end: "2025-10-27 15:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 24184
 standfirst: "Explore how SOLO and Bloom’s taxonomies can make learning outcomes meaningful in higher education. Join Matthew Gemmell for our next Training Club session."
 cost: 0
 currency: "GBP"

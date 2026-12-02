@@ -5,7 +5,6 @@ end: "2026-04-14 12:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 24537
 standfirst: "The RDM Club community call introduces the BioFAIR Pathfinder project and the new opportunities it brings for FAIR implementation, training, and advocacy at institutional level."
 cost: 0
 currency: "GBP"

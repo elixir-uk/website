@@ -4,7 +4,6 @@ date: 2021-03-02
 standfirst: "ELIXIR CONVERGE has released one of its main outputs, the RDMKit. This project has been co-led by ELIXIR-UK alongside ELIXIR-BE and ELIXIR-NO. This new tool for empowering researchers in their data management has been a"
 excerpt: ""
 categories: News
-oldId: 19584
 image: "/assets/uploads/banner-creating-connections.webp"
 related:
   services: ["rdmkit"]

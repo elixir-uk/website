@@ -4,7 +4,6 @@ date: 2026-11-27
 standfirst: "Representing the UK Node on ELIXIR’s new AI for Life Sciences Working Group"
 excerpt: "ELIXIR-UK has appointed Ian Overton as AI Champion, with Huayu Xin as deputy, to represent the UK Node on ELIXIR’s AI for Life Sciences Working Group."
 categories: News
-oldId: 25546
 image: "/assets/uploads/ai-champion-banner.png"
 related:
   people: [272, 273]

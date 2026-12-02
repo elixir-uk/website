@@ -4,7 +4,6 @@ date: 2025-10-28
 standfirst: "ELIXIR, Euro-BioImaging, Instruct-ERIC and EMBL launch the EOSC Life Sciences Connect Node to strengthen FAIR and interoperable data in life sciences."
 excerpt: "ELIXIR, Euro-BioImaging, Instruct-ERIC and EMBL launch the EOSC Life Sciences Connect Node to strengthen FAIR and interoperable data in life sciences."
 categories: News
-oldId: 24279
 image: "/assets/uploads/banner-nodes-connect.webp"
 ---
 

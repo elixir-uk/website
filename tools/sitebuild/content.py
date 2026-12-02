@@ -186,7 +186,6 @@ def load_news():
             'excerpt': c.text('excerpt'),
             'category': c.choice('categories', ['News', 'Blog', 'Articles'], 'News') if data.get('categories') else c.text('category', default='News'),
             'image': c.text('image') or None,
-            'oldId': data.get('oldId'),
             'related': c.links('related'),
             'about': c.links('about'),
             'display': c.display(),
@@ -229,10 +228,7 @@ def load_events():
             'registration': c.text('registration') or None, 'programme': c.text('programme') or None,
             'recording': c.text('recording') or None, 'slides': c.text('slides') or None,
             'image': c.text('image') or None,
-            # Speakers by Baserow row (old stories used `speakerIds`, the old site's numbers)
-            'speakers': [int(x) for x in (data.get('speakers') or []) if str(x).isdigit()],
-            'speakerIds': [int(x) for x in (data.get('speakerIds') or []) if str(x).isdigit()],
-            'oldId': data.get('oldId'),
+            'speakers': [int(x) for x in (data.get('speakers') or []) if str(x).isdigit()],  # Baserow rows
             'related': c.links('related'), 'about': c.links('about'), 'display': c.display(),
             'blocks': c.blocks(),
         })
@@ -251,7 +247,7 @@ def load_webpages():
 
 
 DIRECTORY_FIELDS = {'slug': str, 'name': str, 'website': str, 'logo': str, 'summary': str, 'excerpt': str, 'body': str,
-                    'tags': list, 'status': str, 'joinLink': str, 'leadIds': list, 'peopleIds': list, 'related': dict}
+                    'tags': list, 'status': str, 'joinLink': str, 'related': dict}
 
 
 def check_directory(directory):

@@ -4,7 +4,6 @@ date: 2025-10-01
 standfirst: "ELIXIR-UK has released a suite of practical, machine-actionable DMP templates and citable examples from UK projects, supporting researchers, data stewards, and managers in building efficient, funder-compliant Data Management Plans."
 excerpt: "ELIXIR-UK has released a suite of practical, machine-actionable DMP templates and citable examples from UK projects, supporting researchers, data stewards, and managers in building efficient, funder-compliant Data Management Plans."
 categories: News
-oldId: 23993
 image: "/assets/uploads/illustration-isometrics-data-life-cycle-dmp.svg"
 ---
 

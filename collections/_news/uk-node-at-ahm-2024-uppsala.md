@@ -4,7 +4,6 @@ date: 2024-07-02
 standfirst: "UK Node members spread across the meeting, leading or presenting in more than half of the workshops and mini-symposia"
 excerpt: ""
 categories: News
-oldId: 22510
 image: "/assets/uploads/img_1912-2-3.webp"
 related:
   members: ["earlham-institute", "university-of-cambridge", "university-oxford", "cardiff-university", "university-of-manchester", "hdr-uk", "open-life-science", "imperial-college-london", "university-of-bradford", "university-of-nottingham", "university-of-edinburgh", "the-open-university"]

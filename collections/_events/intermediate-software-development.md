@@ -4,7 +4,6 @@ start: "2024-05-20 09:00"
 type: "Workshop"
 online: false
 format: in-person
-oldId: 21682
 cost: 50
 currency: "GBP"
 status: cancelled

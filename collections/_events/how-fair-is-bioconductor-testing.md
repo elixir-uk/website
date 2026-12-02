@@ -6,7 +6,6 @@ timezone: Europe/London
 type: "Community Call"
 online: true
 format: online
-oldId: 25541
 cost: 0
 currency: "GBP"
 status: scheduled

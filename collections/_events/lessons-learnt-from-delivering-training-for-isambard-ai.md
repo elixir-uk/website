@@ -4,7 +4,6 @@ start: "2026-10-28 14:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 25441
 standfirst: "This workshop explores the practical challenges and successes of delivering AI and supercomputing training at scale, sharing insights on workshop planning, managing diverse audiences, overcoming technical barriers, and expanding training provision to new user communities."
 cost: 0
 currency: "GBP"

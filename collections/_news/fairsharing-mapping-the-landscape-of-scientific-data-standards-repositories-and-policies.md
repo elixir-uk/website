@@ -4,7 +4,6 @@ date: 2019-04-04
 standfirst: "FAIRsharing presents its community approach to mapping and tracking the development of data standards and policies across scientific fields. In an article published today in Nature Biotechnology, the team behind FAIRshar"
 excerpt: ""
 categories: News
-oldId: 19553
 image: "/assets/uploads/banner-workshop-collaboration.webp"
 ---
 

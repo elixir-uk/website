@@ -4,7 +4,6 @@ start: "2026-04-15 11:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 24535
 standfirst: "The HDR UK Federated Analytics programme explores how federation can sustain health data research — including a live demo of federated querying using Five Safes TES."
 cost: 0
 currency: "GBP"

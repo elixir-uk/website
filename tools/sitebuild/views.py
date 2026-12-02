@@ -76,7 +76,6 @@ class Views:
         self.news_by = {n['slug']: n for n in news}
         self.events_by = {e['slug']: e for e in events}
         self.people_by = {p['id']: p for p in people}
-        self.people_by_old_id = {p['oldId']: p for p in people if p['oldId']}
         self.people_by_row = {p['rowId']: p for p in people if p.get('rowId')}
         self.current = [p for p in people if is_current(p)]
         self.news_sorted = sorted(news, key=lambda n: n['date'], reverse=True)
@@ -164,10 +163,10 @@ class Views:
         removed = set()
 
         def is_lead(p):
-            return p['id'] not in removed and ((kind == 'activities' and r['slug'] in p['leads']) or (p['oldId'] and p['oldId'] in r['leadIds']))
+            return p['id'] not in removed and ((kind == 'activities' and r['slug'] in p['leads']))
 
         def is_in(p):
-            return p['id'] in linked or (p['oldId'] and p['oldId'] in r['peopleIds']) or r['slug'] in (p['related'].get(kind) or [])
+            return p['id'] in linked or r['slug'] in (p['related'].get(kind) or [])
 
         leads = sorted([p for p in pool if is_lead(p)], key=lambda p: surname_key(p['name']))
         others = sorted([p for p in pool if not is_lead(p) and is_in(p)], key=lambda p: surname_key(p['name']))
@@ -416,7 +415,6 @@ class Views:
             news_ids |= set(pl.get('news', []))
             event_ids |= set(pl.get('events', []))
             mine = set(p['related'].get('activities') or []) | set(p['leads']) | set(pl.get('activities', []))
-            mine |= {a['slug'] for a in self.d['activities'] if p['oldId'] and p['oldId'] in a['peopleIds'] + a['leadIds']}
             for s in mine:
                 acts[s] = acts.get(s, 0) + 1
         stories = sorted([self.news_by[s] for s in news_ids if s in self.news_by], key=lambda n: n['date'], reverse=True)
@@ -756,8 +754,7 @@ class Views:
         call = e['type'] == 'Community Call'
         links = self.g.shown('events', e['slug'], e['display'])
         org = self.rec['activities'].get((links.get('activities') or [None])[0])
-        speakers = [self.people_by_row[i] for i in e['speakers'] if i in self.people_by_row] or \
-            [self.people_by_old_id[i] for i in e['speakerIds'] if i in self.people_by_old_id]
+        speakers = [self.people_by_row[i] for i in e['speakers'] if i in self.people_by_row]
         # Club Community Calls: you take part by joining the Club, so its join link is the way in
         club = org if org and 'Club' in org['tags'] and org['joinLink'] else None
         join = {'href': club['joinLink'], 'club': t(club['name'])} if call and club and not past and not cancelled else None

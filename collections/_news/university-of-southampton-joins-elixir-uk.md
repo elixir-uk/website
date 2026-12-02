@@ -4,7 +4,6 @@ date: 2026-04-21
 standfirst: "Building on a longstanding commitment to data stewardship and open science"
 excerpt: "The University of Southampton has joined ELIXIR-UK, bringing expertise in computational glyco-bioinformatics, clinical data and data stewardship to ELIXIR-UK."
 categories: News
-oldId: 24945
 image: "/assets/uploads/photo-southampton-life_sciences_building.jpg"
 related:
   members: ["university-of-southampton"]

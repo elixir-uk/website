@@ -5,7 +5,6 @@ end: "2026-02-03 12:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 24390
 cost: 0
 currency: "GBP"
 status: scheduled

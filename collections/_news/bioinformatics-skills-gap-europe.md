@@ -4,7 +4,6 @@ date: 2025-09-10
 standfirst: "ELIXIR-UK Training Coordinator Krzysztof Poterlowicz explains how national programmes, FAIR practices, and international collaboration are helping close Europe’s bioinformatics skills gap."
 excerpt: "ELIXIR-UK Training Coordinator Krzysztof Poterlowicz explains how national programmes, FAIR practices, and international collaboration are helping close Europe’s bioinformatics skills gap."
 categories: News
-oldId: 24001
 image: "/assets/uploads/banner-krzys-interview-ict-health.webp"
 related:
   activities: ["fellowship", "training-platform", "uk-training-club"]

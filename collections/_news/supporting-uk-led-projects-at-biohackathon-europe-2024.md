@@ -4,7 +4,6 @@ date: 2024-11-12
 standfirst: "Supporting 22 participants from 11 organisations at BioHackathon Europe 2024"
 excerpt: ""
 categories: News
-oldId: 22988
 image: "/assets/uploads/photo-biohackathon-2024-uk-team.webp"
 related:
   members: ["newcastle-university", "university-of-leicester", "university-of-nottingham", "university-of-manchester", "the-open-university", "rothamsted-research", "university-college-london", "university-oxford", "university-of-southampton"]

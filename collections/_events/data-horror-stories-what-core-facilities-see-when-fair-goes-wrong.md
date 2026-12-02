@@ -4,7 +4,6 @@ start: "2026-10-06 11:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 25415
 standfirst: "Core facility leads from Warwick, York and Cambridge share what bad FAIR looks like from the inside, in the RDM Club's annual Halloween panel featuring BioinfoCoreLeaders Club"
 cost: 0
 currency: "GBP"

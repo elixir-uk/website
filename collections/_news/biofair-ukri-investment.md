@@ -4,7 +4,6 @@ date: 2024-07-10
 standfirst: "With UKRI’s £34m investment approved, BioFAIR is poised to revolutionise UK life science research by transforming how we facilitate research data management. Supported by UK Research and Innovation’s (UKRI) Infrastructur"
 excerpt: ""
 categories: News
-oldId: 22555
 image: "/assets/uploads/banner-dna-shape-bridge.webp"
 related:
   collaborations: ["biofair"]

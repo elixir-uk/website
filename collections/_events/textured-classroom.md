@@ -5,7 +5,6 @@ end: "2026-04-27 15:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 24942
 standfirst: "Exploring friction in learning – when obstacles promote deeper understanding – through presentation and discussion with Matthew Gemmell."
 cost: 0
 currency: "GBP"

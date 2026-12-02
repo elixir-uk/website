@@ -4,7 +4,6 @@ date: 2023-05-05
 standfirst: "From the 2nd to the 4th of May, the Software Sustainability Institute (SSI) ran its Collaborations Workshop for 2023 . This year's event had the theme ‘ Sustainable Career Development for those in the research software c"
 excerpt: ""
 categories: News
-oldId: 19647
 image: "/assets/uploads/xeniacollabw23.webp"
 related:
   activities: ["fellowship"]

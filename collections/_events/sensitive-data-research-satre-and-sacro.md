@@ -4,7 +4,6 @@ start: "2026-07-21 10:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 25169
 standfirst: "SATRE and SACRO explained – standardising how Trusted Research Environments are built and how research outputs get checked. UK Human Data and Tech Club, 21 July 2026 at 10 am"
 cost: 0
 currency: "GBP"

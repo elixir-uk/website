@@ -4,7 +4,6 @@ date: 2025-07-01
 standfirst: "A FAIRytale by Nick Owen – a personal story about data stewardship role in modern academia"
 excerpt: "Nick Owen shares his journey into data stewardship at UCL, highlighting how the role supports researchers through better data practices."
 categories: Blog
-oldId: 23715
 image: "/assets/uploads/banner-library-books.webp"
 related:
   activities: ["uk-rdm-club", "rdm-community"]

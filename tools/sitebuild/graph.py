@@ -37,10 +37,8 @@ class Graph:
             self._add('events', e['slug'], e, e['related'], e['about'], pending)
         for p in people:
             self._add('people', p['id'], p, p['related'], None, pending)
-        # People are tagged by number, so no names are stored in content: their Baserow row id,
-        # or for tags made before the switch, their old WordPress id
-        by_number = {**{str(p['oldId']): p['id'] for p in people if p.get('oldId')},
-                     **{str(p['rowId']): p['id'] for p in people if p.get('rowId')}}
+        # People are tagged by their Baserow row number, so no names are stored in content
+        by_number = {str(p['rowId']): p['id'] for p in people if p.get('rowId')}
         dangling = defaultdict(list)
         for src, related in pending:
             for kind, slugs in related.items():

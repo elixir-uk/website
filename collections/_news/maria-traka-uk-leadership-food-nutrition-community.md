@@ -4,7 +4,6 @@ date: 2025-04-15
 standfirst: "Maria Traka’s appointment strengthens UK efforts in FAIR data, interoperability, and nutrition science."
 excerpt: ""
 categories: News
-oldId: 23545
 image: "/assets/uploads/photo-maria-traka-lab.jpg"
 related:
   activities: ["food-and-nutrition-community"]

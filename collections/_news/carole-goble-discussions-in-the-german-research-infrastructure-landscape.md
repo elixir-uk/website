@@ -4,7 +4,6 @@ date: 2025-11-26
 standfirst: "Professor Carole Goble represented ELIXIR-UK at two major meetings in the German research-infrastructure landscape, contributing her expertise on data workflows, AI-enabling infrastructures and the future of interoperable research systems."
 excerpt: "Professor Carole Goble represented ELIXIR-UK at two major meetings in the German research-infrastructure landscape, contributing her expertise on data workflows, AI-enabling infrastructures and the future of interoperable research systems."
 categories: News
-oldId: 24316
 image: "/assets/uploads/2025-photo-falling-walls-germany-1.webp"
 related:
   members: ["university-of-manchester"]

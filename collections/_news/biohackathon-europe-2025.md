@@ -4,7 +4,6 @@ date: 2025-12-02
 standfirst: Earlier this month, ELIXIR-UK contributors took part in BioHackathon Europe 2025, leading and supporting projects that advanced FAIR data, benchmarking, interoperability and sustainable workflow development across the ELIXIR ecosystem.
 excerpt: Earlier this month, ELIXIR-UK contributors took part in BioHackathon Europe 2025, leading and supporting projects that advanced FAIR data, benchmarking, interoperability and sustainable workflow development across the ELIXIR ecosystem.
 categories: News
-oldId: 24323
 image: /assets/uploads/2025_photo-biohackathon-uk-group.webp
 related:
   members:

@@ -5,7 +5,6 @@ end: "2025-07-02 12:30"
 type: "Workshop"
 online: true
 format: online
-oldId: 23638
 cost: 0
 currency: "GBP"
 status: scheduled

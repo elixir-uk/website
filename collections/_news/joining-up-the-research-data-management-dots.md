@@ -4,7 +4,6 @@ date: 2024-12-23
 standfirst: "How improving connectivity among ELIXIR tools enables FAIR across the research data life cycle"
 excerpt: "How FAIRsharing and DSW are linking up within the ELIXIR data management ecosystem"
 categories: Blog
-oldId: 23141
 image: "/assets/uploads/banner-connecting-dots-neural-networks.webp"
 related:
   collaborations: ["czech-technical-university-in-prague"]

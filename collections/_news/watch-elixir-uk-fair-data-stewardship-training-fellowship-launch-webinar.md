@@ -4,7 +4,6 @@ date: 2021-07-07
 standfirst: "On Thursday, 1 July 2021, ELIXIR-UK held a launch webinar for our new FAIR Data Stewardship Training Fellowship. Given by Robert Andrews, from Cardiff University and one of the leads on this project, this webinar explain"
 excerpt: ""
 categories: News
-oldId: 19595
 image: "/assets/uploads/banner-training-online.webp"
 related:
   activities: ["fellowship"]

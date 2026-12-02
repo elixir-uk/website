@@ -4,7 +4,6 @@ start: "2026-11-03 11:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 25519
 standfirst: "When data outgrows what a human team can process, AI can turn unstructured text into structured, computable knowledge. Research Software Engineer Yunze (Patrick) Wang shares how his team built that infrastructure – from schema-based extraction to knowledge graphs and machine-readable rules – and what it cost along the way."
 cost: 0
 currency: "GBP"

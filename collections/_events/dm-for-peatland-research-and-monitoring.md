@@ -4,7 +4,6 @@ start: "2024-06-06 11:00"
 type: "Workshop"
 online: true
 format: online
-oldId: 22456
 cost: 0
 currency: "GBP"
 status: scheduled

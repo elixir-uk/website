@@ -4,7 +4,6 @@ date: 2023-02-17
 standfirst: "Members of the ELIXIR-UK Node have been successful in an open call for proposals to inform the design of a wider network of UK-based Trusted Research Environments (TREs). Currently, across the UK, TREs follow different s"
 excerpt: ""
 categories: News
-oldId: 19628
 image: "/assets/uploads/banner-connections-multiple.webp"
 related:
   members: ["university-of-manchester"]

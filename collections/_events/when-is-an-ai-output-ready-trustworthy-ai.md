@@ -4,7 +4,6 @@ start: "2026-07-07 11:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 25157
 standfirst: "A perspective paper from the AIBIO-UK RR Working Group asks when an AI output is evidenced enough to support a real experimental action, and what that means for RDM."
 cost: 0
 currency: "GBP"

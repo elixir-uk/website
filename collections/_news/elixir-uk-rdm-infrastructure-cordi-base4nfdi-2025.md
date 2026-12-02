@@ -4,7 +4,6 @@ date: 2025-09-10
 standfirst: "Carole Goble represented ELIXIR-UK at CoRDI 2025 and Base4NFDI, highlighting sustainable, FAIR-aligned research data infrastructure and RDM expertise."
 excerpt: "Carole Goble represented ELIXIR-UK at CoRDI 2025 and Base4NFDI, highlighting sustainable, FAIR-aligned research data infrastructure and RDM expertise."
 categories: News
-oldId: 23997
 image: "/assets/uploads/photo-nfdi-user-conference.jpg"
 related:
   members: ["university-of-manchester"]

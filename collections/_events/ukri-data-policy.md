@@ -5,7 +5,6 @@ end: "2025-12-02 12:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 24314
 cost: 0
 currency: "GBP"
 status: scheduled

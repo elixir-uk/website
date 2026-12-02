@@ -4,7 +4,6 @@ date: 2018-03-15
 standfirst: "Keeping your research data freely available is crucial for open science — and your funding could depend on it. By Quirin Schiermeier When Marjorie Etique learnt that she had to create a data-management plan for her next"
 excerpt: ""
 categories: News
-oldId: 19542
 image: "/assets/uploads/banner-logic-connections.webp"
 ---
 

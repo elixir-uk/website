@@ -4,7 +4,6 @@ date: 2026-03-24
 standfirst: "UK members collaborate on ELIXIR's first internally funded RDM Community outputs."
 excerpt: "ELIXIR-UK members have collaborated on a landmark set of new RDM resources – the outcome of ELIXIR's first internally funded project for its European RDM Community."
 categories: News
-oldId: 24501
 image: "/assets/uploads/2025-09_rdm-community-ghent-6.webp"
 related:
   activities: ["rdm-community"]

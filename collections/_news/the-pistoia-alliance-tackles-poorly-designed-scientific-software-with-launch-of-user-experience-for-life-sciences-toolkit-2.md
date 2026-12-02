@@ -4,7 +4,6 @@ date: 2018-06-27
 standfirst: "The ELIXIR UK team attended the ELIXIR All Hands Meeting, which was held in Berlin on 4-7 June 2018. The All Hands brings together members of the ELIXIR community from across the ELIXIR Nodes, and collaborators from part"
 excerpt: ""
 categories: News
-oldId: 19544
 image: "/assets/uploads/banner-berlin-landscape.webp"
 ---
 

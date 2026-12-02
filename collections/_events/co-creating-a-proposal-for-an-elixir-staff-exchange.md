@@ -5,7 +5,6 @@ end: "2025-11-24 15:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 24312
 standfirst: "ELIXIR-UK Training Club will host a community session to co-create a proposal for an ELIXIR Europe staff exchange. Participants will identify key training priorities, shortlist top topics, and shape a UK-led proposal to support knowledge exchange between Nodes. Open to trainers, RSEs, data stewards and anyone involved in training delivery across the UK."
 cost: 0
 currency: "GBP"

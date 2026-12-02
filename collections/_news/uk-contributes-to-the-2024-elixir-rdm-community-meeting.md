@@ -4,7 +4,6 @@ date: 2024-12-18
 standfirst: "In December 2024, ELIXIR-UK members participated in a key meeting of the wider ELIXIR Europe RDM community , held in Luxembourg, thanks to colleagues from the Luxembourg National Data Service. The intensive week brought"
 excerpt: ""
 categories: News
-oldId: 23136
 image: "/assets/uploads/photo-2024-rdm-community-luxembourg-2.jpg"
 related:
   members: ["earlham-institute", "university-of-manchester"]

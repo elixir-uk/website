@@ -4,7 +4,6 @@ date: 2026-09-08
 standfirst: "Seventeen organisations sent someone to Liverpool in May to talk about problems they had each assumed were local. They were not. Eva Caamaño and Xènia Pérez Sitjà on how a set of informal conversations became a national community."
 excerpt: "Seventeen organisations sent someone to Liverpool in May to talk about problems they had each assumed were local. They were not. Eva Caamaño and Xènia Pérez Sitjà on how a set of informal conversations became a national community."
 categories: Blog
-oldId: 25362
 image: "/assets/uploads/bioinfoconnecteventgroupshot19201280resized-4.webp"
 related:
   members: ["university-of-liverpool"]

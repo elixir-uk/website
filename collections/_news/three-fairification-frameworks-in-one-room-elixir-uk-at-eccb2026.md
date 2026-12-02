@@ -4,7 +4,6 @@ date: 2026-10-14
 standfirst: "ELIXIR-UK co-leads FAIRification workshops at ECCB2026"
 excerpt: "ELIXIR-UK co-led two FAIRification events at ECCB2026 in Geneva, comparing the ELIXIR, GO-FAIR and CODATA approaches side by side."
 categories: News
-oldId: 25506
 image: "/assets/uploads/dsc_7347_dxo.jpg"
 ---
 

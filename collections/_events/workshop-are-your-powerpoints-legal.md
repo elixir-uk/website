@@ -4,7 +4,6 @@ start: "2026-09-29 14:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 25373
 standfirst: "A hands-on workshop on making slide decks and posters accessible – covering common barriers in PowerPoint, Google Slides and Canva."
 cost: 0
 currency: "GBP"

@@ -4,7 +4,6 @@ start: "2026-04-16 11:00"
 type: "Webinar"
 online: true
 format: online
-oldId: 24529
 standfirst: "Join us on Wednesday 16 April 2026 for a free virtual webinar about PeerLadder — a new peer-mentoring and leadership development programme for digital Research Technical Professionals (dRTPs) from underrepresented backgrounds. Hear from the team, get a walkthrough of the application process, and bring your questions. Applications close 27 April 2026."
 cost: 0
 currency: "GBP"

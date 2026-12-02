@@ -4,7 +4,6 @@ date: 2023-03-20
 standfirst: "The University of Manchester and the Software Sustainability Institute (SSI) are piloting a new course on intermediate research software skills for Earth, atmospheric and oceanic sciences at a workshop from 27 to 31 Marc"
 excerpt: ""
 categories: News
-oldId: 19636
 image: "/assets/uploads/banner-code.webp"
 related:
   collaborations: ["software-sustainability-institute-ssi"]

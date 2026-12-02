@@ -5,7 +5,6 @@ end: "2025-09-29 15:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 24053
 standfirst: "This ELIXIR-UK Training Club call will focus on formative assessment and the use of multiple-choice questions (MCQs) in digital training materials. We’ll also cover community updates, including All Hands meeting preparation, onboarding new trainers and future training events."
 cost: 0
 currency: "GBP"

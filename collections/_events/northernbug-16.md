@@ -4,7 +4,6 @@ start: "2026-07-24 10:00"
 type: "Meeting"
 online: false
 format: in-person
-oldId: 25244
 standfirst: "A day of community-driven bioinformatics hosted at the University of Bradford. Free to attend, open to anyone applying computational tools to the life sciences. ELIXIR-UK funds lunch and refreshments and will run a session on ELIXIR-UK services and activities."
 cost: 0
 currency: "GBP"

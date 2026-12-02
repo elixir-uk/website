@@ -4,7 +4,6 @@ date: 2021-09-16
 standfirst: "Please join us in welcoming the first nine Fellows who have been selected for the ELIXIR-UK FAIR data stewardship training Fellowship 2021! We received a number of strong applications and our Fellows have been selected f"
 excerpt: ""
 categories: News
-oldId: 19606
 image: "/assets/uploads/banner-circle-hands.webp"
 related:
   activities: ["fellowship"]

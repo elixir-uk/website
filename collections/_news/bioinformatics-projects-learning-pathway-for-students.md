@@ -4,7 +4,6 @@ date: 2025-03-10
 standfirst: "New insights from public data!"
 excerpt: ""
 categories: Blog
-oldId: 23484
 image: "/assets/uploads/banner-logic-connections.webp"
 related:
   activities: ["galaxy-community", "fellowship"]

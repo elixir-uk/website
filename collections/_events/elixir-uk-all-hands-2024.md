@@ -4,7 +4,6 @@ start: "2024-11-19 09:00"
 type: Conference
 online: false
 format: in-person
-oldId: 22754
 standfirst: We are excited to welcome you to the ELIXIR-UK 2024 Annual All Hands Meeting, bringing together representatives from our 28 member institutions.
 cost: 0
 currency: GBP

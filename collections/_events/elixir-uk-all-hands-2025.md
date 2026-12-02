@@ -4,7 +4,6 @@ start: "2025-10-23 10:00"
 type: Conference
 online: false
 format: in-person
-oldId: 23736
 cost: 0
 currency: GBP
 status: scheduled

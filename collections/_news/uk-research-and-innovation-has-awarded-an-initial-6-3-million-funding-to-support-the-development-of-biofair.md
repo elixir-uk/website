@@ -4,7 +4,6 @@ date: 2022-06-29
 standfirst: "The concept of BioFAIR was developed by ELIXIR-UK ; what started as a pilot study proposal in 2020 led to us working with Technopolis Group to carry out a full Feasibility Study in 2021, and in turn to a successful joint"
 excerpt: ""
 categories: News
-oldId: 19617
 image: "/assets/uploads/banner-abstract-futuristic-lines.webp"
 ---
 

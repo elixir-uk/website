@@ -4,7 +4,6 @@ date: 2024-12-18
 standfirst: "They highlighted the value of showcasing success stories, improving outreach, and engaging communities to ensure the adoption of resources and approaches."
 excerpt: ""
 categories: News
-oldId: 23128
 image: "/assets/uploads/photo-2024-all-hands-uk.jpg"
 related:
   members: ["earlham-institute", "university-of-manchester", "university-oxford"]

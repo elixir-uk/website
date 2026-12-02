@@ -4,7 +4,6 @@ date: 2025-10-14
 standfirst: "ELIXIR-UK members engage at the launch of the Careers and Skills for Data-driven Research Network"
 excerpt: "ELIXIR-UK members join the launch of UKRI-funded CaSDaR Network, promoting professional recognition, career pathways, and training for Data Stewards in the UK"
 categories: News
-oldId: 24174
 image: "/assets/uploads/2025-09_casdar-launch-2.webp"
 related:
   collaborations: ["the-alan-turing-institute"]

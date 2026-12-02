@@ -5,7 +5,6 @@ end: "2025-11-04 12:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 24278
 standfirst: "Sheffield is strengthening data stewardship across its research community. This RDM Club session shares lessons from a FAIR data pilot, mapping activities, and the new N8 Data Stewards Network."
 cost: 0
 currency: "GBP"

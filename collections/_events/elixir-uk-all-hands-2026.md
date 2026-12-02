@@ -4,7 +4,6 @@ start: "2026-11-25 10:00"
 type: Conference
 online: false
 format: in-person
-oldId: 24583
 standfirst: Join the ELIXIR-UK community for our 2026 All Hands Meeting – our flagship annual event for life sciences research data management, open science, and infrastructure collaboration. Programme and registration details to follow.
 cost: 0
 currency: GBP

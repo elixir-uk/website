@@ -4,7 +4,6 @@ date: 2023-05-18
 standfirst: "The ELIXIR-UK DaSH Fellowship aims to embed Research Data Management (RDM) know-how into UK universities and institutes, the Fellows are creating training and delivering local training as part of this. A new training cou"
 excerpt: ""
 categories: News
-oldId: 19652
 image: "/assets/uploads/cooperation-2023-11-27-05-00-28-utc-2.webp"
 related:
   activities: ["fellowship"]

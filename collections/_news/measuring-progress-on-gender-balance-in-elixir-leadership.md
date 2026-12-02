@@ -4,7 +4,6 @@ date: 2026-02-11
 standfirst: "An ELEAD Impact case study"
 excerpt: ""
 categories: News
-oldId: 24461
 image: "/assets/uploads/banner-gender-balance.webp"
 related:
   members: ["earlham-institute", "university-oxford", "university-of-manchester", "hdr-uk"]

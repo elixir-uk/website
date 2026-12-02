@@ -4,7 +4,6 @@ date: 2023-04-24
 standfirst: "‘The ambition of the European Open Science Cloud (EOSC) is to develop a “Web of FAIR Data and services” for science in Europe. EOSC will be a multi-disciplinary environment where researchers can publish, find and re-use"
 excerpt: ""
 categories: News
-oldId: 19640
 image: "/assets/uploads/banner-tube-internet-abstract.webp"
 related:
   members: ["university-oxford"]

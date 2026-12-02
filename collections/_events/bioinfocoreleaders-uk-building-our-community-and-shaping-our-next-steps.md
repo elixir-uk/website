@@ -4,7 +4,6 @@ start: "2026-11-12 11:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 25524
 standfirst: "Join bioinformatics core facility leaders and aspiring leaders from across the UK to discuss advocacy, community initiatives, working group updates, and future priorities. Connect with peers, share experiences, and help shape the future of the BioinfoCoreLeaders UK community"
 cost: 0
 currency: "GBP"

@@ -4,7 +4,6 @@ date: 2025-02-19
 standfirst: "Organising the first Joint Hackathon at the intersection of health data and life sciences"
 excerpt: ""
 categories: News
-oldId: 23422
 image: "/assets/uploads/hackathon_group-photo.webp"
 related:
   members: ["hdr-uk"]

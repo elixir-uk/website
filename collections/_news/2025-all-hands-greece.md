@@ -4,7 +4,6 @@ date: 2025-06-17
 standfirst: "A collaborative meeting deepening connections with other Nodes and RIs"
 excerpt: ""
 categories: News
-oldId: 23592
 image: "/assets/uploads/photo-2025-all-hands-greece-10.jpg"
 related:
   collaborations: ["biofair"]

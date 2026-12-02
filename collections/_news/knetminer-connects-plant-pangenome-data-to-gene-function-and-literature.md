@@ -4,7 +4,6 @@ date: 2026-09-23
 standfirst: "The KnetMiner team at Rothamsted has linked plant pangenome data from PLAZA to gene function, pathways and literature, letting researchers query both in one search"
 excerpt: "The KnetMiner team at Rothamsted has linked plant pangenome data from PLAZA to gene function, pathways and literature, letting researchers query both in one search"
 categories: News
-oldId: 25392
 image: "/assets/uploads/abstract-knetminer-connections.webp"
 related:
   collaborations: ["vib"]

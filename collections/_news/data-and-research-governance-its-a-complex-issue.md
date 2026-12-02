@@ -4,7 +4,6 @@ date: 2025-01-18
 standfirst: "A FAIRytale by Liz Merrifield – a personal story about good data governance and data controllership from someone who understands the researcher’s perspectives and frustrations. My name is Liz Merrifield, and I have been"
 excerpt: ""
 categories: Blog
-oldId: 23410
 image: "/assets/uploads/banner-data-protection.jpg"
 related:
   members: ["cardiff-university"]

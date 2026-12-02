@@ -4,7 +4,6 @@ date: 2023-04-18
 standfirst: "FAIRsharing is a manually curated, informative resource on data and metadata standards, inter-related databases and data policies. FAIRsharing is an ELIXIR Recommended Interoperability Resource and an intrinsic registry"
 excerpt: ""
 categories: News
-oldId: 19638
 image: "/assets/uploads/banner-blackboard-shapes.webp"
 related:
   members: ["university-oxford"]

@@ -4,7 +4,6 @@ date: 2024-11-28
 standfirst: "With representation from the Welsh Government, BBSRC, and MRC as funders, ELIXIR-UK All Hands 2024 reaffirmed the network’s central role in shaping the future of life sciences research infrastructure in the UK."
 excerpt: ""
 categories: News
-oldId: 23068
 image: "/assets/uploads/photo-2024-all-hands-uk-17.jpg"
 related:
   collaborations: ["euro-bioimaging-uk-node", "aibio-uk", "phenomuk", "biofair"]

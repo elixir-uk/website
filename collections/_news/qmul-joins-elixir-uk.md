@@ -4,7 +4,6 @@ date: 2024-06-25
 standfirst: "Queen Mary University of London has officially joined ELIXIR-UK. The application submitted by Queen Mary outlined a robust plan to contribute to ELIXIR-UK's mission to support life science research, focusing on interdisc"
 excerpt: ""
 categories: News
-oldId: 22489
 image: "/assets/uploads/charterhousesqcampus.webp"
 related:
   members: ["qmul"]

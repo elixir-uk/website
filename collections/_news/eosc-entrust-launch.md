@@ -4,7 +4,6 @@ date: 2024-03-05
 standfirst: "On 1 March 2024, the EU-funded EOSC-ENTRUST project launched to enhance European interoperability for sensitive data access and analysis. Led by ELIXIR and the EUDAT Collaborative Data Infrastructure (CDI) , this collabo"
 excerpt: ""
 categories: News
-oldId: 21683
 image: "/assets/uploads/banner-eu-collaboration.webp"
 related:
   members: ["university-of-nottingham", "university-of-manchester", "university-of-dundee", "hdr-uk"]

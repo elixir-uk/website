@@ -4,7 +4,6 @@ start: "2018-11-28 09:00"
 type: "Conference"
 online: false
 format: in-person
-oldId: 19741
 cost: 0
 currency: "GBP"
 status: scheduled

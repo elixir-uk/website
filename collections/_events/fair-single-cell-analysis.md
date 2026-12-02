@@ -4,7 +4,6 @@ start: "2024-06-18 13:00"
 type: "Short course"
 online: true
 format: online
-oldId: 22474
 cost: 0
 currency: "GBP"
 status: scheduled

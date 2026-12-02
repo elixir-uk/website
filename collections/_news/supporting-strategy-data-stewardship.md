@@ -4,7 +4,6 @@ date: 2025-06-17
 standfirst: "UK Node contributes to shaping cross-community strategy and resources to support and professionalise digital research roles"
 excerpt: ""
 categories: News
-oldId: 23622
 image: "/assets/uploads/photo-2025-elitma-tartu-estonia.jpg"
 related:
   members: ["earlham-institute", "university-of-manchester"]

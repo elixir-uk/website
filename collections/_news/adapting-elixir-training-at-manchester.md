@@ -4,7 +4,6 @@ date: 2024-11-12
 standfirst: "By Saskia Lawson-Tovey Disseminating and embedding ELIXIR knowledge and training is the primary goal of the ELIXIR DaSH fellowship. The University of Manchester (UoM) has established the UoM Office for Open Research (OOR"
 excerpt: ""
 categories: Blog
-oldId: 23155
 image: "/assets/uploads/photo-university-manchester.jpg"
 related:
   members: ["university-of-manchester"]

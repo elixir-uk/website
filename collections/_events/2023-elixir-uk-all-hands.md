@@ -4,7 +4,6 @@ start: "2023-11-07 09:00"
 type: "Conference"
 online: false
 format: in-person
-oldId: 19757
 cost: 0
 currency: "GBP"
 status: scheduled

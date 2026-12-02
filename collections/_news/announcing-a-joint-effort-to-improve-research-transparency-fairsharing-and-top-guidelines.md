@@ -4,7 +4,6 @@ date: 2019-09-19
 standfirst: "FAIRsharing (an ELIXIR-UK Resource) and the Center for Open Science aim to advance and enable open and FAIR research and are happy to announce an effort to jointly achieve their shared goals. FAIRsharing and the Transpar"
 excerpt: ""
 categories: News
-oldId: 19559
 image: "/assets/uploads/banner-meeting.webp"
 related:
   members: ["university-oxford"]

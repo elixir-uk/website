@@ -4,7 +4,6 @@ date: 2022-09-29
 standfirst: "15 Fellows are joining the fellowship of the ELIXIR-UK DaSH project to seed local data steward communities across the UK. Fellows will work with ELIXIR-UK to produce and deliver training in Research Data Management (RDM)"
 excerpt: ""
 categories: News
-oldId: 19621
 image: "/assets/uploads/banner-2022-fellows.webp"
 related:
   activities: ["fellowship"]

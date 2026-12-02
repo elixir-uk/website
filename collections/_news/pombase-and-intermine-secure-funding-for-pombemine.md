@@ -4,7 +4,6 @@ date: 2020-12-03
 standfirst: "Two of our ELIXIR-UK services, PomBase and InterMine, have received funding for a new collaboration to create a cloud version of the FAIR model organism database PomBase, by using the InterMine platform on the European O"
 excerpt: ""
 categories: News
-oldId: 19570
 image: "/assets/uploads/banner-cloud.webp"
 related:
   services: ["intermine", "pombase"]

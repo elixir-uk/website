@@ -4,7 +4,6 @@ date: 2024-12-18
 standfirst: "ELIXIR-UK is proud to see the BioFAIR initiative, originally conceived within its community, take an important step forward with the appointment of Tony Burdett as its new Director. Tony Burdett brings a wealth of experi"
 excerpt: ""
 categories: News
-oldId: 23118
 image: "/assets/uploads/photo-tony-burdett.jpg"
 related:
   collaborations: ["biofair"]

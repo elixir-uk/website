@@ -4,7 +4,6 @@ date: 2025-12-08
 standfirst: "A summary of panel discussions and World Café conversations exploring how AI is shaping research, skills and infrastructure across the UK"
 excerpt: "This report summarises the discussions from the AI panel and World Café sessions at the ELIXIR-UK All Hands 2025 meeting. The conversations capture community perspectives on the opportunities, risks and needs surrounding AI in research, offering background material to inform upcoming ELIXIR-UK strategy work."
 categories: Articles
-oldId: 24337
 image: "/assets/uploads/banner_circuit-board-and-ai-micro-processor-artificial-i.webp"
 related:
   collaborations: ["university-of-padova", "university-of-limerick"]

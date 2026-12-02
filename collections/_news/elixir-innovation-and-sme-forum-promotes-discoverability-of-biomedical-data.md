@@ -4,7 +4,6 @@ date: 2018-02-07
 standfirst: "The challenge of enabling optimal use and reuse of public research data, tools and training materials is a complex one and involves multiple stakeholders: consumers and users of data in academia and industry, operators o"
 excerpt: ""
 categories: News
-oldId: 19536
 image: "/assets/uploads/banner-microphone.webp"
 ---
 

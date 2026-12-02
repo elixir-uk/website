@@ -16,7 +16,7 @@ def from_sample():
             continue
         name = f"{r['First name']} {r['Last name']}"
         out.append({
-            'id': slugify(name), 'oldId': None, 'honorific': r.get('Title') or '', 'name': name, 'leads': [],
+            'id': slugify(name), 'honorific': r.get('Title') or '', 'name': name, 'leads': [],
             'email': None, 'role': r.get('Job title') or '', 'institution': r.get('Institution') or '',
             'institutionSlug': None, 'institutionKind': None, 'bio': r.get('Bio') or '',
             'orcid': r.get('ORCID') or None, 'website': r.get('Website') or None, 'linkedin': r.get('LinkedIn') or None,

@@ -4,7 +4,6 @@ date: 2021-08-02
 standfirst: "Teresa Attwood has been awarded the 2021 Outstanding Contributions to ISCB Award. This award recognizes an ISCB member for outstanding service contributions toward the betterment of ISCB through exemplary leadership, edu"
 excerpt: ""
 categories: News
-oldId: 19601
 image: "/assets/uploads/banner-award-winner.webp"
 related:
   members: ["university-of-manchester"]

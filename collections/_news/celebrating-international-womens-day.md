@@ -4,7 +4,6 @@ date: 2025-03-08
 standfirst: "Empowering gender balance in science: stories from our community"
 excerpt: ""
 categories: Blog
-oldId: 23466
 image: "/assets/uploads/banner-women.webp"
 ---
 

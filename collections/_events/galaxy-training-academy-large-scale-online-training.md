@@ -5,7 +5,6 @@ end: "2026-03-23 15:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 24497
 standfirst: "Explore how Galaxy training scales from global online events to hands-on BYOD approaches, supporting researchers from tutorials to analysing their own data."
 cost: 0
 currency: "GBP"

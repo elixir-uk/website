@@ -4,7 +4,6 @@ start: "2026-06-02 11:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 25152
 standfirst: "Charlie Harrison (AIBIO-UK) introduces AIRBDS-core, a new metric for quantifying the AI-readiness of life sciences data – with an open invitation to feed in before publication."
 cost: 0
 currency: "GBP"

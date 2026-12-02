@@ -4,7 +4,6 @@ date: 2024-12-18
 standfirst: "LIXIR-UK members actively participated at the 2024 Research Data Alliance (RDA) Plenary, engaging in critical discussions on global research data infrastructure. The event, known for bringing together international stake"
 excerpt: ""
 categories: News
-oldId: 23133
 image: "/assets/uploads/photo-2024-all-hands-uk-42.jpg"
 related:
   members: ["university-oxford"]

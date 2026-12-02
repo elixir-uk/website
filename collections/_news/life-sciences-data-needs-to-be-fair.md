@@ -4,7 +4,6 @@ date: 2018-02-02
 standfirst: "By Justin Clark-Casey, Research Software Engineer, Department of Genetics, University of Cambridge InterMine is an open-source life sciences data integration platform created at the University of Cambridge in the UK. It"
 excerpt: ""
 categories: News
-oldId: 19533
 image: "/assets/uploads/banner-abstract-people.webp"
 ---
 

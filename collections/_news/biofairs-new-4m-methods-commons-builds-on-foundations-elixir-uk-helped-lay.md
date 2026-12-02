@@ -4,7 +4,6 @@ date: 2026-07-07
 standfirst: "BioFAIR has committed £4 million to a national Methods Commons for FAIR workflows, led by Carole Goble and partly built on ELIXIR-UK foundations."
 excerpt: "BioFAIR has committed £4 million to a national Methods Commons for FAIR workflows, led by Carole Goble and partly built on ELIXIR-UK foundations."
 categories: News
-oldId: 25171
 image: "/assets/uploads/photo-biofair-showcase-1.jpg"
 related:
   members: ["university-of-manchester", "earlham-institute"]

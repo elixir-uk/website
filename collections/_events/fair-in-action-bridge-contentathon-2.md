@@ -4,7 +4,6 @@ start: "2026-05-28 09:00"
 type: "Hackathon"
 online: true
 format: online
-oldId: 25071
 cost: 0
 currency: "GBP"
 status: scheduled

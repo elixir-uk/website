@@ -4,7 +4,6 @@ start: "2026-05-05 11:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 24954
 standfirst: "An informal introduction to RO-Crate with Eli Chadwick from the University of Manchester. This session will explain what RO-Crate is, why they matter, and how they support research data management."
 cost: 0
 currency: "GBP"

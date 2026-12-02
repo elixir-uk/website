@@ -4,7 +4,6 @@ date: 2023-08-07
 standfirst: "Fostering collaborations and upskilling the workforce: ELIXIR-UK Fellows shine. Two ELIXIR-UK Fellows, Gabriela López González from the University of Leeds and Richard Ostler from Rothamsted Research, were invited to spe"
 excerpt: ""
 categories: News
-oldId: 19665
 image: "/assets/uploads/aerial-view-of-a-marigold-field-india.webp"
 related:
   activities: ["fellowship"]

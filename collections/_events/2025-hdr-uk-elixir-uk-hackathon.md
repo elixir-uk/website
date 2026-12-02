@@ -4,7 +4,6 @@ start: "2025-02-12 12:00"
 type: Hackathon
 online: false
 format: in-person
-oldId: 22554
 cost: 0
 currency: GBP
 status: scheduled

@@ -4,7 +4,6 @@ date: 2021-07-09
 standfirst: "Schema.org has included five Bioschemas types for representing life sciences data in their latest release. It includes types for providing high-level descriptions of genes, proteins, molecular entities, chemical substanc"
 excerpt: ""
 categories: News
-oldId: 19597
 image: "/assets/uploads/banner-working-on-schema.webp"
 related:
   members: ["heriot-watt-university"]

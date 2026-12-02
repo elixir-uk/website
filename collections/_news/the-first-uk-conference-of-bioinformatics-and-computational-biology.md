@@ -4,7 +4,6 @@ date: 2020-10-05
 standfirst: "Last week Earlham Institute hosted the inaugural UK Conference of Bioinformatics and Computational Biology in association with ELIXIR-UK. This was originally planned to be a physical event; however, given the current sit"
 excerpt: ""
 categories: News
-oldId: 19568
 image: "/assets/uploads/banner-online-meeting-conference.webp"
 ---
 

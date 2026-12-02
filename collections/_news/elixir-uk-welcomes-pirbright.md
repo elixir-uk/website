@@ -4,7 +4,6 @@ date: 2023-12-11
 standfirst: "ELIXIR-UK is excited to announce Pirbright Institute as its newest member, bringing the total membership to 26 organisations. The Pirbright Institute is a BBSRC-funded organisation dedicated to the health of farmed anima"
 excerpt: ""
 categories: News
-oldId: 19687
 image: "/assets/uploads/pirbright-institute.webp"
 related:
   members: ["the-pirbright-institute"]

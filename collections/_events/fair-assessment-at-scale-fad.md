@@ -4,7 +4,6 @@ start: "2026-09-08 11:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 25330
 standfirst: "Single-record FAIR checkers do not scale to institutional collections. John Shepherdson (CESSDA ERIC) introduces bulk FAIR assessment, demonstrates the FAIR Assessment Dashboard and asks how the room is tackling repository FAIRness."
 cost: 0
 currency: "GBP"

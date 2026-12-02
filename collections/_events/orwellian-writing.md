@@ -5,7 +5,6 @@ end: "2026-01-26 15:00"
 type: "Community Call"
 online: true
 format: online
-oldId: 24393
 standfirst: "A practical session on writing clear, effective training materials, inspired by George Orwell’s Politics and the English Language. Through examples and activities, we explore clarity, metaphor, and simplicity in educational writing."
 cost: 0
 currency: "GBP"
