@@ -50,6 +50,8 @@ for p in sorted(ROOT.glob('collections/**/*.md')):
         continue
     fm = m.group(2)
     new = re.sub(r'^speakerIds: \[([^\]]*)\]', lambda x: 'speakers: ' + convert(x.group(1), p.name), fm, flags=re.M)
+    new = re.sub(r'^speakerIds:\n((?:- .*\n)+)', lambda x: 'speakers: ' + convert(x.group(1), p.name) + '\n', new, flags=re.M)
+    new = re.sub(r'^(  people:)\n((?:  - .*\n)+)', lambda x: x.group(1) + ' ' + convert(x.group(2), p.name) + '\n', new, flags=re.M)
     new = re.sub(r'^(  people: )\[([^\]]*)\]', lambda x: x.group(1) + convert(x.group(2), p.name), new, flags=re.M)
     if new != fm:
         p.write_text(m.group(1) + new + m.group(3) + raw[m.end():])
