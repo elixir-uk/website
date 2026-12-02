@@ -77,6 +77,7 @@ class Views:
         self.events_by = {e['slug']: e for e in events}
         self.people_by = {p['id']: p for p in people}
         self.people_by_old_id = {p['oldId']: p for p in people if p['oldId']}
+        self.people_by_row = {p['rowId']: p for p in people if p.get('rowId')}
         self.current = [p for p in people if is_current(p)]
         self.news_sorted = sorted(news, key=lambda n: n['date'], reverse=True)
         self.upcoming = sorted([e for e in events if is_upcoming(e)], key=lambda e: e['start'])
@@ -566,7 +567,7 @@ class Views:
         People: published, current people only, by number – the same names the People page already shows.
         Records: every service, member, project … by slug. Nothing here is stored in the repository."""
         ps = sorted(self.current, key=lambda p: surname_key(p['name']))
-        out = {'people': [{'value': str(p['oldId'] or p.get('rowId')), 'label': ' – '.join(x for x in [plain(p['name']), plain(p['institution'] or p['role'])] if x)} for p in ps]}
+        out = {'people': [{'value': str(p.get('rowId')), 'label': ' – '.join(x for x in [plain(p['name']), plain(p['institution'] or p['role'])] if x)} for p in ps]}
         for k in KINDS:
             out[k] = sorted([{'value': r['slug'], 'label': plain(r['name'])} for r in self.d[k]], key=lambda o: o['label'].lower())
         out['events'] = [{'value': e['slug'], 'label': f"{plain(e['title'])} ({e['start']:%b %Y})"} for e in sorted(self.events, key=lambda e: e['start'], reverse=True)]
@@ -755,7 +756,8 @@ class Views:
         call = e['type'] == 'Community Call'
         links = self.g.shown('events', e['slug'], e['display'])
         org = self.rec['activities'].get((links.get('activities') or [None])[0])
-        speakers = [self.people_by_old_id[i] for i in e['speakerIds'] if i in self.people_by_old_id]
+        speakers = [self.people_by_row[i] for i in e['speakers'] if i in self.people_by_row] or \
+            [self.people_by_old_id[i] for i in e['speakerIds'] if i in self.people_by_old_id]
         # Club Community Calls: you take part by joining the Club, so its join link is the way in
         club = org if org and 'Club' in org['tags'] and org['joinLink'] else None
         join = {'href': club['joinLink'], 'club': t(club['name'])} if call and club and not past and not cancelled else None

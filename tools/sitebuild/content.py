@@ -229,6 +229,8 @@ def load_events():
             'registration': c.text('registration') or None, 'programme': c.text('programme') or None,
             'recording': c.text('recording') or None, 'slides': c.text('slides') or None,
             'image': c.text('image') or None,
+            # Speakers by Baserow row (old stories used `speakerIds`, the old site's numbers)
+            'speakers': [int(x) for x in (data.get('speakers') or []) if str(x).isdigit()],
             'speakerIds': [int(x) for x in (data.get('speakerIds') or []) if str(x).isdigit()],
             'oldId': data.get('oldId'),
             'related': c.links('related'), 'about': c.links('about'), 'display': c.display(),

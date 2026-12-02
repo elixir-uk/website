@@ -106,7 +106,7 @@ collections:
       - { label: Status, name: status, widget: select, options: [scheduled, rescheduled, cancelled], default: scheduled }
       - { label: Standfirst, name: standfirst, widget: text, required: false }
       - { label: Registration or joining link, name: registration, widget: string, required: false }
-      - { label: Speakers, name: speakerIds, widget: select, multiple: true, required: false, options: [""], options_from: people }
+      - { label: Speakers, name: speakers, widget: select, multiple: true, required: false, options: [""], options_from: people }
       - { label: Venue, name: venue, widget: string, required: false }
       - { label: Street, name: street, widget: string, required: false }
       - { label: Town or city, name: locality, widget: string, required: false }
