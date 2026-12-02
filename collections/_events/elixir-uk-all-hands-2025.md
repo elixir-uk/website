@@ -11,18 +11,7 @@ status: scheduled
 street: Sandy Park Way
 postcode: EX2 7NN
 country: UK
-speakerIds:
-- 18733
-- 18755
-- 22948
-- 18624
-- 18626
-- 23769
-- 18649
-- 18708
-- 24306
-- 18640
-- 22889
+speakers: [92, 117, 116, 22, 21, 75, 34, 93, 18, 33]
 end: "2025-10-24 14:00"
 timezone: Europe/London
 venue: Sandy Park Conference & Banqueting Centre

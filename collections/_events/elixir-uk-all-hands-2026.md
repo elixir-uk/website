@@ -12,9 +12,7 @@ status: scheduled
 street: School Lane
 postcode: L1 3BX
 country: UK
-speakerIds:
-- 22889
-- 18640
+speakers: [33, 18]
 end: "2026-11-26 14:00"
 timezone: Europe/London
 venue: Bluecoat

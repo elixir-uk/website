@@ -12,19 +12,7 @@ status: scheduled
 street: Westgate St
 postcode: CF10 1NS
 country: UK
-speakerIds:
-- 18755
-- 18733
-- 18663
-- 18632
-- 18657
-- 20940
-- 18624
-- 18640
-- 18641
-- 18871
-- 18617
-- 23773
+speakers: [117, 92, 99, 90, 58, 113, 116, 18, 76, 80, 118, 49]
 end: "2024-11-20 13:00"
 timezone: Europe/London
 venue: Principality Stadium

@@ -12,11 +12,7 @@ status: scheduled
 street: King's Dock, Port of Liverpool, Kings Dock St
 postcode: L3 4FP
 country: UK
-speakerIds:
-- 18640
-- 18641
-- 18985
-- 25097
+speakers: [18, 76, 30, 17]
 timezone: Europe/London
 venue: ACC Liverpool
 locality: Liverpool
