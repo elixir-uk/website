@@ -6,7 +6,7 @@ If Baserow can't be reached, the build stops: a site with missing records is nev
 What appears on the site:
   - a record (member, service, project, community, collaborator) when Public is ticked;
   - a person when Public is ticked AND Consent status is "Given".
-Thematic areas have no Public field yet: an area appears when it has a WordPress address.
+Thematic areas have no Public field yet: an area appears when it has a Permalink.
 
 Long page text for a record (community pages, service pages) lives in the repository as
 _records/<kind>/<slug>.md, edited like stories. Without a file, the page shows Baserow's Description.
@@ -128,9 +128,16 @@ def number(x):
 
 
 def old_slug(url):
-    """The last part of a WordPress address: https://elixiruknode.org/members/cardiff-university/ -> cardiff-university"""
+    """The last part of an address: https://elixiruknode.org/members/cardiff-university/ -> cardiff-university.
+    A bare slug (cardiff-university) comes back unchanged."""
     path = urllib.parse.urlparse(text(url)).path.strip('/')
     return path.split('/')[-1] if path else ''
+
+
+def permalink(r, old='WP URL'):
+    """A row's fixed web address. "Permalink" holds it; while a table still has the old WordPress field, that is read
+    as a fallback. Either a full address or just the last part (elead-2-0) works."""
+    return old_slug(r.get('Permalink')) or old_slug(r.get(old))
 
 
 def html_text(s):
@@ -172,9 +179,9 @@ class Mapper:
         for kind, table in [('members', 'members'), ('services', 'services'), ('projects', 'projects'),
                             ('activities', 'activities'), ('collaborations', 'collaborations'), ('area', 'area')]:
             self.slugs[kind] = {r['id']: self.slug(kind, r) for r in tables[table]}
-        # Stories and events live in the repository: Baserow's Posts/Events rows are matched by WordPress address
-        self.slugs['news'] = {r['id']: old_slug(r.get('WP URL')) for r in tables['posts'] if old_slug(r.get('WP URL'))}
-        self.slugs['events'] = {r['id']: old_slug(r.get('WP URL')) for r in tables['events'] if old_slug(r.get('WP URL'))}
+        # Stories and events live in the repository: Baserow's Posts/Events rows are matched by their permalink
+        self.slugs['news'] = {r['id']: permalink(r) for r in tables['posts'] if permalink(r)}
+        self.slugs['events'] = {r['id']: permalink(r) for r in tables['events'] if permalink(r)}
         self.people_slugs = {r['id']: self.person_slug(r) for r in tables['people']}
         self.person_rows = {r['id']: r for r in tables['people']}
         self.shown_people = {r['id'] for r in tables['people'] if self.person_shown(r)}
@@ -185,10 +192,10 @@ class Mapper:
         return text(r.get(NAME_FIELD.get(kind, 'Name')))
 
     def slug(self, kind, r):
-        return old_slug(r.get('WP URL')) or slugify(self.name(kind, r))
+        return permalink(r) or slugify(self.name(kind, r))
 
     def person_slug(self, r):
-        return old_slug(r.get('WP profile URL')) or slugify(text(r.get('Name')))
+        return permalink(r, 'WP profile URL') or slugify(text(r.get('Name')))
 
     @staticmethod
     def person_shown(r):
@@ -199,7 +206,7 @@ class Mapper:
         if kind == 'projects' and r.get('Coordination office grant'):
             return False
         if kind == 'area':
-            return bool(text(r.get('WP URL')))
+            return bool(permalink(r))
         return bool(r.get('Public'))
 
     def related(self, r, skip=()):
@@ -501,6 +508,13 @@ def load():
     tables['_opportunities'] = opportunities(tables, m)
     tables['_external'] = external_events(tables)
     tables['_updates'] = updates(tables, m)
+    # Safeguard: a shown record without a Permalink takes its address from its name, so renaming it would break links.
+    drifting = [f'{kind}: {m.name(kind, r)} ({m.slugs[kind][r["id"]]})'
+                for kind in ['members', 'services', 'projects', 'activities', 'collaborations']
+                for r in tables[kind] if r['id'] in m.shown[kind] and not permalink(r)]
+    if drifting:
+        REPORT.warn('Baserow permalinks', f'{len(drifting)} public records have no Permalink, so their address changes if the name does – '
+                    'copy the address shown into Permalink: ' + '; '.join(drifting))
     # Safeguard: a public project should show some UK involvement – a member, a person or an allocation row.
     # Rows kept only for comparison (other Nodes' projects) must stay unticked.
     allocated = {i for a in tables.get('allocations', []) for i in ids(a.get('Project'))}
