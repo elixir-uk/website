@@ -263,4 +263,4 @@ def check_directory(directory):
             if not r['name']:
                 REPORT.error(where, 'has no name')
             if not r['slug']:
-                REPORT.error(where, 'has no web address (WP URL) and no name to make one from')
+                REPORT.error(where, 'has no Permalink and no name to make one from')
