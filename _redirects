@@ -1,7 +1,7 @@
 # Old addresses that moved, one per line: old new 301
 # tools/finish.py turns each line into a page that forwards to the new address, and checks every WordPress address
 # (tools/wordpress-urls.txt) either still works or is listed here.
-/news-and-stories/                               /news/            301
+/news/                                           /news-and-stories/ 301
 /type-of-opportunity/service-call/               /call-for-services/  301
 /type-of-opportunity/external-call/              /opportunities-past/ 301
 /type-of-opportunity/internal-call-members-only/ /opportunities-past/ 301

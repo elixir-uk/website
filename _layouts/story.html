@@ -8,7 +8,7 @@ page_class: pg-story
 <article>
   <header class="a-head">
     <div class="container a-head__inner">
-      {% include crumbs.html section="News & stories" href="/news/" current=page.title dark=false %}
+      {% include crumbs.html section="News & stories" href="/news-and-stories/" current=page.title dark=false %}
       <p class="a-meta"><time datetime="{{ v.date.iso }}">{{ v.date.long }}</time><span>{{ v.minutes }} min read</span></p>
       <h1 class="display a-title">{{ page.title }}{% if v.stop %}<span class="stop">.</span>{% endif %}</h1>
       {%- if v.standfirst %}<p class="a-stand">{{ v.standfirst }}</p>{% endif %}
@@ -41,7 +41,7 @@ page_class: pg-story
 
 <section class="section section--grey">
   <div class="container">
-    <div class="section-head"><h2 class="section-title">More stories<span class="stop">.</span></h2><a class="more-link" href="/news/">All news and stories</a></div>
+    <div class="section-head"><h2 class="section-title">More stories<span class="stop">.</span></h2><a class="more-link" href="/news-and-stories/">All news and stories</a></div>
     {% include related-cards.html cards=v.more limit=3 %}
   </div>
 </section>
