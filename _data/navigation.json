@@ -120,12 +120,12 @@
   },
   {
     "label": "News & stories",
-    "href": "/news/",
+    "href": "/news-and-stories/",
     "mega": {
       "intro": "What the Node, its members and communities are doing.",
       "cta": {
         "label": "All news and stories",
-        "href": "/news/"
+        "href": "/news-and-stories/"
       },
       "columns": [
         {
@@ -133,7 +133,7 @@
           "links": [
             {
               "label": "All news and stories",
-              "href": "/news/"
+              "href": "/news-and-stories/"
             },
             {
               "label": "Quick updates",

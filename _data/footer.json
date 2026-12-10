@@ -8,7 +8,7 @@
   },
   "columns": [
     { "heading": "Discover", "links": [
-      { "label": "News & Stories", "href": "/news/" },
+      { "label": "News & Stories", "href": "/news-and-stories/" },
       { "label": "Who we are", "href": "/about/" },
       { "label": "What we do", "href": "/what-we-do/" },
       { "label": "Our people", "href": "/people/" },
