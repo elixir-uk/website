@@ -1,7 +1,7 @@
 """Records and people come from Baserow, database "Website" (412171) – the single source of truth.
 
 The build only reads. It needs BASEROW_TOKEN (a read-only database token, kept as a GitHub secret).
-If Baserow can't be reached, the build stops: a site with missing records is never published.
+If Baserow can't be reached, the site is built from the records it last published (backup.py).
 
 What appears on the site:
   - a record (member, service, project, community, collaborator) when Public is ticked;
@@ -22,6 +22,7 @@ import re
 import urllib.parse
 import urllib.request
 
+from . import backup
 from .common import REPORT, ROOT, SSL, plain, slugify, to_date
 
 API = os.environ.get('BASEROW_URL', 'https://api.baserow.io').rstrip('/')
@@ -58,6 +59,13 @@ def _api_rows(table_id, token):
         page += 1
 
 
+def _unreadable(why):
+    if backup.exists():
+        REPORT.warn('baserow', f"{why}. Built from the records the site last published instead")
+    else:
+        REPORT.error('baserow', f"{why}, and the published site has no records to build from. Nothing was published.")
+
+
 def read_tables():
     """Every table the site uses, as lists of rows keyed by Baserow field name. None if Baserow can't be read."""
     snapshot = os.environ.get('BASEROW_SNAPSHOT')
@@ -71,8 +79,8 @@ def read_tables():
         REPORT.warn('baserow', f'read from the saved copy in {snapshot}, not live Baserow – never publish this build')
         return out
     if not token:
-        REPORT.error('baserow', 'BASEROW_TOKEN is not set, so records and people cannot be read. '
-                                'Add it as a GitHub secret, or locally: export BASEROW_TOKEN=… (a read-only database token).')
+        _unreadable('BASEROW_TOKEN is not set, so records and people cannot be read. '
+                    'Add it as a GitHub secret, or locally: export BASEROW_TOKEN=… (a read-only database token)')
         return None
     try:
         for name, table_id in TABLES.items():
@@ -83,7 +91,7 @@ def read_tables():
             hint = ' – run: pip install -r tools/requirements.txt (adds the certificates Python needs)'
         elif '401' in str(e):
             hint = ' – the token was refused: check BASEROW_TOKEN'
-        REPORT.error('baserow', f'Baserow could not be read ({e}){hint}. Nothing was published.')
+        _unreadable(f'Baserow could not be read ({e}){hint}')
         return None
     REPORT.note('Records and people read from Baserow: ' + ', '.join(f'{len(v)} {k}' for k, v in out.items()))
     return out
@@ -187,6 +195,23 @@ class Mapper:
         self.shown_people = {r['id'] for r in tables['people'] if self.person_shown(r)}
         self.shown = {kind: {r['id'] for r in tables[kind] if self.record_shown(kind, r)}
                       for kind in ['members', 'services', 'projects', 'activities', 'collaborations', 'area']}
+        for kind, shown in self.shown.items():
+            self.one_each(kind, [r for r in tables[kind] if r['id'] in shown], self.slugs[kind], lambda r: self.name(kind, r))
+        self.one_each('people', [r for r in tables['people'] if r['id'] in self.shown_people], self.people_slugs)
+
+    @staticmethod
+    def one_each(kind, rows, slugs, name=None):
+        """Two public rows with the same address (a duplicate row, usually) must not stop the whole site: the one with a
+        Permalink keeps it, the other gets its row number added, and the build summary asks for a fix."""
+        seen = {}
+        for r in sorted(rows, key=lambda r: (not (permalink(r) or permalink(r, 'WP profile URL')), r['id'])):
+            slug = slugs[r['id']]
+            if slug in seen:
+                slugs[r['id']] = f"{slug}-{r['id']}"
+                who = f'"{name(r)}"' if name else 'two people'
+                REPORT.warn(f'Baserow {kind}', f'rows {seen[slug]} and {r["id"]} share the address /{slug}/ ({who}), so row {r["id"]} is at '
+                            f'/{slugs[r["id"]]}/ for now – untick Public on the duplicate, or give it its own Permalink')
+            seen.setdefault(slug, r['id'])
 
     def name(self, kind, r):
         return text(r.get(NAME_FIELD.get(kind, 'Name')))
@@ -227,7 +252,7 @@ class Mapper:
 
     # -- records --------------------------------------------------------
     def record(self, kind, r):
-        slug = self.slug(kind, r)
+        slug = self.slugs[kind][r['id']]
         excerpt = plain(text(r.get('Excerpt')))
         description = html_text(r.get('Description'))
         if len(excerpt) > EXCERPT_MAX:
@@ -282,13 +307,7 @@ class Mapper:
 
     def records(self, kind):
         rows = [r for r in self.t[kind] if r['id'] in self.shown[kind]]
-        out = sorted((self.record(kind, r) for r in rows), key=lambda x: x['name'].lower())
-        seen = {}
-        for rec in out:
-            if rec['slug'] in seen:
-                REPORT.error(f'Baserow {kind}', f'two rows have the address /{rec["slug"]}/ ("{rec["name"]}" and "{seen[rec["slug"]]}") – rename one')
-            seen[rec['slug']] = rec['name']
-        return out
+        return sorted((self.record(kind, r) for r in rows), key=lambda x: (x['name'].lower(), x['rowId']))
 
     # -- people ---------------------------------------------------------
     def person(self, r):
@@ -309,7 +328,7 @@ class Mapper:
         related = self.related(r)
         related.pop('people', None)
         return {
-            'id': self.person_slug(r), 'rowId': r['id'],
+            'id': self.people_slugs[r['id']], 'rowId': r['id'],
             'honorific': text(r.get('Prefix')),
             'name': re.sub(r'^(Dr|Prof|Professor)\.?\s+', '', text(r.get('Name')), flags=re.I),
             'leads': leads, 'email': None,
@@ -372,11 +391,11 @@ def _gtr(ref):
     return f"https://gtr.ukri.org/projects?ref={quote(ref, safe='')}" if '/' in ref else ''
 
 
-def grants(tables, notes):
+def grants(tables):
     """Projects rows with "Coordination office grant" ticked, newest first. They never appear as projects.
     The title links to the row's Project website when there is one; each reference links to Gateway to Research.
     Rows titled "Name – part" with the same Name are shown as one line (e.g. the seven Delivering ELIXIR-UK grants).
-    The wording under a title comes from notes (in _data/funding.yml), keyed by the title shown."""
+    The wording under a title is added in prepare.py from _data/funding.yml, keyed by the title shown."""
     rows = [r for r in tables['projects'] if r.get('Coordination office grant')]
     groups = {}
     for r in rows:
@@ -401,7 +420,6 @@ def grants(tables, notes):
             'title': title, 'href': site, 'funder': ', '.join(funders),
             'refs': [{'ref': x, 'href': _gtr(x)} for x in refs],
             'value': (f'£{total:,}' + (' in total' if len(items) > 1 else '')) if total else '',
-            'note': (notes or {}).get(title, ''),
             '_start': min(starts) if starts else None, '_total': total or 0,
         })
     out.sort(key=lambda g: (g['_start'] or to_date('1900-01-01'), g['_total']), reverse=True)
@@ -430,7 +448,9 @@ def opportunities(tables, mapper):
         slug = legacy.get(str(old_id)) if old_id else None
         slug = slug or slugify(title)
         if slug in seen:
-            REPORT.error('Baserow opportunities', f'"{title}" and "{seen[slug]}" would share the address /opportunity/{slug}/ – rename one')
+            REPORT.warn('Baserow opportunities', f'"{title}" and "{seen[slug]}" share the address /opportunity/{slug}/, so row {r["id"]} '
+                        f'is at /opportunity/{slug}-{r["id"]}/ for now – untick Public on the duplicate, or rename one')
+            slug = f'{slug}-{r["id"]}'
         seen[slug] = title
         deadline = None
         if text(r.get('Deadline to apply')):
@@ -498,16 +518,24 @@ def first_line(s, limit=200):
 
 
 def load():
-    """(directory, people, tables) from Baserow, or (None, None, None) if it can't be read."""
+    """(directory, people, tables) from Baserow; from what the site last published if Baserow can't be read; or
+    (None, None, None) if that fails too. tables['_source'] says which: 'baserow' or 'copy'."""
     tables = read_tables()
     if tables is None:
-        return None, None, None
+        if not backup.exists():
+            return None, None, None
+        directory, people, tables = backup.load()
+        tables['_source'] = 'copy'
+        return directory, people, tables
     m = Mapper(tables)
     directory = {kind: m.records(kind) for kind in ['services', 'members', 'projects', 'activities', 'collaborations', 'area']}
     people = m.people()
     tables['_opportunities'] = opportunities(tables, m)
     tables['_external'] = external_events(tables)
     tables['_updates'] = updates(tables, m)
+    tables['_grants'] = grants(tables)
+    tables['_source'] = 'baserow'
+    backup.check_drop(directory, people, tables)
     # Safeguard: a shown record without a Permalink takes its address from its name, so renaming it would break links.
     drifting = [f'{kind}: {m.name(kind, r)} ({m.slugs[kind][r["id"]]})'
                 for kind in ['members', 'services', 'projects', 'activities', 'collaborations']

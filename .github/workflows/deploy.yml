@@ -5,6 +5,13 @@ name: Build and deploy
 #   2. jekyll build      – strict templates: a missing value stops the build and names the file
 #   3. tools/finish.py   – checks every internal link and image; builds the search index
 # Every branch is built and checked. Only main is published.
+#
+# Safety nets:
+#   - The site carries the records it shows (/assets/records.zip). If Baserow can't be read, the next build uses the
+#     file on the live site, so the site can still be published.
+#   - "save" makes one zip a month of the finished site and the repository, under Releases. Only the
+#     newest stays there: a Google script copies each one to the team's Drive.
+#   - "alert" emails the team with what went wrong, through a Google script. No GitHub user is involved.
 
 on:
   push:
@@ -13,6 +20,15 @@ on:
   repository_dispatch:
     types: [baserow-update]   # a Baserow webhook can trigger a rebuild
   workflow_dispatch:
+    inputs:
+      accept_removals:
+        description: Many records were removed on purpose (publish even if a lot has vanished from Baserow)
+        type: boolean
+        default: false
+      test_email:
+        description: Only send a test of the email sent when something goes wrong
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -25,7 +41,10 @@ concurrency:
 
 jobs:
   build:
+    if: ${{ !inputs.test_email }}
     runs-on: ubuntu-latest
+    outputs:
+      source: ${{ steps.data.outputs.source }}   # "baserow", or "copy" when Baserow couldn't be read
     env:
       BASEURL: /website         # the test site lives at elixir-uk.github.io/website – empty on the real domain
     steps:
@@ -50,16 +69,35 @@ jobs:
           restore-keys: images-
 
       - name: 1. Prepare and check the data
+        id: data
         run: python3 tools/prepare.py
         env:
-          # Records and people come from Baserow (read-only token). The build stops if it can't be read.
+          # Records and people come from Baserow (read-only token), or from the live site's records.zip if it can't be read.
           BASEROW_TOKEN: ${{ secrets.BASEROW_TOKEN }}
+          ACCEPT_REMOVALS: ${{ inputs.accept_removals }}
       - name: 2. Build the pages
-        run: bundle exec jekyll build --trace --baseurl "$BASEURL"
+        shell: bash
+        run: bundle exec jekyll build --trace --baseurl "$BASEURL" 2>&1 | tee .cache/jekyll.log
         env:
           JEKYLL_ENV: production
       - name: 3. Check the built site and build the search index
-        run: python3 tools/finish.py
+        shell: bash
+        run: python3 tools/finish.py | tee .cache/finish.log
+      - name: Write down what went wrong
+        if: failure()
+        run: |
+          mkdir -p .cache
+          if [ -s .cache/problems.md ]; then cp .cache/problems.md problems.md
+          elif [ -s .cache/finish.log ]; then grep -vE "^(- [0-9]+ |## )" .cache/finish.log | sed '/broken links inside content/,$d' > problems.md
+          elif [ -s .cache/jekyll.log ]; then (echo '```'; grep -iE "error|exception" .cache/jekyll.log | head -5; echo '```') > problems.md
+          fi
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: problems
+          path: problems.md
+          if-no-files-found: ignore
+          retention-days: 7
 
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -75,3 +113,68 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  save:
+    name: Save the monthly zip
+    if: github.ref == 'refs/heads/main' && needs.build.outputs.source == 'baserow'
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Is there a zip for this month?
+        id: month
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          month=$(date -u +%Y-%m)
+          echo "month=$month" >> "$GITHUB_OUTPUT"
+          if gh release view archive --json assets --jq '.assets[].name' 2>/dev/null | grep -qx "elixir-uk-website-$month.zip"; then echo "needed=no" >> "$GITHUB_OUTPUT"; else echo "needed=yes" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/download-artifact@v4
+        if: steps.month.outputs.needed == 'yes'
+        with:
+          name: github-pages
+          path: .pages
+      - name: Make this month's zip
+        if: steps.month.outputs.needed == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MONTH: ${{ steps.month.outputs.month }}
+        run: |
+          mkdir -p zip/site zip/repository
+          tar -xf .pages/artifact.tar -C zip/site
+          git archive HEAD | tar -x -C zip/repository
+          (cd zip && zip -qr "../elixir-uk-website-$MONTH.zip" site repository)
+          new="elixir-uk-website-$MONTH.zip"
+          gh release view archive >/dev/null 2>&1 || gh release create archive --target main --title "Website archive" \
+            --notes "This month's copy of the finished site (site/) and everything it is built from (repository/). Replaced every month; earlier ones are in the team's Google Drive."
+          gh release upload archive "$new" --clobber
+          gh release view archive --json assets --jq '.assets[].name' | grep -vx "$new" | while read -r old; do gh release delete-asset archive "$old" --yes; done || true
+
+  alert:
+    name: Email if something went wrong
+    if: >-
+      always() && (inputs.test_email || (github.ref == 'refs/heads/main' && needs.build.result != 'cancelled' && needs.deploy.result != 'cancelled'))
+    needs: [build, deploy, save]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        if: needs.build.result == 'failure'
+        continue-on-error: true
+        with:
+          name: problems
+      - run: bash tools/alert.sh
+        env:
+          ALERT_URL: ${{ secrets.ALERT_URL }}   # the address of the Google script that sends the email
+          BUILD: ${{ needs.build.result }}
+          DEPLOY: ${{ needs.deploy.result }}
+          SAVE: ${{ needs.save.result }}
+          SOURCE: ${{ needs.build.outputs.source }}
+          TEST: ${{ inputs.test_email }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}

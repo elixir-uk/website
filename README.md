@@ -4,7 +4,7 @@ A static rebuild of [elixiruknode.org](https://elixiruknode.org) with Jekyll. Li
 
 ## How a build works
 
-Every push, every night and every Baserow change runs three steps. **If any step finds a problem, nothing is published**, and the problem is listed in the Actions run summary.
+Every push and every night runs three steps. **If any step finds a problem, nothing is published**, and the problem is listed in the Actions run summary.
 
 | Step | What it does | Stops the build when |
 |---|---|---|
@@ -70,12 +70,26 @@ The picker's lists come from `/assets/cms-index.json`, which the build publishes
 
 The site rebuilds every night at 03:17 (UK winter time) with whatever Baserow holds then, and on every push to `main`. For a change that can't wait, open Actions › Build and deploy › Run workflow on `main`; the site updates about two minutes later. There is deliberately no automatic rebuild on each Baserow edit, so there's time to spot a mistake before it goes live.
 
+## If something breaks
+
+communications@elixiruknode.org gets an email with what went wrong and a link to the run, each time it happens. GitHub calls a small Google script to send it (its address is the `ALERT_URL` secret), so it doesn't depend on anyone's GitHub account. To check it works: Actions › Build and deploy › Run workflow, and tick "Only send a test".
+
+- **Baserow is down, or its token stopped working.** The site is still built and published, from the records it last published. Every build puts them on the site as `/assets/records.zip`: what the pages show and nothing else. Changes made in Baserow wait until it can be read again.
+- **Two public rows share an address.** The site is still published: the second row gets its number added to its address, and the build summary asks for a Permalink of its own.
+- **A lot vanished from Baserow.** If more than three records of one kind and more than 10% of them disappear between two builds, nothing is published. If it was on purpose: Actions › Build and deploy › Run workflow, and tick "Many records were removed on purpose".
+- **Someone withdraws consent.** Change it in Baserow: their page and their record go at the next build (run the workflow to do it at once). Nothing stays in this repository, but the monthly zips keep the site as it was.
+- **GitHub itself is gone.** The first published build of each month makes a zip under Releases, replacing last month's. The same Google script copies each one to the team's Google Drive, where they are all kept. Put its `site/` folder on any web host and point elixiruknode.org at it. `repository/` has everything needed to carry on editing somewhere else.
+- **Going back to an older version of a story or page.** Open the file on GitHub › History.
+- **Giving up Baserow for good.** `/assets/records.zip` has every public record as a readable file, with its picture. Private fields are not in it, so export Baserow first.
+
+Pictures over 2 MB in `assets/uploads` stop the build: the repository keeps every version for good, so resize photos to about 2000 pixels wide first.
+
 ## Working on it locally
 
 ```sh
 pip install -r tools/requirements.txt
 bundle install
-export BASEROW_TOKEN=…                            # a read-only Baserow database token – never commit it
+export BASEROW_TOKEN=…                            # a read-only Baserow database token – never commit it. Without it, the records of the live site are used
 python3 tools/prepare.py && bundle exec jekyll serve   # then open http://127.0.0.1:4000/
 # PEOPLE_SOURCE=sample …                          # invented people, only for working offline
 ```
