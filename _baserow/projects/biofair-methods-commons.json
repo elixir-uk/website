@@ -1,0 +1,50 @@
+{
+  "about": {},
+  "body": "<p>The Methods Commons (MC) aims to establish a world-leading, standards-based national infrastructure for FAIR (Findable, Accessible, Interoperable, and Reusable) workflows in the UK life sciences. Building on 20+ years of leadership in the global workflow ecosystem, our consortium integrates the Galaxy and Nextflow execution platforms with the WorkflowHub registry to defragment the workflow landscape. Our vision is to empower a diverse research community—from no-code biologists to expert developers—by providing a unified environment where high-quality workflows can be easily discovered, executed at scale, and shared with full provenance. </p>\n<p>We focus on five strategic pillars:</p>\n<ol>\n<li><strong>Technical Infrastructure:</strong> Deploying scalable, cloud-based execution capabilities (Galaxy, Nextflow, JupyterLab) using AWS, with hybrid bridges to National Compute Resources.</li>\n<li><strong>Workflow Discovery:</strong> Establishing a centralized Hub for discovery and reuse, hosting a curated \"BioFAIR Workflow Collection\" of endorsed, canonical workflows.</li>\n<li><strong>Secure Collaboration:</strong> Piloting a \"Shared Project Space\" to ensure data privacy and secure management of research artifacts, foreshadowing the BioFAIR Data Commons.</li>\n<li><strong>Community Mobilization:</strong> Implementing a tiered \"Concierge Service\" and \"Workflow Observatory\" to provide expert support, onboarding, quality vetting, and pump-priming community participation.</li>\n<li><strong>Operational Excellence:</strong> Embedding FAIR practices throughout the workflow lifecycle via robust processes, governance, onboarding playbooks, and standardized APIs (RO-Crate, GA4GH), onboarding other workflow environments with integration pathways into BioFAIR’s service ecosystem.</li>\n</ol>\n<p>Through an agile, MVP-phased delivery co-designed with Exemplar Use Cases, Fellows and Pathway projects, the MC will transform how UK researchers access and manage computational methods, driving cultural change and enhancing the reproducibility of UK science.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2028-07-01",
+  "excerpt": "The Methods Commons aims to establish a world-leading, standards-based national infrastructure for FAIR workflows in the UK life sciences.",
+  "funder": "BioFAIR",
+  "funder_page": "",
+  "funders": [
+    "BioFAIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/10/logo-biofair.svg",
+  "name": "BioFAIR Methods Commons",
+  "programme": "",
+  "related": {
+    "members": [
+      "earlham-institute",
+      "university-of-manchester"
+    ],
+    "news": [
+      "biofairs-new-4m-methods-commons-builds-on-foundations-elixir-uk-helped-lay"
+    ],
+    "people": [
+      "carole-goble",
+      "munazah-andrabi",
+      "nicola-soranzo",
+      "stian-soiland-reyes"
+    ],
+    "services": [
+      "workflowhub",
+      "nextflow"
+    ]
+  },
+  "rowId": 77,
+  "share": null,
+  "slug": "biofair-methods-commons",
+  "start": "2026-07-01",
+  "status": "",
+  "summary": "The Methods Commons aims to establish a world-leading, standards-based national infrastructure for FAIR workflows in the UK life sciences.",
+  "tags": [],
+  "website": "https://biofair.uk/methods-commons/"
+}

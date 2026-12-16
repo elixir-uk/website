@@ -1,0 +1,27 @@
+{
+  "bio": "Computational biologist working across bioinformatics, computational modelling, genomics, single-cell analysis, imaging, and reproducible research, with interests in FAIR data, open science and research software development.",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Dr",
+  "id": "evan-troendle",
+  "institution": "Queen's University Belfast",
+  "institutionKind": "members",
+  "institutionSlug": "queens-university-belfast",
+  "leads": [],
+  "linkedin": null,
+  "name": "Evan Troendle",
+  "orcid": "https://orcid.org/0000-0003-4825-4088",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/KhqV66uc5x57PQ5pexxYPQyIXVsPQiIP_aebe11a9d8541ff382a06ed9992ecc24d17d4179cf8b8f7c0fe4985866a06ce5.webp",
+  "picture": "evan-troendle.webp",
+  "related": {
+    "members": [
+      "queens-university-belfast"
+    ]
+  },
+  "role": "",
+  "rowId": 128,
+  "status": "Current member",
+  "website": null
+}

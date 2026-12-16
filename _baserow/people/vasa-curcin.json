@@ -1,0 +1,27 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Prof",
+  "id": "vasa-curcin",
+  "institution": "King's College London",
+  "institutionKind": "members",
+  "institutionSlug": "kings-college-london",
+  "leads": [],
+  "linkedin": null,
+  "name": "Vasa Curcin",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/E96jVrpmqDSOKwCF0kpAGzN1QxE5wCgF_77e0fda8864264cb9fc923855bcb70022955e2b96ea81e8fed68f67b2ee3019e.webp",
+  "picture": "vasa-curcin.webp",
+  "related": {
+    "members": [
+      "kings-college-london"
+    ]
+  },
+  "role": "",
+  "rowId": 114,
+  "status": "Current member",
+  "website": null
+}

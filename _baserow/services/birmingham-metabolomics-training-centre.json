@@ -1,0 +1,37 @@
+{
+  "about": {},
+  "body": "<h4>The offer at Birmingham Metabolomics Training Centre</h4>\n<p>The Birmingham Metabolomics Training Centre provides training to the metabolomics community in both analytical and computational methods, via face-to-face and online workshops, and from introductory to advanced levels.</p>\n<h4>Impact evidence</h4>\n<p>Evidence of the demand for metabolomics training:\nWeber, R.J.M., Winder, C.L., Larcombe, L.D. <i>et al.</i> Training needs in metabolomics. <i>Metabolomics</i> <b>11, </b>784–786 (2015). <a href=\"https://doi.org/10.1007/s11306-015-0815-6\">https://doi.org/10.1007/s11306-015-0815-6</a></p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "The Birmingham Metabolomics Training Centre provides training to the metabolomics community in both analytical and computational methods via face-to-face and online workshops and from introductory to advanced levels.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-univeristy-of-birmingham.svg",
+  "name": "Birmingham Metabolomics Training Centre",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-birmingham"
+    ]
+  },
+  "rowId": 6,
+  "share": null,
+  "slug": "birmingham-metabolomics-training-centre",
+  "start": "2016-01-01",
+  "status": "Selected",
+  "summary": "The Birmingham Metabolomics Training Centre provides training to the metabolomics community in both analytical and computational methods via face-to-face and online workshops and from introductory to advanced levels.",
+  "tags": [
+    "Selected",
+    "Training"
+  ],
+  "website": "https://www.birmingham.ac.uk/facilities/metabolomics-training-centre/index.aspx"
+}

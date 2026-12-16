@@ -1,0 +1,45 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/logo-university-of-york.svg",
+  "name": "University of York",
+  "programme": "",
+  "related": {
+    "news": [
+      "meet-our-new-fair-data-stewardship-training-fellows",
+      "dash-fellows-attend-the-bioinformatics-education-summit",
+      "edij-and-decolonisation-in-data-management",
+      "embedding-my-elixir-uk-material-in-university-teaching",
+      "university-of-york-joins-elixir-uk"
+    ],
+    "people": [
+      "alastair-droop",
+      "andrew-mason",
+      "annabel-cansdale",
+      "ciara-loughrey",
+      "james-chong"
+    ]
+  },
+  "rowId": 31,
+  "share": null,
+  "slug": "university-of-york",
+  "start": "2026-04-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.york.ac.uk/"
+}

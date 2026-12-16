@@ -1,0 +1,46 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "biodiversity-coleads@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Developing networks and working on a longer-term biodiversity strategy.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-community-biodiversity.svg",
+  "name": "Biodiversity Community",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-liverpool",
+      "university-oxford"
+    ],
+    "people": [
+      "allyson-lister",
+      "matthew-gemmell"
+    ],
+    "projects": [
+      "biodiversity-network"
+    ]
+  },
+  "rowId": 26,
+  "share": null,
+  "slug": "biodiversity-community",
+  "start": null,
+  "status": "Active",
+  "summary": "Developing networks and working on a longer-term biodiversity strategy.",
+  "tags": [
+    "Community",
+    "ELIXIR Europe",
+    "Leading"
+  ],
+  "website": "https://elixir-europe.org/communities/biodiversity"
+}

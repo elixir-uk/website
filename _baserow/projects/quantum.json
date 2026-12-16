@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "<p>HORIZON-HLTH-2023-TOOL-05-09, grant 101137057. HDR UK: partner. Source: COG form 2026; Census 2026.</p>",
+  "budget": 3905626.26,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2026-06-30",
+  "excerpt": "",
+  "funder": "European Commission",
+  "funder_page": "https://cordis.europa.eu/project/id/101137057",
+  "funders": [
+    "European Commission"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "QUANTUM",
+  "programme": "Horizon Europe",
+  "related": {
+    "members": [
+      "hdr-uk"
+    ]
+  },
+  "rowId": 109,
+  "share": null,
+  "slug": "quantum",
+  "start": "2024-01-01",
+  "status": "",
+  "summary": "HORIZON-HLTH-2023-TOOL-05-09, grant 101137057. HDR UK: partner. Source: COG form 2026; Census 2026.",
+  "tags": [],
+  "website": ""
+}

@@ -1,0 +1,28 @@
+{
+  "bio": "Research Data Manager for MRC Institute of Genetics and Cancer. Works with genetic data and supports research across multiple disciplines including population genetics and precision medicine.",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "elvina-gountouna",
+  "institution": "University of Edinburgh",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-edinburgh",
+  "leads": [],
+  "linkedin": null,
+  "name": "Elvina Gountouna",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/nTf7lnxKNY7WnlMGaIULT2jxv3yK4eAW_a30eb1286c199a39ace940289dc29b2232553fbb5667b0a288f15a1114bb4132.webp",
+  "picture": "elvina-gountouna.webp",
+  "related": {
+    "members": [
+      "university-of-edinburgh"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "2021 ELIXIR-UK Fellow",
+  "rowId": 28,
+  "status": "Current member",
+  "website": null
+}

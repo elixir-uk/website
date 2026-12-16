@@ -1,0 +1,26 @@
+{
+  "bio": "Research Software Engineer for CyVerse UK at Earlham Institute, passionate about optimisation and high-performance computing for scientific software.",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "krister-jazz-urog",
+  "institution": "",
+  "institutionKind": null,
+  "institutionSlug": null,
+  "leads": [],
+  "linkedin": null,
+  "name": "Krister Jazz Urog",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/5x4kGor8EjwAlVMljkBTkZq2FDD5LCDQ_a3378fcd6600a796719edce5252df7411803ad31c5845fdb5b175149c23ae5d5.webp",
+  "picture": "krister-jazz-urog.webp",
+  "related": {
+    "projects": [
+      "2022-ecp2",
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "2022 ELIXIR-UK Fellow",
+  "rowId": 59,
+  "status": "Alumni",
+  "website": null
+}

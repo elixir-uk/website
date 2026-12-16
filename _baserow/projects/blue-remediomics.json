@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "<p>Horizon Europe, grant 101082304. UCL: work package co-leader (Census 2026). TO CHECK: Cambridge is also listed as a partner in CORDIS but did not claim it in the Census – confirm whether ELIXIR-related. Source: COG form 2026; Census 2026; CORDIS.</p>",
+  "budget": 7683577.5,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2026-11-30",
+  "excerpt": "",
+  "funder": "European Commission",
+  "funder_page": "https://cordis.europa.eu/project/id/101082304",
+  "funders": [
+    "European Commission"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "Blue Remediomics",
+  "programme": "Horizon Europe",
+  "related": {
+    "members": [
+      "university-college-london"
+    ]
+  },
+  "rowId": 106,
+  "share": null,
+  "slug": "blue-remediomics",
+  "start": "2022-12-01",
+  "status": "",
+  "summary": "Horizon Europe, grant 101082304. UCL: work package co-leader (Census 2026). TO CHECK: Cambridge is also listed as a partner in CORDIS but did not claim it in the Census – confirm whether ELIXIR-related. Source: COG form ",
+  "tags": [],
+  "website": ""
+}

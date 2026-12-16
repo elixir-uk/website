@@ -1,0 +1,50 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 63431.2,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2018-09-30",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2017.svg",
+  "name": "ELIXIR integration from a user perspective",
+  "programme": "ELIXIR Scientific Programme 2014-2018",
+  "related": {
+    "activities": [
+      "tools-platform",
+      "training-platform",
+      "galaxy-community",
+      "metabolomics-community",
+      "plant-sciences-community"
+    ],
+    "members": [
+      "university-of-manchester"
+    ],
+    "people": [
+      "carole-goble"
+    ],
+    "services": [
+      "fairsharing",
+      "tess"
+    ]
+  },
+  "rowId": 56,
+  "share": 30620.0,
+  "slug": "elixir-integration-user-perspective",
+  "start": "2017-10-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/elixir-integration-user-perspective"
+}

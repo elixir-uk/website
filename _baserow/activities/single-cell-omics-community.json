@@ -1,0 +1,41 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "single-cell-omics-coleads@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Identifying the main challenges in single-cell and spatial omics research and coordinating international efforts.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/04/icon-community-single-cell.svg",
+  "name": "Single-Cell Omics Community",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-bradford",
+      "university-of-warwick"
+    ],
+    "people": [
+      "kasia-kamieniecka"
+    ]
+  },
+  "rowId": 32,
+  "share": null,
+  "slug": "single-cell-omics-community",
+  "start": null,
+  "status": "Active",
+  "summary": "Identifying the main challenges in single-cell and spatial omics research and coordinating international efforts.",
+  "tags": [
+    "Community",
+    "ELIXIR Europe"
+  ],
+  "website": "https://elixir-europe.org/communities/single-cell-omics"
+}

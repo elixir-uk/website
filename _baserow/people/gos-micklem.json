@@ -1,0 +1,34 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Management Committee"
+  ],
+  "honorific": "Prof",
+  "id": "gos-micklem",
+  "institution": "University of Cambridge",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-cambridge",
+  "leads": [],
+  "linkedin": null,
+  "name": "Gos Micklem",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/CL6wodI9kp2cb6LkUX9oFpcqNBPI1rmE_ba327e854fd3f5dd9e593da94915b8c996367e061ff7235411f1aca8b93d013f.webp",
+  "picture": "gos-micklem.webp",
+  "related": {
+    "members": [
+      "university-of-cambridge"
+    ],
+    "news": [
+      "ukri-dri-congress",
+      "biohackathon-europe-2025"
+    ],
+    "services": [
+      "intermine"
+    ]
+  },
+  "role": "",
+  "rowId": 43,
+  "status": "Current member",
+  "website": null
+}

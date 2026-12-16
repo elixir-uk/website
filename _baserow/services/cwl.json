@@ -1,0 +1,32 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "An open standard for describing and connecting command line tools to create workflows. It enables the portability of workflows across platforms, scaling from laptops to large computing environments.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-common-wrokflow-language-cwl@1000x.png",
+  "name": "Common Workflow Language (CWL)",
+  "programme": "",
+  "related": {},
+  "rowId": 46,
+  "share": null,
+  "slug": "cwl",
+  "start": null,
+  "status": "Contributing",
+  "summary": "An open standard for describing and connecting command line tools to create workflows. It enables the portability of workflows across platforms, scaling from laptops to large computing environments.",
+  "tags": [
+    "Contributing"
+  ],
+  "website": "https://www.commonwl.org/"
+}

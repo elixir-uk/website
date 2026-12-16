@@ -1,0 +1,40 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "idp-coleads@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Developing standards, tools and resources to help identify and characterise IDPs.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-community-idp_1.svg",
+  "name": "Intrinsically Disordered Proteins Community",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-college-london"
+    ],
+    "people": [
+      "christine-orengo"
+    ]
+  },
+  "rowId": 17,
+  "share": null,
+  "slug": "intrinsically-disordered-proteins-community",
+  "start": null,
+  "status": "Active",
+  "summary": "Developing standards, tools and resources to help identify and characterise IDPs.",
+  "tags": [
+    "Community",
+    "ELIXIR Europe"
+  ],
+  "website": "https://elixir-europe.org/communities/intrinsically-disordered-proteins"
+}

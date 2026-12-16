@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 82500.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2026-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "TELLME: LLM-based narratives to explain and empower systems biology research",
+  "programme": "ELIXIR Scientific Programme 2024-2028",
+  "related": {
+    "members": [
+      "earlham-institute"
+    ]
+  },
+  "rowId": 166,
+  "share": 15000.0,
+  "slug": "tellme-systems-biology-narratives",
+  "start": "2026-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/how-we-work/scientific-programme/science/cmr/tellme"
+}

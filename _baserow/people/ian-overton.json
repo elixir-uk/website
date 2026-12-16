@@ -1,0 +1,24 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "ian-overton",
+  "institution": "Queen's University Belfast",
+  "institutionKind": "members",
+  "institutionSlug": "queens-university-belfast",
+  "leads": [],
+  "linkedin": null,
+  "name": "Ian Overton",
+  "orcid": null,
+  "photo": null,
+  "related": {
+    "members": [
+      "queens-university-belfast"
+    ]
+  },
+  "role": "",
+  "rowId": 272,
+  "status": "Current member",
+  "website": null
+}

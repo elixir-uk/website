@@ -1,0 +1,56 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "tools-exco@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Helping communities find, register and benchmark software tools that allow researchers to access, analyse and integrate biological data and drive scientific discovery across the life sciences.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/icon-platform-tools.svg",
+  "name": "Tools Platform",
+  "programme": "",
+  "related": {
+    "members": [
+      "qmul",
+      "university-of-dundee",
+      "university-of-manchester"
+    ],
+    "people": [
+      "eli-chadwick",
+      "jim-procter",
+      "michael-barnes",
+      "stian-soiland-reyes"
+    ],
+    "projects": [
+      "2023-mlstandards",
+      "2022-etp1",
+      "making-container-services-integratable",
+      "data-validation-2018",
+      "cwl-2018",
+      "elixir-integration-user-perspective",
+      "metrics-discovery",
+      "tools-platform-ecosystem",
+      "2024-technology-tools"
+    ]
+  },
+  "rowId": 10,
+  "share": null,
+  "slug": "tools-platform",
+  "start": null,
+  "status": "Active",
+  "summary": "Helping communities find, register and benchmark software tools that allow researchers to access, analyse and integrate biological data and drive scientific discovery across the life sciences.",
+  "tags": [
+    "ELIXIR Europe",
+    "Platform"
+  ],
+  "website": "https://elixir-europe.org/platforms/tools"
+}

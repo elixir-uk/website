@@ -1,0 +1,27 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Scientific and Industry Advisory Board"
+  ],
+  "honorific": "",
+  "id": "jason-williams",
+  "institution": "Cold Spring Harbor Laboratory",
+  "institutionKind": "collaborations",
+  "institutionSlug": "cold-spring-harbor-laboratory",
+  "leads": [],
+  "linkedin": null,
+  "name": "Jason Williams",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/vovTtHhmfW7q0YEEnhmwdgvt1wlJYmuQ_b295b572c082d7b1c3e631071956bfb61429fd854a5a41270c4390f6afe0aa9a.webp",
+  "picture": "jason-williams.webp",
+  "related": {
+    "collaborations": [
+      "cold-spring-harbor-laboratory"
+    ]
+  },
+  "role": "",
+  "rowId": 51,
+  "status": "Collaborator",
+  "website": null
+}

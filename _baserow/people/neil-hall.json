@@ -1,0 +1,45 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Heads of Node",
+    "Management Committee",
+    "Steering Committee"
+  ],
+  "honorific": "Prof",
+  "id": "neil-hall",
+  "institution": "Earlham Institute",
+  "institutionKind": "members",
+  "institutionSlug": "earlham-institute",
+  "leads": [],
+  "linkedin": null,
+  "name": "Neil Hall",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/0UM4Za2Ty2lytWn0WT6uLBcapLFRCfm9_cacab0479e683db4205935433797e5f9d966b2f51f13231f48b77e7e1e665d3b.webp",
+  "picture": "neil-hall.webp",
+  "related": {
+    "events": [
+      "elixir-uk-all-hands-2024",
+      "bioinformatics-in-the-uk-ismb-eccb-2025"
+    ],
+    "members": [
+      "earlham-institute"
+    ],
+    "news": [
+      "ukri-announce-34-million-in-funding-for-biofair",
+      "elixir-uk-and-biofair-featuring-at-the-festival-of-genomics-2024",
+      "uk-node-at-ahm-2024-uppsala",
+      "biofair-ukri-investment",
+      "elixir-uk-all-hands-2024-a-celebration-of-collaboration-and-innovation",
+      "2025-all-hands-greece",
+      "ismb-eccb-elixir-uk"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "Joint Head of Node",
+  "rowId": 76,
+  "status": "Current member",
+  "website": null
+}

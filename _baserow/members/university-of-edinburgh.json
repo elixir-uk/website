@@ -1,0 +1,52 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-university-of-edinburgh.svg",
+  "name": "University of Edinburgh",
+  "programme": "",
+  "related": {
+    "events": [
+      "data-management-medicinal-chemistry",
+      "make-like-a-snake"
+    ],
+    "news": [
+      "uk-node-at-ahm-2024-uppsala"
+    ],
+    "people": [
+      "elvina-gountouna",
+      "gabriela-perez-vieira",
+      "jamie-mcqueen",
+      "julia-jakiela",
+      "tim-booth",
+      "huayu-xin"
+    ],
+    "services": [
+      "ensembl",
+      "iuphar-bps",
+      "lipid-maps",
+      "biomedical-atlas-centre"
+    ]
+  },
+  "rowId": 22,
+  "share": null,
+  "slug": "university-of-edinburgh",
+  "start": "2017-01-02",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.ed.ac.uk/"
+}

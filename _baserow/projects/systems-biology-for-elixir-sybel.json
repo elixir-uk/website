@@ -1,0 +1,40 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 187553.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2024-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2023.svg",
+  "name": "Systems Biology for ELIXIR (SYBEL)",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "members": [
+      "cardiff-university",
+      "university-of-bradford"
+    ],
+    "people": [
+      "krzysztof-poterlowicz"
+    ]
+  },
+  "rowId": 8,
+  "share": 26251.0,
+  "slug": "systems-biology-for-elixir-sybel",
+  "start": "2023-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/2023-sybel"
+}

@@ -1,0 +1,28 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "mo-aboshokor",
+  "institution": "Cardiff University",
+  "institutionKind": "members",
+  "institutionSlug": "cardiff-university",
+  "leads": [],
+  "linkedin": null,
+  "name": "Mo Aboshokor",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/8HTMk875fhURJV1dKG9FEErpTh1TXBMm_3789d6d8faf02288247e70cc4d51b55e47feb801cefa28986ad24ddf2d4d2f95.jpg",
+  "picture": "mo-aboshokor.jpg",
+  "related": {
+    "members": [
+      "cardiff-university"
+    ],
+    "news": [
+      "fairytale-local-instance-dsw"
+    ]
+  },
+  "role": "",
+  "rowId": 73,
+  "status": "Alumni",
+  "website": "https://profiles.cardiff.ac.uk/staff/aboshokorm"
+}

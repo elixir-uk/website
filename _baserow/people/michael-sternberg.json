@@ -1,0 +1,36 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Prof",
+  "id": "michael-sternberg",
+  "institution": "Imperial College London",
+  "institutionKind": "members",
+  "institutionSlug": "imperial-college-london",
+  "leads": [],
+  "linkedin": null,
+  "name": "Michael Sternberg",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/LS0LmWTJeSp1EOogEjj52VMs39ATixUN_93d361fa1c40fc442ed7671853201ac0dfcfd3e28b68733f6dd69c88804e3b65.webp",
+  "picture": "michael-sternberg.webp",
+  "related": {
+    "activities": [
+      "3d-bioinfo-community"
+    ],
+    "members": [
+      "imperial-college-london"
+    ],
+    "news": [
+      "ismb-eccb-elixir-uk"
+    ],
+    "services": [
+      "missense3d"
+    ]
+  },
+  "role": "",
+  "rowId": 72,
+  "status": "Current member",
+  "website": null
+}

@@ -1,0 +1,40 @@
+{
+  "about": {},
+  "body": "<p>FAIR, AI-ready workflows and training for single-cell analysis. BioFAIR Pathfinder (UKRI), 2026–27. Led by Oxford (Kevin Rue-Albrecht, David Sims) with the Open University (Marisa Loach). Source: BioFAIR Pathfinders Directory.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "BioFAIR",
+  "funder_page": "",
+  "funders": [
+    "BioFAIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "BioFAIR Pathfinder: Connecting Bioconductor, Galaxy, and nf-core",
+  "programme": "",
+  "related": {
+    "members": [
+      "the-open-university",
+      "university-oxford"
+    ],
+    "people": [
+      "marisa-loach"
+    ]
+  },
+  "rowId": 134,
+  "share": null,
+  "slug": "biofair-bioconductor-galaxy-nf-core",
+  "start": null,
+  "status": "",
+  "summary": "FAIR, AI-ready workflows and training for single-cell analysis. BioFAIR Pathfinder (UKRI), 2026–27. Led by Oxford (Kevin Rue-Albrecht, David Sims) with the Open University (Marisa Loach). Source: BioFAIR Pathfinders Dire",
+  "tags": [],
+  "website": "https://biofair.uk/pathfinder-projects/"
+}

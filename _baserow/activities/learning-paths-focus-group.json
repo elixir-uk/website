@@ -1,0 +1,40 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [
+    "alexia-cardona"
+  ],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/04/icon-focus-group-learning-paths.svg",
+  "name": "Learning Paths Focus Group",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-cambridge"
+    ]
+  },
+  "rowId": 39,
+  "share": null,
+  "slug": "learning-paths-focus-group",
+  "start": null,
+  "status": "Past",
+  "summary": "",
+  "tags": [
+    "ELIXIR Europe",
+    "Focus Group",
+    "Leading"
+  ],
+  "website": "https://elixir-europe.org/focus-groups/learning-paths"
+}

@@ -1,0 +1,40 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/logo-alan-turing.svg",
+  "name": "The Alan Turing Institute",
+  "programme": "",
+  "related": {
+    "events": [
+      "elixir-uk-all-hands-2024"
+    ],
+    "news": [
+      "strengthening-career-pathways-for-data-stewards-through-casdar"
+    ],
+    "people": [
+      "emma-karoune"
+    ]
+  },
+  "rowId": 19,
+  "share": null,
+  "slug": "the-alan-turing-institute",
+  "start": null,
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.turing.ac.uk"
+}

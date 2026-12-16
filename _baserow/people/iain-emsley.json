@@ -1,0 +1,24 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "iain-emsley",
+  "institution": "University of Warwick",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-warwick",
+  "leads": [],
+  "linkedin": null,
+  "name": "Iain Emsley",
+  "orcid": "https://orcid.org/0000-0002-5805-1367",
+  "photo": null,
+  "related": {
+    "members": [
+      "university-of-warwick"
+    ]
+  },
+  "role": "",
+  "rowId": 277,
+  "status": "Current member",
+  "website": null
+}

@@ -1,0 +1,32 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "julia-jakiela",
+  "institution": "University of Edinburgh",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-edinburgh",
+  "leads": [],
+  "linkedin": null,
+  "name": "Julia Jakiela",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/wTKIpVX2xY24GQy6QBH1RBVs6iyVuksH_b4ee08b69f0cffe15f92854827c7842aa3d7111a367abf2aa6ba613c84fe9a14.webp",
+  "picture": "julia-jakiela.webp",
+  "related": {
+    "events": [
+      "data-management-medicinal-chemistry",
+      "rembi-short-course"
+    ],
+    "members": [
+      "university-of-edinburgh"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "",
+  "rowId": 53,
+  "status": "Current member",
+  "website": null
+}

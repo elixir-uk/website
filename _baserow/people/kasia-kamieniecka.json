@@ -1,0 +1,47 @@
+{
+  "bio": "Lead Data Stewardship Trainer for ELIXIR-UK DaSH project. Focus on Galaxy Training Network, The Carpentries and pedagogical best practices.",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "kasia-kamieniecka",
+  "institution": "University of Bradford",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-bradford",
+  "leads": [],
+  "linkedin": null,
+  "name": "Katarzyna Kamieniecka",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/hQ8EEYyJKEK6Jw4yAJVs8OyfA8scN2cb_ed0044799f17b400d72dff505ebb6570d7b49cae7a12644ca99d59c4fe6db368.webp",
+  "picture": "kasia-kamieniecka.webp",
+  "related": {
+    "activities": [
+      "training-platform",
+      "galaxy-community",
+      "single-cell-omics-community"
+    ],
+    "events": [
+      "intermediate-software-development",
+      "data-management-medicinal-chemistry",
+      "rembi-short-course",
+      "making-clinical-datasets-fair",
+      "dm-for-peatland-research-and-monitoring",
+      "fair-single-cell-analysis"
+    ],
+    "members": [
+      "university-of-bradford"
+    ],
+    "news": [
+      "elixir-uk-dash-fellow-launches-new-fair-data-management-training"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ],
+    "services": [
+      "gtn"
+    ]
+  },
+  "role": "",
+  "rowId": 54,
+  "status": "Current member",
+  "website": null
+}

@@ -1,0 +1,37 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "eli-chadwick",
+  "institution": "University of Manchester",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-manchester",
+  "leads": [],
+  "linkedin": null,
+  "name": "Eli Chadwick",
+  "orcid": "https://orcid.org/0000-0002-0035-6475",
+  "photo": null,
+  "related": {
+    "activities": [
+      "tools-platform"
+    ],
+    "events": [
+      "introducing-ro-crates"
+    ],
+    "members": [
+      "university-of-manchester"
+    ],
+    "news": [
+      "supporting-uk-led-projects-at-biohackathon-europe-2024",
+      "biohackathon-europe-2025"
+    ],
+    "services": [
+      "ro-crate"
+    ]
+  },
+  "role": "",
+  "rowId": 25,
+  "status": "Current member",
+  "website": null
+}

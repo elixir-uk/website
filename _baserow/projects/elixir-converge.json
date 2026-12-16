@@ -1,0 +1,51 @@
+{
+  "about": {},
+  "body": "<p>ELIXIR-CONVERGE is a project funded by the European Commission to help standardise life science data management across Europe. To achieve this standardisation, the project will develop a <em>Research Data Management Toolkit</em> for life scientists. The data management toolkit will help ensure more research data is in the public domain, which will give scientists access to more data. This will allow them to discover new insights into the challenges facing society, such as food security and health in old age, and help stimulate innovation in biomedicine and biotechnology. ELIXIR-CONVERGE will develop the national operations of the research infrastructure to drive good data management, reproducibility and reuse. With partners from 23 ELIXIR Nodes over 36 months, ELIXIR-CONVERGE takes the next step to create a European data federation where interconnected national operations allow users to extract knowledge from life science’s large, diverse and distributed datasets.</p>\n<h3 id=\"uk-node-involvement\">UK Node Involvement</h3>\n<p>WP1, 2, 3: co-lead RDMkit and learning paths, and contribute to DM expert group: (Manchester, Cambridge with contributions from Cardiff, Birmingham, Newcastle, Dundee, Oxford, Bradford)</p>",
+  "budget": 9821915.04,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2023-07-31",
+  "excerpt": "ELIXIR-CONVERGE is a project funded by the European Commission to help standardise life science data management across Europe. To achieve this standardisation, the project will develop a Research Data",
+  "funder": "European Commission",
+  "funder_page": "https://cordis.europa.eu/project/id/871075",
+  "funders": [
+    "European Commission"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/project-elixir-converge.svg",
+  "name": "ELIXIR-CONVERGE",
+  "programme": "Horizon 2020",
+  "related": {
+    "activities": [
+      "uk-rdm-club"
+    ],
+    "members": [
+      "cardiff-university",
+      "newcastle-university",
+      "university-of-birmingham",
+      "university-of-bradford",
+      "university-of-cambridge",
+      "university-of-dundee",
+      "university-of-manchester",
+      "university-oxford"
+    ],
+    "services": [
+      "fairdom-seek",
+      "lipid-maps",
+      "rdmkit"
+    ]
+  },
+  "rowId": 43,
+  "share": 292115.49,
+  "slug": "elixir-converge",
+  "start": "2020-02-06",
+  "status": "",
+  "summary": "ELIXIR-CONVERGE is a project funded by the European Commission to help standardise life science data management across Europe. To achieve this standardisation, the project will develop a Research Data",
+  "tags": [],
+  "website": "https://elixir-europe.org/about-us/how-funded/eu-projects/converge"
+}

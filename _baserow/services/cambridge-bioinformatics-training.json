@@ -1,0 +1,37 @@
+{
+  "about": {},
+  "body": "<p>The Cambridge Bioinformatics Training Facility runs highly successful, well-attended bioinformatics, biostatistics and data science training programmes, which are respected by others within and outside the University of Cambridge.</p>\n<p>It provides a broad range of mostly postgraduate, hands-on training courses focused on data science, bioinformatics and computational biology.</p>\n<p>Additionally, the Bioinformatics Training Facility is involved in running several undergraduate courses. The Facility continues to manage the Bioinformatics undergraduate Minor Subject as part of the NST Part II Biological and Biomedical Science. This Subject is open to both Natural Science and Medical students and has received extremely positive feedback every year since its inception in 2016.</p>\n<p>The Bioinformatics Training Facility activities are open to all members of academic institutions, research institutes, public and government bodies and industry partners.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-unvieristy-of-cambridge.svg",
+  "name": "Cambridge Bioinformatics Training Programme",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-cambridge"
+    ]
+  },
+  "rowId": 8,
+  "share": null,
+  "slug": "cambridge-bioinformatics-training",
+  "start": "2016-01-01",
+  "status": "Selected",
+  "summary": "The Cambridge Bioinformatics Training Facility runs highly successful, well-attended bioinformatics, biostatistics and data science training programmes, which are respected by others within and outside the University of ",
+  "tags": [
+    "Selected",
+    "Training"
+  ],
+  "website": "https://bioinfotraining.bio.cam.ac.uk/"
+}

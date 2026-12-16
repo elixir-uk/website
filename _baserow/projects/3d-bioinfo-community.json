@@ -1,0 +1,47 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 130696.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2022-05-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2020.svg",
+  "name": "3D-BioInfo Community",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "activities": [
+      "3d-bioinfo-community"
+    ],
+    "members": [
+      "imperial-college-london",
+      "kings-college-london",
+      "university-college-london",
+      "university-of-dundee"
+    ],
+    "people": [
+      "christine-orengo",
+      "franca-fraternali",
+      "jim-procter"
+    ]
+  },
+  "rowId": 34,
+  "share": 13094.0,
+  "slug": "3d-bioinfo-community",
+  "start": "2020-06-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/3d-bioinfo-community"
+}

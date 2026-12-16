@@ -1,0 +1,39 @@
+{
+  "about": {},
+  "body": "<p>Making publication figures AI-ready by applying FAIR data principles. BioFAIR Pathfinder (UKRI), 2026–27. Led by EMBL-EBI (Melissa Harrison), co-led by Nottingham (Tim Beck) with Xin Chen and Yajie Gu. Source: BioFAIR Pathfinders Directory; COG form 2026.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "BioFAIR",
+  "funder_page": "",
+  "funders": [
+    "BioFAIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "BioFAIR Pathfinder: FAIR-Figures",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-nottingham"
+    ],
+    "people": [
+      "tim-beck"
+    ]
+  },
+  "rowId": 131,
+  "share": null,
+  "slug": "biofair-fair-figures",
+  "start": null,
+  "status": "",
+  "summary": "Making publication figures AI-ready by applying FAIR data principles. BioFAIR Pathfinder (UKRI), 2026–27. Led by EMBL-EBI (Melissa Harrison), co-led by Nottingham (Tim Beck) with Xin Chen and Yajie Gu. Source: BioFAIR Pa",
+  "tags": [],
+  "website": "https://biofair.uk/pathfinder-projects/"
+}

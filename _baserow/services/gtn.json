@@ -1,0 +1,46 @@
+{
+  "about": {},
+  "body": "<p>A global community that provides both learners and instructors with free, accessible online training resources and promotes open data analysis practices.</p>\n<p><a href=\"https://training.galaxyproject.org/training-material/hall-of-fame\">ELIXIR-UK members</a> lead and deliver GTN events and serve as editors and contributors to Galaxy training tutorials and topics</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "A global community offering free, accessible online training resources for learners and instructors while advocating open data analysis practices. ELIXIR-UK members actively contribute by leading events and serving as editors and authors tutorials.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/12/logo-galaxy-gtn.svg",
+  "name": "Galaxy Training Network (GTN)",
+  "programme": "",
+  "related": {
+    "members": [
+      "the-open-university",
+      "university-of-bradford"
+    ],
+    "news": [
+      "bioinformatics-skills-gap-europe"
+    ],
+    "people": [
+      "kasia-kamieniecka",
+      "krzysztof-poterlowicz",
+      "marisa-loach",
+      "sara-morsy"
+    ]
+  },
+  "rowId": 41,
+  "share": null,
+  "slug": "gtn",
+  "start": null,
+  "status": "Contributing",
+  "summary": "A global community offering free, accessible online training resources for learners and instructors while advocating open data analysis practices. ELIXIR-UK members actively contribute by leading events and serving as editors and authors tutorials.",
+  "tags": [
+    "Contributing"
+  ],
+  "website": "https://training.galaxyproject.org/"
+}

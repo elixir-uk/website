@@ -1,0 +1,27 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Prof",
+  "id": "albert-burger",
+  "institution": "Heriot Watt University",
+  "institutionKind": "members",
+  "institutionSlug": "heriot-watt-university",
+  "leads": [],
+  "linkedin": null,
+  "name": "Albert Burger",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/79NrE86Z0otd47tT19kGx67NdjyHuQFT_38ece72780955e89e4ac7120095bc43d9b78c1c40b6842e7f86f8a516b2277f9.webp",
+  "picture": "albert-burger.webp",
+  "related": {
+    "members": [
+      "heriot-watt-university"
+    ]
+  },
+  "role": "",
+  "rowId": 8,
+  "status": "Current member",
+  "website": null
+}

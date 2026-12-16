@@ -1,0 +1,43 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 125504.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2021-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2019.svg",
+  "name": "FAIR service architecture",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "activities": [
+      "interoperability-platform"
+    ],
+    "members": [
+      "heriot-watt-university",
+      "university-of-manchester"
+    ],
+    "people": [
+      "carole-goble"
+    ]
+  },
+  "rowId": 46,
+  "share": 55504.0,
+  "slug": "fair-service-architecture",
+  "start": "2019-06-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/fair-service-architecture"
+}

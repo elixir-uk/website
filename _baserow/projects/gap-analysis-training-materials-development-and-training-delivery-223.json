@@ -1,0 +1,32 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 138313.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2021-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "Gap analysis, training materials development and training delivery",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {},
+  "rowId": 223,
+  "share": 2500.0,
+  "slug": "gap-analysis-training-materials-development-and-training-delivery-223",
+  "start": "2019-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/gap-analysis"
+}

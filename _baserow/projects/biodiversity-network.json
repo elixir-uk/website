@@ -1,0 +1,53 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2025-06-06",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2023.svg",
+  "name": "Biodiversity networks for ELIXIR",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "activities": [
+      "biodiversity-community"
+    ],
+    "members": [
+      "university-of-manchester",
+      "university-oxford"
+    ],
+    "people": [
+      "allyson-lister",
+      "carole-goble",
+      "stian-soiland-reyes",
+      "susanna-assunta-sansone"
+    ],
+    "services": [
+      "fairsharing",
+      "tess",
+      "workflowhub",
+      "fair-cookbook",
+      "rdmkit"
+    ]
+  },
+  "rowId": 61,
+  "share": null,
+  "slug": "biodiversity-network",
+  "start": "2023-06-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/biodiversity-network"
+}

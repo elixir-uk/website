@@ -1,0 +1,46 @@
+{
+  "about": {},
+  "body": "<p>VEuPathDB provides access to diverse genomic and other large-scale datasets related to eukaryotic pathogens and invertebrate disease vectors.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "VEuPathDB provides access to diverse genomic and other large-scale datasets related to eukaryotic pathogens and invertebrate disease vectors.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-vuepathdb@1000x.png",
+  "name": "VEuPathDB",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-liverpool"
+    ],
+    "news": [
+      "elixir-uk-announces-seven-new-services",
+      "4-uk-services-cdrs",
+      "ismb-eccb-elixir-uk"
+    ],
+    "people": [
+      "andy-jones"
+    ]
+  },
+  "rowId": 34,
+  "share": null,
+  "slug": "veupathdb",
+  "start": "2021-01-01",
+  "status": "Selected",
+  "summary": "VEuPathDB provides access to diverse genomic and other large-scale datasets related to eukaryotic pathogens and invertebrate disease vectors.",
+  "tags": [
+    "Selected",
+    "ELIXIR Core Data Resource",
+    "Global Biodata Coalition Resource"
+  ],
+  "website": "https://veupathdb.org/veupathdb/app"
+}

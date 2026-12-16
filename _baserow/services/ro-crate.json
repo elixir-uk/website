@@ -1,0 +1,42 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Research Object Crate packages research data with structured metadata, supporting FAIR principles. It offers a self-contained description of research objects, ensuring sufficient context for data reuse.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2025/01/logo-ro-crate.svg",
+  "name": "RO-Crate",
+  "programme": "",
+  "related": {
+    "events": [
+      "introducing-ro-crates"
+    ],
+    "news": [
+      "ismb-eccb-elixir-uk"
+    ],
+    "people": [
+      "eli-chadwick"
+    ]
+  },
+  "rowId": 47,
+  "share": null,
+  "slug": "ro-crate",
+  "start": null,
+  "status": "Contributing",
+  "summary": "Research Object Crate packages research data with structured metadata, supporting FAIR principles. It offers a self-contained description of research objects, ensuring sufficient context for data reuse.",
+  "tags": [
+    "Contributing"
+  ],
+  "website": "https://www.researchobject.org/ro-crate/"
+}

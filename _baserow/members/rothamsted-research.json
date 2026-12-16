@@ -1,0 +1,59 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-rothamsted-research.svg",
+  "name": "Rothamsted Research",
+  "programme": "",
+  "related": {
+    "events": [
+      "elevenses-and-data-horror-stories"
+    ],
+    "news": [
+      "supporting-uk-led-projects-at-biohackathon-europe-2024",
+      "phi-base-update-deeper-insights-into-pathogen-and-host-genes",
+      "2025-all-hands-greece",
+      "customising-data-stewardship-wizard-for-an-institute"
+    ],
+    "people": [
+      "arne-de-klerk",
+      "hesam-holegar",
+      "james-seager",
+      "keywan-hassani-pak",
+      "richard-ostler",
+      "hsin-yu-chang"
+    ],
+    "projects": [
+      "increasing-plant-data-findability",
+      "agroserv",
+      "fair-in-action-bridge",
+      "e-pan-enhancing-pan-genome-analysis-in-plants",
+      "biofair-fairpath"
+    ],
+    "services": [
+      "knetminer",
+      "phi-base"
+    ]
+  },
+  "rowId": 11,
+  "share": null,
+  "slug": "rothamsted-research",
+  "start": "2017-01-02",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.rothamsted.ac.uk/"
+}

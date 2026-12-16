@@ -1,0 +1,41 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2026/07/logo-queens-university-belfast-qub.svg",
+  "name": "Queen's University Belfast",
+  "programme": "",
+  "related": {
+    "people": [
+      "evan-troendle",
+      "timofey-skvortsov",
+      "stephanie-craig",
+      "david-simpson",
+      "karen-siu-ting",
+      "richard-gault",
+      "jaine-blayney",
+      "ian-overton"
+    ]
+  },
+  "rowId": 42,
+  "share": null,
+  "slug": "queens-university-belfast",
+  "start": "2026-07-28",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.qub.ac.uk/"
+}

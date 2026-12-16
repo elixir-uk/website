@@ -1,0 +1,37 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-pirbright-instiute.svg",
+  "name": "The Pirbright Institute",
+  "programme": "",
+  "related": {
+    "news": [
+      "elixir-uk-welcomes-pirbright"
+    ],
+    "people": [
+      "nicos-angelopoulos"
+    ]
+  },
+  "rowId": 14,
+  "share": null,
+  "slug": "the-pirbright-institute",
+  "start": "2023-12-11",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.pirbright.ac.uk/"
+}

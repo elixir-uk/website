@@ -1,0 +1,27 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Prof",
+  "id": "kedar-natarajan",
+  "institution": "University of Southampton",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-southampton",
+  "leads": [],
+  "linkedin": null,
+  "name": "Kedar Natarajan",
+  "orcid": null,
+  "photo": null,
+  "related": {
+    "members": [
+      "university-of-southampton"
+    ],
+    "projects": [
+      "biofair-regulatory-network-commons"
+    ]
+  },
+  "role": "",
+  "rowId": 214,
+  "status": "Current member",
+  "website": null
+}

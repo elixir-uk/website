@@ -1,0 +1,30 @@
+{
+  "about": {},
+  "body": "<p>Good data management underpins reliable, reproducible, and <strong>FAIR </strong>(Findable, Accessible, Interoperable, Reusable) science. At ELIXIR-UK, we work to embed good data practices across the life sciences by supporting the people, standards, and tools that enable responsible data stewardship at every stage of the research lifecycle.</p>\n<p>Whether you’re a researcher or a data steward/manager, we support you in making research data more valuable and more reusable.</p>\n<p>Our work includes:</p>\n<ul>\n<li><strong>Supporting integration and alignment</strong> of national and European efforts, such as BioFAIR and the ELIXIR-wide best practices and communities.</li>\n<li><strong>Developing and customising DMP templates</strong> that align with UKRI and funder expectations, including machine-actionable formats via the Data Stewardship Wizard (DSW)</li>\n<li><strong>Providing community-led guidance and resources</strong> through contributions to RDMkit and the FAIR Cookbook</li>\n<li><strong>Championing the role of data stewards</strong> via initiatives like the Data Stewardship Fellowship and the ELIXIR RDM Community</li>\n</ul>\n\n<h2 id=\"the-rdm-services-we-support\"><strong>The RDM services we support</strong></h2>\n<p>We also offer visibility and support to RDM-related services as <a href=\"/services/\">UK Node services</a>.</p>\n<h2 id=\"get-involved\">Get involved</h2>\n<p>The best way to connect with the UK and European data management community is to join our informal monthly UK RDM Club. This open space is a great starting point for researchers, data stewards, data managers or any research technical professionals looking to:</p>\n<ul>\n<li>Share practices and challenges around data management</li>\n<li>Learn about national and ELIXIR-wide initiatives</li>\n<li>Explore opportunities to contribute to guidance, infrastructure or policy</li>\n</ul>\n<p>By participating in the RDM Club, you'll also find routes into the wider ELIXIR Research Data Management Community, where European collaboration shapes the future of FAIR data in life sciences.</p>\n<p></p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "Research Data Management",
+  "programme": "",
+  "related": {},
+  "rowId": 1,
+  "share": null,
+  "slug": "research-data-management",
+  "start": null,
+  "status": "",
+  "summary": "Good data management underpins reliable, reproducible, and FAIR (Findable, Accessible, Interoperable, Reusable) science. At ELIXIR-UK, efforts focus on embedding good data practices across life sciences by supporting peo",
+  "tags": [],
+  "website": ""
+}

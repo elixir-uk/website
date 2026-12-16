@@ -1,0 +1,25 @@
+{
+  "bio": "Dr Gault’s primary research interests are related to the development of novel computer vision methods for microscopy with applications in medicine, digital pathology, biological sciences, and environmental sciences.",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "richard-gault",
+  "institution": "Queen's University Belfast",
+  "institutionKind": "members",
+  "institutionSlug": "queens-university-belfast",
+  "leads": [],
+  "linkedin": "https://www.linkedin.com/in/richard-gault-7a0724276/",
+  "name": "Richard Gault",
+  "orcid": "https://orcid.org/0000-0001-6097-8981",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/BEW35BZG256VVcKvPwjP3GG370eR8DTj_fde09e526513cf94db4e52d24949d9461b6ae53fc8ab81f4237cf754eb0a4985.webp",
+  "picture": "richard-gault.webp",
+  "related": {
+    "members": [
+      "queens-university-belfast"
+    ]
+  },
+  "role": "",
+  "rowId": 228,
+  "status": "Current member",
+  "website": null
+}

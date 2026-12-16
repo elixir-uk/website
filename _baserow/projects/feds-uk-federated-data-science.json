@@ -1,0 +1,37 @@
+{
+  "about": {},
+  "body": "<p>MRC. Swansea: PI; Manchester: WP lead (RO-Crate). Source: COG form 2026; Census 2026.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2030-09-30",
+  "excerpt": "",
+  "funder": "MRC",
+  "funder_page": "",
+  "funders": [
+    "MRC"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "FEDS UK – Federated Data Science UK",
+  "programme": "",
+  "related": {
+    "members": [
+      "swansea-university",
+      "university-of-manchester"
+    ]
+  },
+  "rowId": 121,
+  "share": null,
+  "slug": "feds-uk-federated-data-science",
+  "start": "2025-10-01",
+  "status": "",
+  "summary": "MRC. Swansea: PI; Manchester: WP lead (RO-Crate). Source: COG form 2026; Census 2026.",
+  "tags": [],
+  "website": "https://research.manchester.ac.uk/en/projects/federated-data-science-uk/"
+}

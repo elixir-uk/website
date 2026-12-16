@@ -1,0 +1,25 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Prof",
+  "id": "david-simpson",
+  "institution": "Queen's University Belfast",
+  "institutionKind": "members",
+  "institutionSlug": "queens-university-belfast",
+  "leads": [],
+  "linkedin": null,
+  "name": "David Simpson",
+  "orcid": "https://orcid.org/0000-0003-0157-1211",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/VtWadLhREUrPXctpqEOia5D1a7GjvWhi_9976546c0267edeb4b82bff746849e2921e4aa0b5fab46082dea5c9cc53a12fa.webp",
+  "picture": "david-simpson.webp",
+  "related": {
+    "members": [
+      "queens-university-belfast"
+    ]
+  },
+  "role": "",
+  "rowId": 226,
+  "status": "Current member",
+  "website": null
+}

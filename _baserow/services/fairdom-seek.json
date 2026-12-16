@@ -1,0 +1,49 @@
+{
+  "about": {},
+  "body": "<p>FAIRDOM-SEEK is a sophisticated web-based cataloguing and commons platform to build “Thematic Hubs” for organising, managing and sharing the research outcomes of projects and collections of projects. It is explicitly designed as a Hybrid infrastructure to handle heterogeneous scientific research datasets, models and simulations, lab procedures, computational workflows, samples and all manner of research outcomes, stored in different and independent repositories yet preserving associations between them, along with information about the projects, people and organisations themselves. It enables projects to make their results FAIR (Findable, Accessible, Interoperable, Reusable).</p>\n<p>The FAIRDOM-SEEK platform is used by seven ELIXIR Nodes (UK, BE, DE, NO, NL, SI, FR) as well as many other organisations in the USA, South Africa, and Australia. Over 140+ independent project Hubs using the SEEK have been established, including Leipzig Health Atlas, Liver Systems Medicine, CESGO research sharing platform, and IBISBAHub for the EU IBISBA Industrial Biotechnology Research Infrastructure.</p>\n<p>The FAIRDOM-SEEK is managed by a FAIRDOM consortium of ELIXIR Nodes (UK, BE, DE, NO, NL) and Stellenbosch University, SA. ELIXIR Germany hosts the public Hub FAIRDOMHub.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-fairdom-seek@1000x.png",
+  "name": "FAIRDOM-SEEK",
+  "programme": "",
+  "related": {
+    "activities": [
+      "interoperability-platform"
+    ],
+    "members": [
+      "university-of-manchester"
+    ],
+    "news": [
+      "ismb-eccb-elixir-uk",
+      "elixir-uk-rdm-infrastructure-cordi-base4nfdi-2025"
+    ],
+    "projects": [
+      "increasing-plant-data-findability",
+      "elixir-converge",
+      "eosc-life",
+      "agroserv"
+    ]
+  },
+  "rowId": 14,
+  "share": null,
+  "slug": "fairdom-seek",
+  "start": "2019-01-01",
+  "status": "Selected",
+  "summary": "FAIRDOM-SEEK is a sophisticated web-based cataloguing and commons platform to build “Thematic Hubs” for organising, managing and sharing the research outcomes of projects and collections of projects. It is explicitly des",
+  "tags": [
+    "Selected"
+  ],
+  "website": "https://seek4science.org/"
+}

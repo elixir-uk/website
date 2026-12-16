@@ -1,0 +1,58 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "philippe-rocca-serra",
+  "institution": "University of Oxford",
+  "institutionKind": "members",
+  "institutionSlug": "university-oxford",
+  "leads": [],
+  "linkedin": null,
+  "name": "Philippe Rocca-Serra",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/EVqu9LvmRKNEHy3SfTJyvvAvl09yoZD7_36ef68f0334c6338b071aeb6375b1a1a859cc520dd2e8d4fab167e01ebd6ad68.webp",
+  "picture": "philippe-rocca-serra.webp",
+  "related": {
+    "activities": [
+      "data-platform",
+      "interoperability-platform",
+      "metabolomics-community",
+      "plant-sciences-community",
+      "toxicology-community",
+      "machine-learning-focus-group"
+    ],
+    "events": [
+      "elixir-uk-health-data-workshop"
+    ],
+    "members": [
+      "university-oxford"
+    ],
+    "news": [
+      "advancing-research-practices-ostrails-project-towards-open-science",
+      "uk-node-at-ahm-2024-uppsala",
+      "efpia-playbook-fair-cookbook",
+      "supporting-uk-led-projects-at-biohackathon-europe-2024"
+    ],
+    "projects": [
+      "integrating-the-toxicology-community-into-elixir",
+      "2022-eip2",
+      "increasing-plant-data-findability",
+      "fluxomics-workflows",
+      "expanding-galaxy",
+      "data-validation-2018",
+      "alignment-of-the-interoperability-platform-fair-service-architecture-framework-with-the-data-platform-communities-and-elixir-projects",
+      "2024-technology-data",
+      "2024-technology-interoperability",
+      "biofair-fairpath"
+    ],
+    "services": [
+      "fairsharing",
+      "fair-cookbook"
+    ]
+  },
+  "role": "",
+  "rowId": 86,
+  "status": "Current member",
+  "website": null
+}

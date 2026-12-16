@@ -1,0 +1,63 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 308945.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2025-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2024.svg",
+  "name": "DATAREX – Data Management for Research in ELIXIR",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "activities": [
+      "rdm-community"
+    ],
+    "members": [
+      "cardiff-university",
+      "earlham-institute",
+      "university-of-bradford",
+      "university-of-cambridge",
+      "university-of-manchester",
+      "university-oxford"
+    ],
+    "news": [
+      "new-resources-for-sustainable-rdm-services"
+    ],
+    "people": [
+      "alexia-cardona",
+      "allyson-lister",
+      "krzysztof-poterlowicz",
+      "munazah-andrabi",
+      "nick-juty",
+      "robert-andrews",
+      "saskia-lawson-tovey",
+      "susanna-assunta-sansone",
+      "xenia-perez-sitja"
+    ],
+    "services": [
+      "tess",
+      "fair-cookbook",
+      "rdmkit"
+    ]
+  },
+  "rowId": 7,
+  "share": 39863.0,
+  "slug": "datarex",
+  "start": "2024-02-02",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/datarex"
+}

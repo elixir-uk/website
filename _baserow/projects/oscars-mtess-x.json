@@ -1,0 +1,39 @@
+{
+  "about": {},
+  "body": "<p>OSCARS cascade funding (grant 101129751). PI: Carole Goble, University of Manchester. Source: COG form 2026; Census 2026.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2026-09-30",
+  "excerpt": "",
+  "funder": "EOSC (cascade funding)",
+  "funder_page": "",
+  "funders": [
+    "EOSC (cascade funding)"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "OSCARS: mTeSS-X",
+  "programme": "Horizon Europe",
+  "related": {
+    "members": [
+      "university-of-manchester"
+    ],
+    "people": [
+      "carole-goble"
+    ]
+  },
+  "rowId": 116,
+  "share": null,
+  "slug": "oscars-mtess-x",
+  "start": "2024-10-01",
+  "status": "",
+  "summary": "OSCARS cascade funding (grant 101129751). PI: Carole Goble, University of Manchester. Source: COG form 2026; Census 2026.",
+  "tags": [],
+  "website": "https://elixirtess.github.io/mTeSS-X/"
+}

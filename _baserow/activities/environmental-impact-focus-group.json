@@ -1,0 +1,44 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/04/icon-focus-group-environmental-impact.svg",
+  "name": "Environmental Impact Focus Group",
+  "programme": "",
+  "related": {
+    "collaborations": [
+      "barcelona-supercomputing-center"
+    ],
+    "members": [
+      "earlham-institute"
+    ],
+    "people": [
+      "eva-alloza",
+      "nicola-soranzo"
+    ]
+  },
+  "rowId": 38,
+  "share": null,
+  "slug": "environmental-impact-focus-group",
+  "start": null,
+  "status": "Past",
+  "summary": "",
+  "tags": [
+    "ELIXIR Europe",
+    "Focus Group"
+  ],
+  "website": "https://elixir-europe.org/focus-groups/environmental-impact"
+}

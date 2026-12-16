@@ -1,0 +1,67 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-ucl.svg",
+  "name": "University College London",
+  "programme": "",
+  "related": {
+    "events": [
+      "fair-data-accelerator-pilot-addressing-social-and-cultural-barriers-to-data-sharing",
+      "elevenses-and-data-love-stories"
+    ],
+    "news": [
+      "supporting-uk-led-projects-at-biohackathon-europe-2024",
+      "2025-all-hands-greece",
+      "a-day-in-the-life-of-a-ucl-research-data-steward",
+      "strengthening-career-pathways-for-data-stewards-through-casdar",
+      "fair-in-action-bridge-building-the-practical-tools-rdm-professionals-need"
+    ],
+    "people": [
+      "christine-orengo",
+      "franca-fraternali",
+      "manuel-lera-ramirez",
+      "nick-owen",
+      "toryn-poolman"
+    ],
+    "projects": [
+      "2023-mlstandards",
+      "2022-apicuron",
+      "building-pdbe-kb-chart",
+      "3d-bioinfo-community",
+      "expanding-galaxy",
+      "increasing-interoperability-protein-resources",
+      "fair-in-action-bridge",
+      "blue-remediomics",
+      "biofair-neuroscience-ai-pipelines",
+      "pdbe-kb-annotation-workflows",
+      "galaxy-community-study"
+    ],
+    "services": [
+      "cath",
+      "pombase",
+      "brepertoire"
+    ]
+  },
+  "rowId": 16,
+  "share": null,
+  "slug": "university-college-london",
+  "start": "2017-01-02",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "http://www.ucl.ac.uk/"
+}

@@ -1,0 +1,49 @@
+{
+  "bio": "Dr Eva Caamano Gutierrez co-directs the Computational Biology Facility at the University of Liverpool. With over eight years of experience in data science and five years leading a team of data scientists and research software engineers, she manages a complex portfolio of innovative research projects. She is skilled in engaging stakeholders across academic, clinical, and industrial sectors to drive multidisciplinary research and development opportunities. These efforts have led to significant scientific and impactful outputs, including the development of professional courses that train hundreds of delegates per year in data analysis and programming. Dr Caamano Gutierrez is committed to EDIW and leads regional initiatives to support women in data science and promote access to education for disadvantaged groups. Originally from Spain, she holds a degree in Biotechnology and completed an MSc and PhD in Systems Biology at the University of Warwick.",
+  "email": null,
+  "governance": [
+    "Management Committee"
+  ],
+  "honorific": "Dr",
+  "id": "eva-caamano-gutierrez",
+  "institution": "University of Liverpool",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-liverpool",
+  "leads": [
+    "uk-rdm-club",
+    "bioinfocoreleaders"
+  ],
+  "linkedin": null,
+  "name": "Eva Caamaño Gutiérrez",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/mOvz5tAWckyvNg5NXGyMFQi8BEwgMhZX_5357b91da412f619c2abf73aaefc0a8cbaaa5ed33a6a4cc0801b2d88200e9008.jpeg",
+  "picture": "eva-caamano-gutierrez.jpeg",
+  "related": {
+    "activities": [
+      "uk-rdm-club",
+      "rdm-community",
+      "bioinfocoreleaders"
+    ],
+    "events": [
+      "elevenses-and-data-horror-stories",
+      "three-stories-many-lessons",
+      "elixir-uk-all-hands-2025",
+      "elixir-uk-all-hands-2026"
+    ],
+    "members": [
+      "university-of-liverpool"
+    ],
+    "news": [
+      "elixir-uk-all-hands-2025-ai-data-and-community-at-the-university-of-exeter",
+      "community-insights-on-ai-all-hands-2025",
+      "fair-in-action-bridge-building-the-practical-tools-rdm-professionals-need"
+    ],
+    "projects": [
+      "fair-in-action-bridge"
+    ]
+  },
+  "role": "",
+  "rowId": 33,
+  "status": "Current member",
+  "website": "https://www.liverpool.ac.uk/people/eva-caamano-gutierrez"
+}

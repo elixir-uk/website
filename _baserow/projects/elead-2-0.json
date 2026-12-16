@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 211870.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2027-06-30",
+  "excerpt": "ELIXIR leadership development programme (ELEAD 2.0).",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "ELEAD 2.0: ELIXIR’s LEadership And Diversity mentoring programme",
+  "programme": "ELIXIR Scientific Programme 2024-2028",
+  "related": {
+    "members": [
+      "earlham-institute"
+    ]
+  },
+  "rowId": 94,
+  "share": 27900.0,
+  "slug": "elead-2-0",
+  "start": "2025-01-01",
+  "status": "",
+  "summary": "ELIXIR leadership development programme (ELEAD 2.0).",
+  "tags": [],
+  "website": "https://elixir-europe.org/how-we-work/scientific-programme/people/elead2"
+}

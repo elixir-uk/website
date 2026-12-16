@@ -1,0 +1,37 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 365250.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2026-12-31",
+  "excerpt": "PeoplePulse project (people/skills; ELITMa module).",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "PeoplePulse",
+  "programme": "ELIXIR Scientific Programme 2024-2028",
+  "related": {
+    "members": [
+      "earlham-institute",
+      "university-of-bradford"
+    ]
+  },
+  "rowId": 95,
+  "share": 40450.0,
+  "slug": "peoplepulse",
+  "start": "2024-07-01",
+  "status": "",
+  "summary": "PeoplePulse project (people/skills; ELITMa module).",
+  "tags": [],
+  "website": "https://elixir-europe.org/how-we-work/scientific-programme/people/peoplepulse"
+}

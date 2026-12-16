@@ -1,0 +1,37 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/logo-university-of-leeds.svg",
+  "name": "University of Leeds",
+  "programme": "",
+  "related": {
+    "events": [
+      "dm-for-peatland-research-and-monitoring"
+    ],
+    "people": [
+      "gabriela-lopez-gonzalez"
+    ]
+  },
+  "rowId": 21,
+  "share": null,
+  "slug": "university-of-leeds",
+  "start": null,
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": ""
+}

@@ -1,0 +1,44 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "marisa-loach",
+  "institution": "The Open University",
+  "institutionKind": "members",
+  "institutionSlug": "the-open-university",
+  "leads": [],
+  "linkedin": "https://www.linkedin.com/in/marisa-loach-624087380/",
+  "name": "Marisa Loach",
+  "orcid": "https://orcid.org/0000-0001-6979-6930",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/hLty0RFci43Yc9zsoKQQS1EZIusE5vjT_881548348d6b3c3dbc158f9ed15f13d35172e4d1750c4c33d47ea7a2a894d466.jpeg",
+  "picture": "marisa-loach.jpeg",
+  "related": {
+    "activities": [
+      "galaxy-community"
+    ],
+    "collaborations": [
+      "biofair"
+    ],
+    "events": [
+      "galaxy-training-academy-large-scale-online-training"
+    ],
+    "members": [
+      "the-open-university"
+    ],
+    "news": [
+      "elixir-uk-members-selected-for-the-biofair-fellowship"
+    ],
+    "projects": [
+      "biofair-bioconductor-galaxy-nf-core"
+    ],
+    "services": [
+      "gtn",
+      "galaxy"
+    ]
+  },
+  "role": "BioFAIR Fellow",
+  "rowId": 68,
+  "status": "Current member",
+  "website": null
+}

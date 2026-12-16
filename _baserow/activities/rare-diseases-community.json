@@ -1,0 +1,37 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Creating a federated infrastructure to discover, access and analyse different rare disease repositories across Europe.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-community-rare-diseases.svg",
+  "name": "Rare Diseases Community",
+  "programme": "",
+  "related": {
+    "members": [
+      "qmul"
+    ]
+  },
+  "rowId": 35,
+  "share": null,
+  "slug": "rare-diseases-community",
+  "start": null,
+  "status": "Active",
+  "summary": "Creating a federated infrastructure to discover, access and analyse different rare disease repositories across Europe.",
+  "tags": [
+    "Community",
+    "ELIXIR Europe"
+  ],
+  "website": "https://elixir-europe.org/communities/rare-diseases"
+}

@@ -1,0 +1,44 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-university-of-exeter.svg",
+  "name": "University of Exeter",
+  "programme": "",
+  "related": {
+    "events": [
+      "elixir-uk-all-hands-2025"
+    ],
+    "news": [
+      "the-university-of-exter-joins-elixir-uk",
+      "elixir-uk-members-selected-for-the-biofair-fellowship",
+      "community-insights-on-ai-all-hands-2025"
+    ],
+    "people": [
+      "craig-willis",
+      "david-studholme",
+      "jamie-harrison"
+    ]
+  },
+  "rowId": 23,
+  "share": null,
+  "slug": "university-of-exeter",
+  "start": "2022-01-03",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.exeter.ac.uk/"
+}

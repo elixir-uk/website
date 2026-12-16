@@ -1,0 +1,37 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 189137.5,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2026-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "Leveraging federated learning and RO-Crates for human genomic data analysis and provenance tracking",
+  "programme": "ELIXIR Scientific Programme 2024-2028",
+  "related": {
+    "members": [
+      "university-of-manchester",
+      "university-of-nottingham"
+    ]
+  },
+  "rowId": 164,
+  "share": 43825.0,
+  "slug": "federated-learning-ro-crates-genomics",
+  "start": "2025-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/how-we-work/scientific-programme/science/hdtr/genomic-data"
+}

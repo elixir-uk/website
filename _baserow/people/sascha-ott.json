@@ -1,0 +1,36 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Prof",
+  "id": "sascha-ott",
+  "institution": "University of Warwick",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-warwick",
+  "leads": [
+    "bioinfocoreleaders"
+  ],
+  "linkedin": null,
+  "name": "Sascha Ott",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/9xOiVm9f8AoUdmmdujnJBsXiB5w59dDv_01244a73589903f308940201c903ad114aeddfd0509d5ca824587f716f83b8aa.webp",
+  "picture": "sascha-ott.webp",
+  "related": {
+    "activities": [
+      "data-platform",
+      "bioinfocoreleaders"
+    ],
+    "members": [
+      "university-of-warwick"
+    ],
+    "news": [
+      "university-of-warwick-joins"
+    ]
+  },
+  "role": "",
+  "rowId": 98,
+  "status": "Current member",
+  "website": "https://warwick.ac.uk/fac/cross_fac/zeeman_institute/staffv2/sascha_ott/"
+}

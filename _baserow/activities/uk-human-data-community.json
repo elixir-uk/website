@@ -1,0 +1,85 @@
+{
+  "about": {},
+  "body": "<p>Connecting UK human data research infrastructure</p>\n<p>Launched in 2023, the <strong>Human Data and Tech Club</strong> connects the UK human data research infrastructure and technology communities with ELIXIR and other European initiatives. It enables shared solutions, open science and impactful collaboration in health and human data research.</p>\n<p>This community, jointly convened by ELIXIR-UK and HDR UK, provides a space for connection and exchange on human and health data research infrastructure and technology in the UK and remains <strong>open to all</strong>.</p>\n<p>It brings together <strong>ELIXIR-UK</strong>’s experience in life science data infrastructure with perspectives from <strong>HDR UK</strong> and <strong>DARE UK</strong>’s health and human data research community and technical innovation.</p>\n<h3 id=\"what-to-expect\">What to expect</h3>\n<div class=\"acc-group\">\n<details class=\"acc\"><summary>Discover tools, services and infrastructure</summary><div class=\"acc__body\">\n<p>Learn about UK and European human data tools, platforms and services that support secure, FAIR and responsible research — including resources developed through ELIXIR, HDR UK and related initiatives.</p>\n</div></details>\n<details class=\"acc\"><summary>Connect UK work to European initiatives and beyond</summary><div class=\"acc__body\">\n<p>Hear about ongoing European human data activities and infrastructure through ELIXIR, and explore how UK teams can engage, contribute or align with work happening beyond the UK.</p>\n</div></details>\n<details class=\"acc\"><summary>Share practice and build connections</summary><div class=\"acc__body\">\n<p>Meet others working with human data across research, infrastructure and technology roles. Exchange ideas, compare approaches and discuss shared challenges in a trusted, informal setting.</p>\n</div></details>\n<details class=\"acc\"><summary>Influence open and interoperable development</summary><div class=\"acc__body\">\n<p>Provide input into human data technology development, helping to shape open practices, standards and interoperable solutions that support the wider research ecosystem.</p>\n</div></details>\n<details class=\"acc\"><summary>Contribute to projects and funding opportunities</summary><div class=\"acc__body\">\n<p>Identify opportunities to contribute to HDR UK, ELIXIR and European ongoing projects and new grant applications in the context of this community – including chances to shape ideas early and connect with potential collaborators.</p>\n</div></details>\n</div>\n<h3 id=\"who-is-this-for\">Who is this for</h3>\n<p>This community is for anyone interested in human data in the life sciences at all career stages, whether within ELIXIR-UK or outside. This includes, but is not limited to:</p>\n<ul>\n<li>Technical staff (e.g. data stewards, data custodians, bioinformaticians, software engineers)</li>\n<li>Methodologists (e.g. statisticians, epidemiologists)</li>\n<li>Students of human data subjects in the life sciences</li>\n<li>Researchers</li>\n<li>Trainers and educators</li>\n<li>Health professionals (e.g. clinicians, nurses, allied health professionals)</li>\n<li>Research support teams</li>\n</ul>",
+  "budget": null,
+  "contact": "human-data-coordination@elixiruknode.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Join the UK human data and tech club connecting research infrastructure, technology and health data communities across ELIXIR and HDR UK.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "https://subscribepage.io/bt5F3q",
+  "leads": [
+    "saskia-lawson-tovey",
+    "tim-beck",
+    "wendi-bacon"
+  ],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-uk-uk-human-community.svg",
+  "name": "UK Human Data and Tech Club",
+  "programme": "",
+  "related": {
+    "events": [
+      "exploring-wes-and-weskit-implementation",
+      "bbsrc-and-mrc-funders-perspectives",
+      "ga4gh-task-execution-service-tes-standard-within-tres",
+      "kick-off-overview-of-elixir-human-data-communities",
+      "dome-recommendations-for-machine-learning",
+      "discover-the-human-data-elixir-europe-programme",
+      "three-stories-many-lessons",
+      "transforming-clinical-text-into-research-ready-data",
+      "uk-hdc-summer-drop-in-august-2025",
+      "human-data-community-2026-priorities-priorities",
+      "showcase-feedback-session-hdr-gateway-safe-people-registry-cohort-discovery",
+      "from-data-silos-to-a-federated-cancer-data-network",
+      "federation-for-a-sustainable-health-data-ecosystem",
+      "ahm-lyon-debrief-health-data-takes-the-stage",
+      "sensitive-data-research-satre-and-sacro"
+    ],
+    "members": [
+      "earlham-institute",
+      "hdr-uk",
+      "qmul",
+      "swansea-university",
+      "university-of-dundee",
+      "university-of-leicester",
+      "university-of-manchester",
+      "university-of-nottingham",
+      "university-of-warwick",
+      "university-oxford"
+    ],
+    "news": [
+      "checking-the-paperwork-safe-people-registry",
+      "uk-human-and-health-data-communities-merge-hdr-uk"
+    ],
+    "people": [
+      "anthony-brookes",
+      "michael-barnes",
+      "nicola-soranzo",
+      "peter-harrison",
+      "saskia-lawson-tovey",
+      "simon-thompson",
+      "tim-beck",
+      "wendi-bacon",
+      "xenia-perez-sitja"
+    ],
+    "services": [
+      "health-data-research-gateway"
+    ]
+  },
+  "rowId": 8,
+  "share": null,
+  "slug": "uk-human-data-community",
+  "start": null,
+  "status": "Active",
+  "summary": "Join the UK human data and tech club connecting research infrastructure, technology and health data communities across ELIXIR and HDR UK.",
+  "tags": [
+    "Club",
+    "ELIXIR-UK"
+  ],
+  "website": ""
+}

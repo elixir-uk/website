@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "<p>Cascade funding from EOSC Gravity (HORIZON-INFRA-2024-EOSC-01-02, grant 101188045). Training registry for EOSC nodes and science clusters. Manchester: PI. Source: COG form 2026; Census 2026.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2027-12-31",
+  "excerpt": "",
+  "funder": "EOSC (cascade funding)",
+  "funder_page": "",
+  "funders": [
+    "EOSC (cascade funding)"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "EOSC Gravity: TeSSHub4EOSC",
+  "programme": "Horizon Europe",
+  "related": {
+    "members": [
+      "university-of-manchester"
+    ]
+  },
+  "rowId": 120,
+  "share": null,
+  "slug": "eosc-gravity-tesshub4eosc",
+  "start": "2025-06-01",
+  "status": "",
+  "summary": "Cascade funding from EOSC Gravity (HORIZON-INFRA-2024-EOSC-01-02, grant 101188045). Training registry for EOSC nodes and science clusters. Manchester: PI. Source: COG form 2026; Census 2026.",
+  "tags": [],
+  "website": "https://eosc.eu/horizon-europe-projects/eosc-gravity"
+}

@@ -1,0 +1,70 @@
+{
+  "bio": "FAIRsharing Community & Curation Coordinator at University of Oxford with background in data standardisation, ontologies, and semantic data integration.",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "allyson-lister",
+  "institution": "University of Oxford",
+  "institutionKind": "members",
+  "institutionSlug": "university-oxford",
+  "leads": [
+    "uk-rdm-club",
+    "interoperability-platform",
+    "rda-activities-focus-group"
+  ],
+  "linkedin": null,
+  "name": "Allyson Lister",
+  "orcid": "https://orcid.org/0000-0002-7702-4495",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/mKQMwzVFNxu2VWXWNlwmRVcZHmOoSwhI_ebdceea6d9d3ee74cc49674a26ee98a841177ce6068836a8367374ac61379147.webp",
+  "picture": "allyson-lister.webp",
+  "related": {
+    "activities": [
+      "uk-rdm-club",
+      "data-platform",
+      "interoperability-platform",
+      "microbial-biotechnology-community",
+      "rdm-community",
+      "biodiversity-community",
+      "toxicology-community",
+      "machine-learning-focus-group",
+      "rda-activities-focus-group"
+    ],
+    "events": [
+      "fairsharing-enabling-fair",
+      "elevenses-and-data-horror-stories",
+      "fairsharing-and-ostrail",
+      "showcasing-example-data-management-plans-with-data-stewardship-wizard"
+    ],
+    "members": [
+      "university-oxford"
+    ],
+    "news": [
+      "fairsharing-launch-a-new-educational-infographics-database",
+      "advancing-research-practices-ostrails-project-towards-open-science",
+      "top-6-data-attributes-for-policymakers",
+      "uk-node-at-ahm-2024-uppsala",
+      "manchester-hosts-two-elixir-annual-meetings-on-interoperability-and-tools",
+      "joining-up-the-research-data-management-dots",
+      "celebrating-international-womens-day",
+      "biohackathon-europe-2025",
+      "fair-in-action-bridge-building-the-practical-tools-rdm-professionals-need"
+    ],
+    "projects": [
+      "datarex",
+      "2022-eip2",
+      "biodiversity-network",
+      "elixir-uk-dash",
+      "alignment-of-the-interoperability-platform-fair-service-architecture-framework-with-the-data-platform-communities-and-elixir-projects",
+      "2024-technology-data",
+      "2024-technology-interoperability",
+      "fair-in-action-bridge"
+    ],
+    "services": [
+      "fairsharing"
+    ]
+  },
+  "role": "",
+  "rowId": 10,
+  "status": "Current member",
+  "website": null
+}

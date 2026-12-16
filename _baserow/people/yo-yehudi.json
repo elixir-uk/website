@@ -1,0 +1,35 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Dr",
+  "id": "yo-yehudi",
+  "institution": "Open Life Sciences (OLS)",
+  "institutionKind": "members",
+  "institutionSlug": "open-life-science",
+  "leads": [],
+  "linkedin": null,
+  "name": "Yo Yehudi",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/QvBzXAzgrvJ2ynTWZfCNjgNlcNEjmgmX_b3bf8dfc7d2e5a34ba248a2ef091ade0e0e9c06742abcb788d980057bdee3192.webp",
+  "picture": "yo-yehudi.webp",
+  "related": {
+    "events": [
+      "elixir-uk-all-hands-2024"
+    ],
+    "members": [
+      "open-life-science"
+    ],
+    "news": [
+      "open-life-science-joins-elixir-uk",
+      "uk-node-at-ahm-2024-uppsala",
+      "elixir-uk-all-hands-2024-a-celebration-of-collaboration-and-innovation"
+    ]
+  },
+  "role": "",
+  "rowId": 118,
+  "status": "Current member",
+  "website": null
+}

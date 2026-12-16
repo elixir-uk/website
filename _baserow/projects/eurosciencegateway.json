@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "<p>Horizon Europe, grant 101057388. Manchester: WP lead (WorkflowHub, RO-Crate). Source: COG form 2026; Census 2026.</p>",
+  "budget": 3531125.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2025-08-31",
+  "excerpt": "",
+  "funder": "European Commission",
+  "funder_page": "https://cordis.europa.eu/project/id/101057388",
+  "funders": [
+    "European Commission"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "EuroScienceGateway",
+  "programme": "Horizon Europe",
+  "related": {
+    "members": [
+      "university-of-manchester"
+    ]
+  },
+  "rowId": 104,
+  "share": null,
+  "slug": "eurosciencegateway",
+  "start": "2022-09-01",
+  "status": "",
+  "summary": "Horizon Europe, grant 101057388. Manchester: WP lead (WorkflowHub, RO-Crate). Source: COG form 2026; Census 2026.",
+  "tags": [],
+  "website": ""
+}

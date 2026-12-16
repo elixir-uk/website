@@ -1,0 +1,61 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Dr",
+  "id": "wendi-bacon",
+  "institution": "HDR UK",
+  "institutionKind": "members",
+  "institutionSlug": "hdr-uk",
+  "leads": [
+    "uk-human-data-community",
+    "galaxy-community"
+  ],
+  "linkedin": null,
+  "name": "Wendi Bacon",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/HtaZbz3Z42G8ZR3hcrbdD7STnvtyVqwk_439fed3ef78942f01fb87ca2c77b19d84168bd913a1a6d715da49e31ff1f731c.webp",
+  "picture": "wendi-bacon.webp",
+  "related": {
+    "activities": [
+      "uk-human-data-community",
+      "federated-human-data-community"
+    ],
+    "events": [
+      "fair-single-cell-analysis",
+      "elixir-uk-all-hands-2024",
+      "designing-effective-surveys-for-training-evaluation",
+      "elixir-uk-all-hands-2025",
+      "showcase-feedback-session-hdr-gateway-safe-people-registry-cohort-discovery",
+      "ahm-lyon-debrief-health-data-takes-the-stage"
+    ],
+    "members": [
+      "hdr-uk"
+    ],
+    "news": [
+      "uk-node-at-ahm-2024-uppsala",
+      "2024-galaxy-community-conference",
+      "supporting-uk-led-projects-at-biohackathon-europe-2024",
+      "innovation-in-action-first-hackathon",
+      "celebrating-international-womens-day",
+      "bioinformatics-projects-learning-pathway-for-students",
+      "2025-all-hands-greece",
+      "ismb-eccb-elixir-uk",
+      "checking-the-paperwork-safe-people-registry",
+      "measuring-progress-on-gender-balance-in-elixir-leadership",
+      "uk-human-and-health-data-communities-merge-hdr-uk"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ],
+    "services": [
+      "health-data-research-gateway"
+    ]
+  },
+  "role": "",
+  "rowId": 116,
+  "status": "Current member",
+  "website": null
+}

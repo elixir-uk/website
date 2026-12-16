@@ -1,0 +1,33 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "richard-stark",
+  "institution": "University of Warwick",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-warwick",
+  "leads": [],
+  "linkedin": null,
+  "name": "Richard Stark",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/DsLDwTzzuSh6dRwm8740NGzSHghuA8hG_573558e53c4070b2e5869b6b8fc2361803f0b00cd09d906645cd379aee3396ff.webp",
+  "picture": "richard-stark.webp",
+  "related": {
+    "activities": [
+      "data-platform",
+      "rdm-community",
+      "bioinfocoreleaders"
+    ],
+    "members": [
+      "university-of-warwick"
+    ],
+    "services": [
+      "enterobase"
+    ]
+  },
+  "role": "",
+  "rowId": 221,
+  "status": "Current member",
+  "website": null
+}

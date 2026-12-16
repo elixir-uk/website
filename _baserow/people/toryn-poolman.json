@@ -1,0 +1,28 @@
+{
+  "bio": "Teaching fellow at UCL in Structural and Molecular Biology. Interested in next-generation sequencing, mass spectrometry, and data science for education using R.",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "toryn-poolman",
+  "institution": "University College London",
+  "institutionKind": "members",
+  "institutionSlug": "university-college-london",
+  "leads": [],
+  "linkedin": null,
+  "name": "Toryn Poolman",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/aTVsBw8LyQ4qPbExQXVVL0yjq8pV45WY_8b0b9109ec327aeb9850f754397737ef64ce5ba6ee4f5f88081c99a1902dacda.webp",
+  "picture": "toryn-poolman.webp",
+  "related": {
+    "members": [
+      "university-college-london"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "2022 ELIXIR-UK Fellow",
+  "rowId": 111,
+  "status": "Current member",
+  "website": null
+}

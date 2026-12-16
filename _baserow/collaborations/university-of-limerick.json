@@ -1,0 +1,34 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "University of Limerick",
+  "programme": "",
+  "related": {
+    "news": [
+      "community-insights-on-ai-all-hands-2025"
+    ]
+  },
+  "rowId": 8,
+  "share": null,
+  "slug": "university-of-limerick",
+  "start": null,
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": ""
+}

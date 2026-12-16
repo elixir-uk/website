@@ -1,0 +1,43 @@
+{
+  "about": {},
+  "body": "<div>NERC Environmental Omics Facility (NEOF) provides year-round bespoke training to researchers who undertake the laboratory and/or analytical components of their project under their supervision at the Visitor Facility (VF) located in the Molecular Ecology Laboratory at the University of Sheffield.</div>\n<div></div>\n<div>They support PhD students, research fellows, PDRAs and research technicians, who are working within the NERC remit. But cannot support Masters or undergraduate students.</div>\n<div></div>\n<div>\n\nNEOF provides training courses to support a range of capabilities including, for example, genome assembly, metabarcoding, population genomics and RNA sequencing. They aim to support the training that is in most demand from the research community.\n\n</div>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-neof@1000x.png",
+  "name": "NERC Environmental Omics Facility",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-liverpool"
+    ],
+    "news": [
+      "elixir-uk-announces-seven-new-services"
+    ],
+    "people": [
+      "matthew-gemmell"
+    ]
+  },
+  "rowId": 26,
+  "share": null,
+  "slug": "neof",
+  "start": "2021-01-01",
+  "status": "Selected",
+  "summary": "NERC Environmental Omics Facility (NEOF) provides year-round bespoke training to researchers who undertake the laboratory and/or analytical components of their project under their supervision at the Visitor Facility (VF)",
+  "tags": [
+    "Selected",
+    "Training"
+  ],
+  "website": "https://neof.org.uk/training/"
+}

@@ -1,0 +1,28 @@
+{
+  "bio": "Research Bioinformatician at University of Manchester providing bioinformatics support and managing expertise services for NGS and multi-omics analysis.",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "lijing-lin",
+  "institution": "University of Manchester",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-manchester",
+  "leads": [],
+  "linkedin": null,
+  "name": "Lijing Lin",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/lii8zmfRboANfNXxHW84WD09hTPjSTeG_baef4cd106d1b5e4ab008c22d8741a5672caef51ec7e4eafcef655e9b8d65d2e.webp",
+  "picture": "lijing-lin.webp",
+  "related": {
+    "members": [
+      "university-of-manchester"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "2022 ELIXIR-UK Fellow",
+  "rowId": 62,
+  "status": "Current member",
+  "website": null
+}

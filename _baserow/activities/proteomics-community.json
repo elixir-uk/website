@@ -1,0 +1,37 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "proteomics-coleads@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Developing and maintaining sustainable proteomics tools and data resources, and making the resources FAIR – Findable, Accessible, Interoperable and Reusable.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-community-proteomics.svg",
+  "name": "Proteomics Community",
+  "programme": "",
+  "related": {
+    "members": [
+      "qmul"
+    ]
+  },
+  "rowId": 34,
+  "share": null,
+  "slug": "proteomics-community",
+  "start": null,
+  "status": "Active",
+  "summary": "Developing and maintaining sustainable proteomics tools and data resources, and making the resources FAIR – Findable, Accessible, Interoperable and Reusable.",
+  "tags": [
+    "Community",
+    "ELIXIR Europe"
+  ],
+  "website": "https://elixir-europe.org/communities/proteomics"
+}

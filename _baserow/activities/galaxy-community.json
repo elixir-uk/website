@@ -1,0 +1,79 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "galaxy-coleads@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Facilitating data import into Galaxy instances, helping develop and share Galaxy tools and workflows and increasing the provision of Galaxy training.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [
+    "nicola-soranzo",
+    "wendi-bacon"
+  ],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-community-galaxy_1.svg",
+  "name": "Galaxy Community",
+  "programme": "",
+  "related": {
+    "collaborations": [
+      "biofair"
+    ],
+    "members": [
+      "earlham-institute",
+      "hdr-uk",
+      "the-open-university",
+      "university-of-birmingham",
+      "university-of-bradford",
+      "university-of-dundee"
+    ],
+    "news": [
+      "elixir-open-collaborative-infrastructure-to-tackle-public-health-emergencies",
+      "elixir-uk-2020-highlights",
+      "elixir-uk-fosters-collaboration-at-our-second-hackathon",
+      "galaxy-cog-uk-covid-19",
+      "galaxy-supports-exporting-structured-data-like-ro-crate",
+      "elixir-uk-dash-fellow-launches-new-fair-data-management-training",
+      "elixir-steers-launches-uk-node-bolsters-green-strategies-workflows-and-training",
+      "2024-galaxy-community-conference",
+      "bioinformatics-projects-learning-pathway-for-students"
+    ],
+    "people": [
+      "kasia-kamieniecka",
+      "khaled-jumah",
+      "krzysztof-poterlowicz",
+      "marisa-loach",
+      "nicola-soranzo",
+      "ralf-weber"
+    ],
+    "projects": [
+      "strengthen-data-management-galaxy",
+      "expanding-galaxy",
+      "data-validation-2018",
+      "cwl-2018",
+      "elixir-integration-user-perspective",
+      "2024-technology-tools"
+    ],
+    "services": [
+      "galaxy"
+    ]
+  },
+  "rowId": 16,
+  "share": null,
+  "slug": "galaxy-community",
+  "start": null,
+  "status": "Active",
+  "summary": "Facilitating data import into Galaxy instances, helping develop and share Galaxy tools and workflows and increasing the provision of Galaxy training.",
+  "tags": [
+    "Community",
+    "ELIXIR Europe",
+    "Leading"
+  ],
+  "website": "https://elixir-europe.org/communities/galaxy"
+}

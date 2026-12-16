@@ -1,0 +1,30 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "hesam-holegar",
+  "institution": "Rothamsted Research",
+  "institutionKind": "members",
+  "institutionSlug": "rothamsted-research",
+  "leads": [],
+  "linkedin": "https://www.linkedin.com/in/holegar/",
+  "name": "Sam Holegar",
+  "orcid": "https://orcid.org/0009-0003-0871-3195",
+  "photo": null,
+  "related": {
+    "members": [
+      "rothamsted-research"
+    ],
+    "projects": [
+      "e-pan-enhancing-pan-genome-analysis-in-plants"
+    ],
+    "services": [
+      "knetminer"
+    ]
+  },
+  "role": "",
+  "rowId": 45,
+  "status": "Current member",
+  "website": null
+}

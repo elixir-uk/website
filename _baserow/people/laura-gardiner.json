@@ -1,0 +1,26 @@
+{
+  "bio": "Head of Research Bioinformatics at Syngenta Crop Protection. AI/ML for life sciences; foundation models for multi-omics; precision medicine and agriculture.",
+  "email": null,
+  "governance": [
+    "Scientific and Industry Advisory Board"
+  ],
+  "honorific": "Dr",
+  "id": "laura-gardiner",
+  "institution": "Syngenta",
+  "institutionKind": "collaborations",
+  "institutionSlug": "syngenta",
+  "leads": [],
+  "linkedin": "https://www.linkedin.com/in/laura-gardiner-181bba83",
+  "name": "Laura Gardiner",
+  "orcid": null,
+  "photo": null,
+  "related": {
+    "collaborations": [
+      "syngenta"
+    ]
+  },
+  "role": "",
+  "rowId": 275,
+  "status": "Collaborator",
+  "website": null
+}

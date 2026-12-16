@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "<p>Advancing reproducibility across the European Research Area. HORIZON-WIDERA-2025-06-ERA-01, grant 101287431. Manchester: WP lead (RO-Crate). Source: COG form 2026; Census 2026.</p>",
+  "budget": 1996373.75,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2029-08-31",
+  "excerpt": "",
+  "funder": "European Commission",
+  "funder_page": "https://cordis.europa.eu/project/id/101287431",
+  "funders": [
+    "European Commission"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "REWIRE",
+  "programme": "Horizon Europe",
+  "related": {
+    "members": [
+      "university-of-manchester"
+    ]
+  },
+  "rowId": 125,
+  "share": 344801.25,
+  "slug": "rewire",
+  "start": "2026-09-01",
+  "status": "",
+  "summary": "Advancing reproducibility across the European Research Area. HORIZON-WIDERA-2025-06-ERA-01, grant 101287431. Manchester: WP lead (RO-Crate). Source: COG form 2026; Census 2026.",
+  "tags": [],
+  "website": ""
+}

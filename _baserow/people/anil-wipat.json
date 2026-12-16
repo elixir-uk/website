@@ -1,0 +1,38 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Prof",
+  "id": "anil-wipat",
+  "institution": "Newcastle University",
+  "institutionKind": "members",
+  "institutionSlug": "newcastle-university",
+  "leads": [
+    "microbial-biotechnology-community"
+  ],
+  "linkedin": null,
+  "name": "Anil Wipat",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/O0LDb4tRkVaSYiOkuVOCmO67UBFrg56N_f35807cc5d50f406d880de7144d2f261144d4c4969c613ad821c6aa437dc303a.webp",
+  "picture": "anil-wipat.webp",
+  "related": {
+    "activities": [
+      "microbial-biotechnology-community"
+    ],
+    "members": [
+      "newcastle-university"
+    ],
+    "news": [
+      "supporting-uk-led-projects-at-biohackathon-europe-2024"
+    ],
+    "projects": [
+      "microbial-biotechnology-community"
+    ]
+  },
+  "role": "",
+  "rowId": 13,
+  "status": "Current member",
+  "website": null
+}

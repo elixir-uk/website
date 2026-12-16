@@ -1,0 +1,27 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Prof",
+  "id": "steve-paterson",
+  "institution": "University of Liverpool",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-liverpool",
+  "leads": [],
+  "linkedin": null,
+  "name": "Steve Paterson",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/BpstiuoA32Ac4fY6ASFru74FrDP5S23v_3c9aa1e06e3ae2ea13f20af289d34c78884006d81090d693b10a6151a3d214f2.webp",
+  "picture": "steve-paterson.webp",
+  "related": {
+    "members": [
+      "university-of-liverpool"
+    ]
+  },
+  "role": "",
+  "rowId": 102,
+  "status": "Current member",
+  "website": null
+}

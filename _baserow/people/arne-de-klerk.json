@@ -1,0 +1,36 @@
+{
+  "bio": "My interests lie at the intersect of AI, Bioinformatics and having memorable software experiences - stemming from my background degrees in Computer Science, Game development and Bioinformatics.",
+  "email": null,
+  "governance": [],
+  "honorific": "Mr",
+  "id": "arne-de-klerk",
+  "institution": "Rothamsted Research",
+  "institutionKind": "members",
+  "institutionSlug": "rothamsted-research",
+  "leads": [],
+  "linkedin": "https://www.linkedin.com/in/arnedek/",
+  "name": "Arné de Klerk",
+  "orcid": "https://orcid.org/0000-0002-9525-6820",
+  "photo": null,
+  "related": {
+    "events": [
+      "bioinformatics-in-the-uk-ismb-eccb-2025"
+    ],
+    "members": [
+      "rothamsted-research"
+    ],
+    "news": [
+      "ismb-eccb-elixir-uk"
+    ],
+    "projects": [
+      "e-pan-enhancing-pan-genome-analysis-in-plants"
+    ],
+    "services": [
+      "knetminer"
+    ]
+  },
+  "role": "",
+  "rowId": 17,
+  "status": "Current member",
+  "website": "https://www.rothamsted.ac.uk/people/arne-de-klerk"
+}

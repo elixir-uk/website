@@ -1,0 +1,32 @@
+{
+  "about": {},
+  "body": "<p>Food Nutrition Security Cloud. Horizon 2020. Source: BBSRC Annual Review 2026.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2023-09-30",
+  "excerpt": "",
+  "funder": "European Commission",
+  "funder_page": "",
+  "funders": [
+    "European Commission"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "FNS-Cloud",
+  "programme": "Horizon 2020",
+  "related": {},
+  "rowId": 97,
+  "share": null,
+  "slug": "fns-cloud",
+  "start": "2019-10-01",
+  "status": "",
+  "summary": "Food Nutrition Security Cloud. Horizon 2020. Source: BBSRC Annual Review 2026.",
+  "tags": [],
+  "website": ""
+}

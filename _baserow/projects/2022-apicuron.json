@@ -1,0 +1,40 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 188547.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2023-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2022.svg",
+  "name": "APICURON integration with curation databases",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "members": [
+      "university-college-london",
+      "university-of-cambridge"
+    ],
+    "services": [
+      "pombase"
+    ]
+  },
+  "rowId": 25,
+  "share": 25323.0,
+  "slug": "2022-apicuron",
+  "start": "2022-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/2022-apicuron"
+}

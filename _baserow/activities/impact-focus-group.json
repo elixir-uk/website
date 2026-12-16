@@ -1,0 +1,43 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "impact@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Empowering ELIXIR members to evaluate and communicate their performance and impact supports their long-term sustainability.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-focus-group-impact.svg",
+  "name": "Impact Focus Group",
+  "programme": "",
+  "related": {
+    "events": [
+      "driven-by-impact-online-workshop"
+    ],
+    "members": [
+      "earlham-institute"
+    ],
+    "people": [
+      "xenia-perez-sitja"
+    ]
+  },
+  "rowId": 30,
+  "share": null,
+  "slug": "impact-focus-group",
+  "start": null,
+  "status": "Active",
+  "summary": "Empowering ELIXIR members to evaluate and communicate their performance and impact supports their long-term sustainability.",
+  "tags": [
+    "ELIXIR Europe",
+    "Focus Group"
+  ],
+  "website": "https://elixir-europe.org/focus-groups/impact"
+}

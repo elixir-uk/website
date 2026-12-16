@@ -1,0 +1,37 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 650831.25,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2026-12-31",
+  "excerpt": "ELIXIR-UK Node Support / Node coordination commissioned service (2024–27 mandate).",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "ELIXIR Node support",
+  "programme": "ELIXIR Scientific Programme 2024-2028",
+  "related": {
+    "members": [
+      "earlham-institute",
+      "university-of-manchester"
+    ]
+  },
+  "rowId": 88,
+  "share": 39518.75,
+  "slug": "elixir-node-support",
+  "start": "2024-07-01",
+  "status": "",
+  "summary": "ELIXIR-UK Node Support / Node coordination commissioned service (2024–27 mandate).",
+  "tags": [],
+  "website": "https://elixir-europe.org/how-we-work/scientific-programme/nodes/support"
+}

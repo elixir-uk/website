@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 213000.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2026-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "FHDportal: Open National Submission and Access Portal for Federated Human Data",
+  "programme": "ELIXIR Scientific Programme 2024-2028",
+  "related": {
+    "members": [
+      "university-of-nottingham"
+    ]
+  },
+  "rowId": 162,
+  "share": 22250.0,
+  "slug": "fhdportal-federated-human-data",
+  "start": "2025-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/how-we-work/scientific-programme/science/hdtr/fhd"
+}

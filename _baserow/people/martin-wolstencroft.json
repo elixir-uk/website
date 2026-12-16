@@ -1,0 +1,28 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "martin-wolstencroft",
+  "institution": "University of Bradford",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-bradford",
+  "leads": [],
+  "linkedin": null,
+  "name": "Martin Wolstencroft",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/2HG7KYU0ltUtJ5OfeOEcqKfj5CHRLQHJ_efa4d7f61e3855c9b57ce9cd662855350429162ff625cd190e14486e8ceb0fb5.webp",
+  "picture": "martin-wolstencroft.webp",
+  "related": {
+    "events": [
+      "intermediate-software-development"
+    ],
+    "members": [
+      "university-of-bradford"
+    ]
+  },
+  "role": "",
+  "rowId": 69,
+  "status": "Alumni",
+  "website": null
+}

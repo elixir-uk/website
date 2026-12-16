@@ -1,0 +1,28 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "cristina-mesquita",
+  "institution": "University of Warwick",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-warwick",
+  "leads": [],
+  "linkedin": null,
+  "name": "Cristina Mesquita",
+  "orcid": null,
+  "photo": null,
+  "related": {
+    "activities": [
+      "pathogen-data-focus-group",
+      "bioinfocoreleaders"
+    ],
+    "members": [
+      "university-of-warwick"
+    ]
+  },
+  "role": "",
+  "rowId": 244,
+  "status": "Current member",
+  "website": null
+}

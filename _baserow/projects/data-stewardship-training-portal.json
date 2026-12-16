@@ -1,0 +1,37 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2019-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "Towards Data Stewardship in ELIXIR: Training and Portal",
+  "programme": "ELIXIR Scientific Programme 2014-2018",
+  "related": {
+    "members": [
+      "university-of-cambridge",
+      "university-of-manchester"
+    ]
+  },
+  "rowId": 263,
+  "share": null,
+  "slug": "data-stewardship-training-portal",
+  "start": "2018-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/towards-data-stewardship"
+}

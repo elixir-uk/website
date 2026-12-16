@@ -1,0 +1,56 @@
+{
+  "about": {},
+  "body": "<p>WorkflowHub is a new registry for describing, sharing and publishing scientific computational workflows. It is an ELIXIR Tools Platform service and part of the ELIXIR Tools ecosystem.</p>\n<p>The registry has been developed to respect the ecosystem of Workflow management tools, repositories and execution environments, using <a href=\"https://www.ga4gh.org/\">GA4GH</a> APIs and co-developing a metadata framework for FAIR workflows based on ELIXIR metadata standards: <a href=\"https://www.commonwl.org/\">CWL</a>, <a href=\"https://bioschemas.org/\">Bioschemas</a> and <a href=\"https://www.researchobject.org/ro-crate/\">RO-Crate</a>.</p>\n<p>The WorkflowHub Club has become a centre of European and Australian activity around FAIR Computational Workflows.</p>\n<p>ELIXIR-UK leads the development in partnership with ELIXIR-BE and significant contributions from ELIXIR-DE, ES, FR, BBMRI-IT, Bioexcel CoE and the Australian BioCommons.</p>\n<p>WorkflowHub has been adopted by the ESFRIs’: IBISBA, EuroBioImaging, INSTRUCT, DISSCo; the Australian BioCommons, and the BioExcel EU CoE.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-workflowhub@1000x.png",
+  "name": "WorkflowHub",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-manchester"
+    ],
+    "news": [
+      "galaxy-cog-uk-covid-19",
+      "elixir-uk-announces-seven-new-services",
+      "workflowhub-nf-core-workflow-accessibility",
+      "workflowhub-presentation-carole-goble",
+      "ismb-eccb-elixir-uk",
+      "bioinformatics-skills-gap-europe"
+    ],
+    "people": [
+      "carole-goble",
+      "stian-soiland-reyes"
+    ],
+    "projects": [
+      "eosc-life",
+      "biodiversity-network",
+      "by-covid",
+      "biodt",
+      "2024-technology-tools",
+      "biofair-methods-commons"
+    ]
+  },
+  "rowId": 35,
+  "share": null,
+  "slug": "workflowhub",
+  "start": "2021-01-01",
+  "status": "Selected",
+  "summary": "WorkflowHub is a registry for describing, sharing and publishing scientific computational workflows. It is an ELIXIR Tools Platform service and part of the ELIXIR Tools ecosystem. The registry has been developed to respe",
+  "tags": [
+    "Selected"
+  ],
+  "website": "https://workflowhub.eu/"
+}

@@ -1,0 +1,24 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "kate-court",
+  "institution": "Newcastle University",
+  "institutionKind": "members",
+  "institutionSlug": "newcastle-university",
+  "leads": [],
+  "linkedin": null,
+  "name": "Kate Court",
+  "orcid": null,
+  "photo": null,
+  "related": {
+    "members": [
+      "newcastle-university"
+    ]
+  },
+  "role": "",
+  "rowId": 276,
+  "status": "Current member",
+  "website": null
+}

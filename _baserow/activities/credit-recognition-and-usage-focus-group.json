@@ -1,0 +1,44 @@
+{
+  "about": {},
+  "body": "<p>Modern life science research relies on contributions beyond traditional publications – software, workflows, datasets, training materials and the people who develop, curate, coordinate and maintain research infrastructure. These are often not adequately recognised by existing research evaluation systems.</p>\n\n<p>The Credit, Recognition and Usage Focus Group connects experts from ELIXIR Nodes, Platforms and Communities to coordinate ELIXIR-wide activities on credit, recognition and usage, align approaches and avoid duplication of effort. Its expected activities include mapping contribution and usage types across ELIXIR, developing best practice recommendations and supporting ELIXIR-led services such as APICURON and BIP! Scholar. The group also engages with external infrastructures such as OpenAIRE and ORCID.</p>\n\n<p>One thing to check: the source switches between “credit, recognition and usage” and “credit, recognition and metrics”. I’ve kept each where the source uses it, but you may want the page itself to settle on one.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Improving how contributions to research and research infrastructure are recognised across ELIXIR.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "Credit, Recognition and Usage Focus Group",
+  "programme": "",
+  "related": {
+    "members": [
+      "cardiff-university",
+      "earlham-institute",
+      "university-of-cambridge"
+    ],
+    "people": [
+      "alexia-cardona",
+      "robert-andrews",
+      "xenia-perez-sitja"
+    ]
+  },
+  "rowId": 52,
+  "share": null,
+  "slug": "credit-recognition-and-usage-focus-group",
+  "start": null,
+  "status": "Active",
+  "summary": "Improving how contributions to research and research infrastructure are recognised across ELIXIR.",
+  "tags": [
+    "ELIXIR Europe",
+    "Focus Group"
+  ],
+  "website": "https://elixir-europe.org/focus-groups/credit-recognition-usage"
+}

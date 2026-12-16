@@ -1,0 +1,32 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "An ontology for scientific data analysis and management in life sciences. It categorises topics, operations, data types, and formats, providing a structured hierarchy for semantic annotation and data management.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-edam@1000x.png",
+  "name": "EDAM",
+  "programme": "",
+  "related": {},
+  "rowId": 48,
+  "share": null,
+  "slug": "edam",
+  "start": null,
+  "status": "Contributing",
+  "summary": "An ontology for scientific data analysis and management in life sciences. It categorises topics, operations, data types, and formats, providing a structured hierarchy for semantic annotation and data management.",
+  "tags": [
+    "Contributing"
+  ],
+  "website": "https://edamontology.org/page"
+}

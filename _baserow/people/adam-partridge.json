@@ -1,0 +1,29 @@
+{
+  "bio": "Open Research Training Lead at University of Sheffield working on UK Reproducibility Network's open research training programme.",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "adam-partridge",
+  "institution": "University of Sheffield",
+  "institutionKind": "collaborations",
+  "institutionSlug": "university-of-sheffield",
+  "leads": [],
+  "linkedin": null,
+  "name": "Adam Partridge",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/wZD2tFGImsg48lAqnyQAEAz15yw8QkcH_69925ef91e255add545adfa7091d99fb9f13b87dca0fcdc97d35ecff64f94a82.webp",
+  "picture": "adam-partridge.webp",
+  "related": {
+    "collaborations": [
+      "university-of-sheffield",
+      "ukrn"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "",
+  "rowId": 6,
+  "status": "Alumni",
+  "website": null
+}

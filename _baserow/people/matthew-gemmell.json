@@ -1,0 +1,41 @@
+{
+  "bio": "Hi, I’m Matthew Gemmell, a bioinformatics educator and researcher. I am part of the Centre for Genomic (CGR) Research at the University of Liverpool and a trainer for NEOF (NERC Environmental Omics Facility). My main field of interest is microbial community comparisons via metagenomics (16S & shotgun). I have collaborated with many groups including COG-UK (COVID-19 Genomics UK Consortium), ENIGMA (European Network for the Investigation of Gastrointestinal Mucosal Alterations), and Unilever. I am an enthusiastic educator. I produce and run various bioinformatics workshops for CGR and NEOF, amounting to 10-15 a year. I gained my Fellowship of the Advance HE through a PGCAP (Postgraduate Certificate of Academic Practice). I use what I call a “smart casual” approach for teaching. I aim to be approachable, engaging, and informative. Two of my teaching catchphrases are: There’s no such thing as a silly question. Just silly answers by me. I can’t make a difficult topic easy. But I can make learning easier.",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "matthew-gemmell",
+  "institution": "University of Liverpool",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-liverpool",
+  "leads": [
+    "uk-training-club"
+  ],
+  "linkedin": null,
+  "name": "Matthew Gemmell",
+  "orcid": "https://orcid.org/0000-0002-2443-1986",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/8MFLNjvZyD3KSH3E90nVc8Ykl9aQWrt2_6a2013b27cd3346bfa0fcd1791d26335f410b2f16aa7ff924ed5d813cf87485a.jpeg",
+  "picture": "matthew-gemmell.jpeg",
+  "related": {
+    "activities": [
+      "uk-training-club",
+      "training-platform",
+      "biodiversity-community"
+    ],
+    "events": [
+      "formative-assessment-with-mcqs",
+      "dr-strangelove-learning-outcomes",
+      "orwellian-writing",
+      "textured-classroom"
+    ],
+    "members": [
+      "university-of-liverpool"
+    ],
+    "services": [
+      "neof"
+    ]
+  },
+  "role": "Training Club Coordinator",
+  "rowId": 70,
+  "status": "Current member",
+  "website": "https://m-gemmell.github.io/"
+}

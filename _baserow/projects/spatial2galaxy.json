@@ -1,0 +1,37 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 124837.5,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2026-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "Spatial2Galaxy: There is no Galaxy without Space",
+  "programme": "ELIXIR Scientific Programme 2024-2028",
+  "related": {
+    "members": [
+      "earlham-institute",
+      "university-of-bradford"
+    ]
+  },
+  "rowId": 158,
+  "share": 55587.5,
+  "slug": "spatial2galaxy",
+  "start": "2024-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/how-we-work/scientific-programme/science/cmr/spatial2"
+}

@@ -1,0 +1,47 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "stian-soiland-reyes",
+  "institution": "University of Manchester",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-manchester",
+  "leads": [],
+  "linkedin": null,
+  "name": "Stian Soiland-Reyes",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/4VIezZGEbXS6J5UvM4PvsXLwEBNadrPD_fb42451b4feeafdff5764a4954f6f0c12d12cddaf543c2cdeb2d03b3359225b7.webp",
+  "picture": "stian-soiland-reyes.webp",
+  "related": {
+    "activities": [
+      "tools-platform"
+    ],
+    "members": [
+      "university-of-manchester"
+    ],
+    "news": [
+      "galaxy-supports-exporting-structured-data-like-ro-crate",
+      "elixir-uk-at-the-elixir-all-hands-2023",
+      "uk-node-at-ahm-2024-uppsala",
+      "supporting-uk-led-projects-at-biohackathon-europe-2024",
+      "manchester-hosts-two-elixir-annual-meetings-on-interoperability-and-tools",
+      "2025-all-hands-greece"
+    ],
+    "projects": [
+      "container-orchestration",
+      "biodiversity-network",
+      "2024-technology-compute",
+      "2024-technology-tools",
+      "biofair-methods-commons",
+      "ai4social"
+    ],
+    "services": [
+      "workflowhub"
+    ]
+  },
+  "role": "",
+  "rowId": 104,
+  "status": "Current member",
+  "website": null
+}

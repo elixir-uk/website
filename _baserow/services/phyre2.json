@@ -1,0 +1,39 @@
+{
+  "about": {},
+  "body": "<p>A server to predict protein structure from sequences with facilities for variant analysis and batch processing.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "A server to predict protein structure from sequences with facilities for variant analysis and batch processing.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-phyre2@1000x.png",
+  "name": "Phyre2",
+  "programme": "",
+  "related": {
+    "members": [
+      "imperial-college-london"
+    ],
+    "news": [
+      "ismb-eccb-elixir-uk"
+    ]
+  },
+  "rowId": 28,
+  "share": null,
+  "slug": "phyre2",
+  "start": "2016-01-01",
+  "status": "Selected",
+  "summary": "A server to predict protein structure from sequences with facilities for variant analysis and batch processing.",
+  "tags": [
+    "Selected"
+  ],
+  "website": "http://www.sbg.bio.ic.ac.uk/~phyre2"
+}

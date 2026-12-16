@@ -1,0 +1,30 @@
+{
+  "bio": "Tony Pridmore is Professor and Head of School at the School of Computer Science, University of Nottingham. Building on 15 years of work on computer vision methods for plant phenotyping – the automatic, objective measurement of structural and functional properties of plants – he has served as Director of PhenomUK, the UK plant and crop phenotyping network, since its creation in 2018. In February 2023, PhenomUK began its transition from a UKRI Technology Touching Life network into a national research infrastructure.",
+  "email": null,
+  "governance": [
+    "Scientific and Industry Advisory Board"
+  ],
+  "honorific": "Prof",
+  "id": "tony-pridmore",
+  "institution": "University of Nottingham",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-nottingham",
+  "leads": [],
+  "linkedin": null,
+  "name": "Tony Pridmore",
+  "orcid": "https://orcid.org/0000-0002-9485-1978",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/tAmGHFFaIi13KqZSws25UBsDZxWH4wCU_b6e2afce3efc1040971a9146e0bd839853c6dfa146075c6edb60318bda5f8893.jpeg",
+  "picture": "tony-pridmore.jpeg",
+  "related": {
+    "collaborations": [
+      "phenomuk"
+    ],
+    "members": [
+      "university-of-nottingham"
+    ]
+  },
+  "role": "",
+  "rowId": 110,
+  "status": "Current member",
+  "website": "https://people.cs.nott.ac.uk/psztpp/"
+}

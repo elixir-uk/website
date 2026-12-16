@@ -1,0 +1,67 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Management Committee",
+    "Steering Committee"
+  ],
+  "honorific": "Dr",
+  "id": "robert-andrews",
+  "institution": "Cardiff University",
+  "institutionKind": "members",
+  "institutionSlug": "cardiff-university",
+  "leads": [
+    "uk-rdm-club"
+  ],
+  "linkedin": null,
+  "name": "Robert Andrews",
+  "orcid": "https://orcid.org/0000-0002-3491-2361",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/5eSRoC7Nk3dJUEeT303AstzC3p4mx9q9_d0f9b238268573d0b2ff1be89d9c698ba5144f2368bff914be5af7950ca3ae8c.webp",
+  "picture": "robert-andrews.webp",
+  "related": {
+    "activities": [
+      "uk-rdm-club",
+      "rdm-community",
+      "bioinfocoreleaders",
+      "credit-recognition-and-usage-focus-group"
+    ],
+    "events": [
+      "elixir-uk-all-hands-2024",
+      "elevenses-and-data-horror-stories",
+      "showcasing-example-data-management-plans-with-data-stewardship-wizard",
+      "elixir-uk-all-hands-2025",
+      "discover-the-rdm-club-biofair-pathfinder-project"
+    ],
+    "members": [
+      "cardiff-university"
+    ],
+    "news": [
+      "elixir-uk-2020-highlights",
+      "elixir-uk-announces-new-fair-data-stewards-training-project",
+      "watch-elixir-uk-fair-data-stewardship-training-fellowship-launch-webinar",
+      "elixir-uk-all-hands-and-conference-of-bioinformatics-and-computational-biology-2021",
+      "fellows-mentors-and-coordinators-meet-to-celebrate-the-3-year-hallmark-of-the-elixir-uk-fellowship",
+      "uk-node-at-ahm-2024-uppsala",
+      "elixir-uk-all-hands-2024-a-celebration-of-collaboration-and-innovation",
+      "2025-all-hands-greece",
+      "strengthening-career-pathways-for-data-stewards-through-casdar",
+      "elixir-uk-members-selected-for-the-biofair-fellowship",
+      "community-insights-on-ai-all-hands-2025",
+      "fair-in-action-bridge-building-the-practical-tools-rdm-professionals-need"
+    ],
+    "projects": [
+      "datarex",
+      "2022-lipid-pathways",
+      "elixir-uk-dash",
+      "fair-in-action-bridge"
+    ],
+    "services": [
+      "lipid-maps",
+      "carpentries"
+    ]
+  },
+  "role": "UK RDM Club Lead",
+  "rowId": 92,
+  "status": "Current member",
+  "website": "https://profiles.cardiff.ac.uk/staff/andrewsr9"
+}

@@ -1,0 +1,59 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-university-of-liverpool.svg",
+  "name": "University of Liverpool",
+  "programme": "",
+  "related": {
+    "events": [
+      "elevenses-and-data-horror-stories",
+      "time-over-motivation",
+      "three-stories-many-lessons",
+      "formative-assessment-with-mcqs",
+      "dr-strangelove-learning-outcomes",
+      "orwellian-writing",
+      "elixir-uk-all-hands-2026",
+      "textured-classroom"
+    ],
+    "news": [
+      "community-insights-on-ai-all-hands-2025",
+      "fair-in-action-bridge-building-the-practical-tools-rdm-professionals-need"
+    ],
+    "people": [
+      "andy-jones",
+      "eva-caamano-gutierrez",
+      "matthew-gemmell",
+      "steve-paterson",
+      "megan-hasoon"
+    ],
+    "projects": [
+      "fair-in-action-bridge"
+    ],
+    "services": [
+      "neof",
+      "veupathdb"
+    ]
+  },
+  "rowId": 25,
+  "share": null,
+  "slug": "university-of-liverpool",
+  "start": "2017-01-02",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.liverpool.ac.uk/"
+}

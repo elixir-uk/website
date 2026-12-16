@@ -1,0 +1,73 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Develops and encourages the adoption of standards to describe life science data.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [
+    "allyson-lister",
+    "susanna-assunta-sansone"
+  ],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/icon-platform-interoperability.svg",
+  "name": "Interoperability Platform",
+  "programme": "",
+  "related": {
+    "members": [
+      "imperial-college-london",
+      "university-of-dundee",
+      "university-of-manchester",
+      "university-oxford"
+    ],
+    "people": [
+      "allyson-lister",
+      "jim-procter",
+      "munazah-andrabi",
+      "nick-juty",
+      "phil-reed",
+      "philippe-rocca-serra",
+      "susanna-assunta-sansone"
+    ],
+    "projects": [
+      "2022-eip2",
+      "capacity-building",
+      "fair-service-architecture",
+      "exploiting-bioschemas-markup-support-elixir-communities",
+      "data-validation-2018",
+      "increasing-interoperability-protein-resources",
+      "fairness-core-resources",
+      "cwl-2018",
+      "bioschemas-community-adoption",
+      "mapping-biocuration",
+      "bioschemas",
+      "alignment-of-the-interoperability-platform-fair-service-architecture-framework-with-the-data-platform-communities-and-elixir-projects",
+      "2024-technology-interoperability"
+    ],
+    "services": [
+      "fairdom-seek",
+      "fairsharing",
+      "fair-cookbook",
+      "rdmkit"
+    ]
+  },
+  "rowId": 13,
+  "share": null,
+  "slug": "interoperability-platform",
+  "start": null,
+  "status": "Active",
+  "summary": "Develops and encourages the adoption of standards to describe life science data.",
+  "tags": [
+    "ELIXIR Europe",
+    "Platform"
+  ],
+  "website": "https://elixir-europe.org/platforms/interoperability"
+}

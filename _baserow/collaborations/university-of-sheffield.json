@@ -1,0 +1,37 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/logo-university-sheffield.svg",
+  "name": "University of Sheffield",
+  "programme": "",
+  "related": {
+    "events": [
+      "research-data-stewardship-at-sheffield-and-across-the-n8"
+    ],
+    "people": [
+      "adam-partridge"
+    ]
+  },
+  "rowId": 22,
+  "share": null,
+  "slug": "university-of-sheffield",
+  "start": null,
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.sheffield.ac.uk"
+}

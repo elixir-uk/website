@@ -1,0 +1,54 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-univeristy-of-birmingham.svg",
+  "name": "University of Birmingham",
+  "programme": "",
+  "related": {
+    "events": [
+      "2018-elixir-uk-all-hands"
+    ],
+    "news": [
+      "advancing-fair-data-in-toxicology",
+      "toxicology-fair-training-workshop-birmingham-2025"
+    ],
+    "people": [
+      "ralf-weber",
+      "vasileios-panagiotis-lenis"
+    ],
+    "projects": [
+      "integrating-the-toxicology-community-into-elixir",
+      "expanding-galaxy",
+      "elixir-converge",
+      "precisiontox",
+      "parc",
+      "worldfair",
+      "biofair-comparative-metabolomics"
+    ],
+    "services": [
+      "birmingham-metabolomics-training-centre"
+    ]
+  },
+  "rowId": 17,
+  "share": null,
+  "slug": "university-of-birmingham",
+  "start": "2017-01-02",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.birmingham.ac.uk/"
+}

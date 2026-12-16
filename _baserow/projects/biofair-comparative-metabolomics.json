@@ -1,0 +1,39 @@
+{
+  "about": {},
+  "body": "<p>Building towards a FAIR-compliant community resource for model organism metabolomes. BioFAIR Pathfinder (UKRI), 2026–27. Led by Birmingham (Ralf Weber, Mark Viant) with EMBL-EBI. Source: BioFAIR Pathfinders Directory.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "BioFAIR",
+  "funder_page": "",
+  "funders": [
+    "BioFAIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "BioFAIR Pathfinder: Advancing Comparative Metabolomics",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-birmingham"
+    ],
+    "people": [
+      "ralf-weber"
+    ]
+  },
+  "rowId": 135,
+  "share": null,
+  "slug": "biofair-comparative-metabolomics",
+  "start": null,
+  "status": "",
+  "summary": "Building towards a FAIR-compliant community resource for model organism metabolomes. BioFAIR Pathfinder (UKRI), 2026–27. Led by Birmingham (Ralf Weber, Mark Viant) with EMBL-EBI. Source: BioFAIR Pathfinders Directory.",
+  "tags": [],
+  "website": "https://biofair.uk/pathfinder-projects/"
+}

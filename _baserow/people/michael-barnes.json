@@ -1,0 +1,32 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Prof",
+  "id": "michael-barnes",
+  "institution": "Queen Mary University of London",
+  "institutionKind": "members",
+  "institutionSlug": "qmul",
+  "leads": [],
+  "linkedin": null,
+  "name": "Michael Barnes",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/sP2bOKjxIeQhmUMwk2LP5owy42Q4e6th_6ec48f081bad365881d90a09199dea6fff421eca7674976212dbca9b1c9c01fb.webp",
+  "picture": "michael-barnes.webp",
+  "related": {
+    "activities": [
+      "uk-human-data-community",
+      "data-platform",
+      "tools-platform"
+    ],
+    "members": [
+      "qmul"
+    ]
+  },
+  "role": "",
+  "rowId": 71,
+  "status": "Current member",
+  "website": null
+}

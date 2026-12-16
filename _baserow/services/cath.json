@@ -1,0 +1,52 @@
+{
+  "about": {},
+  "body": "<p>CATH is a classification of protein structures downloaded from the Protein Data Bank. It groups protein domains into superfamilies when there is sufficient evidence they have diverged from a common ancestor.</p>\n<p>CATH has participated in several European projects and Networks of Excellence to provide data, tools, and interoperability for structural and functional annotation of genome sequences. It also participated in the NIH-funded structural genomics (PSI) initiative, providing information on fold libraries, predicted structures and functions to facilitate target selection for structure determination.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-cath@1000x.png",
+  "name": "CATH",
+  "programme": "",
+  "related": {
+    "activities": [
+      "data-platform",
+      "3d-bioinfo-community"
+    ],
+    "members": [
+      "university-college-london"
+    ],
+    "news": [
+      "gbc-selects-3-elixir-uk-services",
+      "ismb-eccb-elixir-uk"
+    ],
+    "people": [
+      "christine-orengo"
+    ],
+    "projects": [
+      "fairness-core-resources"
+    ]
+  },
+  "rowId": 9,
+  "share": null,
+  "slug": "cath",
+  "start": "2016-01-01",
+  "status": "Selected",
+  "summary": "CATH is a classification of protein structures downloaded from the Protein Data Bank. It groups protein domains into superfamilies when there is sufficient evidence they have diverged from a common ancestor. \n CATH has p",
+  "tags": [
+    "Selected",
+    "ELIXIR Core Data Resource",
+    "Global Biodata Coalition Resource"
+  ],
+  "website": "http://www.cathdb.info/"
+}

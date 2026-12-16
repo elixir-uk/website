@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "<p>Horizon Europe, grant 101130187. Source: COG form 2026; Census 2026 (Oxford, via FAIRsharing).</p>",
+  "budget": 7274147.5,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2027-01-31",
+  "excerpt": "",
+  "funder": "European Commission",
+  "funder_page": "https://cordis.europa.eu/project/id/101130187",
+  "funders": [
+    "European Commission"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "OSTrails",
+  "programme": "Horizon Europe",
+  "related": {
+    "members": [
+      "university-oxford"
+    ]
+  },
+  "rowId": 110,
+  "share": null,
+  "slug": "ostrails",
+  "start": "2024-02-01",
+  "status": "",
+  "summary": "Horizon Europe, grant 101130187. Source: COG form 2026; Census 2026 (Oxford, via FAIRsharing).",
+  "tags": [],
+  "website": ""
+}

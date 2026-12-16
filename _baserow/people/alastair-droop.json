@@ -1,0 +1,30 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "alastair-droop",
+  "institution": "University of York",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-york",
+  "leads": [
+    "bioinfocoreleaders"
+  ],
+  "linkedin": null,
+  "name": "Alastair Droop",
+  "orcid": "https://orcid.org/0000-0001-7695-7480",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/WnveKo8sWqwEcJKGFJzqbFeMAC764EAF_0b91a0d7c461b147cd723fdd218678f2f137bf4af67b7da17978a282a5bb5ee6.webp",
+  "picture": "alastair-droop.webp",
+  "related": {
+    "activities": [
+      "bioinfocoreleaders"
+    ],
+    "members": [
+      "university-of-york"
+    ]
+  },
+  "role": "",
+  "rowId": 7,
+  "status": "Current member",
+  "website": null
+}

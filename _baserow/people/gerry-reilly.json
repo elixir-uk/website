@@ -1,0 +1,30 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "gerry-reilly",
+  "institution": "BioFAIR",
+  "institutionKind": "collaborations",
+  "institutionSlug": "biofair",
+  "leads": [],
+  "linkedin": null,
+  "name": "Gerry Reilly",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/PBjhNRE1mMXitic1QnUEmg5iLK3ifsYO_e9bf8954af0ed5148cbe7a369a6f4ff0578e34870e878c43f3acba07bcf0e685.jpg",
+  "picture": "gerry-reilly.jpg",
+  "related": {
+    "collaborations": [
+      "biofair"
+    ],
+    "news": [
+      "biofair-ukri-investment",
+      "health-ri-exchange-offers-insights-into-shaping-a-national-biocommons",
+      "appointment-of-tony-burdett-as-director-of-biofair"
+    ]
+  },
+  "role": "",
+  "rowId": 41,
+  "status": "Collaborator",
+  "website": null
+}

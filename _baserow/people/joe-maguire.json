@@ -1,0 +1,27 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Coordination office"
+  ],
+  "honorific": "",
+  "id": "joe-maguire",
+  "institution": "Earlham Institute",
+  "institutionKind": "members",
+  "institutionSlug": "earlham-institute",
+  "leads": [],
+  "linkedin": "https://www.linkedin.com/in/joe-maguire-0025472a4/",
+  "name": "Joe Maguire",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/iqKgKDRxdaQAIj2pIdDwYntIr9Ko5E28_d9f3f0aa6250f253ee1baa097f4d229e66c13701d875613d01145b49e268c1b7.webp",
+  "picture": "joe-maguire.webp",
+  "related": {
+    "members": [
+      "earlham-institute"
+    ]
+  },
+  "role": "Events and Communications Assistant",
+  "rowId": 219,
+  "status": "Current member",
+  "website": null
+}

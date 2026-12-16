@@ -1,0 +1,31 @@
+{
+  "bio": "Works in PomBase, the fission yeast model organism database, providing curated literature annotations and pioneering community curation processes.",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "manuel-lera-ramirez",
+  "institution": "University College London",
+  "institutionKind": "members",
+  "institutionSlug": "university-college-london",
+  "leads": [],
+  "linkedin": null,
+  "name": "Manuel Lera Ramírez",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/CztQUfeNdvPdtgDc6fEsOPuIefvFUaKH_fe065c63b0c2bd84c2aa499e28caabcdd1cf1989d1756c337c84d389fa972421.webp",
+  "picture": "manuel-lera-ramirez.webp",
+  "related": {
+    "members": [
+      "university-college-london"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ],
+    "services": [
+      "pombase"
+    ]
+  },
+  "role": "2022 ELIXIR-UK Fellow",
+  "rowId": 65,
+  "status": "Current member",
+  "website": null
+}

@@ -1,0 +1,34 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "peter-harrison",
+  "institution": "HDR UK",
+  "institutionKind": "members",
+  "institutionSlug": "hdr-uk",
+  "leads": [],
+  "linkedin": null,
+  "name": "Peter Harrison",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/AOMbqlSgQliKnQmSiPy3baKmTJtCcitT_ac4d4d3721bbbd7043db9da46f86073f3a2a8d366954b71dabdec7dbb0c021f9.png",
+  "picture": "peter-harrison.png",
+  "related": {
+    "activities": [
+      "uk-human-data-community"
+    ],
+    "members": [
+      "hdr-uk"
+    ],
+    "news": [
+      "health-data-research-gateway-joins-elixir-uk-services"
+    ],
+    "services": [
+      "health-data-research-gateway"
+    ]
+  },
+  "role": "",
+  "rowId": 83,
+  "status": "Current member",
+  "website": null
+}

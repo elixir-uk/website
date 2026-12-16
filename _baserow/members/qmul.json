@@ -1,0 +1,41 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-queen-mary-university-of-london.svg",
+  "name": "Queen Mary University of London",
+  "programme": "",
+  "related": {
+    "events": [
+      "making-clinical-datasets-fair"
+    ],
+    "news": [
+      "qmul-joins-elixir-uk"
+    ],
+    "people": [
+      "michael-barnes",
+      "sandra-ng"
+    ]
+  },
+  "rowId": 10,
+  "share": null,
+  "slug": "qmul",
+  "start": "2024-03-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.qmul.ac.uk/"
+}

@@ -1,0 +1,48 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "An open-source platform for accessible, reproducible, and transparent data analysis. It allows users to create, share, and publish workflows in a web-based environment and supports various scientific domains.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2025/01/logo-galaxy.svg",
+  "name": "Galaxy",
+  "programme": "",
+  "related": {
+    "activities": [
+      "galaxy-community"
+    ],
+    "members": [
+      "earlham-institute",
+      "the-open-university"
+    ],
+    "news": [
+      "biohackathon-europe-2025"
+    ],
+    "people": [
+      "marisa-loach",
+      "nicola-soranzo",
+      "sam-haynes"
+    ]
+  },
+  "rowId": 43,
+  "share": null,
+  "slug": "galaxy",
+  "start": null,
+  "status": "Contributing",
+  "summary": "An open-source platform for accessible, reproducible, and transparent data analysis. It allows users to create, share, and publish workflows in a web-based environment and supports various scientific domains.",
+  "tags": [
+    "Contributing"
+  ],
+  "website": "https://usegalaxy.org/"
+}

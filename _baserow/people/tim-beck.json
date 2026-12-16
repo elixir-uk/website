@@ -1,0 +1,62 @@
+{
+  "bio": "Associate Professor in Federated Systems and Bioinformatics. Interested in phenotype semantics and biological observation data using ontologies.",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Dr",
+  "id": "tim-beck",
+  "institution": "University of Nottingham",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-nottingham",
+  "leads": [
+    "uk-human-data-community",
+    "health-data-focus-group",
+    "cancer-data-focus-group"
+  ],
+  "linkedin": null,
+  "name": "Tim Beck",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/wckbxcFTJUylSQksYC8yMcFos0mbFXjz_89d3cf6798bdd3e55d52e05f7dd37725a030a3f141e4a5db4dffc170c386f5f4.webp",
+  "picture": "tim-beck.webp",
+  "related": {
+    "activities": [
+      "uk-human-data-community",
+      "federated-human-data-community",
+      "health-data-focus-group",
+      "cancer-data-focus-group",
+      "machine-learning-focus-group"
+    ],
+    "events": [
+      "elixir-uk-health-data-workshop",
+      "exploring-wes-and-weskit-implementation",
+      "dome-recommendations-for-machine-learning",
+      "uk-hdc-summer-drop-in-august-2025",
+      "ahm-lyon-debrief-health-data-takes-the-stage"
+    ],
+    "members": [
+      "university-of-nottingham"
+    ],
+    "news": [
+      "uk-node-at-ahm-2024-uppsala",
+      "supporting-uk-led-projects-at-biohackathon-europe-2024",
+      "innovation-in-action-first-hackathon",
+      "2025-all-hands-greece",
+      "uk-human-and-health-data-communities-merge-hdr-uk"
+    ],
+    "projects": [
+      "2023-mlstandards",
+      "2022-human-gen-phen",
+      "2022-fhd",
+      "2022-beacon-infrastructure",
+      "elixir-beacon-implementation-study-disseminating-the-beacon-and-elixir-beacon-network-ebn",
+      "beacon-and-beyond",
+      "federated-human-data",
+      "biofair-fair-figures"
+    ]
+  },
+  "role": "Health Data Lead, UK Human Data Community Lead",
+  "rowId": 107,
+  "status": "Current member",
+  "website": null
+}

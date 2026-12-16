@@ -1,0 +1,41 @@
+{
+  "about": {},
+  "body": "<p>Foundations for a FAIRer plant pathology community. BioFAIR Pathfinder (UKRI), 2026–27. Led by Rothamsted (Richard Ostler) with Oxford (Philippe Rocca-Serra). Source: BioFAIR Pathfinders Directory.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "BioFAIR",
+  "funder_page": "",
+  "funders": [
+    "BioFAIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "BioFAIR Pathfinder: FAIRPath",
+  "programme": "",
+  "related": {
+    "members": [
+      "rothamsted-research",
+      "university-oxford"
+    ],
+    "people": [
+      "philippe-rocca-serra",
+      "richard-ostler"
+    ]
+  },
+  "rowId": 133,
+  "share": null,
+  "slug": "biofair-fairpath",
+  "start": null,
+  "status": "",
+  "summary": "Foundations for a FAIRer plant pathology community. BioFAIR Pathfinder (UKRI), 2026–27. Led by Rothamsted (Richard Ostler) with Oxford (Philippe Rocca-Serra). Source: BioFAIR Pathfinders Directory.",
+  "tags": [],
+  "website": "https://biofair.uk/pathfinder-projects/"
+}

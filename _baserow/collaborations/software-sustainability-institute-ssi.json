@@ -1,0 +1,39 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/logo-ssi.svg",
+  "name": "Software Sustainability Institute (SSI)",
+  "programme": "",
+  "related": {
+    "news": [
+      "elixir-uk-announces-new-fair-data-stewards-training-project",
+      "a-new-research-development-course",
+      "elixir-uk-at-the-ssi-collaborations-workshop-2023"
+    ],
+    "people": [
+      "emma-karoune"
+    ]
+  },
+  "rowId": 24,
+  "share": null,
+  "slug": "software-sustainability-institute-ssi",
+  "start": null,
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.software.ac.uk"
+}

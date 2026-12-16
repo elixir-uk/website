@@ -1,0 +1,44 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 146005.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2022-05-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2020.svg",
+  "name": "Microbial Biotechnology Community implementation study",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "activities": [
+      "microbial-biotechnology-community"
+    ],
+    "members": [
+      "newcastle-university",
+      "university-of-manchester"
+    ],
+    "people": [
+      "anil-wipat",
+      "carole-goble"
+    ]
+  },
+  "rowId": 33,
+  "share": 22136.0,
+  "slug": "microbial-biotechnology-community",
+  "start": "2020-06-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/microbial-biotechnology-community"
+}

@@ -1,0 +1,54 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 861560.8,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2026-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/icon-platform-compute.svg",
+  "name": "ELIXIR Interoperability Platform",
+  "programme": "ELIXIR Scientific Programme 2024-2028",
+  "related": {
+    "activities": [
+      "interoperability-platform"
+    ],
+    "members": [
+      "imperial-college-london",
+      "quadram-institute",
+      "university-of-manchester",
+      "university-oxford"
+    ],
+    "people": [
+      "allyson-lister",
+      "munazah-andrabi",
+      "nick-juty",
+      "philippe-rocca-serra",
+      "susanna-assunta-sansone"
+    ],
+    "services": [
+      "fairsharing",
+      "fair-cookbook",
+      "rdmkit"
+    ]
+  },
+  "rowId": 74,
+  "share": 241852.5,
+  "slug": "2024-technology-interoperability",
+  "start": "2024-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/how-we-work/scientific-programme/technology/interoperability"
+}

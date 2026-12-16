@@ -1,0 +1,44 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 202477.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2023-05-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2021.svg",
+  "name": "Building on PDBe-KB to chart and characterize the conformational landscape of native proteins",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "activities": [
+      "3d-bioinfo-community"
+    ],
+    "members": [
+      "university-college-london",
+      "university-of-east-anglia"
+    ],
+    "people": [
+      "christine-orengo",
+      "steven-hayward"
+    ]
+  },
+  "rowId": 31,
+  "share": 38124.0,
+  "slug": "building-pdbe-kb-chart",
+  "start": "2021-06-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/building-pdbe-kb-chart"
+}

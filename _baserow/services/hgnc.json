@@ -1,0 +1,41 @@
+{
+  "about": {},
+  "body": "<p>The HUGO Gene Nomenclature Committee (HGNC) is the only worldwide authority that assigns standardised nomenclature to human genes and is one of the longest-running life science standardisation projects.</p>\n<p>The HGNC resource is a freely available and fully searchable repository of HGNC-approved gene symbols and names, as well as alternative names that have been used in the literature. In addition, this service provides over 1,700 manually curated human gene groups with links to key biomedical resources and relevant publications. Data can be downloaded in various formats, including a REST service, download files and a custom downloads tool.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-hgnc-hugo@1000x.png",
+  "name": "HGNC",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-cambridge"
+    ],
+    "news": [
+      "4-uk-services-cdrs"
+    ]
+  },
+  "rowId": 19,
+  "share": null,
+  "slug": "hgnc",
+  "start": "2019-01-01",
+  "status": "Selected",
+  "summary": "The HUGO Gene Nomenclature Committee (HGNC) is the only worldwide authority that assigns standardised nomenclature to human genes and is one of the longest-running life science standardisation projects. \n The HGNC resour",
+  "tags": [
+    "Selected",
+    "ELIXIR Core Data Resource",
+    "Global Biodata Coalition Resource"
+  ],
+  "website": "https://www.genenames.org/"
+}

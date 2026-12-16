@@ -1,0 +1,24 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "kenneth-ho",
+  "institution": "Euro-BioImaging UK Node",
+  "institutionKind": "collaborations",
+  "institutionSlug": "euro-bioimaging-uk-node",
+  "leads": [],
+  "linkedin": null,
+  "name": "Kenneth Ho",
+  "orcid": null,
+  "photo": null,
+  "related": {
+    "collaborations": [
+      "euro-bioimaging-uk-node"
+    ]
+  },
+  "role": "",
+  "rowId": 55,
+  "status": "Collaborator",
+  "website": null
+}

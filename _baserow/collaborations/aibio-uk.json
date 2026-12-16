@@ -1,0 +1,42 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/04/logo-aibiouk.svg",
+  "name": "AIBIO-UK",
+  "programme": "",
+  "related": {
+    "events": [
+      "elixir-uk-all-hands-2024",
+      "airbds-ai-readiness-bioscience-data"
+    ],
+    "news": [
+      "elixir-uk-all-hands-2024-a-celebration-of-collaboration-and-innovation",
+      "ismb-eccb-elixir-uk"
+    ],
+    "people": [
+      "lucia-marucci"
+    ]
+  },
+  "rowId": 14,
+  "share": null,
+  "slug": "aibio-uk",
+  "start": null,
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://aibio.ac.uk/"
+}

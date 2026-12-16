@@ -1,0 +1,50 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-imperial-college-london.svg",
+  "name": "Imperial College London",
+  "programme": "",
+  "related": {
+    "news": [
+      "uk-node-at-ahm-2024-uppsala"
+    ],
+    "people": [
+      "michael-sternberg"
+    ],
+    "projects": [
+      "2023-mlstandards",
+      "2022-human-gen-phen",
+      "3d-bioinfo-community",
+      "fairplus",
+      "2024-technology-interoperability",
+      "compatible-cloud-analysis"
+    ],
+    "services": [
+      "phyre2",
+      "fair-cookbook",
+      "missense3d"
+    ]
+  },
+  "rowId": 5,
+  "share": null,
+  "slug": "imperial-college-london",
+  "start": "2017-01-02",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.imperial.ac.uk/"
+}

@@ -1,0 +1,39 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Scientific Development Group"
+  ],
+  "honorific": "",
+  "id": "eva-alloza",
+  "institution": "Barcelona Supercomputing Center",
+  "institutionKind": "collaborations",
+  "institutionSlug": "barcelona-supercomputing-center",
+  "leads": [],
+  "linkedin": null,
+  "name": "Eva Alloza",
+  "orcid": "https://orcid.org/0000-0001-8385-9336",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/o4HNWMuSE34CCPqxkIjqXe9nwxeiLRT1_c1e03c7fedea96698602f27f355f2bbd196e105c2ccac4044bf15ff60e5eba52.webp",
+  "picture": "eva-alloza.webp",
+  "related": {
+    "activities": [
+      "eosc-focus-group",
+      "fair-training-focus-group",
+      "health-data-focus-group",
+      "innovation-industry-focus-group",
+      "environmental-impact-focus-group",
+      "machine-learning-focus-group",
+      "pathogen-data-focus-group",
+      "professionalising-careers-in-research-infrastructures-focus-group",
+      "rda-activities-focus-group",
+      "domestic-animals-genome-and-phenome-focus-group"
+    ],
+    "collaborations": [
+      "barcelona-supercomputing-center"
+    ]
+  },
+  "role": "",
+  "rowId": 32,
+  "status": "Current member",
+  "website": null
+}

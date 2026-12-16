@@ -1,0 +1,78 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-university-of-bradford.svg",
+  "name": "University of Bradford",
+  "programme": "",
+  "related": {
+    "events": [
+      "intermediate-software-development",
+      "introduction-to-cbioportal",
+      "data-management-medicinal-chemistry",
+      "rembi-short-course",
+      "making-clinical-datasets-fair",
+      "dm-for-peatland-research-and-monitoring",
+      "fair-single-cell-analysis",
+      "galaxy-training-network-and-accessibility",
+      "ismb-eccb-unpacked",
+      "ahm-lyon-debrief-training-across-the-programme",
+      "northernbug-16"
+    ],
+    "news": [
+      "elixir-uk-announces-new-fair-data-stewards-training-project",
+      "uk-node-at-ahm-2024-uppsala",
+      "advancing-fair-data-in-toxicology",
+      "2025-all-hands-greece",
+      "toxicology-fair-training-workshop-birmingham-2025",
+      "bioinformatics-skills-gap-europe"
+    ],
+    "people": [
+      "kasia-kamieniecka",
+      "khaled-jumah",
+      "krzysztof-poterlowicz",
+      "martin-wolstencroft",
+      "sara-morsy"
+    ],
+    "projects": [
+      "integrating-the-toxicology-community-into-elixir",
+      "datarex",
+      "systems-biology-for-elixir-sybel",
+      "2022-rd-services",
+      "reference-hcnv-datasets",
+      "strengthen-data-management-galaxy",
+      "beacon-and-beyond",
+      "2019-hcnv",
+      "elixir-converge",
+      "elixir-uk-dash",
+      "elixir-training-platform",
+      "peoplepulse",
+      "train-the-trainer",
+      "spatial2galaxy"
+    ],
+    "services": [
+      "gtn"
+    ]
+  },
+  "rowId": 18,
+  "share": null,
+  "slug": "university-of-bradford",
+  "start": "2019-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.bradford.ac.uk/"
+}

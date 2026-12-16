@@ -1,0 +1,27 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Scientific and Industry Advisory Board"
+  ],
+  "honorific": "Dr",
+  "id": "ellen-mcdonagh",
+  "institution": "Open Targets",
+  "institutionKind": "collaborations",
+  "institutionSlug": "open-targets",
+  "leads": [],
+  "linkedin": null,
+  "name": "Ellen McDonagh",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/sYtB52e2dQpcZWSeuhsoWuXgAPNBDweP_434bb8c61fe88e9cf6496e1aefb633aaefde668c0843806ea51c4b034d5d201c.webp",
+  "picture": "ellen-mcdonagh.webp",
+  "related": {
+    "collaborations": [
+      "open-targets"
+    ]
+  },
+  "role": "",
+  "rowId": 27,
+  "status": "Collaborator",
+  "website": null
+}

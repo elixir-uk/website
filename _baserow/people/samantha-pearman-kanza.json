@@ -1,0 +1,31 @@
+{
+  "bio": "I am a Principal Enterprise Fellow at the University of Southampton. I am the Principal Investigator for the Careers and Skills for Data-driven Research Network (CaSDaR – www.casdar.ac.uk), the Pathfinder Lead on Process Recording for the Physical Sciences Data Infrastructure (PSDI) Initiative (www.psdi.ac.uk), and a researcher for the AI in Chemistry Hub (AIChemy – www.aichemy.ac.uk). I am keenly interested in all things related to data stewardship, data management, electronic lab notebooks, process recording, semantic web technologies and ethics. Please get in touch if you want to speak about any of these things.",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "samantha-pearman-kanza",
+  "institution": "University of Southampton",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-southampton",
+  "leads": [],
+  "linkedin": "https://www.linkedin.com/in/skanza/",
+  "name": "Samantha Pearman-Kanza",
+  "orcid": "https://orcid.org/0000-0002-4831-9489",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/KHuuNnVftdzmwHrMJCBynvclGGlXPKnC_5783553b76b3b6e5ac305f6ad66c09188811b86eb06133649efd090d095dfcbe.webp",
+  "picture": "samantha-pearman-kanza.webp",
+  "related": {
+    "activities": [
+      "rdm-community"
+    ],
+    "members": [
+      "university-of-southampton"
+    ],
+    "news": [
+      "university-of-southampton-joins-elixir-uk"
+    ]
+  },
+  "role": "",
+  "rowId": 94,
+  "status": "Current member",
+  "website": "https://www.southampton.ac.uk/people/5xm57p/doctor-samantha-pearman-kanza"
+}

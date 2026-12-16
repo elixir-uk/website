@@ -1,0 +1,34 @@
+{
+  "bio": "PhD student investigating host-pathogen interactions in visceral leishmaniasis. Interested in EDIJ in data management and training.",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "ciara-loughrey",
+  "institution": "University of York",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-york",
+  "leads": [],
+  "linkedin": null,
+  "name": "Ciara Loughrey",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/AgygGC0WV1NM6T9dMqeJIz9d5GOaoNs8_a255cb02d1620baab1dafb284a6d05a02b01108b43376a8f6576e2041610b5a2.webp",
+  "picture": "ciara-loughrey.webp",
+  "related": {
+    "activities": [
+      "equity-diversity-and-inclusion-focus-group"
+    ],
+    "members": [
+      "university-of-york"
+    ],
+    "news": [
+      "edij-and-decolonisation-in-data-management"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "2022 ELIXIR-UK Fellow",
+  "rowId": 20,
+  "status": "Current member",
+  "website": null
+}

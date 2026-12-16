@@ -1,0 +1,45 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 263637.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2023-05-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2021.svg",
+  "name": "Reference hCNV datasets, use-case workflows and benchmarking",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "activities": [
+      "human-copy-number-variation-community"
+    ],
+    "area": [
+      "computational-workflows"
+    ],
+    "members": [
+      "university-of-bradford"
+    ],
+    "people": [
+      "krzysztof-poterlowicz"
+    ]
+  },
+  "rowId": 28,
+  "share": 48751.0,
+  "slug": "reference-hcnv-datasets",
+  "start": "2021-06-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/reference-hcnv-datasets"
+}

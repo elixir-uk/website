@@ -1,0 +1,80 @@
+{
+  "bio": "Xenia works at the intersection of research data, infrastructure and culture change, enabling communities to collaborate, adopt FAIR practices and increase visibility and impact of their work. Background combines biomedicine and science communication, with experience in public and private sectors. Motivated to support those who build and maintain research infrastructure and create conditions for collaboration and sustainable open science.",
+  "email": null,
+  "governance": [
+    "Coordination office",
+    "Management Committee"
+  ],
+  "honorific": "",
+  "id": "xenia-perez-sitja",
+  "institution": "Earlham Institute",
+  "institutionKind": "members",
+  "institutionSlug": "earlham-institute",
+  "leads": [
+    "uk-rdm-club"
+  ],
+  "linkedin": "https://www.linkedin.com/in/xeniaps/",
+  "name": "Xènia Pérez Sitjà",
+  "orcid": "https://orcid.org/0000-0002-7166-0183/",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/ipmIXxq1Q1tiroTXl7wir7Ow3MAg7KUx_515b42c64d9c8936278125632dffb8788c58bc5685ff9185ac4ac6fe8235c761.",
+  "picture": "xenia-perez-sitja.img",
+  "related": {
+    "activities": [
+      "uk-training-club",
+      "uk-rdm-club",
+      "uk-human-data-community",
+      "rdm-community",
+      "impact-focus-group",
+      "bioinfocoreleaders",
+      "credit-recognition-and-usage-focus-group",
+      "equity-diversity-and-inclusion-focus-group"
+    ],
+    "events": [
+      "elixir-uk-all-hands-2024",
+      "driven-by-impact-online-workshop",
+      "elixir-uk-all-hands-2025",
+      "co-creating-a-proposal-for-an-elixir-staff-exchange",
+      "discover-peerladder-a-qa-webinar-for-prospective-applicants",
+      "discover-the-rdm-club-biofair-pathfinder-project",
+      "northernbug-16"
+    ],
+    "members": [
+      "earlham-institute"
+    ],
+    "news": [
+      "15-new-fellows-dash-project",
+      "elixir-uk-dash-fellows-new-mentors",
+      "elixir-uk-at-the-ssi-collaborations-workshop-2023",
+      "fellows-mentors-and-coordinators-meet-to-celebrate-the-3-year-hallmark-of-the-elixir-uk-fellowship",
+      "elixir-uk-all-hands-2023-unveils-collaborative-and-promising-plans",
+      "uk-node-at-ahm-2024-uppsala",
+      "elixir-uk-all-hands-2024-a-celebration-of-collaboration-and-innovation",
+      "manchester-hosts-two-elixir-annual-meetings-on-interoperability-and-tools",
+      "uk-contributes-to-the-2024-elixir-rdm-community-meeting",
+      "innovation-in-action-first-hackathon",
+      "2025-all-hands-greece",
+      "supporting-strategy-data-stewardship",
+      "ismb-eccb-elixir-uk",
+      "strengthening-career-pathways-for-data-stewards-through-casdar",
+      "biohackathon-europe-2025",
+      "community-insights-on-ai-all-hands-2025",
+      "discourse-peerladder-funding",
+      "measuring-progress-on-gender-balance-in-elixir-leadership",
+      "new-resources-for-sustainable-rdm-services",
+      "fair-in-action-bridge-building-the-practical-tools-rdm-professionals-need"
+    ],
+    "projects": [
+      "datarex",
+      "elixir-uk-dash",
+      "fair-in-action-bridge"
+    ],
+    "services": [
+      "tess",
+      "rdmkit"
+    ]
+  },
+  "role": "Communications & Community Manager, Deputy Node Coordinator",
+  "rowId": 117,
+  "status": "Current member",
+  "website": "https://www.earlham.ac.uk/profile/xenia-perez-sitja"
+}

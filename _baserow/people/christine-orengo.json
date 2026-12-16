@@ -1,0 +1,47 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee",
+    "Management Committee"
+  ],
+  "honorific": "Prof",
+  "id": "christine-orengo",
+  "institution": "University College London",
+  "institutionKind": "members",
+  "institutionSlug": "university-college-london",
+  "leads": [
+    "3d-bioinfo-community"
+  ],
+  "linkedin": null,
+  "name": "Christine Orengo",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/7i9Rl4uUM9j1YfaucTSNFsJHAg4IWrQm_1760c61089a653cb75e9b5fc1938df331858d372cda705d8748757d9424ee9f3.webp",
+  "picture": "christine-orengo.webp",
+  "related": {
+    "activities": [
+      "intrinsically-disordered-proteins-community"
+    ],
+    "members": [
+      "university-college-london"
+    ],
+    "news": [
+      "professor-christine-orengo-has-been-elected-as-fellow-of-the-royal-society",
+      "ismb-eccb-elixir-uk"
+    ],
+    "projects": [
+      "2023-mlstandards",
+      "building-pdbe-kb-chart",
+      "3d-bioinfo-community",
+      "expanding-galaxy",
+      "increasing-interoperability-protein-resources"
+    ],
+    "services": [
+      "cath"
+    ]
+  },
+  "role": "",
+  "rowId": 19,
+  "status": "Current member",
+  "website": null
+}

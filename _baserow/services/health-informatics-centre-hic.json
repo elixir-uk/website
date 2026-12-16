@@ -1,0 +1,39 @@
+{
+  "about": {},
+  "body": "<p>Health Informatics Centre (HIC) supports high impact research through the collection and management of population based data.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Health Informatics Centre (HIC) supports high impact research through the collection and management of population based data.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-university-of-dundee.svg",
+  "name": "Health Informatics Centre (HIC)",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-dundee"
+    ],
+    "news": [
+      "4-new-services"
+    ]
+  },
+  "rowId": 18,
+  "share": null,
+  "slug": "health-informatics-centre-hic",
+  "start": null,
+  "status": "Roadmapped",
+  "summary": "Health Informatics Centre (HIC) supports high impact research through the collection and management of population based data.",
+  "tags": [
+    "Roadmapped"
+  ],
+  "website": "https://www.dundee.ac.uk/hic"
+}

@@ -1,0 +1,31 @@
+{
+  "bio": "My interests focus on integrating Bioinformatics, Knowledge Graphs, and AI to accelerate gene-trait discovery and multi-omics data interpretation. I specialize in developing agentic AI systems and semantic frameworks that streamline biological discovery and automate hypothesis generation. This work aims to bridge the gap between complex data landscapes and the next generation of data-driven life sciences research.",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "keywan-hassani-pak",
+  "institution": "Rothamsted Research",
+  "institutionKind": "members",
+  "institutionSlug": "rothamsted-research",
+  "leads": [],
+  "linkedin": "https://www.linkedin.com/in/keywan-hassani-pak-19534667/",
+  "name": "Keywan Hassani-Pak",
+  "orcid": null,
+  "photo": null,
+  "related": {
+    "members": [
+      "rothamsted-research"
+    ],
+    "projects": [
+      "increasing-plant-data-findability",
+      "e-pan-enhancing-pan-genome-analysis-in-plants"
+    ],
+    "services": [
+      "knetminer"
+    ]
+  },
+  "role": "",
+  "rowId": 56,
+  "status": "Current member",
+  "website": null
+}

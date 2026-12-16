@@ -1,0 +1,38 @@
+{
+  "about": {},
+  "body": "<p>DARE UK Phase 2 Transformational Programme (UKRI, £4.94M). Manchester: WP lead (RO-Crate); Swansea: Co-I; HDR UK (all Census 2026). TO CHECK: HDR UK's return also names Dundee and Nottingham, who did not claim it themselves – confirm before linking. Source: COG form 2026; Census 2026.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2027-03-31",
+  "excerpt": "",
+  "funder": "MRC",
+  "funder_page": "",
+  "funders": [
+    "MRC"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "TREvolution",
+  "programme": "",
+  "related": {
+    "members": [
+      "hdr-uk",
+      "swansea-university",
+      "university-of-manchester"
+    ]
+  },
+  "rowId": 119,
+  "share": null,
+  "slug": "trevolution",
+  "start": "2025-03-01",
+  "status": "",
+  "summary": "DARE UK Phase 2 Transformational Programme (UKRI, £4.94M). Manchester: WP lead (RO-Crate); Swansea: Co-I; HDR UK (all Census 2026). TO CHECK: HDR UK's return also names Dundee and Nottingham, who did not claim it themsel",
+  "tags": [],
+  "website": "https://gtr.ukri.org/projects?ref=MC_PC_24038"
+}

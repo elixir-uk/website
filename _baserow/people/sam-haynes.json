@@ -1,0 +1,42 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "sam-haynes",
+  "institution": "Quadram Institute",
+  "institutionKind": "members",
+  "institutionSlug": "quadram-institute",
+  "leads": [],
+  "linkedin": null,
+  "name": "Sam Haynes",
+  "orcid": "https://orcid.org/0000-0002-3366-1812",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/JFREWicE1m19XQy9Mc9IwOYSbRZHf1Er_d3a5b4e8ce2bda699bbd7c6dfe9930cf76b4c58ec4a21a36f7234238e8d13660.jpeg",
+  "picture": "sam-haynes.jpeg",
+  "related": {
+    "activities": [
+      "uk-rdm-club",
+      "bioinfocoreleaders"
+    ],
+    "collaborations": [
+      "biofair"
+    ],
+    "events": [
+      "elixir-uk-all-hands-2025"
+    ],
+    "members": [
+      "quadram-institute"
+    ],
+    "news": [
+      "elixir-uk-all-hands-2025-ai-data-and-community-at-the-university-of-exeter",
+      "elixir-uk-members-selected-for-the-biofair-fellowship"
+    ],
+    "services": [
+      "galaxy"
+    ]
+  },
+  "role": "BioFAIR Fellow",
+  "rowId": 93,
+  "status": "Current member",
+  "website": null
+}

@@ -1,0 +1,30 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "megan-hasoon",
+  "institution": "University of Liverpool",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-liverpool",
+  "leads": [
+    "bioinfocoreleaders"
+  ],
+  "linkedin": "https://www.linkedin.com/in/meganhasoon/",
+  "name": "Megan Hasoon",
+  "orcid": "https://orcid.org/0000-0002-0325-4298",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/P4Zam0nyP3J5EFIUnFdwbkG50hKPw63T_37b225880ce99eb45324af6104190f2559b6c80b296e32dfe3af901abe43c4c2.webp",
+  "picture": "megan-hasoon.webp",
+  "related": {
+    "activities": [
+      "bioinfocoreleaders"
+    ],
+    "members": [
+      "university-of-liverpool"
+    ]
+  },
+  "role": "",
+  "rowId": 223,
+  "status": "Current member",
+  "website": null
+}

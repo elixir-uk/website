@@ -1,0 +1,52 @@
+{
+  "about": {},
+  "body": "<p>The Health Data Research Gateway is an online platform designed to make the entire researcher journey – from finding datasets to analysing data and sharing outputs – smoother and more efficient. This means researchers and data scientists can spend more time answering important questions that drive improvements to people’s health.</p>\n<p>The Gateway provides a single point of entry for researchers, innovators, and health professionals to explore data held by a wide range of organisations across the UK, including the NHS, academic institutions, and research programmes.</p>\n<p>The Gateway makes it easier to find datasets and BioSamples, understand their potential for research, and submit access requests through a secure, standardised process. It does not store or share patient data directly – instead, it hosts rich metadata and supports trusted pathways to access data safely and responsibly, through data custodians and secure research environments.</p>\n<p>Key features include:</p>\n<ul>\n<li>A searchable catalogue of health datasets and related resources</li>\n<li>Tools for exploring the feasibility of research questions, such as Cohort Discovery that enables real-time discovery across pseudonymised datasets</li>\n<li>A standardised and cost-free data access request system that can be used by researchers and data custodians</li>\n<li>Links to related datasets research outputs, software, analysis scripts, publications, and projects</li>\n<li>Support for transparency through a public Data Use Register</li>\n</ul>\n<p>HDR UK is a not-for-profit charity funded by major health charities, research councils, and the four UK governments. Our impact comes from streamlining the researcher journey and reducing complexity across the health data landscape. We help minimise duplication of effort by working collaboratively with the community to build solutions once that can be reused by many. Our technology solutions are used by a wide range of groups, even when they are not hosted by HDR UK.</p>\n<p>The Gateway is developed and maintained by Health Data Research UK (HDR UK), the national institute for health data science, with the goal of accelerating trustworthy research and innovation that improves people’s lives.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "An online platform designed to make the entire researcher journey more efficient, so that researchers and data scientists can spend more time answering important questions that drive improvements to people’s health.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2026/11/logo-service-hdr-gateway.svg",
+  "name": "Health Data Research Gateway",
+  "programme": "",
+  "related": {
+    "activities": [
+      "uk-human-data-community"
+    ],
+    "events": [
+      "showcase-feedback-session-hdr-gateway-safe-people-registry-cohort-discovery"
+    ],
+    "members": [
+      "hdr-uk"
+    ],
+    "news": [
+      "elixir-uk-at-the-elixir-all-hands-2023",
+      "data-and-research-governance-its-a-complex-issue",
+      "health-data-research-gateway-joins-elixir-uk-services"
+    ],
+    "people": [
+      "emily-jefferson",
+      "peter-harrison",
+      "wendi-bacon"
+    ]
+  },
+  "rowId": 51,
+  "share": null,
+  "slug": "health-data-research-gateway",
+  "start": "2025-06-23",
+  "status": "Selected",
+  "summary": "An online platform designed to make the entire researcher journey more efficient, so that researchers and data scientists can spend more time answering important questions that drive improvements to people’s health.",
+  "tags": [
+    "Selected"
+  ],
+  "website": "https://healthdatagateway.org"
+}

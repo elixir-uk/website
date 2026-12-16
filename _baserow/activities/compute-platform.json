@@ -1,0 +1,44 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "compute-exco@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Developing services to make it easier to store, share and analyse large datasets.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/icon-platform-compute.svg",
+  "name": "Compute Platform",
+  "programme": "",
+  "related": {
+    "members": [
+      "qmul"
+    ],
+    "projects": [
+      "2022-ecp2",
+      "making-container-services-integratable",
+      "container-orchestration",
+      "cwl-2018",
+      "2024-technology-compute"
+    ]
+  },
+  "rowId": 12,
+  "share": null,
+  "slug": "compute-platform",
+  "start": null,
+  "status": "Active",
+  "summary": "Developing services to make it easier to store, share and analyse large datasets.",
+  "tags": [
+    "ELIXIR Europe",
+    "Platform"
+  ],
+  "website": "https://elixir-europe.org/platforms/compute"
+}

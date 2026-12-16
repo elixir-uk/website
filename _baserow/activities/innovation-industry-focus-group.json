@@ -1,0 +1,40 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "industry@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Internal group to learn about the engagement of external stakeholders and exchange experiences on local industry and innovation programmes.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-focus-group-industry.svg",
+  "name": "Innovation & Industry Focus Group",
+  "programme": "",
+  "related": {
+    "collaborations": [
+      "barcelona-supercomputing-center"
+    ],
+    "people": [
+      "eva-alloza"
+    ]
+  },
+  "rowId": 31,
+  "share": null,
+  "slug": "innovation-industry-focus-group",
+  "start": null,
+  "status": "Active",
+  "summary": "Internal group to learn about the engagement of external stakeholders and exchange experiences on local industry and innovation programmes.",
+  "tags": [
+    "ELIXIR Europe",
+    "Focus Group"
+  ],
+  "website": "https://elixir-europe.org/focus-groups/innovation-and-industry"
+}

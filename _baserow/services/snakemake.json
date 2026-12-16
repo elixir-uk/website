@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "A workflow management system that simplifies the creation, execution, and scaling of data analysis workflows. It automates workflows, ensuring reproducibility from local systems to high-performance clusters and cloud environments.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2025/01/logo-snakemake.svg",
+  "name": "Snakemake",
+  "programme": "",
+  "related": {
+    "events": [
+      "make-like-a-snake"
+    ]
+  },
+  "rowId": 44,
+  "share": null,
+  "slug": "snakemake",
+  "start": null,
+  "status": "Contributing",
+  "summary": "A workflow management system that simplifies the creation, execution, and scaling of data analysis workflows. It automates workflows, ensuring reproducibility from local systems to high-performance clusters and cloud environments.",
+  "tags": [
+    "Contributing"
+  ],
+  "website": "https://snakemake.github.io/"
+}

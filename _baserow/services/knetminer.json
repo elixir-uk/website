@@ -1,0 +1,49 @@
+{
+  "about": {},
+  "body": "<p>KnetMiner is a discovery platform that helps scientists search large volumes of scientific literature and Life Science data to unveil links between the genetic and biological properties of complex, polygenic traits and diseases.</p>\n<p>It allows users to effectively integrate, search, visualise and share biological knowledge in an accessible, transparent, yet concise format that can be easily interrogated to generate new insights.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-knetminer@1000x.png",
+  "name": "KnetMiner",
+  "programme": "",
+  "related": {
+    "members": [
+      "rothamsted-research"
+    ],
+    "news": [
+      "elixir-uk-announces-seven-new-services",
+      "ismb-eccb-elixir-uk"
+    ],
+    "people": [
+      "arne-de-klerk",
+      "hesam-holegar",
+      "keywan-hassani-pak"
+    ],
+    "projects": [
+      "agroserv",
+      "e-pan-enhancing-pan-genome-analysis-in-plants"
+    ]
+  },
+  "rowId": 23,
+  "share": null,
+  "slug": "knetminer",
+  "start": "2021-01-01",
+  "status": "Selected",
+  "summary": "KnetMiner is a discovery platform that helps scientists search large volumes of scientific literature and Life Science data to unveil links between the genetic and biological properties of complex, polygenic traits and d",
+  "tags": [
+    "Selected"
+  ],
+  "website": "https://knetminer.com/"
+}

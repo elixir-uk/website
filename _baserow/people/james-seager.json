@@ -1,0 +1,34 @@
+{
+  "bio": "Research Software Engineer working on PHI-base. Specifically working on the PHI-Canto curation tool, data pipelines, and ontology engineering.",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "james-seager",
+  "institution": "Rothamsted Research",
+  "institutionKind": "members",
+  "institutionSlug": "rothamsted-research",
+  "leads": [],
+  "linkedin": "https://www.linkedin.com/in/james-seager-a742b163/",
+  "name": "James Seager",
+  "orcid": "https://orcid.org/0000-0001-7487-610X",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/pX5BvNqQyyNzWLzyd4l2GXhE2PwHd8Kt_0914f5f5a7a1d7c8d333f85eea870c7ad5768029f143f9766525cca3b4ce391b.webp",
+  "picture": "james-seager.webp",
+  "related": {
+    "activities": [
+      "pathogen-data-focus-group"
+    ],
+    "members": [
+      "rothamsted-research"
+    ],
+    "news": [
+      "phi-base-update-deeper-insights-into-pathogen-and-host-genes"
+    ],
+    "services": [
+      "phi-base"
+    ]
+  },
+  "role": "",
+  "rowId": 48,
+  "status": "Current member",
+  "website": "https://scholar.google.co.uk/citations?hl=en&user=wrl2lkMAAAAJ"
+}

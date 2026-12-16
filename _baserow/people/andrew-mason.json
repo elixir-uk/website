@@ -1,0 +1,43 @@
+{
+  "bio": "Works with large public and restricted access datasets in human and avian omics fields. Interested in helping wet-lab researchers identify and utilize public datasets.",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Dr",
+  "id": "andrew-mason",
+  "institution": "University of York",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-york",
+  "leads": [],
+  "linkedin": null,
+  "name": "Andrew Mason",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/2yHW8NL3gtaj5ZCGEP8IcYNvSneL538t_b406557db5755fffe81f3d6dc924f618bc16e3b3fd1c18974893d5e88b689065.webp",
+  "picture": "andrew-mason.webp",
+  "related": {
+    "activities": [
+      "uk-rdm-club",
+      "training-platform",
+      "rdm-community"
+    ],
+    "events": [
+      "introduction-to-cbioportal"
+    ],
+    "members": [
+      "university-of-york"
+    ],
+    "news": [
+      "dash-fellows-attend-the-bioinformatics-education-summit",
+      "embedding-my-elixir-uk-material-in-university-teaching",
+      "university-of-york-joins-elixir-uk"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "",
+  "rowId": 11,
+  "status": "Current member",
+  "website": null
+}

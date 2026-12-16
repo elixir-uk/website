@@ -1,0 +1,37 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/logo-embl-ebi.svg",
+  "name": "EMBL-EBI",
+  "programme": "",
+  "related": {
+    "events": [
+      "driven-by-impact-online-workshop"
+    ],
+    "people": [
+      "helen-parkinson"
+    ]
+  },
+  "rowId": 18,
+  "share": null,
+  "slug": "embl",
+  "start": null,
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.ebi.ac.uk"
+}

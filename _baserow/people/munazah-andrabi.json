@@ -1,0 +1,68 @@
+{
+  "bio": "Data and Community Manager focused on Research Data Management, Machine Learning and structural bioinformatics.",
+  "email": null,
+  "governance": [
+    "Management Committee"
+  ],
+  "honorific": "Dr",
+  "id": "munazah-andrabi",
+  "institution": "University of Manchester",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-manchester",
+  "leads": [
+    "uk-rdm-club",
+    "rdm-community"
+  ],
+  "linkedin": null,
+  "name": "Munazah Andrabi",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/bOKqnmNOmspasRqFbR0I2hdlTZh6Y6nT_f6339fd0493b1f14b1870934a1ac478d6d5a7655e7d926c3b962d27e86cb7152.webp",
+  "picture": "munazah-andrabi.webp",
+  "related": {
+    "activities": [
+      "uk-rdm-club",
+      "data-platform",
+      "training-platform",
+      "interoperability-platform",
+      "rdm-community",
+      "cancer-data-focus-group"
+    ],
+    "events": [
+      "the-elixir-research-data-management-kit-rdmkit",
+      "elevenses-and-data-love-stories",
+      "elixir-uk-all-hands-2025",
+      "discover-the-rdm-club-biofair-pathfinder-project"
+    ],
+    "members": [
+      "university-of-manchester"
+    ],
+    "news": [
+      "uk-node-at-ahm-2024-uppsala",
+      "supporting-uk-led-projects-at-biohackathon-europe-2024",
+      "health-ri-exchange-offers-insights-into-shaping-a-national-biocommons",
+      "manchester-hosts-two-elixir-annual-meetings-on-interoperability-and-tools",
+      "uk-contributes-to-the-2024-elixir-rdm-community-meeting",
+      "2025-all-hands-greece",
+      "ismb-eccb-elixir-uk",
+      "biohackathon-europe-2025",
+      "new-resources-for-sustainable-rdm-services",
+      "fair-in-action-bridge-building-the-practical-tools-rdm-professionals-need"
+    ],
+    "projects": [
+      "datarex",
+      "2022-eip2",
+      "elixir-uk-dash",
+      "2024-technology-interoperability",
+      "fair-in-action-bridge",
+      "biofair-methods-commons"
+    ],
+    "services": [
+      "tess",
+      "rdmkit"
+    ]
+  },
+  "role": "UK RDM Club Deputy Lead",
+  "rowId": 75,
+  "status": "Current member",
+  "website": null
+}

@@ -1,0 +1,38 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "systems-biology-coleads@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Modelling the dynamics of interactions and processes to understand the functionality of interactions between the multiple components of living systems.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/04/icon-community-systems-biology.svg",
+  "name": "Systems Biology Community",
+  "programme": "",
+  "related": {
+    "members": [
+      "cardiff-university",
+      "university-of-manchester"
+    ]
+  },
+  "rowId": 33,
+  "share": null,
+  "slug": "systems-biology-community",
+  "start": null,
+  "status": "Active",
+  "summary": "Modelling the dynamics of interactions and processes to understand the functionality of interactions between the multiple components of living systems.",
+  "tags": [
+    "Community",
+    "ELIXIR Europe"
+  ],
+  "website": "https://elixir-europe.org/communities/systems-biology"
+}

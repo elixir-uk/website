@@ -1,0 +1,33 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Dr",
+  "id": "nicos-angelopoulos",
+  "institution": "The Pirbright Institute",
+  "institutionKind": "members",
+  "institutionSlug": "the-pirbright-institute",
+  "leads": [],
+  "linkedin": null,
+  "name": "Nicos Angelopoulos",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/86iPLSAKcFhwFxA2D1XAOuc4pAcZFqos_4602f7388f0404bba23dd4f7c85860a7099a3923f637628eb8ff2a88ef1368a3.webp",
+  "picture": "nicos-angelopoulos.webp",
+  "related": {
+    "events": [
+      "elixir-uk-all-hands-2024"
+    ],
+    "members": [
+      "the-pirbright-institute"
+    ],
+    "news": [
+      "elixir-uk-welcomes-pirbright"
+    ]
+  },
+  "role": "",
+  "rowId": 80,
+  "status": "Current member",
+  "website": null
+}

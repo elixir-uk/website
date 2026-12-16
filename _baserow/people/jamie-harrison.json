@@ -1,0 +1,30 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "jamie-harrison",
+  "institution": "University of Exeter",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-exeter",
+  "leads": [],
+  "linkedin": null,
+  "name": "Jamie Harrison",
+  "orcid": null,
+  "photo": null,
+  "related": {
+    "events": [
+      "elixir-uk-all-hands-2024"
+    ],
+    "members": [
+      "university-of-exeter"
+    ],
+    "news": [
+      "community-insights-on-ai-all-hands-2025"
+    ]
+  },
+  "role": "",
+  "rowId": 49,
+  "status": "Current member",
+  "website": null
+}

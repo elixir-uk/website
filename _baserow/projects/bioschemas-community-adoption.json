@@ -1,0 +1,43 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 63340.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2019-11-30",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2018.svg",
+  "name": "Bioschemas: community adoption and training",
+  "programme": "ELIXIR Scientific Programme 2014-2018",
+  "related": {
+    "activities": [
+      "interoperability-platform"
+    ],
+    "members": [
+      "heriot-watt-university"
+    ],
+    "services": [
+      "fairsharing",
+      "bioschemas"
+    ]
+  },
+  "rowId": 54,
+  "share": 33179.0,
+  "slug": "bioschemas-community-adoption",
+  "start": "2018-06-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/about-us/commissioned-services/bioschemas-community-adoption"
+}

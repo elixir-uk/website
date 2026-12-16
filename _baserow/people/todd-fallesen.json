@@ -1,0 +1,24 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "todd-fallesen",
+  "institution": "Euro-BioImaging UK Node",
+  "institutionKind": "collaborations",
+  "institutionSlug": "euro-bioimaging-uk-node",
+  "leads": [],
+  "linkedin": null,
+  "name": "Todd Fallesen",
+  "orcid": null,
+  "photo": null,
+  "related": {
+    "collaborations": [
+      "euro-bioimaging-uk-node"
+    ]
+  },
+  "role": "",
+  "rowId": 109,
+  "status": "Collaborator",
+  "website": null
+}

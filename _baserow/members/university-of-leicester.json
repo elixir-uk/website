@@ -1,0 +1,58 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-university-of-leicester.svg",
+  "name": "University of Leicester",
+  "programme": "",
+  "related": {
+    "events": [
+      "elixir-uk-health-data-workshop",
+      "federated-discovery-of-datasets-via-meta"
+    ],
+    "news": [
+      "supporting-uk-led-projects-at-biohackathon-europe-2024"
+    ],
+    "people": [
+      "anthony-brookes"
+    ],
+    "projects": [
+      "2023-mlstandards",
+      "2022-human-gen-phen",
+      "2022-fhd",
+      "2022-beacon-infrastructure",
+      "elixir-beacon-implementation-study-disseminating-the-beacon-and-elixir-beacon-network-ebn",
+      "beacon-and-beyond",
+      "federated-human-data",
+      "ejprd",
+      "epnd",
+      "erdera"
+    ],
+    "services": [
+      "cafe-variome",
+      "gwas-central",
+      "variant-validator"
+    ]
+  },
+  "rowId": 24,
+  "share": null,
+  "slug": "university-of-leicester",
+  "start": "2019-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://le.ac.uk/"
+}

@@ -1,0 +1,88 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "rdm@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Coordinating best practices and overview of ELIXIR resources in RDM in close collaboration with all other Communities and Platforms.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [
+    "munazah-andrabi"
+  ],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-community-RDM.svg",
+  "name": "RDM Community",
+  "programme": "",
+  "related": {
+    "collaborations": [
+      "software-sustainability-institute-ssi",
+      "the-alan-turing-institute"
+    ],
+    "members": [
+      "cardiff-university",
+      "earlham-institute",
+      "open-life-science",
+      "qmul",
+      "rothamsted-research",
+      "university-college-london",
+      "university-of-cambridge",
+      "university-of-dundee",
+      "university-of-liverpool",
+      "university-of-manchester",
+      "university-of-southampton",
+      "university-of-warwick",
+      "university-of-york",
+      "university-oxford"
+    ],
+    "news": [
+      "a-day-in-the-life-of-a-ucl-research-data-steward",
+      "new-resources-for-sustainable-rdm-services"
+    ],
+    "people": [
+      "alexia-cardona",
+      "allyson-lister",
+      "andrew-mason",
+      "emma-karoune",
+      "eva-caamano-gutierrez",
+      "munazah-andrabi",
+      "nick-juty",
+      "nick-owen",
+      "phil-reed",
+      "richard-ostler",
+      "robert-andrews",
+      "samantha-pearman-kanza",
+      "sandra-ng",
+      "susanna-assunta-sansone",
+      "urmi-trivedi",
+      "xenia-perez-sitja",
+      "richard-stark"
+    ],
+    "projects": [
+      "datarex"
+    ],
+    "services": [
+      "fairsharing",
+      "fair-cookbook",
+      "rdmkit"
+    ]
+  },
+  "rowId": 22,
+  "share": null,
+  "slug": "rdm-community",
+  "start": null,
+  "status": "Active",
+  "summary": "Coordinating best practices and overview of ELIXIR resources in RDM in close collaboration with all other Communities and Platforms.",
+  "tags": [
+    "Community",
+    "ELIXIR Europe",
+    "Leading"
+  ],
+  "website": "https://elixir-europe.org/communities/research-data-management"
+}

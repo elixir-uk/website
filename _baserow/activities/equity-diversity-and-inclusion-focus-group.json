@@ -1,0 +1,43 @@
+{
+  "about": {},
+  "body": "<p>A diverse community does not automatically provide equal opportunities for everyone to participate, contribute or progress. Previous initiatives, including ELEAD and ELIXIR-STEERS, have generated insights and examples of good practice, but there is currently no network-wide structure to coordinate, sustain and monitor equity, diversity and inclusion across ELIXIR.</p>\n\n<p>The Equity, Diversity and Inclusion Focus Group brings together expertise from across ELIXIR to coordinate existing efforts and support implementation of the ELIXIR Equal Opportunity Strategy. Initial activities include a baseline assessment of EDI-related practices, needs and priorities across ELIXIR Nodes, guidance for inclusive and accessible events and for newcomer integration, and a practical toolkit of EDI resources for use across ELIXIR.</p>",
+  "budget": null,
+  "contact": "FG-EDI@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Supporting a more inclusive, connected and sustainable ELIXIR community in which all members have equitable opportunities to participate, contribute and succeed.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "Equity, Diversity and Inclusion Focus Group",
+  "programme": "",
+  "related": {
+    "members": [
+      "earlham-institute",
+      "university-of-york"
+    ],
+    "people": [
+      "ciara-loughrey",
+      "xenia-perez-sitja"
+    ]
+  },
+  "rowId": 53,
+  "share": null,
+  "slug": "equity-diversity-and-inclusion-focus-group",
+  "start": null,
+  "status": "Active",
+  "summary": "Supporting a more inclusive, connected and sustainable ELIXIR community in which all members have equitable opportunities to participate, contribute and succeed.",
+  "tags": [
+    "ELIXIR Europe",
+    "Focus Group",
+    "Participating"
+  ],
+  "website": "http://elixir-europe.org/focus-groups/equity-diversity-and-inclusion"
+}

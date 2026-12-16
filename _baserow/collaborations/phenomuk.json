@@ -1,0 +1,40 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/10/logo-phenomuk.svg",
+  "name": "PhenomUK",
+  "programme": "",
+  "related": {
+    "events": [
+      "elixir-uk-all-hands-2024"
+    ],
+    "news": [
+      "elixir-uk-all-hands-2024-a-celebration-of-collaboration-and-innovation"
+    ],
+    "people": [
+      "tony-pridmore"
+    ]
+  },
+  "rowId": 13,
+  "share": null,
+  "slug": "phenomuk",
+  "start": null,
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": ""
+}

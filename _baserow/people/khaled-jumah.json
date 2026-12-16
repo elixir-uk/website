@@ -1,0 +1,38 @@
+{
+  "bio": "Bioinformatics research assistant at University of Bradford working on hCNVs implementation studies, Galaxy tool wrapping, and ML models for biomedical data.",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "khaled-jumah",
+  "institution": "University of Bradford",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-bradford",
+  "leads": [],
+  "linkedin": null,
+  "name": "Khaled Jumah",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/LeG5CBpJ6yqYCZl13OH9HPXWSAwhITgk_bea8c3795a10b1491a6ecbec272bc73cf4e13aa38c8eef88a8f195ff8437433f.webp",
+  "picture": "khaled-jumah.webp",
+  "related": {
+    "activities": [
+      "uk-training-club",
+      "training-platform",
+      "galaxy-community",
+      "human-copy-number-variation-community"
+    ],
+    "events": [
+      "intermediate-software-development",
+      "northernbug-16"
+    ],
+    "members": [
+      "university-of-bradford"
+    ],
+    "news": [
+      "ismb-eccb-elixir-uk"
+    ]
+  },
+  "role": "",
+  "rowId": 57,
+  "status": "Current member",
+  "website": null
+}

@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "<p>HORIZON-INFRA-2021-EOSC-01, grant 101058427. Manchester: task lead (TeSS, RDMkit, RO-Crate). Source: COG form 2026; Census 2026.</p>",
+  "budget": 7814549.51,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2025-05-31",
+  "excerpt": "",
+  "funder": "European Commission",
+  "funder_page": "https://cordis.europa.eu/project/id/101058427",
+  "funders": [
+    "European Commission"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "EOSC4Cancer",
+  "programme": "Horizon Europe",
+  "related": {
+    "members": [
+      "university-of-manchester"
+    ]
+  },
+  "rowId": 103,
+  "share": null,
+  "slug": "eosc4cancer",
+  "start": "2022-09-01",
+  "status": "",
+  "summary": "HORIZON-INFRA-2021-EOSC-01, grant 101058427. Manchester: task lead (TeSS, RDMkit, RO-Crate). Source: COG form 2026; Census 2026.",
+  "tags": [],
+  "website": ""
+}

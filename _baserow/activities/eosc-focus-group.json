@@ -1,0 +1,47 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "eosc@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [
+    "susanna-assunta-sansone"
+  ],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-focus-group-eosc.svg",
+  "name": "EOSC Focus Group",
+  "programme": "",
+  "related": {
+    "collaborations": [
+      "barcelona-supercomputing-center"
+    ],
+    "members": [
+      "university-oxford"
+    ],
+    "people": [
+      "eva-alloza",
+      "susanna-assunta-sansone"
+    ]
+  },
+  "rowId": 27,
+  "share": null,
+  "slug": "eosc-focus-group",
+  "start": null,
+  "status": "Past",
+  "summary": "",
+  "tags": [
+    "ELIXIR Europe",
+    "Focus Group",
+    "Leading"
+  ],
+  "website": "https://elixir-europe.org/focus-groups/eosc"
+}

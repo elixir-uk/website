@@ -1,0 +1,49 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [
+    "emma-karoune"
+  ],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/04/icon-focus-group-professions.svg",
+  "name": "Professionalising Careers in Research Infrastructures Focus Group",
+  "programme": "",
+  "related": {
+    "collaborations": [
+      "barcelona-supercomputing-center",
+      "software-sustainability-institute-ssi",
+      "the-alan-turing-institute"
+    ],
+    "members": [
+      "open-life-science"
+    ],
+    "people": [
+      "emma-karoune",
+      "eva-alloza"
+    ]
+  },
+  "rowId": 42,
+  "share": null,
+  "slug": "professionalising-careers-in-research-infrastructures-focus-group",
+  "start": null,
+  "status": "Past",
+  "summary": "",
+  "tags": [
+    "ELIXIR Europe",
+    "Focus Group",
+    "Leading"
+  ],
+  "website": "https://elixir-europe.org/focus-groups/professionalising-careers"
+}

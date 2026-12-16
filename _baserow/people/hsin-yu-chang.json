@@ -1,0 +1,24 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "hsin-yu-chang",
+  "institution": "Rothamsted Research",
+  "institutionKind": "members",
+  "institutionSlug": "rothamsted-research",
+  "leads": [],
+  "linkedin": null,
+  "name": "Hsin-Yu Chang",
+  "orcid": "https://orcid.org/0000-0001-5577-2356",
+  "photo": null,
+  "related": {
+    "members": [
+      "rothamsted-research"
+    ]
+  },
+  "role": "",
+  "rowId": 278,
+  "status": "Current member",
+  "website": null
+}

@@ -1,0 +1,44 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 193625.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2023-05-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2021.svg",
+  "name": "Strengthen data management in Galaxy",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "activities": [
+      "galaxy-community"
+    ],
+    "members": [
+      "earlham-institute",
+      "university-of-bradford"
+    ],
+    "people": [
+      "krzysztof-poterlowicz",
+      "nicola-soranzo"
+    ]
+  },
+  "rowId": 29,
+  "share": 27425.0,
+  "slug": "strengthen-data-management-galaxy",
+  "start": "2021-06-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/strengthen-data-management-galaxy"
+}

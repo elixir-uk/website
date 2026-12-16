@@ -1,0 +1,37 @@
+{
+  "bio": "Director of Bioinformatics at Phenome Centre Birmingham with interests in data processing and interpretation of clinical and toxicological metabolomics data.",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Dr",
+  "id": "ralf-weber",
+  "institution": "University of Birmingham",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-birmingham",
+  "leads": [],
+  "linkedin": null,
+  "name": "Ralf Weber",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/P0dO0ftZb5ZMdWpI112ZkQVPKxT1j5wE_1578c04c1d7d53c343e993fce251f50f49cc38b89c9a7bfcccea0546e04d54b2.webp",
+  "picture": "ralf-weber.webp",
+  "related": {
+    "activities": [
+      "galaxy-community",
+      "metabolomics-community",
+      "toxicology-community"
+    ],
+    "members": [
+      "university-of-birmingham"
+    ],
+    "projects": [
+      "integrating-the-toxicology-community-into-elixir",
+      "expanding-galaxy",
+      "biofair-comparative-metabolomics"
+    ]
+  },
+  "role": "",
+  "rowId": 88,
+  "status": "Current member",
+  "website": null
+}

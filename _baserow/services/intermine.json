@@ -1,0 +1,47 @@
+{
+  "about": {},
+  "body": "<p>InterMine is a software system that you can install on your own servers to make data available on the web. It integrates heterogeneous data sources, making it easy to query and analyse data. There are over thirty public installations based on InterMine around the world, and essentially all the major plant and animal model organism databases use it, as well as a growing number of non-model organism databases. Recent work funded by WP1 of EOSC-Life has supported a collaboration with PomBase to create a corresponding InterMine instance, PombeMine, for the fission yeast community.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-intermine@1000x.png",
+  "name": "InterMine",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-cambridge"
+    ],
+    "news": [
+      "pombase-and-intermine-secure-funding-for-pombemine"
+    ],
+    "people": [
+      "gos-micklem"
+    ],
+    "projects": [
+      "increasing-plant-data-findability",
+      "eosc-life"
+    ]
+  },
+  "rowId": 24,
+  "share": null,
+  "slug": "intermine",
+  "start": "2021-01-01",
+  "status": "Selected",
+  "summary": "InterMine is a software system that you can install on your own servers to make data available on the web. It integrates heterogeneous data sources, making it easy to query and analyse data. There are over thirty public ",
+  "tags": [
+    "Selected",
+    "ELIXIR Recommended Interoperability Resource"
+  ],
+  "website": "http://intermine.org/"
+}

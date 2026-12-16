@@ -1,0 +1,48 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-ols.svg",
+  "name": "Open Life Sciences (OLS)",
+  "programme": "",
+  "related": {
+    "events": [
+      "discover-peerladder-a-qa-webinar-for-prospective-applicants"
+    ],
+    "news": [
+      "open-life-science-joins-elixir-uk",
+      "elixir-uk-at-the-ssi-collaborations-workshop-2023",
+      "uk-node-at-ahm-2024-uppsala",
+      "strengthening-career-pathways-for-data-stewards-through-casdar",
+      "discourse-peerladder-funding"
+    ],
+    "people": [
+      "emma-karoune",
+      "yo-yehudi"
+    ],
+    "projects": [
+      "oscars-ospark-bootcamp"
+    ]
+  },
+  "rowId": 8,
+  "share": null,
+  "slug": "open-life-science",
+  "start": "2022-01-03",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://openlifesci.org/"
+}

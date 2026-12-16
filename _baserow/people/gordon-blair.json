@@ -1,0 +1,27 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Prof",
+  "id": "gordon-blair",
+  "institution": "UK Centre for Ecology & Hydrology",
+  "institutionKind": "members",
+  "institutionSlug": "ukceh",
+  "leads": [],
+  "linkedin": null,
+  "name": "Gordon Blair",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/BdOiVSQMxp9m1Aj3T49vqecVhZPrCb09_32c58534f1e20a66608f6b586bdf70fa72f68dad5362339843892fdd9d966670.webp",
+  "picture": "gordon-blair.webp",
+  "related": {
+    "members": [
+      "ukceh"
+    ]
+  },
+  "role": "",
+  "rowId": 42,
+  "status": "Current member",
+  "website": null
+}

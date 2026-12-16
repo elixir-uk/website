@@ -1,0 +1,45 @@
+{
+  "about": {},
+  "body": "<p>Jalview is a free program for multiple sequence alignment editing, visualisation and analysis. It allows viewing and editing of sequence alignments, their analysis with phylogenetic trees and Principal Components Analysis (PCA) plots and exploration of molecular structures and annotation.</p>\n<p>Jalview also allows the integration of variant data from genome sequencing together with interactive analysis of DNA, RNA and protein sequences, phylogenetics and three-dimensional structures of macromolecules</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-jalview@1000x.png",
+  "name": "Jalview",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-dundee"
+    ],
+    "news": [
+      "elixir-recognises-3-uk-services-for-enabling-data-interoperability",
+      "ismb-eccb-elixir-uk"
+    ],
+    "people": [
+      "geoff-barton",
+      "jim-procter"
+    ]
+  },
+  "rowId": 22,
+  "share": null,
+  "slug": "jalview",
+  "start": "2016-01-01",
+  "status": "Selected",
+  "summary": "Jalview is a free program for multiple sequence alignment editing, visualisation and analysis. It allows viewing and editing of sequence alignments, their analysis with phylogenetic trees and Principal Components Analysi",
+  "tags": [
+    "Selected",
+    "ELIXIR Recommended Interoperability Resource"
+  ],
+  "website": "https://www.jalview.org/"
+}

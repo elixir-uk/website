@@ -1,0 +1,25 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "reuben-noy-scott",
+  "institution": "Cardiff University",
+  "institutionKind": "members",
+  "institutionSlug": "cardiff-university",
+  "leads": [],
+  "linkedin": null,
+  "name": "Reuben Noy-Scott",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/l7lIQiaTN3p8KGm9TCzAmHBMlRFWUUKU_ac058529a698f20033bdaab178a8f7d4fdb95f3d3f5d9630dbd09896bad93ca6.jpg",
+  "picture": "reuben-noy-scott.jpg",
+  "related": {
+    "members": [
+      "cardiff-university"
+    ]
+  },
+  "role": "",
+  "rowId": 89,
+  "status": "Current member",
+  "website": null
+}

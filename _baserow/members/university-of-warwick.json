@@ -1,0 +1,44 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/logo-university-of-warwick.svg",
+  "name": "University of Warwick",
+  "programme": "",
+  "related": {
+    "news": [
+      "university-of-warwick-joins"
+    ],
+    "people": [
+      "laura-cooper",
+      "sascha-ott",
+      "richard-stark",
+      "cristina-mesquita",
+      "iain-emsley"
+    ],
+    "services": [
+      "enterobase"
+    ]
+  },
+  "rowId": 30,
+  "share": null,
+  "slug": "university-of-warwick",
+  "start": "2025-06-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://warwick.ac.uk/"
+}

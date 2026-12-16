@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 52856.1,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2026-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "FAIR annotation workflows for PDBe-KB via community-driven nextflow development and training",
+  "programme": "ELIXIR Scientific Programme 2024-2028",
+  "related": {
+    "members": [
+      "university-college-london"
+    ]
+  },
+  "rowId": 168,
+  "share": null,
+  "slug": "pdbe-kb-annotation-workflows",
+  "start": "2026-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/how-we-work/scientific-programme/science/cmr/pdbe"
+}

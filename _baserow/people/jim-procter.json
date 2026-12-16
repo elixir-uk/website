@@ -1,0 +1,41 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "jim-procter",
+  "institution": "University of Dundee",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-dundee",
+  "leads": [],
+  "linkedin": null,
+  "name": "Jim Procter",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/Y11k0kk17DI3bePnCLoBoOJ0IHLZ4PKa_4f1b724e8026fd63bc86049a8a26a9ea58d7fdc1db594be861a6cddb46c51f1f.webp",
+  "picture": "jim-procter.webp",
+  "related": {
+    "activities": [
+      "uk-training-club",
+      "tools-platform",
+      "training-platform",
+      "interoperability-platform",
+      "3d-bioinfo-community"
+    ],
+    "members": [
+      "university-of-dundee"
+    ],
+    "news": [
+      "ismb-eccb-elixir-uk"
+    ],
+    "projects": [
+      "3d-bioinfo-community"
+    ],
+    "services": [
+      "jalview"
+    ]
+  },
+  "role": "",
+  "rowId": 52,
+  "status": "Current member",
+  "website": null
+}

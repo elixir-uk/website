@@ -1,0 +1,52 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-hariot-watt-university.svg",
+  "name": "Heriot Watt University",
+  "programme": "",
+  "related": {
+    "news": [
+      "towards-better-findability-bioschemas-meets-schema-org"
+    ],
+    "people": [
+      "albert-burger"
+    ],
+    "projects": [
+      "2023-mlstandards",
+      "2022-edp2",
+      "fluxomics-workflows",
+      "fair-service-architecture",
+      "exploiting-bioschemas-markup-support-elixir-communities",
+      "data-validation-2018",
+      "bioschemas-community-adoption",
+      "bioschemas",
+      "fairplus"
+    ],
+    "services": [
+      "fair-cookbook",
+      "biomedical-atlas-centre"
+    ]
+  },
+  "rowId": 4,
+  "share": null,
+  "slug": "heriot-watt-university",
+  "start": "2017-01-02",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.hw.ac.uk/"
+}

@@ -1,0 +1,38 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "urmi-trivedi",
+  "institution": "University of Manchester",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-manchester",
+  "leads": [
+    "uk-training-club"
+  ],
+  "linkedin": "https://www.linkedin.com/in/urmi-trivedi-9ba91b18/",
+  "name": "Urmi Trivedi",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/Pc7ZDQpSGIajleHBpn3x0Qh6qbL39VrS_2f909e97522eaa3ed4a3d802631597fdbd28a7385f6aed2c8dd916c5cc9b3ddb.webp",
+  "picture": "urmi-trivedi.webp",
+  "related": {
+    "activities": [
+      "uk-training-club",
+      "rdm-community"
+    ],
+    "events": [
+      "ahm-lyon-debrief-training-across-the-programme"
+    ],
+    "members": [
+      "university-of-manchester"
+    ],
+    "news": [
+      "uk-node-at-ahm-2024-uppsala",
+      "ismb-eccb-elixir-uk"
+    ]
+  },
+  "role": "",
+  "rowId": 112,
+  "status": "Current member",
+  "website": null
+}

@@ -1,0 +1,51 @@
+{
+  "bio": "Leads research data stewards team at Rothamsted Research. Expertise in long-term agricultural experiments and data management across diverse data types.",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Dr",
+  "id": "richard-ostler",
+  "institution": "Rothamsted Research",
+  "institutionKind": "members",
+  "institutionSlug": "rothamsted-research",
+  "leads": [
+    "uk-rdm-club"
+  ],
+  "linkedin": null,
+  "name": "Richard Ostler",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/srekxlfpeo87qUIXIXWnV79YpXIPHtEV_90970364819d16c3ccc1b9b9dd28ebe6adc76c8b98d4317622b46f5a10efe853.webp",
+  "picture": "richard-ostler.webp",
+  "related": {
+    "activities": [
+      "uk-rdm-club",
+      "training-platform",
+      "rdm-community",
+      "pathogen-data-focus-group"
+    ],
+    "events": [
+      "elixir-uk-all-hands-2024",
+      "elevenses-and-data-horror-stories"
+    ],
+    "members": [
+      "rothamsted-research"
+    ],
+    "news": [
+      "elixir-uk-fellows-showcase-their-work-at-nerc-digital-gathering-2023",
+      "elixir-uk-all-hands-2024-a-celebration-of-collaboration-and-innovation",
+      "2025-all-hands-greece",
+      "customising-data-stewardship-wizard-for-an-institute",
+      "fair-in-action-bridge-building-the-practical-tools-rdm-professionals-need"
+    ],
+    "projects": [
+      "elixir-uk-dash",
+      "fair-in-action-bridge",
+      "biofair-fairpath"
+    ]
+  },
+  "role": "2022 ELIXIR-UK Fellow",
+  "rowId": 90,
+  "status": "Current member",
+  "website": null
+}

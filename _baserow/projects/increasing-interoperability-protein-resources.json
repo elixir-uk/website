@@ -1,0 +1,45 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 190271.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2019-11-30",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2018.svg",
+  "name": "Increasing interoperability between ELIXIR protein structure and sequence resources and expanding these resources with 3D-Models of CATH domains, built by SWISS-MODEL",
+  "programme": "ELIXIR Scientific Programme 2014-2018",
+  "related": {
+    "activities": [
+      "data-platform",
+      "interoperability-platform",
+      "3d-bioinfo-community",
+      "federated-human-data-community"
+    ],
+    "members": [
+      "university-college-london"
+    ],
+    "people": [
+      "christine-orengo"
+    ]
+  },
+  "rowId": 50,
+  "share": 68230.0,
+  "slug": "increasing-interoperability-protein-resources",
+  "start": "2018-06-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/increasing-interoperability-protein-resources"
+}

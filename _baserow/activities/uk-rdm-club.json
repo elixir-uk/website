@@ -1,0 +1,119 @@
+{
+  "about": {},
+  "body": "<p>Launched in October 2020, this club focuses on ELIXIR-UK activities that help people manage their life science research data.</p>\n<h3 id=\"who-is-this-for\">Who is this for</h3>\n<p>We welcome participation from data stewards, support staff and researchers interested in Research Data Management (RDM) in the life sciences.</p>\n<h3 id=\"what-to-expect\">What to expect</h3>\n<p>We meet over Zoom on the first Tuesday of every month (excluding July, August and January).  These regular meetings focus on sharing experiences and signposting new projects, resources, communities and training. This club also forms contact points for a growing pan-European network of data expertise within ELIXIR.</p>\n<h3 id=\"how-to-get-involved\">How to get involved</h3>\n<p>If you wish to be involved in the group, please sign up using our <em>Join in</em> button.  You will start receiving all our calendar invites and relevant information.  <strong>We’re open to everyone</strong>.</p>\n<p></p>",
+  "budget": null,
+  "contact": "rdm-coordination@elixiruknode.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Welcoming all life sciences data stewards, support staff and researchers interested in RDM, this club meets every month to discuss activities that help researchers manage their data.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "https://subscribepage.io/brLTGB",
+  "leads": [
+    "allyson-lister",
+    "eva-caamano-gutierrez",
+    "korneel-hens",
+    "munazah-andrabi",
+    "nick-owen",
+    "richard-ostler",
+    "robert-andrews",
+    "xenia-perez-sitja"
+  ],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-uk-rdm-club_1.svg",
+  "name": "UK RDM Club",
+  "programme": "",
+  "related": {
+    "collaborations": [
+      "biofair",
+      "oxford-brookes-university",
+      "software-sustainability-institute-ssi",
+      "the-alan-turing-institute"
+    ],
+    "events": [
+      "elevenses-and-data-horror-stories",
+      "the-elixir-research-data-management-kit-rdmkit",
+      "discovering-biofair",
+      "fairsharing-and-ostrail",
+      "federated-discovery-of-datasets-via-meta",
+      "exploring-diverse-data-science-roles-and-their-skills",
+      "euro-bioimagings-guide-to-fair-bioimage-data",
+      "fair-data-accelerator-pilot-addressing-social-and-cultural-barriers-to-data-sharing",
+      "elevenses-and-data-love-stories",
+      "research-data-stewardship-at-ucl",
+      "data-management-plan-mandates-postgraduate",
+      "showcasing-example-data-management-plans-with-data-stewardship-wizard",
+      "casdar-opening-up-careers-in-data-stewardship",
+      "elevenses-and-data-horror-stories-2",
+      "research-data-stewardship-at-sheffield-and-across-the-n8",
+      "ukri-data-policy",
+      "elevenses-and-data-love-stories-2",
+      "open-and-sustainable-ai",
+      "discover-the-rdm-club-biofair-pathfinder-project",
+      "introducing-ro-crates",
+      "fair-in-action-bridge-contentathon-1",
+      "fair-in-action-bridge-contentathon-2",
+      "fair-in-action-bridge-contentathon-3",
+      "airbds-ai-readiness-bioscience-data",
+      "when-is-an-ai-output-ready-trustworthy-ai"
+    ],
+    "members": [
+      "cardiff-university",
+      "earlham-institute",
+      "open-life-science",
+      "qmul",
+      "quadram-institute",
+      "rothamsted-research",
+      "university-college-london",
+      "university-of-exeter",
+      "university-of-leicester",
+      "university-of-liverpool",
+      "university-of-manchester",
+      "university-of-warwick",
+      "university-of-york",
+      "university-oxford"
+    ],
+    "people": [
+      "allyson-lister",
+      "andrew-mason",
+      "anthony-brookes",
+      "david-studholme",
+      "emma-karoune",
+      "eva-caamano-gutierrez",
+      "korneel-hens",
+      "munazah-andrabi",
+      "nick-owen",
+      "nicola-soranzo",
+      "phil-reed",
+      "richard-ostler",
+      "robert-andrews",
+      "sam-haynes",
+      "sandra-ng",
+      "xenia-perez-sitja"
+    ],
+    "projects": [
+      "elixir-converge",
+      "elixir-uk-dash",
+      "fair-in-action-bridge"
+    ],
+    "services": [
+      "fair-cookbook",
+      "rdmkit"
+    ]
+  },
+  "rowId": 7,
+  "share": null,
+  "slug": "uk-rdm-club",
+  "start": null,
+  "status": "Active",
+  "summary": "Welcoming all life sciences data stewards, support staff and researchers interested in RDM, this club meets every month to discuss activities that help researchers manage their data.",
+  "tags": [
+    "Club",
+    "ELIXIR-UK"
+  ],
+  "website": ""
+}

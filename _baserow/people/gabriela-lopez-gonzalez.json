@@ -1,0 +1,34 @@
+{
+  "bio": "Research interests include natural resources management, research network facilitation, climate change, tropical forests, research data management and data-driven decision-making.",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "gabriela-lopez-gonzalez",
+  "institution": "University of Leeds",
+  "institutionKind": "collaborations",
+  "institutionSlug": "university-of-leeds",
+  "leads": [],
+  "linkedin": null,
+  "name": "Gabriela López González",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/AqwD7k0XVTFzoqiq00ZlEuLTDZfhHhQ8_f4eab12927bb59105f124d3e24ef998dcf909887b31e0e412380b392edd22836.webp",
+  "picture": "gabriela-lopez-gonzalez.webp",
+  "related": {
+    "collaborations": [
+      "university-of-leeds"
+    ],
+    "events": [
+      "dm-for-peatland-research-and-monitoring"
+    ],
+    "news": [
+      "elixir-uk-fellows-showcase-their-work-at-nerc-digital-gathering-2023"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "2022 ELIXIR-UK Fellow",
+  "rowId": 38,
+  "status": "Current member",
+  "website": null
+}

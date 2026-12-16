@@ -1,0 +1,42 @@
+{
+  "about": {},
+  "body": "<p>The GWAS Central resource provides a toolkit for integrative access and visualisation of summary-level genome-wide association study data gathered from various public sources and submitted by GWAS authors while ensuring safe open access to prevent research participant identification.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-gwas-central@1000x.png",
+  "name": "GWAS Central",
+  "programme": "",
+  "related": {
+    "events": [
+      "federated-discovery-of-datasets-via-meta"
+    ],
+    "members": [
+      "university-of-leicester"
+    ],
+    "projects": [
+      "2022-human-gen-phen"
+    ]
+  },
+  "rowId": 17,
+  "share": null,
+  "slug": "gwas-central",
+  "start": "2019-01-01",
+  "status": "Selected",
+  "summary": "The GWAS Central resource provides a toolkit for integrative access and visualisation of summary-level genome-wide association study data gathered from various public sources and submitted by GWAS authors while ensuring ",
+  "tags": [
+    "Selected"
+  ],
+  "website": "https://www.gwascentral.org/"
+}

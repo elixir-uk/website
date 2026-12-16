@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "<p>BioFAIR Pathfinder (UKRI), 2026–27. Led by the University of St Andrews (David Harris-Birtill); Dundee contributes (Jean-Marie Burel). Source: BioFAIR Pathfinders Directory.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "BioFAIR",
+  "funder_page": "",
+  "funders": [
+    "BioFAIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "BioFAIR Pathfinder: OME Zarr Framework for AI Driven Whole Slide Analysis",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-dundee"
+    ]
+  },
+  "rowId": 130,
+  "share": null,
+  "slug": "biofair-ome-zarr-slide-analysis",
+  "start": null,
+  "status": "",
+  "summary": "BioFAIR Pathfinder (UKRI), 2026–27. Led by the University of St Andrews (David Harris-Birtill); Dundee contributes (Jean-Marie Burel). Source: BioFAIR Pathfinders Directory.",
+  "tags": [],
+  "website": "https://biofair.uk/pathfinder-projects/"
+}

@@ -1,0 +1,37 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Prof",
+  "id": "simon-thompson",
+  "institution": "Swansea University",
+  "institutionKind": "members",
+  "institutionSlug": "swansea-university",
+  "leads": [],
+  "linkedin": null,
+  "name": "Simon Thompson",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/7vS6ekJ6M3zhlANvtjckMHumEEMCUfFP_882f78008c503b3c74deec033b4cc45cf3abd34eb25dc48f809b0b1207614d56.webp",
+  "picture": "simon-thompson.webp",
+  "related": {
+    "activities": [
+      "uk-human-data-community"
+    ],
+    "members": [
+      "swansea-university"
+    ],
+    "news": [
+      "swansea-joins",
+      "elixir-uk-all-hands-2024-a-celebration-of-collaboration-and-innovation"
+    ],
+    "projects": [
+      "agroserv"
+    ]
+  },
+  "role": "",
+  "rowId": 100,
+  "status": "Current member",
+  "website": null
+}

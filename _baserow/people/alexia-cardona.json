@@ -1,0 +1,52 @@
+{
+  "bio": "Data Science and Data Management Training Programme Lead at Bioinformatics Training Facility. Co-lead of ELIXIR-UK Training Working Group.",
+  "email": null,
+  "governance": [
+    "Management Committee"
+  ],
+  "honorific": "Dr",
+  "id": "alexia-cardona",
+  "institution": "University of Cambridge",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-cambridge",
+  "leads": [
+    "uk-training-club",
+    "training-platform",
+    "learning-paths-focus-group"
+  ],
+  "linkedin": null,
+  "name": "Alexia Cardona",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/IG9nySP6wlAkBdU7vHhwzk4MRAQf2jiP_f94b7f382bcdd10b8f967a09a982111ee3e577b58a7a62bab3afc59e2a1eb0ea.webp",
+  "picture": "alexia-cardona.webp",
+  "related": {
+    "activities": [
+      "uk-training-club",
+      "training-platform",
+      "rdm-community",
+      "credit-recognition-and-usage-focus-group"
+    ],
+    "events": [
+      "ahm-lyon-debrief-training-across-the-programme"
+    ],
+    "members": [
+      "university-of-cambridge"
+    ],
+    "news": [
+      "uk-node-at-ahm-2024-uppsala",
+      "toxicology-fair-training-workshop-birmingham-2025",
+      "national-discussions-on-training-for-digital-research-professionals",
+      "new-resources-for-sustainable-rdm-services"
+    ],
+    "projects": [
+      "datarex",
+      "2022-trp4",
+      "2022-trp3",
+      "gap-analysis-training-materials-development-and-training-delivery"
+    ]
+  },
+  "role": "",
+  "rowId": 9,
+  "status": "Current member",
+  "website": null
+}

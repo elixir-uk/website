@@ -1,0 +1,58 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "3d-bioinfo-coleads@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Helping understand the structure of macromolecules like proteins and DNA. Christine Orengo (UCL) is one of the leads of this Community.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [
+    "christine-orengo"
+  ],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-community-3dbioinfo.svg",
+  "name": "3D BioInfo Community",
+  "programme": "",
+  "related": {
+    "members": [
+      "imperial-college-london",
+      "university-college-london",
+      "university-of-dundee"
+    ],
+    "news": [
+      "professor-christine-orengo-has-been-elected-as-fellow-of-the-royal-society"
+    ],
+    "people": [
+      "geoff-barton",
+      "jim-procter",
+      "michael-sternberg"
+    ],
+    "projects": [
+      "building-pdbe-kb-chart",
+      "3d-bioinfo-community",
+      "increasing-interoperability-protein-resources"
+    ],
+    "services": [
+      "cath"
+    ]
+  },
+  "rowId": 15,
+  "share": null,
+  "slug": "3d-bioinfo-community",
+  "start": null,
+  "status": "Active",
+  "summary": "Helping understand the structure of macromolecules like proteins and DNA. Christine Orengo (UCL) is one of the leads of this Community.",
+  "tags": [
+    "Community",
+    "ELIXIR Europe",
+    "Leading"
+  ],
+  "website": "https://elixir-europe.org/communities/3d-bioinfo"
+}

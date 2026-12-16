@@ -1,0 +1,30 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Dr",
+  "id": "steven-hayward",
+  "institution": "University of East Anglia",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-east-anglia",
+  "leads": [],
+  "linkedin": null,
+  "name": "Steven Hayward",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/aV1TMR7AVwAJsXPJjEIEj7YhzpdoZePe_bd0979c28ef1e4d75beedb6960457adc00f7bb639dd9c492e86199b2b1917698.webp",
+  "picture": "steven-hayward.webp",
+  "related": {
+    "members": [
+      "university-of-east-anglia"
+    ],
+    "projects": [
+      "building-pdbe-kb-chart"
+    ]
+  },
+  "role": "",
+  "rowId": 103,
+  "status": "Current member",
+  "website": null
+}

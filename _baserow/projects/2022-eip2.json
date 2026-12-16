@@ -1,0 +1,51 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 121658.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2023-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2022.svg",
+  "name": "An ELIXIR Interoperability Platform Knowledge Hub",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "activities": [
+      "interoperability-platform"
+    ],
+    "members": [
+      "university-of-manchester",
+      "university-oxford"
+    ],
+    "people": [
+      "allyson-lister",
+      "carole-goble",
+      "munazah-andrabi",
+      "philippe-rocca-serra",
+      "susanna-assunta-sansone"
+    ],
+    "services": [
+      "fair-cookbook",
+      "rdmkit"
+    ]
+  },
+  "rowId": 20,
+  "share": 42925.0,
+  "slug": "2022-eip2",
+  "start": "2022-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/2022-eip2"
+}

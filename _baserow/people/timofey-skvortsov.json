@@ -1,0 +1,24 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "timofey-skvortsov",
+  "institution": "Queen's University Belfast",
+  "institutionKind": "members",
+  "institutionSlug": "queens-university-belfast",
+  "leads": [],
+  "linkedin": null,
+  "name": "Timofey Skvortsov",
+  "orcid": null,
+  "photo": null,
+  "related": {
+    "members": [
+      "queens-university-belfast"
+    ]
+  },
+  "role": "",
+  "rowId": 224,
+  "status": "Current member",
+  "website": null
+}

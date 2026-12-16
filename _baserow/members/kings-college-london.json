@@ -1,0 +1,44 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-kings-college-london.svg",
+  "name": "King's College London",
+  "programme": "",
+  "related": {
+    "news": [
+      "kings-college-london-joins-elixir-uk"
+    ],
+    "people": [
+      "vasa-curcin",
+      "alessandra-vigilante"
+    ],
+    "projects": [
+      "3d-bioinfo-community"
+    ],
+    "services": [
+      "brepertoire"
+    ]
+  },
+  "rowId": 6,
+  "share": null,
+  "slug": "kings-college-london",
+  "start": "2021-01-04",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.kcl.ac.uk/"
+}

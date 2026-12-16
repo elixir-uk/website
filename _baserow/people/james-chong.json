@@ -1,0 +1,28 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Prof",
+  "id": "james-chong",
+  "institution": "University of York",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-york",
+  "leads": [],
+  "linkedin": "https://www.linkedin.com/in/james-chong-475570a/",
+  "name": "James Chong",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/Bq8yAqM0iighgflb7yjgB1ZRV19palw9_18acf52d6371acbdbb0b1ec60335a7b29ad9ba65884ef94af3551fd3108449bf.webp",
+  "picture": "james-chong.webp",
+  "related": {
+    "members": [
+      "university-of-york"
+    ],
+    "news": [
+      "university-of-york-joins-elixir-uk"
+    ]
+  },
+  "role": "",
+  "rowId": 47,
+  "status": "Current member",
+  "website": null
+}

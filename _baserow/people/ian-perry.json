@@ -1,0 +1,24 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "ian-perry",
+  "institution": "Swansea University",
+  "institutionKind": "members",
+  "institutionSlug": "swansea-university",
+  "leads": [],
+  "linkedin": null,
+  "name": "Ian Perry",
+  "orcid": null,
+  "photo": null,
+  "related": {
+    "members": [
+      "swansea-university"
+    ]
+  },
+  "role": "",
+  "rowId": 46,
+  "status": "Current member",
+  "website": null
+}

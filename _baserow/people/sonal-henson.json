@@ -1,0 +1,28 @@
+{
+  "bio": "Interests My interests are in genomics and how genomic data can be used to answer biological questions. Having spent most of my life in the Tropics, diseases that afflict the global South interest me in particular. My work I am a Bioinformatician at the Deep Seq facility at Nottingham University. We offer researchers in life sciences access to high-throughput sequencing technologies. As a bioinformatician at Deep Seq, some of my roles are analysing and reporting genomic data generated through our platform for the platform users and managing all data generated and processed. Before joining Deep Seq, I was a researcher at the International Livestock Research Institute in Kenya. I was part of a team of scientists researching and developing vaccines for livestock diseases endemic to sub-Saharan Africa.",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "sonal-henson",
+  "institution": "University of Nottingham",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-nottingham",
+  "leads": [],
+  "linkedin": null,
+  "name": "Sonal Henson",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/ox7AJmTc2D93qm4Z8xEl4TvtotgHelH6_144173e6761d436f44b365f68abcd885d2730306182297e88a9180f2ad346675.webp",
+  "picture": "sonal-henson.webp",
+  "related": {
+    "members": [
+      "university-of-nottingham"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "2022 ELIXIR-UK Fellow",
+  "rowId": 101,
+  "status": "Current member",
+  "website": null
+}

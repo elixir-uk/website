@@ -1,0 +1,71 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-cardiff-university.svg",
+  "name": "Cardiff University",
+  "programme": "",
+  "related": {
+    "events": [
+      "elixir-uk-all-hands-2024",
+      "elevenses-and-data-horror-stories",
+      "elevenses-and-data-love-stories",
+      "showcasing-example-data-management-plans-with-data-stewardship-wizard",
+      "elixir-uk-all-hands-2025",
+      "discover-the-rdm-club-biofair-pathfinder-project"
+    ],
+    "news": [
+      "elixir-uk-announces-new-fair-data-stewards-training-project",
+      "uk-node-at-ahm-2024-uppsala",
+      "elixir-uk-all-hands-2024-a-celebration-of-collaboration-and-innovation",
+      "data-and-research-governance-its-a-complex-issue",
+      "2025-all-hands-greece",
+      "fairytale-local-instance-dsw",
+      "strengthening-career-pathways-for-data-stewards-through-casdar",
+      "elixir-uk-members-selected-for-the-biofair-fellowship",
+      "community-insights-on-ai-all-hands-2025",
+      "fair-in-action-bridge-building-the-practical-tools-rdm-professionals-need"
+    ],
+    "people": [
+      "edward-parkinson",
+      "liz-merrifield",
+      "mo-aboshokor",
+      "reuben-noy-scott",
+      "robert-andrews"
+    ],
+    "projects": [
+      "datarex",
+      "systems-biology-for-elixir-sybel",
+      "2023-scone",
+      "2023-mlstandards",
+      "2022-lipid-pathways",
+      "elixir-converge",
+      "elixir-uk-dash",
+      "fair-in-action-bridge"
+    ],
+    "services": [
+      "lipid-maps"
+    ]
+  },
+  "rowId": 1,
+  "share": null,
+  "slug": "cardiff-university",
+  "start": "2019-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.cardiff.ac.uk/"
+}

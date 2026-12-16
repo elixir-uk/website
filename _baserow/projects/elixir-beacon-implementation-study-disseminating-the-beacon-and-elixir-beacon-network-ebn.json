@@ -1,0 +1,40 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 385526.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2023-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2022.svg",
+  "name": "ELIXIR Beacon Implementation Study: disseminating the Beacon and ELIXIR Beacon Network (EBN)",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "members": [
+      "university-of-leicester"
+    ],
+    "people": [
+      "anthony-brookes",
+      "tim-beck"
+    ]
+  },
+  "rowId": 24,
+  "share": 38813.0,
+  "slug": "elixir-beacon-implementation-study-disseminating-the-beacon-and-elixir-beacon-network-ebn",
+  "start": "2022-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/2022-beacon"
+}

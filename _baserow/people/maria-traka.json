@@ -1,0 +1,40 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Dr",
+  "id": "maria-traka",
+  "institution": "Quadram Institute",
+  "institutionKind": "members",
+  "institutionSlug": "quadram-institute",
+  "leads": [
+    "food-and-nutrition-community"
+  ],
+  "linkedin": null,
+  "name": "Maria Traka",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/yL12AVQLgsKJxmLgjIvNhJBZb4R72yF9_ae941500e2eafb7b4b2e5e59885d2dc53340a97a15a0635e31dd86092c536097.webp",
+  "picture": "maria-traka.webp",
+  "related": {
+    "activities": [
+      "food-and-nutrition-community"
+    ],
+    "members": [
+      "quadram-institute"
+    ],
+    "news": [
+      "the-quadram-institute-joins-elixir-uk",
+      "maria-traka-uk-leadership-food-nutrition-community",
+      "2025-all-hands-greece"
+    ],
+    "projects": [
+      "2022-food-nutrition"
+    ]
+  },
+  "role": "",
+  "rowId": 67,
+  "status": "Current member",
+  "website": null
+}

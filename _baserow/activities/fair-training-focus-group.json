@@ -1,0 +1,51 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [
+    "sara-morsy"
+  ],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-focus-group-fair-training.svg",
+  "name": "FAIR Training Focus Group",
+  "programme": "",
+  "related": {
+    "collaborations": [
+      "barcelona-supercomputing-center"
+    ],
+    "members": [
+      "university-of-bradford"
+    ],
+    "news": [
+      "advancing-fair-data-in-toxicology",
+      "toxicology-fair-training-workshop-birmingham-2025"
+    ],
+    "people": [
+      "eva-alloza",
+      "sara-morsy"
+    ]
+  },
+  "rowId": 28,
+  "share": null,
+  "slug": "fair-training-focus-group",
+  "start": null,
+  "status": "Past",
+  "summary": "",
+  "tags": [
+    "ELIXIR Europe",
+    "Focus Group",
+    "Leading"
+  ],
+  "website": "https://elixir-europe.org/focus-groups/fair-training"
+}

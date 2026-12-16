@@ -1,0 +1,45 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-quadram-institute.svg",
+  "name": "Quadram Institute",
+  "programme": "",
+  "related": {
+    "news": [
+      "the-quadram-institute-joins-elixir-uk",
+      "maria-traka-uk-leadership-food-nutrition-community",
+      "2025-all-hands-greece",
+      "elixir-uk-members-selected-for-the-biofair-fellowship"
+    ],
+    "people": [
+      "maria-traka",
+      "sam-haynes"
+    ],
+    "projects": [
+      "2022-food-nutrition",
+      "2024-technology-interoperability"
+    ]
+  },
+  "rowId": 9,
+  "share": null,
+  "slug": "quadram-institute",
+  "start": "2021-01-04",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.quadram.ac.uk/"
+}

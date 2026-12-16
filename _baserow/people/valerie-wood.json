@@ -1,0 +1,46 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Dr",
+  "id": "valerie-wood",
+  "institution": "University of Cambridge",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-cambridge",
+  "leads": [
+    "biocuration-focus-group"
+  ],
+  "linkedin": null,
+  "name": "Valerie Wood",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/SMUqbdxaDaAPpCd95gGJFO90es2aky0u_bfb34bf8b55a16f227fa4214968a3a9ba707679a82c804a8ba8d6659b4fe4f8f.webp",
+  "picture": "valerie-wood.webp",
+  "related": {
+    "activities": [
+      "data-platform",
+      "biocuration-focus-group"
+    ],
+    "events": [
+      "elixir-uk-all-hands-2024"
+    ],
+    "members": [
+      "university-of-cambridge"
+    ],
+    "news": [
+      "uk-node-at-ahm-2024-uppsala",
+      "scaling-biocuration-with-ai"
+    ],
+    "projects": [
+      "2024-technology-data"
+    ],
+    "services": [
+      "pombase"
+    ]
+  },
+  "role": "Biocuration Focus Group Lead",
+  "rowId": 113,
+  "status": "Current member",
+  "website": null
+}

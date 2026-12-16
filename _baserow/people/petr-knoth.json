@@ -1,0 +1,26 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Prof",
+  "id": "petr-knoth",
+  "institution": "The Open University",
+  "institutionKind": "members",
+  "institutionSlug": "the-open-university",
+  "leads": [],
+  "linkedin": null,
+  "name": "Petr Knoth",
+  "orcid": null,
+  "photo": null,
+  "related": {
+    "members": [
+      "the-open-university"
+    ]
+  },
+  "role": "",
+  "rowId": 84,
+  "status": "Current member",
+  "website": "https://kmi.open.ac.uk/people/member/petr-knoth"
+}

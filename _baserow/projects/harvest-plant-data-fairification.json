@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 98972.3,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2026-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "HARVEST: Handling and alignment of plant research FAIRification – value through the use of ELIXIR data standards and tools",
+  "programme": "ELIXIR Scientific Programme 2024-2028",
+  "related": {
+    "members": [
+      "university-oxford"
+    ]
+  },
+  "rowId": 157,
+  "share": 1000.0,
+  "slug": "harvest-plant-data-fairification",
+  "start": "2025-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/how-we-work/scientific-programme/science/bfsp/harvest"
+}

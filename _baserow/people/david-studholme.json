@@ -1,0 +1,37 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Dr",
+  "id": "david-studholme",
+  "institution": "University of Exeter",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-exeter",
+  "leads": [],
+  "linkedin": null,
+  "name": "David Studholme",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/7Fr7YOaIL3rOWw7wbefHGuEmCN2gxQVl_f03e969f7f7294e8e6724d3e49e2d1589f7498f8e6a9a766d055841ae5ce356e.webp",
+  "picture": "david-studholme.webp",
+  "related": {
+    "activities": [
+      "uk-training-club",
+      "uk-rdm-club"
+    ],
+    "events": [
+      "elixir-uk-all-hands-2025"
+    ],
+    "members": [
+      "university-of-exeter"
+    ],
+    "news": [
+      "the-university-of-exter-joins-elixir-uk"
+    ]
+  },
+  "role": "",
+  "rowId": 22,
+  "status": "Current member",
+  "website": null
+}

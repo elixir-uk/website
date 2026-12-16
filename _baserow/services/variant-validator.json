@@ -1,0 +1,41 @@
+{
+  "about": {},
+  "body": "<p>Accurate validation, mapping and formatting of sequence variant descriptions</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Accurate validation, mapping and formatting of sequence variant descriptions",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-variant-validator@1000x.png",
+  "name": "Variant Validator",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-leicester",
+      "university-of-manchester"
+    ],
+    "news": [
+      "4-new-services",
+      "ismb-eccb-elixir-uk"
+    ]
+  },
+  "rowId": 33,
+  "share": null,
+  "slug": "variant-validator",
+  "start": "2022-01-01",
+  "status": "Selected",
+  "summary": "Accurate validation, mapping and formatting of sequence variant descriptions",
+  "tags": [
+    "Selected"
+  ],
+  "website": "https://www.variantvalidator.org/"
+}

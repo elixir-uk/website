@@ -1,0 +1,45 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 68756.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2020-05-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2018.svg",
+  "name": "Mapping the landscape of biocuration in ELIXIR: Practice, capability and training requirements",
+  "programme": "ELIXIR Scientific Programme 2014-2018",
+  "related": {
+    "activities": [
+      "data-platform",
+      "training-platform",
+      "interoperability-platform"
+    ],
+    "members": [
+      "university-oxford"
+    ],
+    "services": [
+      "fairsharing",
+      "tess"
+    ]
+  },
+  "rowId": 55,
+  "share": 25213.0,
+  "slug": "mapping-biocuration",
+  "start": "2018-12-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/mapping-biocuration"
+}

@@ -1,0 +1,39 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 379432.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2023-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2022.svg",
+  "name": "ELIXIR Rare Disease Community services and international collaborations",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "members": [
+      "university-of-bradford"
+    ],
+    "people": [
+      "krzysztof-poterlowicz"
+    ]
+  },
+  "rowId": 15,
+  "share": 10625.0,
+  "slug": "2022-rd-services",
+  "start": "2022-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/2022-rd-services"
+}

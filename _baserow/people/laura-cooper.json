@@ -1,0 +1,34 @@
+{
+  "bio": "Interested in management of imaging data, particularly light microscopy imaging. Trains microscopists and biologists to make images and metadata FAIR.",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "laura-cooper",
+  "institution": "University of Warwick",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-warwick",
+  "leads": [],
+  "linkedin": null,
+  "name": "Laura Cooper",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/oYj2ef925SByUsDhsjOCj2qzbMVBH2CG_bf6c9b8212e8dff4865be224cc2dfca293f80a442918668f116f5695ca65bd2c.webp",
+  "picture": "laura-cooper.webp",
+  "related": {
+    "events": [
+      "rembi-short-course"
+    ],
+    "members": [
+      "university-of-warwick"
+    ],
+    "news": [
+      "university-of-warwick-joins"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "2021 ELIXIR-UK Fellow",
+  "rowId": 61,
+  "status": "Current member",
+  "website": null
+}

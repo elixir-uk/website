@@ -1,0 +1,42 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 786556.25,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2026-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/icon-platform-compute.svg",
+  "name": "ELIXIR Compute Platform",
+  "programme": "ELIXIR Scientific Programme 2024-2028",
+  "related": {
+    "activities": [
+      "compute-platform"
+    ],
+    "members": [
+      "university-of-manchester"
+    ],
+    "people": [
+      "stian-soiland-reyes"
+    ]
+  },
+  "rowId": 71,
+  "share": 1800.0,
+  "slug": "2024-technology-compute",
+  "start": "2024-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/2024-compute"
+}

@@ -1,0 +1,33 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Prof",
+  "id": "geoff-barton",
+  "institution": "University of Dundee",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-dundee",
+  "leads": [],
+  "linkedin": null,
+  "name": "Geoff Barton",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/zXthenf2YV2NgvQ1R9VN4D7aWKbg66JZ_edfa068173bfedae58a2bbae9a5e37174a6f5acb159a854457cdb3c91af28d62.webp",
+  "picture": "geoff-barton.webp",
+  "related": {
+    "activities": [
+      "3d-bioinfo-community"
+    ],
+    "members": [
+      "university-of-dundee"
+    ],
+    "services": [
+      "jalview"
+    ]
+  },
+  "role": "",
+  "rowId": 40,
+  "status": "Current member",
+  "website": null
+}

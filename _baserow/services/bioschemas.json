@@ -1,0 +1,41 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Enhances the discoverability of life sciences resources by promoting consistent use of Schema.org markup on websites, making resources like datasets, workflows and software easier to find and integrate.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-bioschemas@1000x.png",
+  "name": "Bioschemas",
+  "programme": "",
+  "related": {
+    "news": [
+      "ismb-eccb-elixir-uk"
+    ],
+    "projects": [
+      "exploiting-bioschemas-markup-support-elixir-communities",
+      "bioschemas-community-adoption",
+      "bioschemas"
+    ]
+  },
+  "rowId": 49,
+  "share": null,
+  "slug": "bioschemas",
+  "start": null,
+  "status": "Contributing",
+  "summary": "Enhances the discoverability of life sciences resources by promoting consistent use of Schema.org markup on websites, making resources like datasets, workflows and software easier to find and integrate.",
+  "tags": [
+    "Contributing"
+  ],
+  "website": "https://bioschemas.org/"
+}

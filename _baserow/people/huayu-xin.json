@@ -1,0 +1,24 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "huayu-xin",
+  "institution": "University of Edinburgh",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-edinburgh",
+  "leads": [],
+  "linkedin": null,
+  "name": "Huayu Xin",
+  "orcid": null,
+  "photo": null,
+  "related": {
+    "members": [
+      "university-of-edinburgh"
+    ]
+  },
+  "role": "",
+  "rowId": 273,
+  "status": "Current member",
+  "website": null
+}

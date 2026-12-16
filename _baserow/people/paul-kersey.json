@@ -1,0 +1,27 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Scientific and Industry Advisory Board"
+  ],
+  "honorific": "Dr",
+  "id": "paul-kersey",
+  "institution": "Royal Botanic Gardens",
+  "institutionKind": "collaborations",
+  "institutionSlug": "royal-botanic-gardens",
+  "leads": [],
+  "linkedin": null,
+  "name": "Paul Kersey",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/AsT4L4BHMPvkpMrDTBfwMKwOPl28t19s_e87ac93bb90356685c4a36939aa508c2594e7d2bfdf00a4f4de63044906df755.webp",
+  "picture": "paul-kersey.webp",
+  "related": {
+    "collaborations": [
+      "royal-botanic-gardens"
+    ]
+  },
+  "role": "Former SIAB member",
+  "rowId": 82,
+  "status": "Alumni",
+  "website": null
+}

@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 95222.3,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2026-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "Next level of reproducible, comparable and integrable metabolomics (RCI-M)",
+  "programme": "ELIXIR Scientific Programme 2024-2028",
+  "related": {
+    "members": [
+      "university-oxford"
+    ]
+  },
+  "rowId": 156,
+  "share": 800.0,
+  "slug": "rci-m-metabolomics",
+  "start": "2024-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/how-we-work/scientific-programme/science/cmr/metabolomics"
+}

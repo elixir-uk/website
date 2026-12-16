@@ -1,0 +1,55 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-open-university.svg",
+  "name": "The Open University",
+  "programme": "",
+  "related": {
+    "events": [
+      "fair-single-cell-analysis",
+      "designing-effective-surveys-for-training-evaluation",
+      "galaxy-training-academy-large-scale-online-training"
+    ],
+    "news": [
+      "uk-node-at-ahm-2024-uppsala",
+      "2024-galaxy-community-conference",
+      "supporting-uk-led-projects-at-biohackathon-europe-2024",
+      "bioinformatics-projects-learning-pathway-for-students",
+      "elixir-uk-members-selected-for-the-biofair-fellowship"
+    ],
+    "people": [
+      "marisa-loach",
+      "morgan-howells",
+      "petr-knoth"
+    ],
+    "projects": [
+      "biofair-bioconductor-galaxy-nf-core"
+    ],
+    "services": [
+      "gtn",
+      "galaxy"
+    ]
+  },
+  "rowId": 13,
+  "share": null,
+  "slug": "the-open-university",
+  "start": "2022-01-03",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.open.ac.uk/"
+}

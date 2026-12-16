@@ -1,0 +1,31 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "liz-merrifield",
+  "institution": "Cardiff University",
+  "institutionKind": "members",
+  "institutionSlug": "cardiff-university",
+  "leads": [],
+  "linkedin": null,
+  "name": "Liz Merrifield",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/wBpZTOzcm5K0Z6RA0B8APKJ08YQykFp3_53405d6d4cf44bac59531984bf9d3ab5527db893ef99acd6b4272b117127d4c7.jpg",
+  "picture": "liz-merrifield.jpg",
+  "related": {
+    "events": [
+      "elevenses-and-data-love-stories"
+    ],
+    "members": [
+      "cardiff-university"
+    ],
+    "news": [
+      "data-and-research-governance-its-a-complex-issue"
+    ]
+  },
+  "role": "",
+  "rowId": 63,
+  "status": "Current member",
+  "website": null
+}

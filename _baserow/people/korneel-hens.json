@@ -1,0 +1,41 @@
+{
+  "bio": "Expertise in transcriptomics, genomics and gene regulatory networks. Developing data management courses for these data types.",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "korneel-hens",
+  "institution": "Oxford Brookes University",
+  "institutionKind": "collaborations",
+  "institutionSlug": "oxford-brookes-university",
+  "leads": [
+    "uk-rdm-club"
+  ],
+  "linkedin": null,
+  "name": "Korneel Hens",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/QhMkSf9eN10vTQftQdkow4YgykT1T4c1_a893b099122fa3f84622d1583189eaa2fb0b4d62a7f0c19ad1cb48dcbd1e98aa.webp",
+  "picture": "korneel-hens.webp",
+  "related": {
+    "activities": [
+      "uk-rdm-club"
+    ],
+    "collaborations": [
+      "oxford-brookes-university"
+    ],
+    "events": [
+      "elixir-uk-all-hands-2024"
+    ],
+    "news": [
+      "elixir-uk-all-hands-2024-a-celebration-of-collaboration-and-innovation",
+      "fair-in-action-bridge-building-the-practical-tools-rdm-professionals-need"
+    ],
+    "projects": [
+      "elixir-uk-dash",
+      "fair-in-action-bridge"
+    ]
+  },
+  "role": "2021 ELIXIR-UK Fellow",
+  "rowId": 58,
+  "status": "Current member",
+  "website": null
+}

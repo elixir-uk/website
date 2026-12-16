@@ -1,0 +1,43 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-uk-ceh.svg",
+  "name": "UK Centre for Ecology & Hydrology",
+  "programme": "",
+  "related": {
+    "events": [
+      "elevenses-and-data-horror-stories-2"
+    ],
+    "news": [
+      "strengthening-career-pathways-for-data-stewards-through-casdar"
+    ],
+    "people": [
+      "gordon-blair"
+    ],
+    "projects": [
+      "agroserv"
+    ]
+  },
+  "rowId": 15,
+  "share": null,
+  "slug": "ukceh",
+  "start": "2017-01-02",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.ceh.ac.uk/"
+}

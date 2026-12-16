@@ -1,0 +1,43 @@
+{
+  "about": {},
+  "body": "<p>A web server for exploring antibody repertoire data. It facilitates repertoire data parsing and format transcription, computes various physicochemical properties for your sequences, offers data-massaging / preparation functions, supports clonotype clustering and offers a set of analysis and plotting functions to help you examine your data set.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-brepertoire@1000x.png",
+  "name": "BRepertoire",
+  "programme": "",
+  "related": {
+    "members": [
+      "kings-college-london",
+      "university-college-london"
+    ],
+    "news": [
+      "4-new-services"
+    ],
+    "people": [
+      "franca-fraternali"
+    ]
+  },
+  "rowId": 39,
+  "share": null,
+  "slug": "brepertoire",
+  "start": null,
+  "status": "Roadmapped",
+  "summary": "A web server for exploring antibody repertoire data. It facilitates repertoire data parsing and format transcription, computes various physicochemical properties for your sequences, offers data-massaging / preparation fu",
+  "tags": [
+    "Roadmapped"
+  ],
+  "website": "http://mabra.biomed.kcl.ac.uk/BRepertoire_6/"
+}

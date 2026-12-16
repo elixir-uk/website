@@ -1,0 +1,25 @@
+{
+  "bio": "Interested in breaking down barriers between researchers and their open science goals. Culture leader within institution, expressing passion for a more just scientific community.",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "phillip-crout",
+  "institution": "",
+  "institutionKind": null,
+  "institutionSlug": null,
+  "leads": [],
+  "linkedin": null,
+  "name": "Phillip Crout",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/9sKAekBiIvIARKuR2DIyfVWZzCeeZdYN_3e1b61b114aa87d919e2ce2b74f81e00984049a00435e5d438a0077ce7686274.webp",
+  "picture": "phillip-crout.webp",
+  "related": {
+    "projects": [
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "2022 ELIXIR-UK Fellow",
+  "rowId": 87,
+  "status": "Alumni",
+  "website": null
+}

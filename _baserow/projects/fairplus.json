@@ -1,0 +1,43 @@
+{
+  "about": {},
+  "body": "<p>The FAIRplus project aims to develop tools and guidelines for making life science data FAIR (Findable, Accessible, Interoperable, Reusable). The project has 22 partners from academia and industry, and runs from January 2019 to June 2022. The goals of FAIRplus are:</p>\n<ul>\n<li>To establish a process for selecting and prioritising IMI project databases for FAIRification.</li>\n<li>To develop guidelines, tools and metrics needed to make data Findable, Accessible, Interoperable and Reusable (FAIR).</li>\n<li>To deliver tailored training for data handlers (academia, SMEs and pharmaceuticals).</li>\n<li>To change and sustain the data management culture in pharma, academia and SMEs.</li>\n<li>To organise FAIR ‘Innovation and SME Events’ to foster an innovation ecosystem on FAIR open data to power future reuse, knowledge generation, and societal benefit.</li>\n</ul>\n<h3 id=\"uk-node-involvement\">UK Node involvement</h3>\n<p>WP1, 2, 3</p>\n<ul>\n<li>FAIRification methodologies for IMI datasets and EFPIA Pharma.</li>\n<li>FAIR Cookbook</li>\n<li>Squads</li>\n<li>Capacity Maturity Model</li>\n<li>Cost-Benefit Decision Support</li>\n</ul>",
+  "budget": 7827194.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2022-12-31",
+  "excerpt": "The FAIRplus project aims to develop tools and guidelines for making life science data FAIR (Findable, Accessible, Interoperable, Reusable). The project has 22 partners from academia and industry, and",
+  "funder": "European Commission and IMI",
+  "funder_page": "https://cordis.europa.eu/project/id/802750",
+  "funders": [
+    "European Commission",
+    "IMI"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/logo-project-fairplus.svg",
+  "name": "FAIRplus",
+  "programme": "Horizon 2020",
+  "related": {
+    "members": [
+      "heriot-watt-university",
+      "imperial-college-london",
+      "university-of-manchester",
+      "university-oxford"
+    ],
+    "services": [
+      "fair-cookbook"
+    ]
+  },
+  "rowId": 66,
+  "share": 891985.0,
+  "slug": "fairplus",
+  "start": "2019-01-01",
+  "status": "",
+  "summary": "The FAIRplus project aims to develop tools and guidelines for making life science data FAIR (Findable, Accessible, Interoperable, Reusable). The project has 22 partners from academia and industry, and",
+  "tags": [],
+  "website": "https://fairplus-project.eu/"
+}

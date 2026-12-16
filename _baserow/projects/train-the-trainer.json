@@ -1,0 +1,37 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 233878.75,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2026-12-31",
+  "excerpt": "Train-the-Trainer programme.",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "Train the trainer",
+  "programme": "ELIXIR Scientific Programme 2024-2028",
+  "related": {
+    "members": [
+      "university-of-bradford",
+      "university-of-cambridge"
+    ]
+  },
+  "rowId": 96,
+  "share": 44532.5,
+  "slug": "train-the-trainer",
+  "start": "2024-07-01",
+  "status": "",
+  "summary": "Train-the-Trainer programme.",
+  "tags": [],
+  "website": "https://elixir-europe.org/how-we-work/scientific-programme/people/ttt"
+}

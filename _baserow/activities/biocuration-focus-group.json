@@ -1,0 +1,46 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "biocuration@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [
+    "valerie-wood"
+  ],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-focus-group-biocuration.svg",
+  "name": "Biocuration Focus Group",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-cambridge"
+    ],
+    "news": [
+      "scaling-biocuration-with-ai"
+    ],
+    "people": [
+      "valerie-wood"
+    ]
+  },
+  "rowId": 25,
+  "share": null,
+  "slug": "biocuration-focus-group",
+  "start": null,
+  "status": "Past",
+  "summary": "",
+  "tags": [
+    "ELIXIR Europe",
+    "Focus Group",
+    "Leading"
+  ],
+  "website": "https://elixir-europe.org/focus-groups/biocuration"
+}

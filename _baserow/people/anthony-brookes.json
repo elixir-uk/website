@@ -1,0 +1,40 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Prof",
+  "id": "anthony-brookes",
+  "institution": "University of Leicester",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-leicester",
+  "leads": [],
+  "linkedin": null,
+  "name": "Anthony Brookes",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/uUdDMlF0poUYdQaxb3AITzFCOqZGiJOG_1ac672bd1d70c7716bf85fd1f7e28181abd22c33e7058890eb0a166687e5903f.webp",
+  "picture": "anthony-brookes.webp",
+  "related": {
+    "activities": [
+      "uk-rdm-club",
+      "uk-human-data-community"
+    ],
+    "events": [
+      "federated-discovery-of-datasets-via-meta"
+    ],
+    "members": [
+      "university-of-leicester"
+    ],
+    "projects": [
+      "2022-fhd",
+      "elixir-beacon-implementation-study-disseminating-the-beacon-and-elixir-beacon-network-ebn",
+      "beacon-and-beyond",
+      "epnd"
+    ]
+  },
+  "role": "",
+  "rowId": 15,
+  "status": "Current member",
+  "website": null
+}

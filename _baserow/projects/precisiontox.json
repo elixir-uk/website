@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "<p>Horizon 2020, grant 965406. Birmingham (coordinator in CORDIS) and Oxford claimed it in the Census. TO CHECK: Oxford's return marks ELIXIR affiliation as 'Non relevant' for this project. Source: COG form 2026; Census 2026; CORDIS.</p>",
+  "budget": 19305583.75,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2026-07-31",
+  "excerpt": "",
+  "funder": "European Commission",
+  "funder_page": "https://cordis.europa.eu/project/id/965406",
+  "funders": [
+    "European Commission"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "PrecisionTox",
+  "programme": "Horizon 2020",
+  "related": {
+    "members": [
+      "university-of-birmingham"
+    ]
+  },
+  "rowId": 99,
+  "share": 6647896.25,
+  "slug": "precisiontox",
+  "start": "2021-02-01",
+  "status": "",
+  "summary": "Horizon 2020, grant 965406. Birmingham (coordinator in CORDIS) and Oxford claimed it in the Census. TO CHECK: Oxford's return marks ELIXIR affiliation as 'Non relevant' for this project. Source: COG form 2026; Census 202",
+  "tags": [],
+  "website": ""
+}

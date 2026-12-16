@@ -1,0 +1,49 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Facilitating detection, annotation and interpretation of human copy number variations.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [
+    "krzysztof-poterlowicz"
+  ],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-community-hcnv.svg",
+  "name": "Human Copy Number Variation Community",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-bradford"
+    ],
+    "people": [
+      "khaled-jumah",
+      "krzysztof-poterlowicz"
+    ],
+    "projects": [
+      "reference-hcnv-datasets",
+      "beacon-and-beyond",
+      "2019-hcnv"
+    ]
+  },
+  "rowId": 24,
+  "share": null,
+  "slug": "human-copy-number-variation-community",
+  "start": null,
+  "status": "Active",
+  "summary": "Facilitating detection, annotation and interpretation of human copy number variations.",
+  "tags": [
+    "Community",
+    "ELIXIR Europe",
+    "Leading"
+  ],
+  "website": "https://elixir-europe.org/communities/hcnv"
+}

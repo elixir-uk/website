@@ -1,0 +1,51 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "fhd@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Developing long-term strategies for managing and accessing sensitive human data.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-community-federated-human.svg",
+  "name": "Federated Human Data Community",
+  "programme": "",
+  "related": {
+    "members": [
+      "hdr-uk",
+      "university-of-dundee",
+      "university-of-manchester",
+      "university-of-nottingham",
+      "university-oxford"
+    ],
+    "people": [
+      "saskia-lawson-tovey",
+      "tim-beck",
+      "wendi-bacon"
+    ],
+    "projects": [
+      "2022-fhd",
+      "data-validation-2018",
+      "increasing-interoperability-protein-resources"
+    ]
+  },
+  "rowId": 23,
+  "share": null,
+  "slug": "federated-human-data-community",
+  "start": null,
+  "status": "Active",
+  "summary": "Developing long-term strategies for managing and accessing sensitive human data.",
+  "tags": [
+    "Community",
+    "ELIXIR Europe"
+  ],
+  "website": "https://elixir-europe.org/communities/human-data"
+}

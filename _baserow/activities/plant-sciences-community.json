@@ -1,0 +1,49 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "plant-sciences-coleads@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Facilitating genotype-phenotype analysis for crop and tree species.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-community-plants.svg",
+  "name": "Plant Sciences Community",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-dundee",
+      "university-of-manchester",
+      "university-of-warwick",
+      "university-oxford"
+    ],
+    "people": [
+      "philippe-rocca-serra"
+    ],
+    "projects": [
+      "increasing-plant-data-findability",
+      "data-validation-2018",
+      "elixir-integration-user-perspective",
+      "e-pan-enhancing-pan-genome-analysis-in-plants"
+    ]
+  },
+  "rowId": 21,
+  "share": null,
+  "slug": "plant-sciences-community",
+  "start": null,
+  "status": "Active",
+  "summary": "Facilitating genotype-phenotype analysis for crop and tree species.",
+  "tags": [
+    "Community",
+    "ELIXIR Europe"
+  ],
+  "website": "https://elixir-europe.org/communities/plant-sciences"
+}

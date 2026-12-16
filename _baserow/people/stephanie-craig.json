@@ -1,0 +1,25 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "stephanie-craig",
+  "institution": "Queen's University Belfast",
+  "institutionKind": "members",
+  "institutionSlug": "queens-university-belfast",
+  "leads": [],
+  "linkedin": "https://uk.linkedin.com/in/stephanie-g-craig-0623505b",
+  "name": "Stephanie Craig",
+  "orcid": "https://orcid.org/0000-0002-5476-751X",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/yXwRJ2fxSmqqEqtgBsIzsrCNAZ1lAZsh_5aa751a39ddc86306e1521f32aeb8af3035f2d20130314c2025ec3b36dbaf9b4.webp",
+  "picture": "stephanie-craig.webp",
+  "related": {
+    "members": [
+      "queens-university-belfast"
+    ]
+  },
+  "role": "",
+  "rowId": 225,
+  "status": "Current member",
+  "website": "https://pure.qub.ac.uk/en/persons/stephanie-craig/"
+}

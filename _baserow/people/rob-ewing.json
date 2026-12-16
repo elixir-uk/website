@@ -1,0 +1,37 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Dr",
+  "id": "rob-ewing",
+  "institution": "University of Southampton",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-southampton",
+  "leads": [],
+  "linkedin": null,
+  "name": "Rob Ewing",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/X5DdQezv8P775KWyCr9M6iPK5wBTkIuv_fec18b40f095c5c9978bce6763e70cd09ecb8ca8e561dcbbb52e82a022fca876.webp",
+  "picture": "rob-ewing.webp",
+  "related": {
+    "activities": [
+      "machine-learning-focus-group"
+    ],
+    "members": [
+      "university-of-southampton"
+    ],
+    "news": [
+      "supporting-uk-led-projects-at-biohackathon-europe-2024",
+      "university-of-southampton-joins-elixir-uk"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "2021 ELIXIR-UK Fellow",
+  "rowId": 91,
+  "status": "Current member",
+  "website": null
+}

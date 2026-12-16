@@ -1,0 +1,47 @@
+{
+  "about": {},
+  "body": "<p>Establishing the basis for a distributed and interoperable network of regional and national pathogen data hubs.</p>\n<h2 id=\"goals\">Goals</h2>\n<p>Through a joint effort, the Focus Group will work towards:</p>\n<ul>\n<li>Establishing consensus and promoting the use and reuse of data, metadata and analysis standards</li>\n<li>Promoting FAIR data sharing and equity</li>\n<li>Proposing benchmark datasets and quality assessments</li>\n<li>Fostering capacity building for pandemic preparedness through training, maturity models and tools</li>\n<li>Liaising with global pathogen epidemiology initiatives (e.g. PHA4GE, WHO, ECDC)</li>\n</ul>\n<p>The Focus Group will invite experts and stakeholders to join in this concerted, expert-driven effort towards sustaining and ensuring high-quality data for global surveillance and research.</p>",
+  "budget": null,
+  "contact": "pathogen-data@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Establishing the basis for a distributed and interoperable network of regional and national pathogen data hubs.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/04/icon-focus-group-pathogen.svg",
+  "name": "Pathogen Data Focus Group",
+  "programme": "",
+  "related": {
+    "collaborations": [
+      "barcelona-supercomputing-center"
+    ],
+    "members": [
+      "rothamsted-research",
+      "university-of-warwick"
+    ],
+    "people": [
+      "eva-alloza",
+      "james-seager",
+      "richard-ostler",
+      "cristina-mesquita"
+    ]
+  },
+  "rowId": 41,
+  "share": null,
+  "slug": "pathogen-data-focus-group",
+  "start": null,
+  "status": "Active",
+  "summary": "Establishing the basis for a distributed and interoperable network of regional and national pathogen data hubs.",
+  "tags": [
+    "ELIXIR Europe",
+    "Focus Group"
+  ],
+  "website": "https://elixir-europe.org/focus-groups/pathogen-data"
+}

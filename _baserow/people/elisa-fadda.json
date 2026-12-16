@@ -1,0 +1,28 @@
+{
+  "bio": "My research group designs and develops tools to add glycosylation to experimental and/or AI-predicted proteins’ 3D structures, accelerating our understanding of the biologically active structure and function of glycoproteins and facilitating biologics/biopharmaceuticals de novo design of biologics/biopharmaceuticals.",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "elisa-fadda",
+  "institution": "University of Southampton",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-southampton",
+  "leads": [],
+  "linkedin": null,
+  "name": "Elisa Fadda",
+  "orcid": "https://orcid.org/0000-0002-2898-7770",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/5RLZvskq7K2URJ9RHcixCLP7Y8GwLHHp_5d4b162f0971b76ca1e0100f10a92643f4f74764ad86ed602f2b8b29e8aa2ab8.webp",
+  "picture": "elisa-fadda.webp",
+  "related": {
+    "members": [
+      "university-of-southampton"
+    ],
+    "news": [
+      "university-of-southampton-joins-elixir-uk"
+    ]
+  },
+  "role": "",
+  "rowId": 26,
+  "status": "Current member",
+  "website": null
+}

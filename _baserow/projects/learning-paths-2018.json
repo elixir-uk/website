@@ -1,0 +1,40 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 132187.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2019-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2018.svg",
+  "name": "Developing learning paths for users of ELIXIR services",
+  "programme": "ELIXIR Scientific Programme 2014-2018",
+  "related": {
+    "activities": [
+      "training-platform"
+    ],
+    "members": [
+      "university-of-cambridge",
+      "university-of-manchester"
+    ]
+  },
+  "rowId": 51,
+  "share": 84735.0,
+  "slug": "learning-paths-2018",
+  "start": "2018-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/learning-paths-2018"
+}

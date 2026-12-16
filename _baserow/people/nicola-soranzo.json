@@ -1,0 +1,63 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Coordination office",
+    "Management Committee",
+    "Scientific Development Group"
+  ],
+  "honorific": "Dr",
+  "id": "nicola-soranzo",
+  "institution": "Earlham Institute",
+  "institutionKind": "members",
+  "institutionSlug": "earlham-institute",
+  "leads": [
+    "galaxy-community"
+  ],
+  "linkedin": null,
+  "name": "Nicola Soranzo",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/vzOMXmJOkkN1eRNxQrZN5TWUUC92YnEL_9cfca4d4275ff40ba877776fa1ba557826cf71ead789167c316f6f483fa55469.webp",
+  "picture": "nicola-soranzo.webp",
+  "related": {
+    "activities": [
+      "uk-training-club",
+      "uk-rdm-club",
+      "uk-human-data-community",
+      "galaxy-community",
+      "environmental-impact-focus-group"
+    ],
+    "events": [
+      "intermediate-software-development"
+    ],
+    "members": [
+      "earlham-institute"
+    ],
+    "news": [
+      "ukri-dri-congress",
+      "uk-node-at-ahm-2024-uppsala",
+      "2024-galaxy-community-conference",
+      "supporting-uk-led-projects-at-biohackathon-europe-2024",
+      "elixir-uk-all-hands-2024-a-celebration-of-collaboration-and-innovation",
+      "manchester-hosts-two-elixir-annual-meetings-on-interoperability-and-tools",
+      "innovation-in-action-first-hackathon",
+      "2025-all-hands-greece",
+      "ismb-eccb-elixir-uk",
+      "biohackathon-europe-2025",
+      "elixir-uk-members-selected-for-the-biofair-fellowship"
+    ],
+    "projects": [
+      "strengthen-data-management-galaxy",
+      "exploiting-bioschemas-markup-support-elixir-communities",
+      "2024-technology-tools",
+      "biofair-methods-commons"
+    ],
+    "services": [
+      "galaxy"
+    ]
+  },
+  "role": "Technical Coordinator",
+  "rowId": 79,
+  "status": "Current member",
+  "website": null
+}

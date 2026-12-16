@@ -1,0 +1,40 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-university-of-east-anglia.svg",
+  "name": "University of East Anglia",
+  "programme": "",
+  "related": {
+    "news": [
+      "the-university-of-east-anglia-joins-elixir-uk"
+    ],
+    "people": [
+      "steven-hayward"
+    ],
+    "projects": [
+      "building-pdbe-kb-chart"
+    ]
+  },
+  "rowId": 21,
+  "share": null,
+  "slug": "university-of-east-anglia",
+  "start": "2020-01-06",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.uea.ac.uk/"
+}

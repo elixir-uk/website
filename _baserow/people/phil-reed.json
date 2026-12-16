@@ -1,0 +1,44 @@
+{
+  "bio": "Research Community and Training Manager at the eScience Lab, working with European and global partners such as ELIXIR to further facilitate and encourage FAIR and reproducible research practices. Projects and products include TeSS and mTeSS-X federated training registry, RO-Crate metadata middleware, FAIRDOM consortium of services for research data management, Bioschemas for markup of data, software and training. Open Research Fellow 2026 at The University of Manchester, working with dRTPs (digital research technical professionals) to formalise and professionalise roles and careers. Software Sustainability Institute Fellow 2025, working on the DIRECT Framework of skills and competencies for dRTPs at a national level. Engagement and Adoption Working Group Lead for the DIRECT Framework.",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "phil-reed",
+  "institution": "University of Manchester",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-manchester",
+  "leads": [],
+  "linkedin": "https://www.linkedin.com/in/phil-reed-888b533b/",
+  "name": "Phil Reed",
+  "orcid": "https://orcid.org/0000-0002-4479-715X",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/DOGwUJbLNoYghGVKesl0g50ai9hndTtu_8c44028ec780cf2803cadc2787c2bfe389b6853c5af3a6f4f52c773d332be1dc.jpg",
+  "picture": "phil-reed.jpg",
+  "related": {
+    "activities": [
+      "uk-training-club",
+      "uk-rdm-club",
+      "data-platform",
+      "training-platform",
+      "interoperability-platform",
+      "rdm-community"
+    ],
+    "members": [
+      "university-of-manchester"
+    ],
+    "news": [
+      "supporting-uk-led-projects-at-biohackathon-europe-2024",
+      "2025-all-hands-greece",
+      "ismb-eccb-elixir-uk",
+      "strengthening-career-pathways-for-data-stewards-through-casdar",
+      "biohackathon-europe-2025",
+      "community-insights-on-ai-all-hands-2025"
+    ],
+    "services": [
+      "tess"
+    ]
+  },
+  "role": "",
+  "rowId": 85,
+  "status": "Current member",
+  "website": null
+}

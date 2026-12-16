@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "<p>Genome browser for vertebrate genomes that supports research in comparative genomics, evolution, sequence variation and transcriptional regulation.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Genome browser for vertebrate genomes that supports research in comparative genomics, evolution, sequence variation and transcriptional regulation.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-ensembl@1000x.png",
+  "name": "ENSEMBL farmed and domestic animals",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-edinburgh"
+    ]
+  },
+  "rowId": 13,
+  "share": null,
+  "slug": "ensembl",
+  "start": "2016-01-01",
+  "status": "Selected",
+  "summary": "Genome browser for vertebrate genomes that supports research in comparative genomics, evolution, sequence variation and transcriptional regulation.",
+  "tags": [
+    "Selected"
+  ],
+  "website": "https://www.ensembl.org/"
+}

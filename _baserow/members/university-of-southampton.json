@@ -1,0 +1,51 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/logo-university-of-southampton.svg",
+  "name": "University of Southampton",
+  "programme": "",
+  "related": {
+    "events": [
+      "casdar-opening-up-careers-in-data-stewardship"
+    ],
+    "news": [
+      "software-sustainability-institute-to-improve-research-software-practices-with-6-5-million-ukri-funding",
+      "meet-our-new-fair-data-stewardship-training-fellows",
+      "strengthening-career-pathways-for-data-stewards-through-casdar",
+      "national-discussions-on-training-for-digital-research-professionals",
+      "university-of-southampton-joins-elixir-uk"
+    ],
+    "people": [
+      "elisa-fadda",
+      "rob-ewing",
+      "samantha-pearman-kanza",
+      "sarah-ennis",
+      "kedar-natarajan"
+    ],
+    "projects": [
+      "biofair-regulatory-network-commons"
+    ]
+  },
+  "rowId": 29,
+  "share": null,
+  "slug": "university-of-southampton",
+  "start": "2026-02-02",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.southampton.ac.uk"
+}

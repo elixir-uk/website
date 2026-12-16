@@ -1,0 +1,65 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Management Committee",
+    "Steering Committee"
+  ],
+  "honorific": "Prof",
+  "id": "krzysztof-poterlowicz",
+  "institution": "University of Bradford",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-bradford",
+  "leads": [
+    "uk-training-club",
+    "training-platform",
+    "human-copy-number-variation-community"
+  ],
+  "linkedin": null,
+  "name": "Krzysztof Poterlowicz",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/zbm8u8h1Chadcfxhp2EGLVqI9jfULnSg_f3df87982473615d888f226a8201aba8310d49f8fa400408e47b34004a08633f.webp",
+  "picture": "krzysztof-poterlowicz.webp",
+  "related": {
+    "activities": [
+      "uk-training-club",
+      "training-platform",
+      "galaxy-community",
+      "human-copy-number-variation-community"
+    ],
+    "events": [
+      "driven-by-impact-online-workshop",
+      "ismb-eccb-unpacked",
+      "ahm-lyon-debrief-training-across-the-programme",
+      "northernbug-16"
+    ],
+    "members": [
+      "university-of-bradford"
+    ],
+    "news": [
+      "elixir-uk-announces-new-fair-data-stewards-training-project",
+      "uk-node-at-ahm-2024-uppsala",
+      "2025-all-hands-greece",
+      "ismb-eccb-elixir-uk",
+      "bioinformatics-skills-gap-europe"
+    ],
+    "projects": [
+      "datarex",
+      "systems-biology-for-elixir-sybel",
+      "2022-rd-services",
+      "reference-hcnv-datasets",
+      "strengthen-data-management-galaxy",
+      "beacon-and-beyond",
+      "2019-hcnv",
+      "elixir-uk-dash"
+    ],
+    "services": [
+      "gtn",
+      "carpentries"
+    ]
+  },
+  "role": "Training Coordinator",
+  "rowId": 60,
+  "status": "Current member",
+  "website": null
+}

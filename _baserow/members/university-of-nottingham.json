@@ -1,0 +1,61 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-university-of-nottingham.svg",
+  "name": "University of Nottingham",
+  "programme": "",
+  "related": {
+    "events": [
+      "2025-hdr-uk-elixir-uk-hackathon",
+      "exploring-wes-and-weskit-implementation",
+      "bbsrc-and-mrc-funders-perspectives",
+      "ga4gh-task-execution-service-tes-standard-within-tres",
+      "dome-recommendations-for-machine-learning",
+      "ahm-lyon-debrief-health-data-takes-the-stage"
+    ],
+    "news": [
+      "eosc-entrust-launch",
+      "uk-node-at-ahm-2024-uppsala",
+      "supporting-uk-led-projects-at-biohackathon-europe-2024",
+      "2025-all-hands-greece",
+      "uk-human-and-health-data-communities-merge-hdr-uk"
+    ],
+    "people": [
+      "sonal-henson",
+      "tania-dottorini",
+      "tim-beck",
+      "tony-pridmore"
+    ],
+    "projects": [
+      "2023-mlstandards",
+      "by-covid",
+      "eosc-entrust",
+      "fairclinical",
+      "biofair-fair-figures",
+      "fhdportal-federated-human-data",
+      "federated-learning-ro-crates-genomics"
+    ]
+  },
+  "rowId": 27,
+  "share": null,
+  "slug": "university-of-nottingham",
+  "start": "2017-01-02",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.nottingham.ac.uk/"
+}

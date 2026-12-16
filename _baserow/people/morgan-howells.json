@@ -1,0 +1,27 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "morgan-howells",
+  "institution": "The Open University",
+  "institutionKind": "members",
+  "institutionSlug": "the-open-university",
+  "leads": [],
+  "linkedin": null,
+  "name": "Morgan Howells",
+  "orcid": null,
+  "photo": null,
+  "related": {
+    "events": [
+      "fair-single-cell-analysis"
+    ],
+    "members": [
+      "the-open-university"
+    ]
+  },
+  "role": "",
+  "rowId": 74,
+  "status": "Current member",
+  "website": null
+}

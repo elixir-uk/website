@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "<p>SignaLink is an integrated resource to analyse signalling pathway cross-talks, transcription factors, miRNAs and regulatory enzymes.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "SignaLink is an integrated resource to analyse signalling pathway cross-talks, transcription factors, miRNAs and regulatory enzymes.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-signal-link@1000x.png",
+  "name": "SignaLink",
+  "programme": "",
+  "related": {
+    "members": [
+      "earlham-institute"
+    ]
+  },
+  "rowId": 31,
+  "share": null,
+  "slug": "signalink",
+  "start": null,
+  "status": "Roadmapped",
+  "summary": "SignaLink is an integrated resource to analyse signalling pathway cross-talks, transcription factors, miRNAs and regulatory enzymes.",
+  "tags": [
+    "Roadmapped"
+  ],
+  "website": "http://signalink.org/"
+}

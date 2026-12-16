@@ -1,0 +1,40 @@
+{
+  "about": {},
+  "body": "<p>FlyBase is a model organism database for the fruit fly, Drosophila melanogaster. It provides comprehensive genetic, genomic, and functional information through manual curation of the literature and integration of selected datasets.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "FlyBase is a model organism database for the fruit fly, Drosophila melanogaster. It provides comprehensive genetic, genomic, and functional information through manual curation of the literature and integration of selected datasets.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-flybase@1000x.png",
+  "name": "FlyBase",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-cambridge"
+    ],
+    "news": [
+      "elixir-uk-announces-seven-new-services"
+    ]
+  },
+  "rowId": 16,
+  "share": null,
+  "slug": "flybase",
+  "start": "2024-01-01",
+  "status": "Selected",
+  "summary": "FlyBase is a model organism database for the fruit fly, Drosophila melanogaster. It provides comprehensive genetic, genomic, and functional information through manual curation of the literature and integration of selected datasets.",
+  "tags": [
+    "Selected",
+    "Global Biodata Coalition Resource"
+  ],
+  "website": "https://flybase.org/"
+}

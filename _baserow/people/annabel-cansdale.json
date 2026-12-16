@@ -1,0 +1,28 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "annabel-cansdale",
+  "institution": "University of York",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-york",
+  "leads": [],
+  "linkedin": null,
+  "name": "Annabel Cansdale",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/W9Ofq1BuNiLbkzWHMi48xrfLqifwqBUn_f67116ada8d273ea6a1be8300aa4f74cd945d3c1e1ba6aabff2c83e13796b3ed.webp",
+  "picture": "annabel-cansdale.webp",
+  "related": {
+    "members": [
+      "university-of-york"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "",
+  "rowId": 14,
+  "status": "Alumni",
+  "website": null
+}

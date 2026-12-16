@@ -1,0 +1,33 @@
+{
+  "about": {},
+  "body": "<p>Promoting standards for microbiome-derived sequence analysis and multi-omics integration, understanding the gaps in training, methods and reference databases, and efficiently scaling bioinformatics infrastructures and resources for microbiome research across all biomes.&nbsp;</p>",
+  "budget": null,
+  "contact": "microbiome-coleads@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Aims to overcome nonuniform practices in microbiome research by aligning standards, protocols and methods.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/04/icon-community-microbiome.svg",
+  "name": "Microbiome Community",
+  "programme": "",
+  "related": {},
+  "rowId": 44,
+  "share": null,
+  "slug": "microbiome-community",
+  "start": null,
+  "status": "Active",
+  "summary": "Aims to overcome nonuniform practices in microbiome research by aligning standards, protocols and methods.",
+  "tags": [
+    "Community",
+    "ELIXIR Europe"
+  ],
+  "website": "https://elixir-europe.org/communities/microbiome"
+}

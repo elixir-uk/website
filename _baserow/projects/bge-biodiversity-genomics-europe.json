@@ -1,0 +1,37 @@
+{
+  "about": {},
+  "body": "<p>Horizon Europe, grant 101059492. Manchester: task lead (workflows). Source: COG form 2026; Census 2026.</p>",
+  "budget": 17159391.25,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2026-02-28",
+  "excerpt": "",
+  "funder": "European Commission",
+  "funder_page": "https://cordis.europa.eu/project/id/101059492",
+  "funders": [
+    "European Commission"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "BGE – Biodiversity Genomics Europe",
+  "programme": "Horizon Europe",
+  "related": {
+    "members": [
+      "earlham-institute",
+      "university-of-manchester"
+    ]
+  },
+  "rowId": 105,
+  "share": null,
+  "slug": "bge-biodiversity-genomics-europe",
+  "start": "2022-09-01",
+  "status": "",
+  "summary": "Horizon Europe, grant 101059492. Manchester: task lead (workflows). Source: COG form 2026; Census 2026.",
+  "tags": [],
+  "website": ""
+}

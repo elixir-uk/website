@@ -1,0 +1,70 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Management Committee",
+    "Steering Committee"
+  ],
+  "honorific": "Prof",
+  "id": "susanna-assunta-sansone",
+  "institution": "University of Oxford",
+  "institutionKind": "members",
+  "institutionSlug": "university-oxford",
+  "leads": [
+    "interoperability-platform",
+    "eosc-focus-group",
+    "rda-activities-focus-group"
+  ],
+  "linkedin": null,
+  "name": "Susanna-Assunta Sansone",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/0kWgWttlCZdIh9CVp1QCZbSaQKP5BC7g_710acd0a4d9c3be79fba384d16bf085febdf0ac45166e6fd235b52b37a4a49c7.webp",
+  "picture": "susanna-assunta-sansone.webp",
+  "related": {
+    "activities": [
+      "interoperability-platform",
+      "rdm-community",
+      "eosc-focus-group",
+      "machine-learning-focus-group",
+      "rda-activities-focus-group"
+    ],
+    "members": [
+      "university-oxford"
+    ],
+    "news": [
+      "elixir-eosc-strategy",
+      "elixir-uk-at-the-elixir-all-hands-2023",
+      "advancing-research-practices-ostrails-project-towards-open-science",
+      "top-6-data-attributes-for-policymakers",
+      "uk-node-at-ahm-2024-uppsala",
+      "efpia-playbook-fair-cookbook",
+      "elixir-uk-all-hands-2024-a-celebration-of-collaboration-and-innovation",
+      "manchester-hosts-two-elixir-annual-meetings-on-interoperability-and-tools",
+      "2024-rda-plenary",
+      "2025-all-hands-greece",
+      "oecd-research-software-access",
+      "measuring-progress-on-gender-balance-in-elixir-leadership"
+    ],
+    "projects": [
+      "integrating-the-toxicology-community-into-elixir",
+      "datarex",
+      "2022-eip2",
+      "increasing-plant-data-findability",
+      "training-capacity-building",
+      "interoperability-purpose",
+      "fairness-core-resources",
+      "biodiversity-network",
+      "elixir-uk-dash",
+      "alignment-of-the-interoperability-platform-fair-service-architecture-framework-with-the-data-platform-communities-and-elixir-projects",
+      "2024-technology-interoperability"
+    ],
+    "services": [
+      "fairsharing",
+      "fair-cookbook"
+    ]
+  },
+  "role": "Interoperability Platform Lead",
+  "rowId": 105,
+  "status": "Current member",
+  "website": null
+}

@@ -1,0 +1,47 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "metabolomics-coleads@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Providing the resources, analysis tools and infrastructure to help metabolite identification.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-community-metabolomics.svg",
+  "name": "Metabolomics Community",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-birmingham",
+      "university-oxford"
+    ],
+    "people": [
+      "philippe-rocca-serra",
+      "ralf-weber"
+    ],
+    "projects": [
+      "fluxomics-workflows",
+      "data-validation-2018",
+      "elixir-integration-user-perspective"
+    ]
+  },
+  "rowId": 20,
+  "share": null,
+  "slug": "metabolomics-community",
+  "start": null,
+  "status": "Active",
+  "summary": "Providing the resources, analysis tools and infrastructure to help metabolite identification.",
+  "tags": [
+    "Community",
+    "ELIXIR Europe"
+  ],
+  "website": "https://elixir-europe.org/communities/metabolomics"
+}

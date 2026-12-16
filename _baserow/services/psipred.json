@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "<p>The PSIPRED Workbench is a structural bioinformatics service that offers a wide range of predictive methods to the bioscience community.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "The PSIPRED Workbench is a structural bioinformatics service that offers a wide range of predictive methods to the bioscience community.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-psipred@1000x.png",
+  "name": "PSIPRED",
+  "programme": "",
+  "related": {
+    "news": [
+      "ismb-eccb-elixir-uk"
+    ]
+  },
+  "rowId": 30,
+  "share": null,
+  "slug": "psipred",
+  "start": "2019-01-01",
+  "status": "Selected",
+  "summary": "The PSIPRED Workbench is a structural bioinformatics service that offers a wide range of predictive methods to the bioscience community.",
+  "tags": [
+    "Selected"
+  ],
+  "website": "http://bioinf.cs.ucl.ac.uk/psipred"
+}

@@ -1,0 +1,55 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 230820.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2023-05-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2021.svg",
+  "name": "Increasing plant data findability and reuse beyond ELIXIR",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "activities": [
+      "plant-sciences-community"
+    ],
+    "members": [
+      "earlham-institute",
+      "rothamsted-research",
+      "university-of-manchester",
+      "university-oxford"
+    ],
+    "people": [
+      "carole-goble",
+      "keywan-hassani-pak",
+      "philippe-rocca-serra",
+      "susanna-assunta-sansone"
+    ],
+    "services": [
+      "copo",
+      "fairdom-seek",
+      "fairsharing",
+      "isa",
+      "intermine"
+    ]
+  },
+  "rowId": 26,
+  "share": 55019.0,
+  "slug": "increasing-plant-data-findability",
+  "start": "2021-06-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/increasing-plant-data-findability"
+}

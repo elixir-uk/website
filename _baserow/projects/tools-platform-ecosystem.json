@@ -1,0 +1,42 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 436248.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2023-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2021.svg",
+  "name": "Tools Platform Ecosystem",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "activities": [
+      "tools-platform"
+    ],
+    "members": [
+      "university-of-manchester"
+    ],
+    "people": [
+      "carole-goble"
+    ]
+  },
+  "rowId": 60,
+  "share": 37079.0,
+  "slug": "tools-platform-ecosystem",
+  "start": "2021-06-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/tools-platform-ecosystem"
+}

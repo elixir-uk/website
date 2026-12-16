@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "<p>Horizon Europe. Source: BBSRC Annual Review 2026; Census 2026 (Birmingham).</p>",
+  "budget": 1883841.25,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2024-05-31",
+  "excerpt": "",
+  "funder": "European Commission",
+  "funder_page": "https://cordis.europa.eu/project/id/101058393",
+  "funders": [
+    "European Commission"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "WorldFAIR",
+  "programme": "Horizon Europe",
+  "related": {
+    "members": [
+      "university-of-birmingham"
+    ]
+  },
+  "rowId": 102,
+  "share": null,
+  "slug": "worldfair",
+  "start": "2022-06-01",
+  "status": "",
+  "summary": "Horizon Europe. Source: BBSRC Annual Review 2026; Census 2026 (Birmingham).",
+  "tags": [],
+  "website": ""
+}

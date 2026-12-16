@@ -1,0 +1,50 @@
+{
+  "about": {},
+  "body": "<p>PomBase is a comprehensive database for the model organism fission yeast (Schizosaccharomyces pombe), providing structural and functional annotation, literature curation, genomic sequence and features, and access to large-scale data sets (PMID:35100366).</p>\n<p>PomBase actively engages authors to participate in community curation to build FAIR-shared biological knowledge from small-scale publications (PMID:32353878). PomBase is also a major contributor to the GO consortium and is a member of the RNACentral consortium.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-pombase@1000x.png",
+  "name": "PomBase",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-college-london",
+      "university-of-cambridge"
+    ],
+    "news": [
+      "pombase-and-intermine-secure-funding-for-pombemine",
+      "4-uk-services-cdrs"
+    ],
+    "people": [
+      "manuel-lera-ramirez",
+      "valerie-wood"
+    ],
+    "projects": [
+      "2022-apicuron"
+    ]
+  },
+  "rowId": 29,
+  "share": null,
+  "slug": "pombase",
+  "start": "2019-01-01",
+  "status": "Selected",
+  "summary": "PomBase is a comprehensive database for the model organism fission yeast (Schizosaccharomyces pombe), providing structural and functional annotation, literature curation, genomic sequence and features, and access to larg",
+  "tags": [
+    "Selected",
+    "ELIXIR Core Data Resource",
+    "Global Biodata Coalition Resource"
+  ],
+  "website": "https://www.pombase.org"
+}

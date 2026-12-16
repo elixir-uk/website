@@ -1,0 +1,28 @@
+{
+  "bio": "Timothy is a bioinformatician and software developer at Edinburgh Genomics. At this core sequencing facility, he has developed multiple pipelines for rapid and reliable sequencing data analysis, with Snakemake at the heart of these workflows. He has contributed to both the Snakemake developer community and the Snakemake codebase itself. With over two decades of teaching experience in Linux skills, programming, and data analysis, Timothy has designed an introductory Snakemake course that is now part of the Software Carpentries extended curriculum. This course has become one of the most popular training offerings from Edinburgh Genomics, attracting participants from around the world.",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "tim-booth",
+  "institution": "University of Edinburgh",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-edinburgh",
+  "leads": [],
+  "linkedin": null,
+  "name": "Tim Booth",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/j3g4liidc26yPsje8xe1HiVjBGcRvfDP_91654e8394f5d1de71a762aebd29b03a652eff15996b44016a65c06ece73fcb6.webp",
+  "picture": "tim-booth.webp",
+  "related": {
+    "events": [
+      "make-like-a-snake"
+    ],
+    "members": [
+      "university-of-edinburgh"
+    ]
+  },
+  "role": "",
+  "rowId": 108,
+  "status": "Current member",
+  "website": "https://www.research.ed.ac.uk/en/persons/tim-booth"
+}

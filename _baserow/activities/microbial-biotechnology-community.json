@@ -1,0 +1,48 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "microbial-biotechnology-coleads@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Helping develop tailor-made microbes and biological systems.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [
+    "anil-wipat"
+  ],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-community-microbial.svg",
+  "name": "Microbial Biotechnology Community",
+  "programme": "",
+  "related": {
+    "members": [
+      "newcastle-university",
+      "university-oxford"
+    ],
+    "people": [
+      "allyson-lister",
+      "anil-wipat"
+    ],
+    "projects": [
+      "microbial-biotechnology-community"
+    ]
+  },
+  "rowId": 18,
+  "share": null,
+  "slug": "microbial-biotechnology-community",
+  "start": null,
+  "status": "Active",
+  "summary": "Helping develop tailor-made microbes and biological systems.",
+  "tags": [
+    "Community",
+    "ELIXIR Europe",
+    "Leading"
+  ],
+  "website": "https://elixir-europe.org/communities/microbial-biotechnology"
+}

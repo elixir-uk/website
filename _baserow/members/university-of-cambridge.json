@@ -1,0 +1,75 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-unvieristy-of-cambridge.svg",
+  "name": "University of Cambridge",
+  "programme": "",
+  "related": {
+    "events": [
+      "ahm-lyon-debrief-training-across-the-programme"
+    ],
+    "news": [
+      "ukri-dri-congress",
+      "uk-node-at-ahm-2024-uppsala",
+      "toxicology-fair-training-workshop-birmingham-2025",
+      "biohackathon-europe-2025",
+      "national-discussions-on-training-for-digital-research-professionals",
+      "new-resources-for-sustainable-rdm-services",
+      "scaling-biocuration-with-ai"
+    ],
+    "people": [
+      "alexia-cardona",
+      "gos-micklem",
+      "valerie-wood"
+    ],
+    "projects": [
+      "datarex",
+      "2022-trp4",
+      "2022-trp3",
+      "2022-trp1",
+      "2022-tess",
+      "2022-apicuron",
+      "impact-evaluation",
+      "capacity-building",
+      "training-toolkit",
+      "elixir-converge",
+      "eosc-life",
+      "learning-paths-2018",
+      "gap-analysis-training-materials-development-and-training-delivery",
+      "2024-technology-data",
+      "elixir-training-platform",
+      "train-the-trainer",
+      "data-stewardship-training-portal"
+    ],
+    "services": [
+      "cambridge-bioinformatics-training",
+      "flybase",
+      "hgnc",
+      "intermine",
+      "pombase",
+      "rdmkit"
+    ]
+  },
+  "rowId": 19,
+  "share": null,
+  "slug": "university-of-cambridge",
+  "start": "2017-01-02",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.cam.ac.uk/"
+}

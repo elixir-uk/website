@@ -1,0 +1,83 @@
+{
+  "about": {},
+  "body": "<p>Launched in October 2020, the ELIXIR-UK Training Club aims to support training in ELIXIR-UK member organisations.</p>\n<p>The Group actively searches for funding opportunities and promotes diversity and inclusion of training activities, ensuring that all UK member organisations have training support.</p>\n<p>It holds regular meetings focusing on performing/appraising training work.</p>\n<p>The current audience, although not exclusively, is the life science researcher, and the output from the group should be useful for early career researchers. This will broaden as the group grows into supporting participants engaged in infrastructure and tool development.</p>\n<h4 id=\"how-to-get-involvedif-you-wish-to-be-involved-in-the-group-please-sign-up-using-our-join-in-button-you-will-start-receiving-all-our-calendar-invites-and-relevant-information-we-re-open-to-everyone\"><strong>How to get involved</strong></h4>\n<p>If you wish to be involved in the group, please sign up using our <em>Join in</em> button. You will start receiving all our calendar invites and relevant information.  <strong>We’re open to everyone</strong>.</p>",
+  "budget": null,
+  "contact": "training-coordination@elixiruknode.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Meeting every month and welcoming all, the group searches for funding opportunities and promotes training quality and diversity and inclusion of training activities.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "https://subscribepage.io/qVge83",
+  "leads": [
+    "alexia-cardona",
+    "krzysztof-poterlowicz",
+    "matthew-gemmell",
+    "urmi-trivedi"
+  ],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-uk-training-club_1.svg",
+  "name": "UK Training Club",
+  "programme": "",
+  "related": {
+    "events": [
+      "elixir-training-lesson-template",
+      "enhancing-biomedical-research-with-bioconductor-training",
+      "teaching-with-galaxy-and-gtn",
+      "galaxy-training-network-and-accessibility",
+      "elixir-goblet-ttt-programme-and-courses",
+      "time-over-motivation",
+      "make-like-a-snake",
+      "designing-effective-surveys-for-training-evaluation",
+      "ismb-eccb-unpacked",
+      "formative-assessment-with-mcqs",
+      "dr-strangelove-learning-outcomes",
+      "co-creating-a-proposal-for-an-elixir-staff-exchange",
+      "orwellian-writing",
+      "galaxy-training-academy-large-scale-online-training",
+      "textured-classroom",
+      "ahm-lyon-debrief-training-across-the-programme"
+    ],
+    "members": [
+      "earlham-institute",
+      "university-of-bradford",
+      "university-of-cambridge",
+      "university-of-dundee",
+      "university-of-exeter",
+      "university-of-liverpool",
+      "university-of-manchester",
+      "university-of-warwick"
+    ],
+    "news": [
+      "bioinformatics-skills-gap-europe"
+    ],
+    "people": [
+      "alexia-cardona",
+      "david-studholme",
+      "jim-procter",
+      "khaled-jumah",
+      "krzysztof-poterlowicz",
+      "matthew-gemmell",
+      "nicola-soranzo",
+      "phil-reed",
+      "urmi-trivedi",
+      "xenia-perez-sitja"
+    ]
+  },
+  "rowId": 6,
+  "share": null,
+  "slug": "uk-training-club",
+  "start": null,
+  "status": "Active",
+  "summary": "Meeting every month and welcoming all, the group searches for funding opportunities and promotes training quality and diversity and inclusion of training activities.",
+  "tags": [
+    "Club",
+    "ELIXIR-UK",
+    "Training"
+  ],
+  "website": ""
+}

@@ -1,0 +1,29 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "wilfried-haerty",
+  "institution": "Earlham Institute",
+  "institutionKind": "members",
+  "institutionSlug": "earlham-institute",
+  "leads": [
+    "rna-data-focus-group"
+  ],
+  "linkedin": null,
+  "name": "Wilfried Haerty",
+  "orcid": null,
+  "photo": null,
+  "related": {
+    "activities": [
+      "rna-data-focus-group"
+    ],
+    "members": [
+      "earlham-institute"
+    ]
+  },
+  "role": "",
+  "rowId": 220,
+  "status": "Current member",
+  "website": null
+}

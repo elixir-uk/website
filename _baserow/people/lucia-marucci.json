@@ -1,0 +1,24 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Prof",
+  "id": "lucia-marucci",
+  "institution": "AIBIO-UK",
+  "institutionKind": "collaborations",
+  "institutionSlug": "aibio-uk",
+  "leads": [],
+  "linkedin": null,
+  "name": "Lucia Marucci",
+  "orcid": null,
+  "photo": null,
+  "related": {
+    "collaborations": [
+      "aibio-uk"
+    ]
+  },
+  "role": "",
+  "rowId": 64,
+  "status": "Collaborator",
+  "website": null
+}

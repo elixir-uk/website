@@ -1,0 +1,39 @@
+{
+  "about": {},
+  "body": "<p>A FAIR benchmarking framework for gene regulatory network inference methods. BioFAIR Pathfinder (UKRI), 2026–27. Led by Southampton (Kedar Natarajan). Source: BioFAIR Pathfinders Directory.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "BioFAIR",
+  "funder_page": "",
+  "funders": [
+    "BioFAIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "BioFAIR Pathfinder: UK Regulatory Network Commons Portal",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-southampton"
+    ],
+    "people": [
+      "kedar-natarajan"
+    ]
+  },
+  "rowId": 132,
+  "share": null,
+  "slug": "biofair-regulatory-network-commons",
+  "start": null,
+  "status": "",
+  "summary": "A FAIR benchmarking framework for gene regulatory network inference methods. BioFAIR Pathfinder (UKRI), 2026–27. Led by Southampton (Kedar Natarajan). Source: BioFAIR Pathfinders Directory.",
+  "tags": [],
+  "website": "https://biofair.uk/pathfinder-projects/"
+}

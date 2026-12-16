@@ -1,0 +1,37 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2025/06/collaborator-logo-ctu.svg",
+  "name": "Czech Technical University in Prague",
+  "programme": "",
+  "related": {
+    "news": [
+      "joining-up-the-research-data-management-dots"
+    ],
+    "people": [
+      "marek-suchanek"
+    ]
+  },
+  "rowId": 10,
+  "share": null,
+  "slug": "czech-technical-university-in-prague",
+  "start": null,
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": ""
+}

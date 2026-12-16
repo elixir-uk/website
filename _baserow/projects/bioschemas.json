@@ -1,0 +1,48 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 352066.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2018-06-30",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2017.svg",
+  "name": "Bioschemas",
+  "programme": "ELIXIR Scientific Programme 2014-2018",
+  "related": {
+    "activities": [
+      "interoperability-platform"
+    ],
+    "members": [
+      "earlham-institute",
+      "heriot-watt-university",
+      "university-of-manchester",
+      "university-oxford"
+    ],
+    "people": [
+      "carole-goble"
+    ],
+    "services": [
+      "bioschemas"
+    ]
+  },
+  "rowId": 57,
+  "share": 114212.0,
+  "slug": "bioschemas",
+  "start": "2017-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/bioschemas"
+}

@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2018-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "Compatible cloud analysis platform",
+  "programme": "ELIXIR Scientific Programme 2014-2018",
+  "related": {
+    "members": [
+      "imperial-college-london"
+    ]
+  },
+  "rowId": 273,
+  "share": 45000.0,
+  "slug": "compatible-cloud-analysis",
+  "start": "2018-06-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/compatible-cloud-2018"
+}

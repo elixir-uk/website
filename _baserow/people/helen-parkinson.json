@@ -1,0 +1,27 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Scientific and Industry Advisory Board"
+  ],
+  "honorific": "Dr",
+  "id": "helen-parkinson",
+  "institution": "EMBL-EBI",
+  "institutionKind": "collaborations",
+  "institutionSlug": "embl",
+  "leads": [],
+  "linkedin": null,
+  "name": "Helen Parkinson",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/l4PbnD1gM8fsWwVt2x4hRpNAQlefh5Z6_7f1c78e38bd91d56999a600b29fc312e39c79ad08b32ac0646e76510e0564cc6.webp",
+  "picture": "helen-parkinson.webp",
+  "related": {
+    "collaborations": [
+      "embl"
+    ]
+  },
+  "role": "",
+  "rowId": 44,
+  "status": "Collaborator",
+  "website": null
+}

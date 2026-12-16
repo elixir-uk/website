@@ -1,0 +1,31 @@
+{
+  "bio": "I lead projects integration of detailed standardised longitudinal clinical data with genomics sequencing data from translational research. I use LLMs to extract granular clinical data and algorithms to represent genomic mutational burden. I lead projects recruiting patients for research and endeavour to translate value back into the clinic.",
+  "email": null,
+  "governance": [],
+  "honorific": "Prof",
+  "id": "sarah-ennis",
+  "institution": "University of Southampton",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-southampton",
+  "leads": [],
+  "linkedin": null,
+  "name": "Sarah Ennis",
+  "orcid": "https://orcid.org/0000-0003-2648-0869",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/qbdrMxfBFu8cwA32xI7fULWCJ4vLTgaI_0ded5d331346ffef573502ff1b700be322d717b2b5e6e106bb13b5fb068837de.webp",
+  "picture": "sarah-ennis.webp",
+  "related": {
+    "activities": [
+      "bioinfocoreleaders"
+    ],
+    "members": [
+      "university-of-southampton"
+    ],
+    "news": [
+      "university-of-southampton-joins-elixir-uk"
+    ]
+  },
+  "role": "",
+  "rowId": 97,
+  "status": "Current member",
+  "website": "https://www.southampton.ac.uk/people/5wyms7/professor-sarah-ennis"
+}

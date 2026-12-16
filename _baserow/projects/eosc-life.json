@@ -1,0 +1,50 @@
+{
+  "about": {},
+  "body": "<p>EOSC-Life brings together the 13 Biological and Medical ESFRI research infrastructures (BMS RIs) to create an open, collaborative space for digital biology. It is our joint response to the challenge of analysing and reusing the prodigious amounts of data produced by life science. Managing and integrating this data is beyond the capabilities of most individual end-users and institutes. By publishing data and tools in a Europe-wide cloud, EOSC-Life aims to bring the capabilities of big science projects to the wider research community. Federated user access (AAI) will allow transnational resource access and authorisation. EOSC-Life establishes a novel access model for the BMS RI: through EOSC, scientists would gain direct access to FAIR data and tools in a cloud environment available throughout the European Research Area.</p>\n<p>EOSC-Life will make BMS RIs data resources FAIR and publish them in the EOSC following guidelines and standards (e.g. EDMI). Overall, this will drive the evolution of the RI repository infrastructure for EOSC and the integration of the BMS RI repositories. EOSC-Life will implement workflows that cross disciplines and RI boundaries and address the needs of interdisciplinary science. Through open hackathons and bring-your-own-data events, we will co-create EOSC-Life with our user communities, providing a blueprint for how the EOSC supports widespread and excellent data-driven life science research. EOSC-Life will address the data policies needed for human research data under GDPR. Interoperable provenance information describes the history of samples and data to ensure reproducibility and adherence to regulatory requirements. The goal of the EOSC-Life project is to make sure that life scientists can find, access and integrate life-science data for analysis and reuse in academic and industrial research. EOSC-Life will transform European life science by providing an open, continent-scale, collaborative and interdisciplinary environment for data science.</p>\n<h3 id=\"uk-node-involvement\">UK Node involvement</h3>\n<p>WP1, 2, 6</p>\n<ul>\n<li>Workflow and tools collaboratory, WorkflowHub, RO-Crate, FAIRsharing, TeSS</li>\n<li>FAIR datasets shared</li>\n<li>Cross-linked catalogues</li>\n<li>Open calls</li>\n<li>PombeMine</li>\n<li>European Open Science Cloud (Manchester, Cambridge, Oxford, Dundee, as EuroBiomaging)</li>\n</ul>",
+  "budget": 26145996.25,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2023-08-31",
+  "excerpt": "EOSC-Life brings together the 13 Biological and Medical ESFRI research infrastructures (BMS RIs) to create an open, collaborative space for digital biology. It is our joint response to the challenge o",
+  "funder": "European Commission",
+  "funder_page": "https://cordis.europa.eu/project/id/824087",
+  "funders": [
+    "European Commission"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/project-eosc-life.svg",
+  "name": "EOSC-life",
+  "programme": "Horizon 2020",
+  "related": {
+    "area": [
+      "computational-workflows"
+    ],
+    "members": [
+      "university-of-cambridge",
+      "university-of-dundee",
+      "university-of-manchester",
+      "university-oxford"
+    ],
+    "services": [
+      "fairdom-seek",
+      "fairsharing",
+      "intermine",
+      "lipid-maps",
+      "tess",
+      "workflowhub"
+    ]
+  },
+  "rowId": 44,
+  "share": 1394772.74,
+  "slug": "eosc-life",
+  "start": "2019-03-01",
+  "status": "",
+  "summary": "EOSC-Life brings together the 13 Biological and Medical ESFRI research infrastructures (BMS RIs) to create an open, collaborative space for digital biology. It is our joint response to the challenge o",
+  "tags": [],
+  "website": "http://www.eosc-life.eu/"
+}

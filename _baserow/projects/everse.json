@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "<p>European Virtual Institute for Research Software Excellence. Horizon Europe, grant 101129744. Manchester: co-PI (RSQKit) (Census 2026). TO CHECK: Edinburgh is also listed as a partner in CORDIS but did not claim it in the Census – confirm whether ELIXIR-related. Source: COG form 2026; Census 2026; CORDIS.</p>",
+  "budget": 6789468.75,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2027-02-28",
+  "excerpt": "",
+  "funder": "European Commission",
+  "funder_page": "https://cordis.europa.eu/project/id/101129744",
+  "funders": [
+    "European Commission"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "EVERSE",
+  "programme": "Horizon Europe",
+  "related": {
+    "members": [
+      "university-of-manchester"
+    ]
+  },
+  "rowId": 113,
+  "share": null,
+  "slug": "everse",
+  "start": "2024-03-01",
+  "status": "",
+  "summary": "European Virtual Institute for Research Software Excellence. Horizon Europe, grant 101129744. Manchester: co-PI (RSQKit) (Census 2026). TO CHECK: Edinburgh is also listed as a partner in CORDIS but did not claim it in th",
+  "tags": [],
+  "website": ""
+}

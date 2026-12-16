@@ -1,0 +1,53 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 242375.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2025-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2024.svg",
+  "name": "Integrating the Toxicology Community into ELIXIR",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "members": [
+      "university-of-birmingham",
+      "university-of-bradford",
+      "university-oxford"
+    ],
+    "news": [
+      "advancing-fair-data-in-toxicology",
+      "toxicology-fair-training-workshop-birmingham-2025"
+    ],
+    "people": [
+      "philippe-rocca-serra",
+      "ralf-weber",
+      "sara-morsy",
+      "susanna-assunta-sansone"
+    ],
+    "services": [
+      "fairsharing",
+      "isa",
+      "tess"
+    ]
+  },
+  "rowId": 6,
+  "share": 20175.0,
+  "slug": "integrating-the-toxicology-community-into-elixir",
+  "start": "2024-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/integrating-toxicology-community"
+}

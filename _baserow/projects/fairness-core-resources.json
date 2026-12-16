@@ -1,0 +1,47 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 177056.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2019-05-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2018.svg",
+  "name": "FAIRness of the current ELIXIR core resources: Application (and test) of newly available FAIR metrics, and identification of steps to increase interoperability",
+  "programme": "ELIXIR Scientific Programme 2014-2018",
+  "related": {
+    "activities": [
+      "data-platform",
+      "training-platform",
+      "interoperability-platform"
+    ],
+    "members": [
+      "university-oxford"
+    ],
+    "people": [
+      "susanna-assunta-sansone"
+    ],
+    "services": [
+      "cath"
+    ]
+  },
+  "rowId": 52,
+  "share": 37175.0,
+  "slug": "fairness-core-resources",
+  "start": "2018-06-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/fairness-core-resources"
+}

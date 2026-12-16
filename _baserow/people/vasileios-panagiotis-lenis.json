@@ -1,0 +1,31 @@
+{
+  "bio": "Research interests in comparative genomics, evolutionary studies, neuroscience and personalised medicine. Course leader for MSc Bioinformatics.",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "vasileios-panagiotis-lenis",
+  "institution": "University of Birmingham",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-birmingham",
+  "leads": [],
+  "linkedin": null,
+  "name": "Vasileios Panagiotis Lenis",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/QIxqskhFm0K9Rr8H0xLuQfPlD0H4p1Wc_14f2861fdf550c495b4c93106bd8d6bd48bdfc34c1ad3cc1a2c41ee3011a9597.webp",
+  "picture": "vasileios-panagiotis-lenis.webp",
+  "related": {
+    "members": [
+      "university-of-birmingham"
+    ],
+    "news": [
+      "dash-fellows-attend-the-bioinformatics-education-summit"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "2022 ELIXIR-UK Fellow",
+  "rowId": 115,
+  "status": "Current member",
+  "website": null
+}

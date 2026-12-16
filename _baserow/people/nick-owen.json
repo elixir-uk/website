@@ -1,0 +1,44 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "nick-owen",
+  "institution": "University College London",
+  "institutionKind": "members",
+  "institutionSlug": "university-college-london",
+  "leads": [
+    "uk-rdm-club"
+  ],
+  "linkedin": null,
+  "name": "Nick Owen",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/R8M9HCYb5yw9RxuHpEtkKUkTyZI9kOQL_0780851dee94e0dc7c2a4ac49a8ee64c1dfa83c932151349e9b1d2e4eb06c579.webp",
+  "picture": "nick-owen.webp",
+  "related": {
+    "activities": [
+      "uk-rdm-club",
+      "rdm-community",
+      "bioinfocoreleaders"
+    ],
+    "events": [
+      "elevenses-and-data-love-stories"
+    ],
+    "members": [
+      "university-college-london"
+    ],
+    "news": [
+      "2025-all-hands-greece",
+      "a-day-in-the-life-of-a-ucl-research-data-steward",
+      "strengthening-career-pathways-for-data-stewards-through-casdar",
+      "fair-in-action-bridge-building-the-practical-tools-rdm-professionals-need"
+    ],
+    "projects": [
+      "fair-in-action-bridge"
+    ]
+  },
+  "role": "",
+  "rowId": 78,
+  "status": "Current member",
+  "website": null
+}

@@ -1,0 +1,34 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2026/04/logo-bsc.svg",
+  "name": "Barcelona Supercomputing Center",
+  "programme": "",
+  "related": {
+    "people": [
+      "eva-alloza"
+    ]
+  },
+  "rowId": 7,
+  "share": null,
+  "slug": "barcelona-supercomputing-center",
+  "start": null,
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.bsc.es/"
+}

@@ -1,0 +1,54 @@
+{
+  "bio": "Interested in electronic clinical data collection (REDCap) and data pseudonymisation and harmonisation. Improving training in database design and data quality in clinical research.",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "saskia-lawson-tovey",
+  "institution": "University of Manchester",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-manchester",
+  "leads": [
+    "uk-human-data-community"
+  ],
+  "linkedin": null,
+  "name": "Saskia Lawson-Tovey",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/FLMANlPv4RNdzVYemcN5cyO1gbZkab5y_ec45182a17537a87c6f5b6651c664ce40838c12bdf19ce956fb28abd5cead38a.webp",
+  "picture": "saskia-lawson-tovey.webp",
+  "related": {
+    "activities": [
+      "uk-human-data-community",
+      "federated-human-data-community",
+      "health-data-focus-group"
+    ],
+    "events": [
+      "exploring-wes-and-weskit-implementation",
+      "elixir-uk-all-hands-2024",
+      "uk-hdc-summer-drop-in-august-2025",
+      "discover-peerladder-a-qa-webinar-for-prospective-applicants",
+      "ahm-lyon-debrief-health-data-takes-the-stage"
+    ],
+    "members": [
+      "university-of-manchester"
+    ],
+    "news": [
+      "elixir-uk-at-the-ssi-collaborations-workshop-2023",
+      "uk-node-at-ahm-2024-uppsala",
+      "elixir-uk-all-hands-2024-a-celebration-of-collaboration-and-innovation",
+      "adapting-elixir-training-at-manchester",
+      "2025-all-hands-greece",
+      "biohackathon-europe-2025",
+      "discourse-peerladder-funding",
+      "measuring-progress-on-gender-balance-in-elixir-leadership",
+      "uk-human-and-health-data-communities-merge-hdr-uk"
+    ],
+    "projects": [
+      "datarex",
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "UK Human Data Community Deputy Lead, 2021 ELIXIR-UK Fellow",
+  "rowId": 99,
+  "status": "Current member",
+  "website": null
+}

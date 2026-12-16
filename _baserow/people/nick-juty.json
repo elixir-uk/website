@@ -1,0 +1,48 @@
+{
+  "bio": "Senior Research Technical Manager at eScience Lab, University of Manchester, interested in persistent identifiers, bioschemas and FAIR metadata standards.",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "nick-juty",
+  "institution": "University of Manchester",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-manchester",
+  "leads": [],
+  "linkedin": null,
+  "name": "Nick Juty",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/8j31kotw8GUgmSmPT0HpRQtm7IgAV3CQ_b3cfc95ca75e7e6568f52881757dc7c8e150dd683d23c5cee556987f7de39de1.webp",
+  "picture": "nick-juty.webp",
+  "related": {
+    "activities": [
+      "data-platform",
+      "interoperability-platform",
+      "rdm-community"
+    ],
+    "events": [
+      "elixir-uk-health-data-workshop"
+    ],
+    "members": [
+      "university-of-manchester"
+    ],
+    "news": [
+      "uk-node-at-ahm-2024-uppsala",
+      "elixir-uk-at-the-eosc-symposium-2024-advancing-fair-data-and-interoperability",
+      "manchester-hosts-two-elixir-annual-meetings-on-interoperability-and-tools",
+      "uk-contributes-to-the-2024-elixir-rdm-community-meeting",
+      "innovation-in-action-first-hackathon",
+      "2025-all-hands-greece",
+      "supporting-strategy-data-stewardship",
+      "ismb-eccb-elixir-uk"
+    ],
+    "projects": [
+      "datarex",
+      "exploiting-bioschemas-markup-support-elixir-communities",
+      "2024-technology-interoperability"
+    ]
+  },
+  "role": "",
+  "rowId": 77,
+  "status": "Current member",
+  "website": null
+}

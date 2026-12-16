@@ -1,0 +1,38 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Prof",
+  "id": "emily-jefferson",
+  "institution": "HDR UK",
+  "institutionKind": "members",
+  "institutionSlug": "hdr-uk",
+  "leads": [],
+  "linkedin": null,
+  "name": "Emily Jefferson",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/HzuZzi4ABdPeH8F8ApXNLX5RcxJTWELt_6929a3cec12d4467d46bf8891421b8d32829ee701f0b69167b2c1ac0bc6688bd.webp",
+  "picture": "emily-jefferson.webp",
+  "related": {
+    "events": [
+      "bioinformatics-in-the-uk-ismb-eccb-2025"
+    ],
+    "members": [
+      "hdr-uk"
+    ],
+    "news": [
+      "hdr-uk-becomes-elixir-uks-25th-member",
+      "uk-node-at-ahm-2024-uppsala",
+      "innovation-in-action-first-hackathon",
+      "ismb-eccb-elixir-uk",
+      "health-data-research-gateway-joins-elixir-uk-services"
+    ],
+    "services": [
+      "health-data-research-gateway"
+    ]
+  },
+  "role": "",
+  "rowId": 30,
+  "status": "Current member",
+  "website": null
+}

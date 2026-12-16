@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "<p>Cross-Domain Interoperability Framework for EOSC. HORIZON-INFRA-2025-01, grant 101292473. Manchester: WP lead. Source: COG form 2026; Census 2026.</p>",
+  "budget": 7999941.25,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2029-05-31",
+  "excerpt": "",
+  "funder": "European Commission",
+  "funder_page": "https://cordis.europa.eu/project/id/101292473",
+  "funders": [
+    "European Commission"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "CDIF4EOSC",
+  "programme": "Horizon Europe",
+  "related": {
+    "members": [
+      "university-of-manchester"
+    ]
+  },
+  "rowId": 124,
+  "share": 418125.0,
+  "slug": "cdif4eosc",
+  "start": "2026-06-01",
+  "status": "",
+  "summary": "Cross-Domain Interoperability Framework for EOSC. HORIZON-INFRA-2025-01, grant 101292473. Manchester: WP lead. Source: COG form 2026; Census 2026.",
+  "tags": [],
+  "website": ""
+}

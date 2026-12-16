@@ -1,0 +1,32 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "craig-willis",
+  "institution": "University of Exeter",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-exeter",
+  "leads": [],
+  "linkedin": null,
+  "name": "Craig Willis",
+  "orcid": "https://orcid.org/0009-0002-0433-2144",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/88Yh2pR9YLFRwFjxziguWo5vYe56kj4H_f0ebc89d584956f5623d82ce4a3be26f96a7f55a5d3e5cfe5b773a2ba2a791b2.jpeg",
+  "picture": "craig-willis.jpeg",
+  "related": {
+    "events": [
+      "elixir-uk-all-hands-2025"
+    ],
+    "members": [
+      "university-of-exeter"
+    ],
+    "news": [
+      "elixir-uk-members-selected-for-the-biofair-fellowship",
+      "community-insights-on-ai-all-hands-2025"
+    ]
+  },
+  "role": "",
+  "rowId": 21,
+  "status": "Current member",
+  "website": "https://experts.exeter.ac.uk/28321-craig-willis"
+}

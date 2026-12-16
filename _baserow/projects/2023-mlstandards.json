@@ -1,0 +1,48 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 243658.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2024-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2023.svg",
+  "name": "A framework to standardize Machine Learning in life sciences",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "activities": [
+      "tools-platform"
+    ],
+    "members": [
+      "cardiff-university",
+      "heriot-watt-university",
+      "imperial-college-london",
+      "university-college-london",
+      "university-of-leicester",
+      "university-of-nottingham"
+    ],
+    "people": [
+      "christine-orengo",
+      "tim-beck"
+    ]
+  },
+  "rowId": 10,
+  "share": 36625.0,
+  "slug": "2023-mlstandards",
+  "start": "2023-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/2023-MLstandards"
+}

@@ -1,0 +1,66 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-hdr-uk.svg",
+  "name": "HDR UK",
+  "programme": "",
+  "related": {
+    "events": [
+      "2025-hdr-uk-elixir-uk-hackathon",
+      "federated-discovery-of-datasets-via-meta",
+      "elixir-uk-all-hands-2025",
+      "showcase-feedback-session-hdr-gateway-safe-people-registry-cohort-discovery",
+      "federation-for-a-sustainable-health-data-ecosystem",
+      "ahm-lyon-debrief-health-data-takes-the-stage",
+      "sensitive-data-research-satre-and-sacro"
+    ],
+    "news": [
+      "hdr-uk-becomes-elixir-uks-25th-member",
+      "eosc-entrust-launch",
+      "uk-node-at-ahm-2024-uppsala",
+      "innovation-in-action-first-hackathon",
+      "2025-all-hands-greece",
+      "ismb-eccb-elixir-uk",
+      "health-data-research-gateway-joins-elixir-uk-services",
+      "checking-the-paperwork-safe-people-registry",
+      "national-discussions-on-training-for-digital-research-professionals",
+      "measuring-progress-on-gender-balance-in-elixir-leadership",
+      "uk-human-and-health-data-communities-merge-hdr-uk"
+    ],
+    "people": [
+      "emily-jefferson",
+      "peter-harrison",
+      "wendi-bacon"
+    ],
+    "projects": [
+      "quantum",
+      "eosc-entrust",
+      "trevolution"
+    ],
+    "services": [
+      "health-data-research-gateway"
+    ]
+  },
+  "rowId": 3,
+  "share": null,
+  "slug": "hdr-uk",
+  "start": "2023-01-02",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.hdruk.ac.uk/"
+}

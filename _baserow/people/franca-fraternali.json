@@ -1,0 +1,34 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Prof",
+  "id": "franca-fraternali",
+  "institution": "University College London",
+  "institutionKind": "members",
+  "institutionSlug": "university-college-london",
+  "leads": [],
+  "linkedin": null,
+  "name": "Franca Fraternali",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/I0wpazw7qBin3Ljb4t1MTAtWUmvTtCtV_63fad07e72206b3267fe6b6803b481730c2624a4148c341cc4b243aacfbf6e08.webp",
+  "picture": "franca-fraternali.webp",
+  "related": {
+    "members": [
+      "university-college-london"
+    ],
+    "news": [
+      "ismb-eccb-elixir-uk"
+    ],
+    "projects": [
+      "3d-bioinfo-community"
+    ],
+    "services": [
+      "brepertoire"
+    ]
+  },
+  "role": "",
+  "rowId": 36,
+  "status": "Current member",
+  "website": null
+}

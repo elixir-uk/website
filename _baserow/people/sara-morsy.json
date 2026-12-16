@@ -1,0 +1,43 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "sara-morsy",
+  "institution": "University of Bradford",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-bradford",
+  "leads": [
+    "fair-training-focus-group"
+  ],
+  "linkedin": null,
+  "name": "Sara Morsy",
+  "orcid": "https://orcid.org/0000-0002-2477-1139",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/nZplKd1QdDEtsXUf8ua1omavowDZzUXl_a46b92bf93b5e85b2ca0ee646bc44b4e6fbeff52cc7dda34de0bc99b77cce837.webp",
+  "picture": "sara-morsy.webp",
+  "related": {
+    "activities": [
+      "fair-training-focus-group",
+      "toxicology-community"
+    ],
+    "members": [
+      "university-of-bradford"
+    ],
+    "news": [
+      "innovation-in-action-first-hackathon",
+      "advancing-fair-data-in-toxicology",
+      "2025-all-hands-greece",
+      "toxicology-fair-training-workshop-birmingham-2025"
+    ],
+    "projects": [
+      "integrating-the-toxicology-community-into-elixir"
+    ],
+    "services": [
+      "gtn"
+    ]
+  },
+  "role": "",
+  "rowId": 96,
+  "status": "Current member",
+  "website": null
+}

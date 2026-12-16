@@ -1,0 +1,38 @@
+{
+  "bio": "Data scientist and researcher at Centre for Translational Bioinformatics, Queen Mary University London, focused on data deposition and clinical data quality.",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "sandra-ng",
+  "institution": "Queen Mary University of London",
+  "institutionKind": "members",
+  "institutionSlug": "qmul",
+  "leads": [],
+  "linkedin": null,
+  "name": "Sandra Ng",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/Kpj7k6e4STh87ZvWWKS6g1SBJ9z2rhQg_fca9e528e6a3bcfb78c8a87a1b7305974cebe65143a31a03723f98d4572da751.webp",
+  "picture": "sandra-ng.webp",
+  "related": {
+    "activities": [
+      "uk-rdm-club",
+      "rdm-community"
+    ],
+    "events": [
+      "making-clinical-datasets-fair"
+    ],
+    "members": [
+      "qmul"
+    ],
+    "news": [
+      "qmul-joins-elixir-uk"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "2022 ELIXIR-UK Fellow",
+  "rowId": 95,
+  "status": "Current member",
+  "website": null
+}

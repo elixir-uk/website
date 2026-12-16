@@ -1,0 +1,44 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 337008.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2023-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2022.svg",
+  "name": "Alignment of the Interoperability Platform FAIR Service Architecture Framework with the Data Platform, Communities, and ELIXIR Projects",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "activities": [
+      "interoperability-platform"
+    ],
+    "members": [
+      "university-oxford"
+    ],
+    "people": [
+      "allyson-lister",
+      "philippe-rocca-serra",
+      "susanna-assunta-sansone"
+    ]
+  },
+  "rowId": 69,
+  "share": 88603.0,
+  "slug": "alignment-of-the-interoperability-platform-fair-service-architecture-framework-with-the-data-platform-communities-and-elixir-projects",
+  "start": "2022-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/2022-eip1"
+}

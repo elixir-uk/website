@@ -1,0 +1,48 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "food-nutrition-coleads@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Exploring the effect of food choices on human health.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [
+    "maria-traka"
+  ],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/icon-community-food-nutrition.svg",
+  "name": "Food and Nutrition Community",
+  "programme": "",
+  "related": {
+    "members": [
+      "quadram-institute"
+    ],
+    "news": [
+      "maria-traka-uk-leadership-food-nutrition-community"
+    ],
+    "people": [
+      "maria-traka"
+    ],
+    "projects": [
+      "2022-food-nutrition"
+    ]
+  },
+  "rowId": 19,
+  "share": null,
+  "slug": "food-and-nutrition-community",
+  "start": null,
+  "status": "Active",
+  "summary": "Exploring the effect of food choices on human health.",
+  "tags": [
+    "Community",
+    "ELIXIR Europe"
+  ],
+  "website": "https://elixir-europe.org/communities/food-nutrition"
+}

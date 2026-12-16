@@ -1,0 +1,48 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-newcastle-university.svg",
+  "name": "Newcastle University",
+  "programme": "",
+  "related": {
+    "news": [
+      "supporting-uk-led-projects-at-biohackathon-europe-2024"
+    ],
+    "people": [
+      "anil-wipat",
+      "kate-court"
+    ],
+    "projects": [
+      "microbial-biotechnology-community",
+      "elixir-converge",
+      "bioindustry-4-0",
+      "dbtlhub-biotechnology"
+    ],
+    "services": [
+      "rdmkit",
+      "biomedical-atlas-centre"
+    ]
+  },
+  "rowId": 7,
+  "share": null,
+  "slug": "newcastle-university",
+  "start": "2017-01-02",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.ncl.ac.uk/"
+}

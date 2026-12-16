@@ -1,0 +1,65 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Identifying critical data resources across Europe and supporting the linkages between data and literature.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/icon-platform-data.svg",
+  "name": "Data Platform",
+  "programme": "",
+  "related": {
+    "members": [
+      "qmul",
+      "university-of-cambridge",
+      "university-of-dundee",
+      "university-of-manchester",
+      "university-of-warwick",
+      "university-oxford"
+    ],
+    "people": [
+      "allyson-lister",
+      "michael-barnes",
+      "munazah-andrabi",
+      "nick-juty",
+      "phil-reed",
+      "philippe-rocca-serra",
+      "sascha-ott",
+      "valerie-wood",
+      "richard-stark"
+    ],
+    "projects": [
+      "2022-lipid-pathways",
+      "2022-human-gen-phen",
+      "2022-edp2",
+      "increasing-interoperability-protein-resources",
+      "fairness-core-resources",
+      "mapping-biocuration",
+      "2024-technology-data"
+    ],
+    "services": [
+      "cath"
+    ]
+  },
+  "rowId": 9,
+  "share": null,
+  "slug": "data-platform",
+  "start": null,
+  "status": "Active",
+  "summary": "Identifying critical data resources across Europe and supporting the linkages between data and literature.",
+  "tags": [
+    "ELIXIR Europe",
+    "Platform"
+  ],
+  "website": "https://elixir-europe.org/platforms/data"
+}

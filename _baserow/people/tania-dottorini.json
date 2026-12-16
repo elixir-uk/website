@@ -1,0 +1,27 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Steering Committee"
+  ],
+  "honorific": "Prof",
+  "id": "tania-dottorini",
+  "institution": "University of Nottingham",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-nottingham",
+  "leads": [],
+  "linkedin": null,
+  "name": "Tania Dottorini",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/mbWZbLxvsNxpJyGXwtxrMYfamjkEPcWE_6d500c376535b9f986685b02da7d4819967dd4a7d921f9aeea4cef8c898a0f97.webp",
+  "picture": "tania-dottorini.webp",
+  "related": {
+    "members": [
+      "university-of-nottingham"
+    ]
+  },
+  "role": "",
+  "rowId": 106,
+  "status": "Alumni",
+  "website": null
+}

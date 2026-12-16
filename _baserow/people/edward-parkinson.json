@@ -1,0 +1,28 @@
+{
+  "bio": "Interested in developing interactive training in computational tools for conducting machine learning analyses with transcriptomics data.",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "edward-parkinson",
+  "institution": "Cardiff University",
+  "institutionKind": "members",
+  "institutionSlug": "cardiff-university",
+  "leads": [],
+  "linkedin": null,
+  "name": "Edward Parkinson",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/6VcCGawsXLozubzCODKqlkDFQQaTe9cb_ed0cf7fc9f93b506a8d23d780f30d2ff046bbc35785ae1b57ddfd2c6a5da9dce.webp",
+  "picture": "edward-parkinson.webp",
+  "related": {
+    "members": [
+      "cardiff-university"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "2022 ELIXIR-UK Fellow",
+  "rowId": 24,
+  "status": "Current member",
+  "website": null
+}

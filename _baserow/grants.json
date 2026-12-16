@@ -1,0 +1,104 @@
+[
+  {
+    "funder": "BBSRC",
+    "href": "",
+    "refs": [
+      {
+        "href": "",
+        "ref": "UKRI1384"
+      }
+    ],
+    "title": "ELIXIR-UK coordination office",
+    "value": "£2,378,911",
+    "years": "2025–2030"
+  },
+  {
+    "funder": "BBSRC",
+    "href": "",
+    "refs": [
+      {
+        "href": "https://gtr.ukri.org/projects?ref=BB%2FX011100%2F1",
+        "ref": "BB/X011100/1"
+      }
+    ],
+    "title": "ELIXIR-UK Coordination Office",
+    "value": "£582,025",
+    "years": "2022–2024"
+  },
+  {
+    "funder": "BBSRC",
+    "href": "",
+    "refs": [
+      {
+        "href": "https://gtr.ukri.org/projects?ref=BB%2FP026001%2F1",
+        "ref": "BB/P026001/1"
+      }
+    ],
+    "title": "European Partnering Award: ELIXIR – Broadening UK Participation",
+    "value": "£20,216",
+    "years": "2017–2019"
+  },
+  {
+    "funder": "BBSRC",
+    "href": "",
+    "refs": [
+      {
+        "href": "https://gtr.ukri.org/projects?ref=BB%2FP017193%2F1",
+        "ref": "BB/P017193/1"
+      }
+    ],
+    "title": "ELIXIR-UK Coordination Office",
+    "value": "£767,420",
+    "years": "2016–2022"
+  },
+  {
+    "funder": "BBSRC",
+    "href": "",
+    "refs": [
+      {
+        "href": "https://gtr.ukri.org/projects?ref=BBS%2FE%2FT%2F000GP081",
+        "ref": "BBS/E/T/000GP081"
+      }
+    ],
+    "title": "ELIXIR-UK Coordination Office – Earlham Institute project",
+    "value": "£5,285",
+    "years": "2016–2017"
+  },
+  {
+    "funder": "BBSRC",
+    "href": "",
+    "refs": [
+      {
+        "href": "https://gtr.ukri.org/projects?ref=BB%2FL005026%2F1",
+        "ref": "BB/L005026/1"
+      },
+      {
+        "href": "https://gtr.ukri.org/projects?ref=BB%2FL005042%2F1",
+        "ref": "BB/L005042/1"
+      },
+      {
+        "href": "https://gtr.ukri.org/projects?ref=BB%2FL005050%2F1",
+        "ref": "BB/L005050/1"
+      },
+      {
+        "href": "https://gtr.ukri.org/projects?ref=BB%2FL005069%2F1",
+        "ref": "BB/L005069/1"
+      },
+      {
+        "href": "https://gtr.ukri.org/projects?ref=BB%2FL005069%2F2",
+        "ref": "BB/L005069/2"
+      },
+      {
+        "href": "https://gtr.ukri.org/projects?ref=BB%2FL005077%2F1",
+        "ref": "BB/L005077/1"
+      },
+      {
+        "href": "https://gtr.ukri.org/projects?ref=BBS%2FE%2FT%2F000GP021",
+        "ref": "BBS/E/T/000GP021"
+      }
+    ],
+    "title": "Delivering ELIXIR-UK",
+    "value": "£1,880,764 in total",
+    "years": "2014–2018"
+  }
+]

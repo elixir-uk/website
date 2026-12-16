@@ -1,0 +1,39 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 50000.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2017-01-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2015.svg",
+  "name": "Metrics discovery and implementation in life sciences",
+  "programme": "ELIXIR Scientific Programme 2014-2018",
+  "related": {
+    "activities": [
+      "tools-platform"
+    ],
+    "members": [
+      "earlham-institute"
+    ]
+  },
+  "rowId": 58,
+  "share": 50000.0,
+  "slug": "metrics-discovery",
+  "start": "2015-07-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/metrics-discovery"
+}

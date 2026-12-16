@@ -1,0 +1,26 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Scientific Development Group"
+  ],
+  "honorific": "",
+  "id": "frederik-coppens",
+  "institution": "VIB",
+  "institutionKind": "collaborations",
+  "institutionSlug": "vib",
+  "leads": [],
+  "linkedin": null,
+  "name": "Frederik Coppens",
+  "orcid": null,
+  "photo": null,
+  "related": {
+    "collaborations": [
+      "vib"
+    ]
+  },
+  "role": "",
+  "rowId": 37,
+  "status": "Collaborator",
+  "website": null
+}

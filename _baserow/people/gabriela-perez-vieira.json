@@ -1,0 +1,25 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "gabriela-perez-vieira",
+  "institution": "University of Edinburgh",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-edinburgh",
+  "leads": [],
+  "linkedin": null,
+  "name": "Gabriela Perez Vieira",
+  "orcid": "https://orcid.org/0000-0001-8860-9571",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/aM1qvow8M3W6mWIwM7zHOfwWi1KxVcxV_db0669bfc26d19540b999e70d439056e8aca0be31b8283d5ea9c47d4a9d82d80.jpeg",
+  "picture": "gabriela-perez-vieira.jpeg",
+  "related": {
+    "members": [
+      "university-of-edinburgh"
+    ]
+  },
+  "role": "",
+  "rowId": 39,
+  "status": "Current member",
+  "website": null
+}

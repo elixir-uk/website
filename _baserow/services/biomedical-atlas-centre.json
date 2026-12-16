@@ -1,0 +1,38 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-biomedical-atlas-centre@1000x.png",
+  "name": "Biomedical Atlas Centre",
+  "programme": "",
+  "related": {
+    "members": [
+      "heriot-watt-university",
+      "newcastle-university",
+      "university-of-edinburgh"
+    ]
+  },
+  "rowId": 40,
+  "share": null,
+  "slug": "biomedical-atlas-centre",
+  "start": null,
+  "status": "Roadmapped",
+  "summary": "",
+  "tags": [
+    "Roadmapped"
+  ],
+  "website": "https://www.biomedatlas.org/"
+}

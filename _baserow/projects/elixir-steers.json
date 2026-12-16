@@ -1,0 +1,37 @@
+{
+  "about": {},
+  "body": "<p>HORIZON-INFRA-2023-DEV-01-03, grant 101131096. Manchester: task lead. Source: COG form 2026; Census 2026 (Earlham, Manchester).</p>",
+  "budget": 4000000.01,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2027-01-31",
+  "excerpt": "",
+  "funder": "European Commission",
+  "funder_page": "https://cordis.europa.eu/project/id/101131096",
+  "funders": [
+    "European Commission"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "ELIXIR-STEERS",
+  "programme": "Horizon Europe",
+  "related": {
+    "members": [
+      "earlham-institute",
+      "university-of-manchester"
+    ]
+  },
+  "rowId": 111,
+  "share": 137808.0,
+  "slug": "elixir-steers",
+  "start": "2024-02-01",
+  "status": "",
+  "summary": "HORIZON-INFRA-2023-DEV-01-03, grant 101131096. Manchester: task lead. Source: COG form 2026; Census 2026 (Earlham, Manchester).",
+  "tags": [],
+  "website": ""
+}

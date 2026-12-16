@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 394238.75,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2026-12-31",
+  "excerpt": "Node infrastructure services commissioned service (2024–27 mandate).",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "ELIXIR Infrastructure Services",
+  "programme": "ELIXIR Scientific Programme 2024-2028",
+  "related": {
+    "members": [
+      "university-of-manchester"
+    ]
+  },
+  "rowId": 91,
+  "share": 174281.25,
+  "slug": "elixir-infrastructure-services",
+  "start": "2024-04-01",
+  "status": "",
+  "summary": "Node infrastructure services commissioned service (2024–27 mandate).",
+  "tags": [],
+  "website": "https://elixir-europe.org/how-we-work/scientific-programme/technology/infraserv"
+}

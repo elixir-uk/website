@@ -1,0 +1,40 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 636523.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2023-05-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2021.svg",
+  "name": "Making container services integratable, sustainable and widely adopted",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "activities": [
+      "tools-platform",
+      "compute-platform"
+    ],
+    "members": [
+      "university-of-manchester"
+    ]
+  },
+  "rowId": 30,
+  "share": 39340.0,
+  "slug": "making-container-services-integratable",
+  "start": "2021-06-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/making-container-services-integratable"
+}

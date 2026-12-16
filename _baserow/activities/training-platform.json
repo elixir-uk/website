@@ -1,0 +1,83 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "A European coordination group aiming to strengthen training capacity and competence across Europe, and empowering researchers to utilise ELIXIR's services. ELIXIR-UK co-leads activities in consolidating materials and the Train the Trainer programme.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [
+    "alexia-cardona",
+    "krzysztof-poterlowicz"
+  ],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/icon-platform-training.svg",
+  "name": "Training Platform",
+  "programme": "",
+  "related": {
+    "members": [
+      "qmul",
+      "rothamsted-research",
+      "university-of-bradford",
+      "university-of-cambridge",
+      "university-of-dundee",
+      "university-of-liverpool",
+      "university-of-manchester",
+      "university-of-york"
+    ],
+    "news": [
+      "toxicology-fair-training-workshop-birmingham-2025",
+      "bioinformatics-skills-gap-europe"
+    ],
+    "people": [
+      "alexia-cardona",
+      "andrew-mason",
+      "carole-goble",
+      "jim-procter",
+      "kasia-kamieniecka",
+      "khaled-jumah",
+      "krzysztof-poterlowicz",
+      "matthew-gemmell",
+      "munazah-andrabi",
+      "phil-reed",
+      "richard-ostler"
+    ],
+    "projects": [
+      "2022-trp4",
+      "2022-trp3",
+      "2022-trp1",
+      "2022-tess",
+      "training-technical-infrastructure-tess",
+      "training-toolkit",
+      "training-capacity-building",
+      "learning-paths-2018",
+      "fairness-core-resources",
+      "cwl-2018",
+      "mapping-biocuration",
+      "elixir-integration-user-perspective",
+      "gap-analysis-training-materials-development-and-training-delivery"
+    ],
+    "services": [
+      "tess"
+    ]
+  },
+  "rowId": 11,
+  "share": null,
+  "slug": "training-platform",
+  "start": null,
+  "status": "Active",
+  "summary": "A European coordination group aiming to strengthen training capacity and competence across Europe, and empowering researchers to utilise ELIXIR's services. ELIXIR-UK co-leads activities in consolidating materials and the Train the Trainer programme.",
+  "tags": [
+    "ELIXIR Europe",
+    "Platform",
+    "Training"
+  ],
+  "website": "https://elixir-europe.org/platforms/training"
+}

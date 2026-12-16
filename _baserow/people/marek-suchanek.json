@@ -1,0 +1,28 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "",
+  "id": "marek-suchanek",
+  "institution": "Czech Technical University in Prague",
+  "institutionKind": "collaborations",
+  "institutionSlug": "czech-technical-university-in-prague",
+  "leads": [],
+  "linkedin": null,
+  "name": "Marek Suchánek",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/rtLB8zBGqbIxh0n6mImt1n2d9Yb3MvuH_15129f00ba78e27f2d08d40f0b26b3f6cd715fd56ffe19ce03fa1f5b3f9b5d22.jpeg",
+  "picture": "marek-suchanek.jpeg",
+  "related": {
+    "collaborations": [
+      "czech-technical-university-in-prague"
+    ],
+    "news": [
+      "joining-up-the-research-data-management-dots"
+    ]
+  },
+  "role": "",
+  "rowId": 66,
+  "status": "Collaborator",
+  "website": null
+}

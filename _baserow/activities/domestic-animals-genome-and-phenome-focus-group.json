@@ -1,0 +1,41 @@
+{
+  "about": {},
+  "body": "<p>It supports genotype-to-phenotype analysis for farmed and companion animal species. Connecting researchers and data scientists across species and countries is needed to accelerate genotype-to-phenotype research in domestic animals and develop a coordinated, open, and standardised data life cycle.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Supports genotype-to-phenotype analysis for farmed and companion animal species",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "https://elixir-europe.org/focus-groups/domestic-animals-genome-phenome",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/04/icon-focus-group-domestic-animals.svg",
+  "name": "Domestic Animals Genome and Phenome Focus Group",
+  "programme": "",
+  "related": {
+    "collaborations": [
+      "barcelona-supercomputing-center"
+    ],
+    "people": [
+      "eva-alloza"
+    ]
+  },
+  "rowId": 45,
+  "share": null,
+  "slug": "domestic-animals-genome-and-phenome-focus-group",
+  "start": null,
+  "status": "Active",
+  "summary": "Supports genotype-to-phenotype analysis for farmed and companion animal species",
+  "tags": [
+    "ELIXIR Europe",
+    "Focus Group",
+    "Leading"
+  ],
+  "website": ""
+}

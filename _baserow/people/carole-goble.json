@@ -1,0 +1,89 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Heads of Node",
+    "Management Committee",
+    "Steering Committee"
+  ],
+  "honorific": "Prof",
+  "id": "carole-goble",
+  "institution": "University of Manchester",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-manchester",
+  "leads": [],
+  "linkedin": null,
+  "name": "Carole Goble",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/b9PFa9anaZPZEFU7UDpxzQxzod2ToLNu_fdab696cacbb7db2a5fa64569def3b399d4821acc5cc49e47a193f781ebf80ba.webp",
+  "picture": "carole-goble.webp",
+  "related": {
+    "activities": [
+      "training-platform"
+    ],
+    "events": [
+      "2018-elixir-uk-all-hands",
+      "2023-elixir-uk-all-hands",
+      "elixir-uk-health-data-workshop",
+      "elixir-uk-all-hands-2024",
+      "bioinformatics-in-the-uk-ismb-eccb-2025",
+      "elixir-uk-all-hands-2025",
+      "elixir-uk-all-hands-2026"
+    ],
+    "members": [
+      "university-of-manchester"
+    ],
+    "news": [
+      "ukri-dri-congress",
+      "ukri-announce-34-million-in-funding-for-biofair",
+      "elixir-uk-at-the-elixir-all-hands-2023",
+      "elixir-uk-and-biofair-featuring-at-the-festival-of-genomics-2024",
+      "workflowhub-nf-core-workflow-accessibility",
+      "uk-node-at-ahm-2024-uppsala",
+      "biofair-ukri-investment",
+      "elixir-uk-all-hands-2024-a-celebration-of-collaboration-and-innovation",
+      "elixir-uk-at-the-eosc-symposium-2024-advancing-fair-data-and-interoperability",
+      "manchester-hosts-two-elixir-annual-meetings-on-interoperability-and-tools",
+      "appointment-of-tony-burdett-as-director-of-biofair",
+      "innovation-in-action-first-hackathon",
+      "2025-all-hands-greece",
+      "fair-workflows-bees-2025",
+      "workflowhub-presentation-carole-goble",
+      "pistoia-sustainable-collaboration",
+      "ismb-eccb-elixir-uk",
+      "oecd-research-software-access",
+      "elixir-uk-rdm-infrastructure-cordi-base4nfdi-2025",
+      "carole-goble-discussions-in-the-german-research-infrastructure-landscape",
+      "community-insights-on-ai-all-hands-2025",
+      "discourse-peerladder-funding",
+      "measuring-progress-on-gender-balance-in-elixir-leadership",
+      "biofairs-new-4m-methods-commons-builds-on-foundations-elixir-uk-helped-lay"
+    ],
+    "projects": [
+      "2022-tess",
+      "2022-eip2",
+      "increasing-plant-data-findability",
+      "microbial-biotechnology-community",
+      "fair-service-architecture",
+      "exploiting-bioschemas-markup-support-elixir-communities",
+      "cwl-2018",
+      "elixir-integration-user-perspective",
+      "bioschemas",
+      "tools-platform-ecosystem",
+      "biodiversity-network",
+      "elixir-uk-dash",
+      "biofair-methods-commons",
+      "oscars-mtess-x",
+      "ai4social"
+    ],
+    "services": [
+      "tess",
+      "workflowhub",
+      "rdmkit"
+    ]
+  },
+  "role": "Joint Head of Node",
+  "rowId": 18,
+  "status": "Current member",
+  "website": null
+}

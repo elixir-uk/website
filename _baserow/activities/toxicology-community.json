@@ -1,0 +1,48 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "toxicology-coleads@elixir-europe.org",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Supporting the integration of standards, tools and resources to support toxicology research projects and risk governance at the national and international levels.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/04/icon-community-toxicology.svg",
+  "name": "Toxicology Community",
+  "programme": "",
+  "related": {
+    "members": [
+      "university-of-birmingham",
+      "university-of-bradford",
+      "university-oxford"
+    ],
+    "news": [
+      "toxicology-fair-training-workshop-birmingham-2025"
+    ],
+    "people": [
+      "allyson-lister",
+      "philippe-rocca-serra",
+      "ralf-weber",
+      "sara-morsy"
+    ]
+  },
+  "rowId": 36,
+  "share": null,
+  "slug": "toxicology-community",
+  "start": null,
+  "status": "Active",
+  "summary": "Supporting the integration of standards, tools and resources to support toxicology research projects and risk governance at the national and international levels.",
+  "tags": [
+    "Community",
+    "ELIXIR Europe"
+  ],
+  "website": "https://elixir-europe.org/communities/toxicology"
+}

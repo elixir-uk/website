@@ -1,0 +1,25 @@
+{
+  "bio": "Head of Advanced Training at Earlham Institute, developing best practice training styles and arranging workshops and symposiums.",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "emily-angiolini",
+  "institution": "Earlham Institute",
+  "institutionKind": "members",
+  "institutionSlug": "earlham-institute",
+  "leads": [],
+  "linkedin": null,
+  "name": "Emily Angiolini",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/isSMOgWyvHFy3al0TWtA0l5jaSsTKR5I_6f4ea80b9ae0f51bc76a90de4c6c1537b782699578558325bd11a0ad3b36b5b2.webp",
+  "picture": "emily-angiolini.webp",
+  "related": {
+    "members": [
+      "earlham-institute"
+    ]
+  },
+  "role": "",
+  "rowId": 29,
+  "status": "Current member",
+  "website": null
+}

@@ -1,0 +1,42 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-swansea-university.svg",
+  "name": "Swansea University",
+  "programme": "",
+  "related": {
+    "news": [
+      "swansea-joins"
+    ],
+    "people": [
+      "ian-perry",
+      "simon-thompson"
+    ],
+    "projects": [
+      "trevolution",
+      "feds-uk-federated-data-science"
+    ]
+  },
+  "rowId": 12,
+  "share": null,
+  "slug": "swansea-university",
+  "start": "2024-02-12",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.swansea.ac.uk/"
+}

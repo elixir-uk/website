@@ -1,0 +1,45 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 863023.53,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2026-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/icon-platform-compute.svg",
+  "name": "ELIXIR Data Platform",
+  "programme": "ELIXIR Scientific Programme 2024-2028",
+  "related": {
+    "activities": [
+      "data-platform"
+    ],
+    "members": [
+      "university-of-cambridge",
+      "university-oxford"
+    ],
+    "people": [
+      "allyson-lister",
+      "philippe-rocca-serra",
+      "valerie-wood"
+    ]
+  },
+  "rowId": 72,
+  "share": 22586.25,
+  "slug": "2024-technology-data",
+  "start": "2024-01-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/how-we-work/scientific-programme/technology/data"
+}

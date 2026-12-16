@@ -1,0 +1,42 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "Euro-BioImaging UK Node",
+  "programme": "",
+  "related": {
+    "events": [
+      "elixir-uk-all-hands-2024",
+      "euro-bioimagings-guide-to-fair-bioimage-data"
+    ],
+    "news": [
+      "elixir-uk-all-hands-2024-a-celebration-of-collaboration-and-innovation"
+    ],
+    "people": [
+      "kenneth-ho",
+      "todd-fallesen"
+    ]
+  },
+  "rowId": 11,
+  "share": null,
+  "slug": "euro-bioimaging-uk-node",
+  "start": null,
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": ""
+}

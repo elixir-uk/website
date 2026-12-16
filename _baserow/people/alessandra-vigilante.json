@@ -1,0 +1,30 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "alessandra-vigilante",
+  "institution": "King's College London",
+  "institutionKind": "members",
+  "institutionSlug": "kings-college-london",
+  "leads": [
+    "bioinfocoreleaders"
+  ],
+  "linkedin": null,
+  "name": "Alessandra Vigilante",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/Lj1y4b8eaeCCXqqDvjjZRwKHv2IT4jdp_5fd5018c57a800f342f4ecd9786e4e872d751b43b9ba2c935bd79e9a93240ff6.webp",
+  "picture": "alessandra-vigilante.webp",
+  "related": {
+    "activities": [
+      "bioinfocoreleaders"
+    ],
+    "members": [
+      "kings-college-london"
+    ]
+  },
+  "role": "",
+  "rowId": 222,
+  "status": "Current member",
+  "website": null
+}

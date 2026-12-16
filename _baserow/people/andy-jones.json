@@ -1,0 +1,30 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [
+    "Scientific Development Group"
+  ],
+  "honorific": "Prof",
+  "id": "andy-jones",
+  "institution": "University of Liverpool",
+  "institutionKind": "members",
+  "institutionSlug": "university-of-liverpool",
+  "leads": [],
+  "linkedin": null,
+  "name": "Andy Jones",
+  "orcid": "https://orcid.org/0000-0001-6118-9327",
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/23xRPXjkfurSoamlR4Wulpkes6yUk7JJ_9926db24f0c02aa9876c18b4509fcb4571ad9f3cdd9df239c4bbc2e027340015.webp",
+  "picture": "andy-jones.webp",
+  "related": {
+    "members": [
+      "university-of-liverpool"
+    ],
+    "services": [
+      "veupathdb"
+    ]
+  },
+  "role": "",
+  "rowId": 12,
+  "status": "Current member",
+  "website": null
+}

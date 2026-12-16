@@ -1,0 +1,69 @@
+{
+  "about": {},
+  "body": "<p><b>TeSS: ELIXIR Training Platform flagship portal/registry</b></p>\n<p>The TeSS is ELIXIR’s training platform, providing a one-stop shop for trainers and trainees to discover online information and content, including training materials, events and interactive tutorials.</p>\n<p>The TeSS is the only ELIXIR-UK Node original service, developed by the founding Node award and since funded through the European Commission and ELIXIR Commissioned Services.</p>\n<p>The TeSS is now available as a Docker image and new instances include:</p>\n<ul>\n    <li aria-level=\"1\"><a href=\"https://www.biocommons.org.au/news/elixir-biocommons-dresa\">Australia BioCommons</a></li>\n    <li aria-level=\"1\"><a href=\"https://pan-training.hzdr.de/\">ESFRI ExPaNDS/PaNOSC photon &amp; neutron community</a></li>\n    <li aria-level=\"1\"><a href=\"https://catalogue.hopto.org/\">EGI.eu Training Catalogue (based on ELIXIR TeSS)</a></li>\n</ul>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "ELIXIR's one-stop shop for trainers and trainees to discover materials and events.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-tess@1000x.png",
+  "name": "TeSS",
+  "programme": "",
+  "related": {
+    "activities": [
+      "training-platform"
+    ],
+    "members": [
+      "university-of-manchester",
+      "university-oxford"
+    ],
+    "news": [
+      "ismb-eccb-elixir-uk",
+      "elixir-uk-rdm-infrastructure-cordi-base4nfdi-2025",
+      "bioinformatics-skills-gap-europe",
+      "national-discussions-on-training-for-digital-research-professionals",
+      "new-resources-for-sustainable-rdm-services"
+    ],
+    "people": [
+      "carole-goble",
+      "munazah-andrabi",
+      "phil-reed",
+      "xenia-perez-sitja"
+    ],
+    "projects": [
+      "integrating-the-toxicology-community-into-elixir",
+      "datarex",
+      "2022-trp4",
+      "2022-trp3",
+      "2022-tess",
+      "training-technical-infrastructure-tess",
+      "training-capacity-building",
+      "eosc-life",
+      "mapping-biocuration",
+      "elixir-integration-user-perspective",
+      "biodiversity-network",
+      "elixir-uk-dash",
+      "ejprd"
+    ]
+  },
+  "rowId": 32,
+  "share": null,
+  "slug": "tess",
+  "start": null,
+  "status": "Selected",
+  "summary": "ELIXIR's one-stop shop for trainers and trainees to discover materials and events.",
+  "tags": [
+    "Selected",
+    "Training"
+  ],
+  "website": "https://tess.elixir-europe.org/"
+}

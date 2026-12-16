@@ -1,0 +1,41 @@
+{
+  "about": {},
+  "body": "<p>The European Joint Programme on RD (EJP RD) has two major objectives:</p>\n<ol>\n<li>To improve the integration, efficacy, production and social impact of research on RD through the development, demonstration and promotion of Europe/worldwide sharing of research and clinical data, materials, processes, knowledge and know-how;</li>\n<li>To implement and further develop an efficient model of financial support for all types of research on RD (fundamental, clinical, epidemiological, social, economic, and health service) coupled with accelerated exploitation of research results for the benefit of patients.</li>\n</ol>\n<p>To this end, the EJP RD actions are organized within four major Pillars assisted by the central coordination and transversal activities:</p>\n<ul>\n<li>Pillar 1: Funding of research</li>\n<li>Pillar 2: Coordinated access to data and resources</li>\n<li>Pillar 3: Capacity building</li>\n<li>Pillar 4: Accelerated translation of research projects and improvement outcomes of clinical studies</li>\n</ul>\n<h3 id=\"uk-node-involvement\">UK Node involvement</h3>\n<p>Megaproject to coordinate Rare Disease cohorts, data sharing and analysis. RDMkit, TeSS and Beacons</p>",
+  "budget": 100655230.97,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2024-08-31",
+  "excerpt": "The European Joint Programme on RD (EJP RD) has two major objectives: To improve the integration, efficacy, production and social impact of research on RD through the development, demonstration and pr",
+  "funder": "European Commission",
+  "funder_page": "https://cordis.europa.eu/project/id/825575",
+  "funders": [
+    "European Commission"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/project-ejprd.svg",
+  "name": "European Joint Programme on Rare Diseases",
+  "programme": "Horizon 2020",
+  "related": {
+    "members": [
+      "university-of-leicester",
+      "university-of-manchester"
+    ],
+    "services": [
+      "tess",
+      "rdmkit"
+    ]
+  },
+  "rowId": 65,
+  "share": 1354290.61,
+  "slug": "ejprd",
+  "start": "2019-01-01",
+  "status": "",
+  "summary": "The European Joint Programme on RD (EJP RD) has two major objectives: To improve the integration, efficacy, production and social impact of research on RD through the development, demonstration and pr",
+  "tags": [],
+  "website": "http://www.ejprarediseases.org/"
+}

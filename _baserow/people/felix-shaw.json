@@ -1,0 +1,35 @@
+{
+  "bio": "",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "felix-shaw",
+  "institution": "Earlham Institute",
+  "institutionKind": "members",
+  "institutionSlug": "earlham-institute",
+  "leads": [],
+  "linkedin": null,
+  "name": "Felix Shaw",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/HdEUPSIfFUpPpCTGyAMosCUi5qbEtXZw_f9911f26896233ddbcd283dea13e33aaebc229881499eb1a3f35e55e79902e60.webp",
+  "picture": "felix-shaw.webp",
+  "related": {
+    "events": [
+      "elixir-uk-all-hands-2025"
+    ],
+    "members": [
+      "earlham-institute"
+    ],
+    "news": [
+      "uk-node-at-ahm-2024-uppsala",
+      "ismb-eccb-elixir-uk"
+    ],
+    "services": [
+      "copo"
+    ]
+  },
+  "role": "",
+  "rowId": 34,
+  "status": "Current member",
+  "website": null
+}

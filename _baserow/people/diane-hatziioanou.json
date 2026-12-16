@@ -1,0 +1,28 @@
+{
+  "bio": "Post-doctoral researcher in microbiology, molecular biology, proteomics and NGS. Now at UKHSA supporting epidemiology and infectious disease surveillance work.",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "diane-hatziioanou",
+  "institution": "UKHSA",
+  "institutionKind": "collaborations",
+  "institutionSlug": "ukhsa",
+  "leads": [],
+  "linkedin": null,
+  "name": "Diane Hatziioanou",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/STOcDsSeSsNs91u8OfAYRvuqPYYi3OPC_e8bbb2b9f4dd93ca477ff3d2970ebcdbbeea7b79b12cdb448ef434041245453c.webp",
+  "picture": "diane-hatziioanou.webp",
+  "related": {
+    "collaborations": [
+      "ukhsa"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "2022 ELIXIR-UK Fellow",
+  "rowId": 23,
+  "status": "Alumni",
+  "website": null
+}

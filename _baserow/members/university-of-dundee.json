@@ -1,0 +1,51 @@
+{
+  "about": {},
+  "body": "",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/01/member-logo-university-of-dundee.svg",
+  "name": "University of Dundee",
+  "programme": "",
+  "related": {
+    "news": [
+      "eosc-entrust-launch"
+    ],
+    "people": [
+      "geoff-barton",
+      "jim-procter"
+    ],
+    "projects": [
+      "3d-bioinfo-community",
+      "elixir-converge",
+      "eosc-life",
+      "eosc-entrust",
+      "biofair-ome-zarr-slide-analysis"
+    ],
+    "services": [
+      "drasp",
+      "health-informatics-centre-hic",
+      "jalview",
+      "rdmkit"
+    ]
+  },
+  "rowId": 20,
+  "share": null,
+  "slug": "university-of-dundee",
+  "start": "2017-01-02",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://www.dundee.ac.uk/"
+}

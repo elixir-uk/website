@@ -1,0 +1,44 @@
+{
+  "about": {},
+  "body": "<p>Café Variome is a flexible web-based, data discovery tool that can be quickly installed by any biomedical data owner to enable the “existence” rather than the “substance” of the data to be discovered.</p>",
+  "budget": null,
+  "contact": "",
+  "currency": "",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": null,
+  "excerpt": "Café Variome is a flexible web-based, data discovery tool that can be quickly installed by any biomedical data owner to enable the “existence” rather than the “substance” of the data to be discovered.",
+  "funder": "",
+  "funder_page": "",
+  "funders": [],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/03/logo-service-cafe-variome@1000x.png",
+  "name": "Café Variome",
+  "programme": "",
+  "related": {
+    "events": [
+      "federated-discovery-of-datasets-via-meta"
+    ],
+    "members": [
+      "university-of-leicester"
+    ],
+    "news": [
+      "elixir-uk-announces-seven-new-services",
+      "4-new-services",
+      "ismb-eccb-elixir-uk"
+    ]
+  },
+  "rowId": 7,
+  "share": null,
+  "slug": "cafe-variome",
+  "start": "2022-01-01",
+  "status": "Selected",
+  "summary": "Café Variome is a flexible web-based, data discovery tool that can be quickly installed by any biomedical data owner to enable the “existence” rather than the “substance” of the data to be discovered.",
+  "tags": [
+    "Selected"
+  ],
+  "website": "https://www.cafevariome.org/"
+}

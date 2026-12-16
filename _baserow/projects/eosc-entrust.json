@@ -1,0 +1,39 @@
+{
+  "about": {},
+  "body": "<p>Horizon Europe, grant 101131056. Nottingham: WP co-lead; Manchester: task lead (federated analytics); Dundee: Co-I; HDR UK: partner. Source: COG form 2026; Census 2026.</p>",
+  "budget": 4218809.75,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2027-02-28",
+  "excerpt": "",
+  "funder": "European Commission",
+  "funder_page": "https://cordis.europa.eu/project/id/101131056",
+  "funders": [
+    "European Commission"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "EOSC-ENTRUST",
+  "programme": "Horizon Europe",
+  "related": {
+    "members": [
+      "hdr-uk",
+      "university-of-dundee",
+      "university-of-manchester",
+      "university-of-nottingham"
+    ]
+  },
+  "rowId": 112,
+  "share": null,
+  "slug": "eosc-entrust",
+  "start": "2024-03-01",
+  "status": "",
+  "summary": "Horizon Europe, grant 101131056. Nottingham: WP co-lead; Manchester: task lead (federated analytics); Dundee: Co-I; HDR UK: partner. Source: COG form 2026; Census 2026.",
+  "tags": [],
+  "website": "https://eosc-entrust.eu/"
+}

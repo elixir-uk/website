@@ -1,0 +1,46 @@
+{
+  "bio": "Emma is interested in promoting a more inclusive research culture by embracing an open research approach in all work and advocating for this approach to others. Wants to enable researchers to fill the skills gap that open research presents, including developing training in sustainable data management such as using data management plans, planning for FAIR implementation and considerations for open data. Particularly interested in working with sensitive data to make it FAIR and building inclusive research communities.",
+  "email": null,
+  "governance": [],
+  "honorific": "Dr",
+  "id": "emma-karoune",
+  "institution": "Open Life Sciences (OLS)",
+  "institutionKind": "members",
+  "institutionSlug": "open-life-science",
+  "leads": [
+    "professionalising-careers-in-research-infrastructures-focus-group"
+  ],
+  "linkedin": null,
+  "name": "Emma Karoune",
+  "orcid": null,
+  "photo": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/BY1lJp96bGRw7SkW5eACu3EJ5pPzOVNE_03b1aabfc6d63b3e8296affcd8f2cf191f6db4fc920f5f6ed908042ddf912688.webp",
+  "picture": "emma-karoune.webp",
+  "related": {
+    "activities": [
+      "uk-rdm-club",
+      "rdm-community",
+      "professionalising-careers-in-research-infrastructures-focus-group"
+    ],
+    "collaborations": [
+      "the-alan-turing-institute",
+      "software-sustainability-institute-ssi"
+    ],
+    "events": [
+      "exploring-diverse-data-science-roles-and-their-skills"
+    ],
+    "members": [
+      "open-life-science"
+    ],
+    "news": [
+      "elixir-uk-at-the-ssi-collaborations-workshop-2023",
+      "strengthening-career-pathways-for-data-stewards-through-casdar"
+    ],
+    "projects": [
+      "elixir-uk-dash"
+    ]
+  },
+  "role": "2021 ELIXIR-UK Fellow",
+  "rowId": 31,
+  "status": "Current member",
+  "website": null
+}

@@ -1,0 +1,42 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 219677.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2021-12-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "https://elixiruknode.org/wp-content/uploads/2024/02/project-logo-commissioned-services-2019.svg",
+  "name": "Training technical infrastructure – TeSS",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "activities": [
+      "training-platform"
+    ],
+    "members": [
+      "university-of-manchester"
+    ],
+    "services": [
+      "tess"
+    ]
+  },
+  "rowId": 36,
+  "share": 219677.0,
+  "slug": "training-technical-infrastructure-tess",
+  "start": "2019-06-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/tess"
+}

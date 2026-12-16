@@ -1,0 +1,36 @@
+{
+  "about": {},
+  "body": "",
+  "budget": 204860.0,
+  "contact": "",
+  "currency": "EUR",
+  "display": {
+    "hide": [],
+    "show": []
+  },
+  "end": "2021-05-31",
+  "excerpt": "",
+  "funder": "ELIXIR",
+  "funder_page": "",
+  "funders": [
+    "ELIXIR"
+  ],
+  "joinLink": "",
+  "leads": [],
+  "logo": "",
+  "name": "Galaxy Community Implementation Study",
+  "programme": "ELIXIR Scientific Programme 2019-2023",
+  "related": {
+    "members": [
+      "university-college-london"
+    ]
+  },
+  "rowId": 262,
+  "share": 22500.0,
+  "slug": "galaxy-community-study",
+  "start": "2019-06-01",
+  "status": "",
+  "summary": "",
+  "tags": [],
+  "website": "https://elixir-europe.org/internal-projects/commissioned-services/galaxy"
+}
