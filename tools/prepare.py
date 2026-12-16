@@ -18,7 +18,7 @@ import shutil
 import sys
 
 from sitebuild.common import BASEURL, GEN, KINDS, REPORT, ROOT, STUBS, first_sentence, plain, slugify, write_json
-from sitebuild import baserow
+from sitebuild import backup, baserow
 from sitebuild.content import check_directory, load_events, load_news, load_webpages
 from sitebuild.graph import Graph
 from sitebuild.images import Images
@@ -37,8 +37,19 @@ def stub(folder, slug, layout, title):
     path.write_text(f'---\nlayout: {layout}\ntitle: {json.dumps(plain(title), ensure_ascii=False)}\ngen: {folder}\nslug: {json.dumps(slug)}\n---\n')
 
 
+MAX_UPLOAD_MB = 2
+
+
+def check_uploads():
+    """The repository keeps every version of every picture for good, so originals straight from a camera stay out."""
+    for f in sorted((ROOT / 'assets/uploads').rglob('*')):
+        if f.is_file() and f.stat().st_size > MAX_UPLOAD_MB * 1_000_000:
+            REPORT.error(f.relative_to(ROOT), f'is {f.stat().st_size / 1e6:.1f} MB – resize it to 2000 pixels wide (under {MAX_UPLOAD_MB} MB) and upload it again')
+
+
 def main():
     news, events, pages = load_news(), load_events(), load_webpages()
+    check_uploads()
     directory, people, tables = baserow.load()
     if directory is None:
         return finish()
@@ -56,7 +67,9 @@ def main():
 
     import yaml
     funding = yaml.safe_load((ROOT / '_data/funding.yml').read_text()) or {}
-    out = {'site': {'grants': baserow.grants(tables, funding.get('grant_notes')), 'header': v.header(), 'map': v.ukmap(), 'orbit': v.orbit(), 'stats': stats, 'baseurl': BASEURL}}
+    notes = funding.get('grant_notes') or {}
+    grants = [{**g, 'note': notes.get(g['title'], '')} for g in tables['_grants']]
+    out = {'site': {'grants': grants, 'header': v.header(), 'map': v.ukmap(), 'orbit': v.orbit(), 'stats': stats, 'baseurl': BASEURL}}
     out['pages'] = {
         'home': v.home(stats), 'about': v.about(stats), 'activities': v.activities_index(), 'services': v.services_index(),
         'people': v.people_index(), 'news': v.news_list(news, tables['_updates']), 'events': v.event_list(events, tables['_external']),
@@ -126,6 +139,13 @@ def main():
     feeds.write(v, news, events, tables['_external'], opps, tables['_updates'], TODAY)
 
     images.process()
+    if tables['_source'] == 'baserow':
+        backup.save(directory, people, tables)
+    else:
+        backup.keep()
+    if os.environ.get('GITHUB_OUTPUT'):
+        with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+            f.write(f"source={tables['_source']}\n")
     write_json(ROOT / 'assets/cms-index.json', v.cms_index())
 
     def drop_empty(x):
@@ -155,6 +175,9 @@ def finish():
         lines += ['', f'### {len(REPORT.warnings)} warnings', *[f'- {w}' for w in REPORT.warnings]]
     text = '\n'.join(lines) + '\n'
     print(text)
+    problems = ROOT / '.cache/problems.md'      # emailed by the "alert" job
+    problems.parent.mkdir(exist_ok=True)
+    problems.write_text(''.join(f'- {e}\n' for e in REPORT.errors))
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
             f.write(text)
