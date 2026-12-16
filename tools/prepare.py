@@ -139,10 +139,8 @@ def main():
     feeds.write(v, news, events, tables['_external'], opps, tables['_updates'], TODAY)
 
     images.process()
-    if tables['_source'] == 'baserow':
-        backup.save(directory, people, tables)
-    else:
-        backup.keep()
+    if os.environ.get('SAVE_COPY') and tables['_source'] == 'baserow':
+        backup.save(directory, people, tables, ROOT / '.cache/baserow-copy')
     if os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
             f.write(f"source={tables['_source']}\n")

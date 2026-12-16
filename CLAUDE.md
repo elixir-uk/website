@@ -34,7 +34,8 @@ python3 tools/prepare.py && bundle exec jekyll serve   # http://127.0.0.1:4000/
 
 ## Rules
 
-- No personal data in the repository, ever. People are fetched at build time and only published, consented profiles are shown. Never commit a WordPress export or any file with emails or profile data.
+- The only personal data in the repository is what the site already publishes: consented profiles and their photos, in `_baserow/people/`, written by the build (`tools/sitebuild/backup.py`). Never commit raw Baserow rows, a WordPress export, or anyone's email or private fields.
+- `_baserow/` is the site's copy of Baserow, used when Baserow can't be read. Don't edit it by hand while Baserow is the source.
 - Don't change anything in WordPress or Baserow without Xènia's explicit go-ahead.
 - Every page keeps its WordPress address. Anything that moves gets a line in `_redirects`.
 - Organisation rule: when a story or event tags a person and that person's organisation, the organisation tag is dropped unless the organisation is listed under `about:`.

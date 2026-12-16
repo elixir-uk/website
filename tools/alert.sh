@@ -15,9 +15,9 @@ elif [ "$BUILD" = failure ]; then
 elif [ "$DEPLOY" = failure ]; then
   text="The website was built, but GitHub could not publish it. The last published version is still online. Run the workflow again; if it keeps failing, check githubstatus.com."
 elif [ "$SOURCE" = copy ]; then
-  text="The website was published from the records it already had, because Baserow could not be read. Changes made in Baserow are not showing. Check that Baserow is up and that the BASEROW_TOKEN secret still works, then run the workflow again."
+  text="The website was published from its own copy of the records, because Baserow could not be read. Changes made in Baserow are not showing. Check that Baserow is up and that the BASEROW_TOKEN secret still works, then run the workflow again."
 elif [ "$SAVE" = failure ]; then
-  text="The website was published, but the monthly zip could not be saved."
+  text="The website was published, but its copy of Baserow or the monthly zip could not be saved."
 else
   text=""
 fi

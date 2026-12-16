@@ -6,10 +6,10 @@ name: Build and deploy
 #   3. tools/finish.py   – checks every internal link and image; builds the search index
 # Every branch is built and checked. Only main is published.
 #
-# Safety nets:
-#   - The site carries the records it shows (/assets/records.zip). If Baserow can't be read, the next build uses the
-#     file on the live site, so the site can still be published.
-#   - "save" makes one zip a month of the finished site and the repository, under Releases. Only the
+# Safety nets, after each published build of main:
+#   - "save" keeps a copy of what the site shows from Baserow in _baserow/. If Baserow can't be read, the next build
+#     uses that copy and the site is still published.
+#   - "save" also makes one zip a month of the finished site and the repository, under Releases. Only the
 #     newest stays there: a Google script copies each one to the team's Drive.
 #   - "alert" emails the team with what went wrong, through a Google script. No GitHub user is involved.
 
@@ -72,8 +72,9 @@ jobs:
         id: data
         run: python3 tools/prepare.py
         env:
-          # Records and people come from Baserow (read-only token), or from the live site's records.zip if it can't be read.
+          # Records and people come from Baserow (read-only token), or from _baserow/ if it can't be read.
           BASEROW_TOKEN: ${{ secrets.BASEROW_TOKEN }}
+          SAVE_COPY: 'true'
           ACCEPT_REMOVALS: ${{ inputs.accept_removals }}
       - name: 2. Build the pages
         shell: bash
@@ -102,6 +103,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      - uses: actions/upload-artifact@v4
+        if: github.ref == 'refs/heads/main' && steps.data.outputs.source == 'baserow'
+        with:
+          name: baserow-copy
+          path: .cache/baserow-copy
+          include-hidden-files: true
+          retention-days: 1
 
   deploy:
     if: github.ref == 'refs/heads/main'
@@ -115,7 +123,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
   save:
-    name: Save the monthly zip
+    name: Save the copy and the monthly zip
     if: github.ref == 'refs/heads/main' && needs.build.outputs.source == 'baserow'
     needs: [build, deploy]
     runs-on: ubuntu-latest
@@ -125,6 +133,20 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          ssh-key: ${{ secrets.SITE_KEY }}   # only needed once main is protected: a deploy key on its bypass list
+      - run: rm -rf _baserow
+      - uses: actions/download-artifact@v4
+        with:
+          name: baserow-copy
+          path: _baserow
+      - name: Keep the copy of Baserow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A _baserow
+          if git diff --cached --quiet; then echo "Nothing changed in Baserow"; exit 0; fi
+          git commit -q -m "Update the copy of Baserow [skip ci]"
+          git push
       - name: Is there a zip for this month?
         id: month
         env:
