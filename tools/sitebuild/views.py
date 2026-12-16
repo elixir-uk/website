@@ -562,12 +562,14 @@ class Views:
 
     def cms_index(self):
         """What the editor's pickers offer, published on the site as /cms-index.json.
-        People: published, current people only, by number – the same names the People page already shows.
+        People: everyone with a published profile, by number. The numbers are real numbers, not text, as in the stories:
+        otherwise the picker can't match people who are already tagged, and shows an empty box.
         Records: every service, member, project … by slug. Nothing here is stored in the repository."""
-        ps = sorted(self.current, key=lambda p: surname_key(p['name']))
-        out = {'people': [{'value': str(p.get('rowId')), 'label': ' – '.join(x for x in [plain(p['name']), plain(p['institution'] or p['role'])] if x)} for p in ps]}
+        ps = sorted((p for p in self.people if p.get('rowId')), key=lambda p: surname_key(p['name']))
+        out = {'people': [{'value': p['rowId'], 'label': ' – '.join(x for x in [plain(p['name']), plain(p['institution'] or p['role']), 'alumni' if p['status'] == 'Alumni' else ''] if x)} for p in ps]}
         for k in KINDS:
-            out[k] = sorted([{'value': r['slug'], 'label': plain(r['name'])} for r in self.d[k]], key=lambda o: o['label'].lower())
+            # Past focus groups stay on the list, marked, so stories tagged with them keep the tag when edited
+            out[k] = sorted([{'value': r['slug'], 'label': plain(r['name']) + (' (past)' if r['status'] == 'Past' else '')} for r in self.rec[k].values()], key=lambda o: o['label'].lower())
         out['events'] = [{'value': e['slug'], 'label': f"{plain(e['title'])} ({e['start']:%b %Y})"} for e in sorted(self.events, key=lambda e: e['start'], reverse=True)]
         out['news'] = [{'value': n['slug'], 'label': f"{plain(n['title'])} ({n['date'].year})"} for n in self.news_sorted]
         return out
