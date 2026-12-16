@@ -1,31 +1,27 @@
-"""What the site shows from Baserow, published with the site as /assets/records.zip.
+"""The site's own copy of what it shows from Baserow, in _baserow/ – one readable file per record.
 
-Why: if Baserow is down, or its token has expired, the next build downloads that file from the live site and is
-published from it. Nothing is stored in this repository, and each build replaces the file, so someone who withdraws
-is gone from it as soon as they are gone from the site.
+Why: if Baserow is down, or its token has expired, the site can still be built and published from this copy.
 
-  <kind>/<address>.json   members, services, projects, activities, collaborations, area, people, opportunities
-  <kind>/<address>.<ext>  that record's photo or logo, when it is kept in Baserow
-  grants.json, external_events.json, updates.json
+  _baserow/<kind>/<address>.json   members, services, projects, activities, collaborations, area, people, opportunities
+  _baserow/<kind>/<address>.<ext>  that record's photo or logo, when it is kept in Baserow
+  _baserow/grants.json, external_events.json, updates.json
 
 It holds only what the published pages show: no emails from People, no internal notes, nobody without Public and
-Consent status "Given".
+Consent status "Given". Someone who withdraws loses their file at the next build (earlier versions stay in the
+repository's history).
+
+The "save" job in .github/workflows/deploy.yml writes it after each published build. Don't edit it by hand while
+Baserow is the source: the next build overwrites it.
 """
 import datetime as dt
-import functools
 import hashlib
-import io
 import json
 import os
 import shutil
-import zipfile
 
 from .common import KINDS, REPORT, ROOT, fetch, to_date
 
-# The test address; once the site moves to elixiruknode.org, GitHub forwards this there
-PUBLISHED = os.environ.get('PUBLISHED_SITE', 'https://elixir-uk.github.io/website') + '/assets/records.zip'
-ZIP = ROOT / 'assets/records.zip'               # written by every build, published, never committed
-FOLDER = ROOT / '.cache/published-records'      # the live site's file, unpacked
+FOLDER = ROOT / '_baserow'
 PICTURE = {**{k: 'logo' for k in KINDS}, 'people': 'photo', 'opportunities': 'image'}
 LISTS = {'grants': '_grants', 'external_events': '_external', 'updates': '_updates'}
 DATES = ('start', 'end', 'date')
@@ -43,9 +39,8 @@ def _in_baserow(src):
     return bool(src) and src.startswith('http') and 'elixiruknode.org' not in src
 
 
-def save(directory, people, tables):
-    """Write assets/records.zip. Run after the images have been downloaded."""
-    folder = ROOT / '.cache/records'
+def save(directory, people, tables, folder):
+    """Write a fresh copy into folder. Run after the images have been downloaded."""
     from .images import CACHE, OUT
     shutil.rmtree(folder, ignore_errors=True)
     missing = 0
@@ -73,34 +68,12 @@ def save(directory, people, tables):
             _write(folder / kind / f'{key}.json', rec)
     for name, table in LISTS.items():
         _write(folder / f'{name}.json', tables[table])
-    with zipfile.ZipFile(ZIP, 'w', zipfile.ZIP_DEFLATED) as z:
-        for f in sorted(folder.rglob('*')):
-            if f.is_file():
-                z.write(f, f.relative_to(folder))
     if missing:
-        REPORT.warn('records.zip', f'{missing} pictures could not be downloaded, so it has no file for them')
+        REPORT.warn('copy of Baserow', f'{missing} pictures could not be downloaded, so the copy has no file for them')
 
 
-@functools.cache
 def exists():
-    """Download what the live site shows now. False if it has no such file yet, or can't be reached."""
-    shutil.rmtree(FOLDER, ignore_errors=True)
-    try:
-        data = fetch(PUBLISHED, timeout=60)
-        with zipfile.ZipFile(io.BytesIO(data)) as z:
-            z.extractall(FOLDER)
-    except Exception as e:
-        REPORT.warn('records.zip', f'the records of the published site could not be read from {PUBLISHED} ({e})')
-        return False
-    if not ((FOLDER / 'people').is_dir() and (FOLDER / 'members').is_dir()):
-        return False
-    FOLDER.with_suffix('.zip').write_bytes(data)
-    return True
-
-
-def keep():
-    """Built from the published records: publish the same file again."""
-    shutil.copyfile(FOLDER.with_suffix('.zip'), ZIP)
+    return (FOLDER / 'people').is_dir() and (FOLDER / 'members').is_dir()
 
 
 def _read(path, kind=None):
@@ -115,6 +88,7 @@ def _read(path, kind=None):
     data = one(data)
     picture = data.pop('picture', None)
     if picture and (path.parent / picture).exists():
+        # _baserow/ itself isn't published, so the picture goes where the build keeps its images
         out = ROOT / 'assets/img' / f'{kind}-{picture}'
         out.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(path.parent / picture, out)
@@ -123,7 +97,7 @@ def _read(path, kind=None):
 
 
 def load():
-    """(directory, people, tables) from the published records – the same shapes as baserow.load()."""
+    """(directory, people, tables) from the copy – the same shapes as baserow.load()."""
     rows = lambda kind: sorted((_read(f, kind) for f in (FOLDER / kind).glob('*.json')), key=lambda r: r['rowId'])   # Baserow's order
     directory = {k: sorted(rows(k), key=lambda r: (r['name'].lower(), r['rowId'])) for k in ['services', 'members', 'projects', 'activities', 'collaborations', 'area']}
     opps = rows('opportunities')

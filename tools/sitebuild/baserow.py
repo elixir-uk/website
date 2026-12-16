@@ -1,7 +1,7 @@
 """Records and people come from Baserow, database "Website" (412171) – the single source of truth.
 
 The build only reads. It needs BASEROW_TOKEN (a read-only database token, kept as a GitHub secret).
-If Baserow can't be reached, the site is built from the records it last published (backup.py).
+If Baserow can't be reached, the site is built from its own copy of the last published records (backup.py, _baserow/).
 
 What appears on the site:
   - a record (member, service, project, community, collaborator) when Public is ticked;
@@ -61,9 +61,9 @@ def _api_rows(table_id, token):
 
 def _unreadable(why):
     if backup.exists():
-        REPORT.warn('baserow', f"{why}. Built from the records the site last published instead")
+        REPORT.warn('baserow', f"{why}. Built from the site's own copy of the last published records instead")
     else:
-        REPORT.error('baserow', f"{why}, and the published site has no records to build from. Nothing was published.")
+        REPORT.error('baserow', f"{why}, and there is no copy in _baserow/ to build from. Nothing was published.")
 
 
 def read_tables():
@@ -518,8 +518,8 @@ def first_line(s, limit=200):
 
 
 def load():
-    """(directory, people, tables) from Baserow; from what the site last published if Baserow can't be read; or
-    (None, None, None) if that fails too. tables['_source'] says which: 'baserow' or 'copy'."""
+    """(directory, people, tables) from Baserow; from the site's own copy if Baserow can't be read; or
+    (None, None, None) if there is no copy either. tables['_source'] says which: 'baserow' or 'copy'."""
     tables = read_tables()
     if tables is None:
         if not backup.exists():

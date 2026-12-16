@@ -23,7 +23,7 @@ The templates contain no logic beyond "print this, repeat that". Anything that n
 | Content pages (What we do, Join in …) | `collections/_webpages/*.md` | the CMS |
 | Services, members, projects, communities, collaborators, thematic areas, opportunities | read from Baserow at build time; a record shows when **Public** is ticked | Baserow |
 | Long page text for those records (community, service, project and opportunity pages) | `_records/<kind>/<name>.md` – without a file, the page shows Baserow's description | GitHub |
-| People | read from Baserow at build time – shown when **Public** is ticked and **Consent status** is "Given"; **never stored in this repository** | Baserow |
+| People | read from Baserow at build time – shown when **Public** is ticked and **Consent status** is "Given"; published profiles are also kept in `_baserow/people/` | Baserow |
 | Coordination office grants (How we are funded page) | Baserow Projects rows with **Coordination office grant** ticked; they never appear as projects | Baserow |
 | Past focus groups | Baserow Activities with **Activity status** "Past": listed at the foot of Communities, with a closed note on their page | Baserow |
 | Menus, footer, home page text, service labels | `_data/*.json` | GitHub |
@@ -53,7 +53,7 @@ Text is Markdown. Where Markdown isn't enough:
 - a note panel: a quote followed by `{: .note}`
 - accordions and tabs: **Sections** in the editor (`blocks:` in the file).
 
-People are tagged with a picker that shows names but stores numbers, so no names are kept in the repository.
+People are tagged with a picker that shows names but stores numbers, so a story follows the person even if their name or address changes.
 The picker's lists come from `/assets/cms-index.json`, which the build publishes (published profiles only).
 
 ## Addresses and search engines
@@ -74,13 +74,13 @@ The site rebuilds every night at 03:17 (UK winter time) with whatever Baserow ho
 
 communications@elixiruknode.org gets an email with what went wrong and a link to the run, each time it happens. GitHub calls a small Google script to send it (its address is the `ALERT_URL` secret), so it doesn't depend on anyone's GitHub account. To check it works: Actions › Build and deploy › Run workflow, and tick "Only send a test".
 
-- **Baserow is down, or its token stopped working.** The site is still built and published, from the records it last published. Every build puts them on the site as `/assets/records.zip`: what the pages show and nothing else. Changes made in Baserow wait until it can be read again.
+- **Baserow is down, or its token stopped working.** The site is still built and published, from its own copy in `_baserow/`: one file per record, with its photo or logo, refreshed after every published build. The copy holds only what the pages show.
 - **Two public rows share an address.** The site is still published: the second row gets its number added to its address, and the build summary asks for a Permalink of its own.
 - **A lot vanished from Baserow.** If more than three records of one kind and more than 10% of them disappear between two builds, nothing is published. If it was on purpose: Actions › Build and deploy › Run workflow, and tick "Many records were removed on purpose".
-- **Someone withdraws consent.** Change it in Baserow: their page and their record go at the next build (run the workflow to do it at once). Nothing stays in this repository, but the monthly zips keep the site as it was.
+- **Someone withdraws consent.** Change it in Baserow: their page and their file in `_baserow/` go at the next build (run the workflow to do it at once). If Baserow is down, delete their files in `_baserow/people/`. Earlier versions stay in the repository's history and in the monthly zips.
 - **GitHub itself is gone.** The first published build of each month makes a zip under Releases, replacing last month's. The same Google script copies each one to the team's Google Drive, where they are all kept. Put its `site/` folder on any web host and point elixiruknode.org at it. `repository/` has everything needed to carry on editing somewhere else.
 - **Going back to an older version of a story or page.** Open the file on GitHub › History.
-- **Giving up Baserow for good.** `/assets/records.zip` has every public record as a readable file, with its picture. Private fields are not in it, so export Baserow first.
+- **Giving up Baserow for good.** The records in `_baserow/` can be edited by hand: remove the `BASEROW_TOKEN` secret and the `SOURCE` line of the `alert` job, and every build uses them. Private fields are not in the copy, so export Baserow first.
 
 Pictures over 2 MB in `assets/uploads` stop the build: the repository keeps every version for good, so resize photos to about 2000 pixels wide first.
 
@@ -89,7 +89,7 @@ Pictures over 2 MB in `assets/uploads` stop the build: the repository keeps ever
 ```sh
 pip install -r tools/requirements.txt
 bundle install
-export BASEROW_TOKEN=…                            # a read-only Baserow database token – never commit it. Without it, the records of the live site are used
+export BASEROW_TOKEN=…                            # a read-only Baserow database token – never commit it. Without it, the copy in _baserow/ is used
 python3 tools/prepare.py && bundle exec jekyll serve   # then open http://127.0.0.1:4000/
 # PEOPLE_SOURCE=sample …                          # invented people, only for working offline
 ```

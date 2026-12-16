@@ -1,5 +1,5 @@
-"""People are never stored in this repository. They come from Baserow at build time
-(tools/sitebuild/baserow.py): only rows with Public ticked and Consent status "Given".
+"""People come from Baserow at build time (tools/sitebuild/baserow.py): only rows with Public ticked and
+Consent status "Given". The published profiles are also kept in _baserow/people/ (backup.py).
 
 For offline work only, PEOPLE_SOURCE=sample swaps in the invented people in tools/sample/people.json.
 Never publish a build made with them.
