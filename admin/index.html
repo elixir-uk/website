@@ -23,6 +23,32 @@
     });
     config.collections.forEach((c) => fill(c.fields));
     CMS.registerPreviewStyle('../assets/css/site.css');
+
+    // The preview beside the form: the text as it will read, and the names (not numbers) of everyone and everything tagged
+    const KINDS = { speakers: ['Speakers', 'people'], people: ['People', 'people'], activities: ['Communities', 'activities'],
+      services: ['Services', 'services'], projects: ['Projects', 'projects'], members: ['Member organisations', 'members'],
+      collaborations: ['Collaborators', 'collaborations'], events: ['Events', 'events'], news: ['Stories', 'news'], area: ['Thematic areas', 'area'] };
+    const names = (kind, values) => (values && values.toJS ? values.toJS() : values || [])
+      .map((v) => ((index[kind] || []).find((o) => String(o.value) === String(v)) || { label: `${v} – not on the site any more` }).label);
+    const Preview = createClass({
+      render() {
+        const { entry, widgetFor, getAsset } = this.props;
+        const get = (...path) => entry.getIn(['data', ...path]);
+        const image = get('image') && getAsset(get('image'));
+        const tagged = Object.entries(KINDS).map(([key, [label, kind]]) => [label, names(kind, key === 'speakers' ? get('speakers') : get('related', key))])
+          .filter(([, list]) => list.length);
+        const when = [get('date') || get('start'), get('end')].filter(Boolean).map(String).join(' – ');
+        return h('main', { style: { padding: '24px', maxWidth: '760px' } },
+          h('p', {}, [get('categories') || get('type'), when].filter(Boolean).join(' · ')),
+          h('h1', {}, get('title')),
+          get('standfirst') && h('p', { style: { fontSize: '1.2em' } }, get('standfirst')),
+          image && h('img', { src: image.toString(), alt: '', style: { maxWidth: '100%', height: 'auto' } }),
+          widgetFor('body'), get('blocks') && get('blocks').size > 0 && widgetFor('blocks'),
+          tagged.length > 0 && h('hr'),
+          ...tagged.map(([label, list]) => h('div', { key: label }, h('strong', {}, label), h('ul', {}, ...list.map((n) => h('li', { key: n }, n))))));
+      },
+    });
+    ['news', 'events'].forEach((c) => CMS.registerPreviewTemplate(c, Preview));
     CMS.init({ config: { ...config, load_config_file: false } });
   })();
 </script>
