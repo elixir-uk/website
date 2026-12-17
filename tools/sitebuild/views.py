@@ -113,6 +113,12 @@ def louvain(adj):
     return out
 
 
+def story_facts(n):
+    """The facts row of a story's photo card: date, category and reading time (about 220 words a minute)."""
+    return [fact('Date', date_parts(n['date'])['short']), fact('Category', t(n['category'])),
+            fact('Reading', f"{max(1, round(len(all_text(n).split()) / 220))} min")]
+
+
 def all_text(item):
     """The text of a story, event or page, including text inside its blocks."""
     parts = [item['body']] + [b['body'] for b in item.get('blocks', [])] + [it['body'] for b in item.get('blocks', []) for it in b['items']]
@@ -174,7 +180,9 @@ class Views:
             if not n:
                 return None
             return {'kind': kind, 'style': 'story', 'href': self.href('news', slug), 'title': t(n['title']), 'image': self.img.get(n['image'], 'photo'),
-                    'initials': '', 'date': date_parts(n['date']), 'meta': t(n['category']), 'text': t(first_sentence(n['excerpt'], 180))}
+                    'initials': '', 'date': date_parts(n['date']), 'meta': t(n['category']), 'text': t(first_sentence(n['excerpt'], 180)),
+                    # as a photo card (_includes/photo-card.html), like the stories on News and stories
+                    'external': False, 'format': None, 'format_slug': None, 'disc': None, 'sum': t(n['excerpt']), 'facts': story_facts(n)}
         if kind == 'events':
             e = self.events_by.get(slug)
             if not e:
@@ -694,8 +702,7 @@ class Views:
                          'date': date_parts(n['date'])['long'], 'title': t(n['title']), 'sum': t(n['excerpt']),
                          # Photo card: no format label or date disc; the facts row under the text
                          'external': False, 'format': None, 'format_slug': None, 'disc': None,
-                         'facts': [fact('Date', date_parts(n['date'])['short']), fact('Category', t(n['category'])),
-                                   fact('Reading', f"{max(1, round(len(all_text(n).split()) / 220))} min")]}
+                         'facts': story_facts(n)}
         return {
             'feature': first and row(first),
             'cats': [{'name': c, 'slug': slugify(c), 'n': n} for c, n in sorted(cats.items(), key=lambda x: -x[1])] if len({n['category'] for n in items}) > 1 else [],
