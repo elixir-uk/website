@@ -17,7 +17,9 @@ local_backend: true            # working on your own computer with "npx decap-se
 
 site_url: https://elixir-uk.github.io/website
 display_url: https://elixir-uk.github.io/website
-logo_url: https://elixir-uk.github.io/website/assets/images/elixir-uk-logo.svg
+logo:
+  src: https://elixir-uk.github.io/website/assets/images/elixir-uk-logo.svg
+  show_in_header: true
 media_folder: assets/uploads
 public_folder: /assets/uploads
 

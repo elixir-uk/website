@@ -6,6 +6,48 @@
   <meta name="robots" content="noindex, nofollow">
   <title>ELIXIR-UK – content editor</title>
   <script>window.CMS_MANUAL_INIT = true;</script>
+  <style>
+    /* The editor in the Node's look. Decap has no themes, so this goes by the names of its own parts: if a new
+       version renames one, that part simply goes back to Decap's colours and the editor keeps working. */
+    @font-face { font-family: Lato; font-weight: 400; src: url('../assets/fonts/lato-latin-400-normal.woff2') format('woff2'); }
+    @font-face { font-family: Lato; font-weight: 700; src: url('../assets/fonts/lato-latin-700-normal.woff2') format('woff2'); }
+    :root { --navy: #023452; --blue: #03658a; --orange: #f47d21; --orange-soft: #ffb37a; --pale: #e3ecf2; --text: #3d4a54; }
+    body, button, input, textarea, select, [class*="css-"] { font-family: Lato, sans-serif !important; }
+
+    /* Sign-in page */
+    [class*="StyledAuthenticationPage"] { background: var(--navy); min-height: 100vh; color: #fff; }
+    [class*="StyledAuthenticationPage"] a, [class*="StyledAuthenticationPage"] a * { color: #fff; }
+    [class*="StyledAuthenticationPage"] svg:not(button svg) [fill="black"], [class*="StyledAuthenticationPage"] svg [fill="#000"] { fill: #fff; }
+
+    /* Bars at the top */
+    [class*="AppHeader-css"], [class*="ToolbarContainer"] { background: var(--navy) !important; }
+    [class*="AppHeaderButton"], [class*="AppHeaderLink"], [class*="ToolbarSectionBackLink"], [class*="ToolbarSectionBackLink"] *,
+    [class*="ToolbarSectionMeta"] > a, [class*="PreviewLink"], [class*="PreviewLink"] * { color: #fff !important; }
+    [class*="AppHeaderNavLink"] { border-bottom: 3px solid transparent; }
+    [class*="AppHeaderNavLink"].header-link-active, [class*="AppHeaderNavLink"]:hover { border-bottom-color: var(--orange); }
+    [class*="AppHeader-css"] nav li:has(img) { min-width: 120px; }
+    [class*="AppHeader-css"] nav img { width: 120px !important; max-width: none !important; height: 40px !important; padding: 0 !important; object-fit: contain; }
+    [class*="AppHeaderNavLink"] [class*="IconWrapper"], [class*="AppHeaderNavLink"] svg { color: var(--orange-soft) !important; }
+    [class*="AppHeaderNavLink"] svg [fill] { fill: currentColor !important; }
+    [class*="ToolbarSectionBackLink"]:hover { background: var(--blue) !important; }
+    [class*="BackStatusUnchanged"] { color: #a8e0c8 !important; }
+    [class*="BackStatusChanged"] { color: var(--orange-soft) !important; }
+
+    /* Main buttons */
+    [class*="LoginButton"], [class*="CollectionTopNewButton"], [class*="AppHeaderQuickNewButton"], [class*="SaveButton"]:not([disabled]) {
+      background: var(--orange) !important; color: #011d31 !important; }
+    [class*="LoginButton"]:hover, [class*="CollectionTopNewButton"]:hover, [class*="AppHeaderQuickNewButton"]:hover { background: var(--orange-soft) !important; }
+
+    [class*="WorkflowTopRow"] [class*="StyledDropdownButton"] { background: var(--orange) !important; color: #011d31 !important; }
+
+    /* Lists and forms */
+    .Resizer::before, .Resizer.vertical { background: var(--pale) !important; }
+    [class*="ViewControlsButton"], [class*="EditorToggle"] { color: var(--blue) !important; }
+    [class*="SidebarHeading"], [class*="TopHeading"] { color: var(--navy) !important; }
+    [class*="SidebarNavLink"].sidebar-active, [class*="SidebarNavLink"]:hover { background: var(--pale) !important; color: var(--navy) !important; border-left-color: var(--orange) !important; }
+    [class*="fieldLabel"] { text-transform: none !important; font-size: 14px !important; color: var(--navy) !important; background: var(--pale) !important; }
+    :focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+  </style>
   <script src="https://unpkg.com/decap-cms@^3.6/dist/decap-cms.js"></script>
   <script src="https://unpkg.com/js-yaml@4/dist/js-yaml.min.js"></script>
 </head>
