@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2021-12-31",
-  "excerpt": "",
+  "excerpt": "Builds a portfolio of recommended services and standards that help make life science data FAIR.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -37,7 +37,7 @@
   "slug": "fair-service-architecture",
   "start": "2019-06-01",
   "status": "",
-  "summary": "",
+  "summary": "Builds a portfolio of recommended services and standards that help make life science data FAIR.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/fair-service-architecture"
 }

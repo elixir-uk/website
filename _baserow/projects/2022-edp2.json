@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2023-12-31",
-  "excerpt": "",
+  "excerpt": "Brings data that is easily overlooked, such as supplementary material, into FAIR databases.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -33,7 +33,7 @@
   "slug": "2022-edp2",
   "start": "2022-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Brings data that is easily overlooked, such as supplementary material, into FAIR databases.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/2022-edp2"
 }

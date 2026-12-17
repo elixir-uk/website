@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>OSCARS cascade funding (grant 101129751, HORIZON-INFRA-2023-EOSC-01). OLS: partner/Co-I. Source: COG form 2026; Census 2026.</p>",
+  "body": "",
   "budget": null,
   "contact": "",
   "currency": "",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2026-12-31",
-  "excerpt": "",
+  "excerpt": "A bootcamp that gives researchers the knowledge to promote and advocate Open Science.",
   "funder": "EOSC (cascade funding)",
   "funder_page": "",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "oscars-ospark-bootcamp",
   "start": "2025-01-01",
   "status": "",
-  "summary": "OSCARS cascade funding (grant 101129751, HORIZON-INFRA-2023-EOSC-01). OLS: partner/Co-I. Source: COG form 2026; Census 2026.",
+  "summary": "A bootcamp that gives researchers the knowledge to promote and advocate Open Science.",
   "tags": [],
   "website": "https://oscars-project.eu/projects/ospark-bootcamp-open-science-promotion-and-advocacy-research-knowledge-bootcamp"
 }

@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>European Rare Diseases Research Alliance. Horizon Europe, grant 101156595. Leicester: task lead (Beacon v2, RD-Nexus) (Census 2026). TO CHECK: Newcastle, UCL and Cambridge are also listed as partners in CORDIS but did not claim it in the Census – confirm whether ELIXIR-related. Source: COG form 2026; Census 2026; CORDIS.</p>",
+  "body": "",
   "budget": 145830619.47,
   "contact": "",
   "currency": "EUR",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2031-08-31",
-  "excerpt": "",
+  "excerpt": "A European alliance for research on rare diseases.",
   "funder": "European Commission",
   "funder_page": "https://cordis.europa.eu/project/id/101156595",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "erdera",
   "start": "2024-09-01",
   "status": "",
-  "summary": "European Rare Diseases Research Alliance. Horizon Europe, grant 101156595. Leicester: task lead (Beacon v2, RD-Nexus) (Census 2026). TO CHECK: Newcastle, UCL and Cambridge are also listed as partners in CORDIS but did no",
+  "summary": "A European alliance for research on rare diseases.",
   "tags": [],
   "website": ""
 }

@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "A classification of protein structures that groups protein domains into superfamilies by their shared ancestry.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -42,7 +42,7 @@
   "slug": "cath",
   "start": "2016-01-01",
   "status": "Selected",
-  "summary": "CATH is a classification of protein structures downloaded from the Protein Data Bank. It groups protein domains into superfamilies when there is sufficient evidence they have diverged from a common ancestor. \n CATH has p",
+  "summary": "A classification of protein structures that groups protein domains into superfamilies by their shared ancestry.",
   "tags": [
     "Selected",
     "ELIXIR Core Data Resource",

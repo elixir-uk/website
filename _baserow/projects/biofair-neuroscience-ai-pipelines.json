@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>BioFAIR Pathfinder (UKRI), up to £100k over 12 months, 2026–27. Led by UCL (Padraig Gleeson, Ankur Sinha). Source: BioFAIR Pathfinders Directory.</p>",
+  "body": "",
   "budget": null,
   "contact": "",
   "currency": "",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "AI-enabled pipelines for analysing FAIR neuroscience data and models.",
   "funder": "BioFAIR",
   "funder_page": "",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "biofair-neuroscience-ai-pipelines",
   "start": null,
   "status": "",
-  "summary": "BioFAIR Pathfinder (UKRI), up to £100k over 12 months, 2026–27. Led by UCL (Padraig Gleeson, Ankur Sinha). Source: BioFAIR Pathfinders Directory.",
+  "summary": "AI-enabled pipelines for analysing FAIR neuroscience data and models.",
   "tags": [],
   "website": "https://biofair.uk/pathfinder-projects/"
 }

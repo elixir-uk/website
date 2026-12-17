@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "Free tools and computing to assemble and analyse the genomes of bacterial pathogens, with more than 1.8 million curated genomes.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -31,7 +31,7 @@
   "slug": "enterobase",
   "start": "2026-08-28",
   "status": "Selected",
-  "summary": "Developed and maintained by the Bioinformatics & Digital Health Service at the University of Warwick, EnteroBase provides free access to tools and compute for bacterial pathogen genome assembly and analysis, hosting over",
+  "summary": "Free tools and computing to assemble and analyse the genomes of bacterial pathogens, with more than 1.8 million curated genomes.",
   "tags": [
     "Selected"
   ],

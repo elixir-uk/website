@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>Horizon Europe, grant 101130187. Source: COG form 2026; Census 2026 (Oxford, via FAIRsharing).</p>",
+  "body": "",
   "budget": 7274147.5,
   "contact": "",
   "currency": "EUR",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2027-01-31",
-  "excerpt": "",
+  "excerpt": "Improves how research is planned, tracked and assessed, with better data management plans and FAIR assessment.",
   "funder": "European Commission",
   "funder_page": "https://cordis.europa.eu/project/id/101130187",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "ostrails",
   "start": "2024-02-01",
   "status": "",
-  "summary": "Horizon Europe, grant 101130187. Source: COG form 2026; Census 2026 (Oxford, via FAIRsharing).",
+  "summary": "Improves how research is planned, tracked and assessed, with better data management plans and FAIR assessment.",
   "tags": [],
   "website": ""
 }

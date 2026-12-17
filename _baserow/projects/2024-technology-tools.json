@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2026-12-31",
-  "excerpt": "",
+  "excerpt": "Helps researchers find well-described software and workflows, and guides developers on building software that lasts.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -42,7 +42,7 @@
   "slug": "2024-technology-tools",
   "start": "2024-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Helps researchers find well-described software and workflows, and guides developers on building software that lasts.",
   "tags": [],
   "website": "https://elixir-europe.org/how-we-work/scientific-programme/technology/tools"
 }

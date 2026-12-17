@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2023-12-31",
-  "excerpt": "",
+  "excerpt": "Connects APICURON with curation databases and ORCID, so that biocurators get credit for their work.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -34,7 +34,7 @@
   "slug": "2022-apicuron",
   "start": "2022-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Connects APICURON with curation databases and ORCID, so that biocurators get credit for their work.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/2022-apicuron"
 }

@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "A discovery platform that searches the literature and life science data for links between genes, traits and diseases.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -41,7 +41,7 @@
   "slug": "knetminer",
   "start": "2021-01-01",
   "status": "Selected",
-  "summary": "KnetMiner is a discovery platform that helps scientists search large volumes of scientific literature and Life Science data to unveil links between the genetic and biological properties of complex, polygenic traits and d",
+  "summary": "A discovery platform that searches the literature and life science data for links between genes, traits and diseases.",
   "tags": [
     "Selected"
   ],

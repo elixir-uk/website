@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2018-06-30",
-  "excerpt": "",
+  "excerpt": "Develops the Bioschemas specifications for describing life science data, and supports the community that uses them.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -42,7 +42,7 @@
   "slug": "bioschemas",
   "start": "2017-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Develops the Bioschemas specifications for describing life science data, and supports the community that uses them.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/bioschemas"
 }

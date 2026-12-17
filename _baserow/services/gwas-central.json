@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "A toolkit for accessing and visualising summary data from genome-wide association studies, while protecting participants' identity.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -34,7 +34,7 @@
   "slug": "gwas-central",
   "start": "2019-01-01",
   "status": "Selected",
-  "summary": "The GWAS Central resource provides a toolkit for integrative access and visualisation of summary-level genome-wide association study data gathered from various public sources and submitted by GWAS authors while ensuring ",
+  "summary": "A toolkit for accessing and visualising summary data from genome-wide association studies, while protecting participants' identity.",
   "tags": [
     "Selected"
   ],

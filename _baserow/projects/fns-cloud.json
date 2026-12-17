@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>Food Nutrition Security Cloud. Horizon 2020. Source: BBSRC Annual Review 2026.</p>",
+  "body": "",
   "budget": null,
   "contact": "",
   "currency": "",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2023-09-30",
-  "excerpt": "",
+  "excerpt": "Links Europe's scattered data on food, nutrition, diet and health through a shared cloud service.",
   "funder": "European Commission",
   "funder_page": "",
   "funders": [
@@ -20,13 +20,17 @@
   "logo": "",
   "name": "FNS-Cloud",
   "programme": "Horizon 2020",
-  "related": {},
+  "related": {
+    "members": [
+      "quadram-institute"
+    ]
+  },
   "rowId": 97,
   "share": null,
   "slug": "fns-cloud",
   "start": "2019-10-01",
   "status": "",
-  "summary": "Food Nutrition Security Cloud. Horizon 2020. Source: BBSRC Annual Review 2026.",
+  "summary": "Links Europe's scattered data on food, nutrition, diet and health through a shared cloud service.",
   "tags": [],
   "website": ""
 }

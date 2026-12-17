@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "Software that brings different biological data sources together on your own servers, so they are easy to query and analyse.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -38,7 +38,7 @@
   "slug": "intermine",
   "start": "2021-01-01",
   "status": "Selected",
-  "summary": "InterMine is a software system that you can install on your own servers to make data available on the web. It integrates heterogeneous data sources, making it easy to query and analyse data. There are over thirty public ",
+  "summary": "Software that brings different biological data sources together on your own servers, so they are easy to query and analyse.",
   "tags": [
     "Selected",
     "ELIXIR Recommended Interoperability Resource"

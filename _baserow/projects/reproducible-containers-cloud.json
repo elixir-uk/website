@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2021-05-31",
-  "excerpt": "",
+  "excerpt": "Agrees shared standards for running containerised bioinformatics workflows across ELIXIR's computing and cloud sites.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "reproducible-containers-cloud",
   "start": "2019-06-01",
   "status": "",
-  "summary": "",
+  "summary": "Agrees shared standards for running containerised bioinformatics workflows across ELIXIR's computing and cloud sites.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/containers-workflow-cloud"
 }

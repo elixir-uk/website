@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "A web server for exploring antibody repertoire data, from parsing and clonotype clustering to analysis and plots.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -35,7 +35,7 @@
   "slug": "brepertoire",
   "start": null,
   "status": "Roadmapped",
-  "summary": "A web server for exploring antibody repertoire data. It facilitates repertoire data parsing and format transcription, computes various physicochemical properties for your sequences, offers data-massaging / preparation fu",
+  "summary": "A web server for exploring antibody repertoire data, from parsing and clonotype clustering to analysis and plots.",
   "tags": [
     "Roadmapped"
   ],

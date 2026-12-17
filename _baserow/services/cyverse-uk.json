@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "Data storage, bioinformatics tools and computing for UK researchers who work with large datasets and complex analyses.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -31,7 +31,7 @@
   "slug": "cyverse-uk",
   "start": null,
   "status": "Roadmapped",
-  "summary": "CyVerse UK (previously known as iPlant) was born as a collaborative effort between CyVerse and a small number of UK universities and institutions to build on the CyVerse experience and provide the same services to UK use",
+  "summary": "Data storage, bioinformatics tools and computing for UK researchers who work with large datasets and complex analyses.",
   "tags": [
     "Roadmapped"
   ],

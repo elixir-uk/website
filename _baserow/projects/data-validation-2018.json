@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2018-12-31",
-  "excerpt": "",
+  "excerpt": "Develops prototype open services that check the content, format and terminology of life science data.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -42,7 +42,7 @@
   "slug": "data-validation-2018",
   "start": "2018-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Develops prototype open services that check the content, format and terminology of life science data.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/data-validation-2018"
 }

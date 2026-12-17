@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "The database for the model organism fission yeast, with its genome sequence, gene annotation and curated literature.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -40,7 +40,7 @@
   "slug": "pombase",
   "start": "2019-01-01",
   "status": "Selected",
-  "summary": "PomBase is a comprehensive database for the model organism fission yeast (Schizosaccharomyces pombe), providing structural and functional annotation, literature curation, genomic sequence and features, and access to larg",
+  "summary": "The database for the model organism fission yeast, with its genome sequence, gene annotation and curated literature.",
   "tags": [
     "Selected",
     "ELIXIR Core Data Resource",

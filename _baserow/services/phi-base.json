@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "An expert-curated database of pathogen genes proven to affect the outcome of infections in animals, plants, fungi and insects.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -35,7 +35,7 @@
   "slug": "phi-base",
   "start": "2016-01-01",
   "status": "Selected",
-  "summary": "The mission of PHI-base is to provide expertly curated molecular and biological information on genes proven to affect the outcome of pathogen-host interactions. PHI-base is a web-accessible database that catalogues exper",
+  "summary": "An expert-curated database of pathogen genes proven to affect the outcome of infections in animals, plants, fungi and insects.",
   "tags": [
     "Selected"
   ],

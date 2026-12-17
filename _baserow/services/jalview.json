@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "A free program for editing, visualising and analysing multiple sequence alignments, alongside molecular structures and annotation.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -36,7 +36,7 @@
   "slug": "jalview",
   "start": "2016-01-01",
   "status": "Selected",
-  "summary": "Jalview is a free program for multiple sequence alignment editing, visualisation and analysis. It allows viewing and editing of sequence alignments, their analysis with phylogenetic trees and Principal Components Analysi",
+  "summary": "A free program for editing, visualising and analysing multiple sequence alignments, alongside molecular structures and annotation.",
   "tags": [
     "Selected",
     "ELIXIR Recommended Interoperability Resource"

@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "A registry for describing, sharing and publishing scientific computational workflows.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -48,7 +48,7 @@
   "slug": "workflowhub",
   "start": "2021-01-01",
   "status": "Selected",
-  "summary": "WorkflowHub is a registry for describing, sharing and publishing scientific computational workflows. It is an ELIXIR Tools Platform service and part of the ELIXIR Tools ecosystem. The registry has been developed to respe",
+  "summary": "A registry for describing, sharing and publishing scientific computational workflows.",
   "tags": [
     "Selected"
   ],

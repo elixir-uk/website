@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2018-12-31",
-  "excerpt": "",
+  "excerpt": "Designs a way for researchers to run analyses in the cloud across ELIXIR sites, based on GA4GH standards.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "compatible-cloud-analysis",
   "start": "2018-06-01",
   "status": "",
-  "summary": "",
+  "summary": "Designs a way for researchers to run analyses in the cloud across ELIXIR sites, based on GA4GH standards.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/compatible-cloud-2018"
 }

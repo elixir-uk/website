@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2023-12-31",
-  "excerpt": "",
+  "excerpt": "Gathers knowledge on FAIR and interoperability practice in one place, through RDMkit and the FAIR Cookbook.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -45,7 +45,7 @@
   "slug": "2022-eip2",
   "start": "2022-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Gathers knowledge on FAIR and interoperability practice in one place, through RDMkit and the FAIR Cookbook.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/2022-eip2"
 }

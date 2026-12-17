@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>HORIZON-INFRA-2023-DEV-01-03, grant 101131096. Manchester: task lead. Source: COG form 2026; Census 2026 (Earlham, Manchester).</p>",
+  "body": "",
   "budget": 4000000.01,
   "contact": "",
   "currency": "EUR",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2027-01-31",
-  "excerpt": "",
+  "excerpt": "Supports large-scale analysis of life science data across borders, with reusable workflows and a lower environmental impact.",
   "funder": "European Commission",
   "funder_page": "https://cordis.europa.eu/project/id/101131096",
   "funders": [
@@ -31,7 +31,7 @@
   "slug": "elixir-steers",
   "start": "2024-02-01",
   "status": "",
-  "summary": "HORIZON-INFRA-2023-DEV-01-03, grant 101131096. Manchester: task lead. Source: COG form 2026; Census 2026 (Earlham, Manchester).",
+  "summary": "Supports large-scale analysis of life science data across borders, with reusable workflows and a lower environmental impact.",
   "tags": [],
   "website": ""
 }

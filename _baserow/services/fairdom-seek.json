@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "A web platform where projects catalogue, manage and share their datasets, models, workflows and other research outcomes.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -41,7 +41,7 @@
   "slug": "fairdom-seek",
   "start": "2019-01-01",
   "status": "Selected",
-  "summary": "FAIRDOM-SEEK is a sophisticated web-based cataloguing and commons platform to build “Thematic Hubs” for organising, managing and sharing the research outcomes of projects and collections of projects. It is explicitly des",
+  "summary": "A web platform where projects catalogue, manage and share their datasets, models, workflows and other research outcomes.",
   "tags": [
     "Selected"
   ],

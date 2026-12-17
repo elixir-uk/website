@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>Bioconductor into TeSS and beyond. Funded by the Research Software Maintenance Fund (Round 2), run by the Institute for Research Software and supported by the UKRI Digital Research Infrastructure programme. Manchester: PI. Starts January 2027, one year. Source: COG form 2026; Census 2026; eScience Lab project page.</p>",
+  "body": "",
   "budget": null,
   "contact": "",
   "currency": "",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2027-12-31",
-  "excerpt": "",
+  "excerpt": "Automates how training metadata moves from Bioconductor into TeSS and beyond.",
   "funder": "UKRI",
   "funder_page": "",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "bits-fair-training-metadata",
   "start": "2027-01-01",
   "status": "",
-  "summary": "Bioconductor into TeSS and beyond. Funded by the Research Software Maintenance Fund (Round 2), run by the Institute for Research Software and supported by the UKRI Digital Research Infrastructure programme. Manchester: P",
+  "summary": "Automates how training metadata moves from Bioconductor into TeSS and beyond.",
   "tags": [],
   "website": "https://esciencelab.org.uk/projects/bits-rsmf/"
 }

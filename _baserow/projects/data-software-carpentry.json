@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2016-12-31",
-  "excerpt": "",
+  "excerpt": "Brings Software Carpentry and Data Carpentry training to ELIXIR, to fill gaps in computing and data skills.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "data-software-carpentry",
   "start": "2015-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Brings Software Carpentry and Data Carpentry training to ELIXIR, to fill gaps in computing and data skills.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/data-carpentry"
 }

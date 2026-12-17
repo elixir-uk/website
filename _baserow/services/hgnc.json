@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "The worldwide authority that gives human genes their standard names, with a free, searchable list of approved symbols and names.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -31,7 +31,7 @@
   "slug": "hgnc",
   "start": "2019-01-01",
   "status": "Selected",
-  "summary": "The HUGO Gene Nomenclature Committee (HGNC) is the only worldwide authority that assigns standardised nomenclature to human genes and is one of the longest-running life science standardisation projects. \n The HGNC resour",
+  "summary": "The worldwide authority that gives human genes their standard names, with a free, searchable list of approved symbols and names.",
   "tags": [
     "Selected",
     "ELIXIR Core Data Resource",

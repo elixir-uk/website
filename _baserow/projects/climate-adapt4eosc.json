@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>HORIZON-INFRA-2024-EOSC-01, grant 101188248. Manchester: WP lead (WorkflowHub, RO-Crate) (Census 2026). TO CHECK: Cambridge is also a participant in CORDIS but did not claim it in the Census – confirm whether ELIXIR-related. Source: COG form 2026; Census 2026; CORDIS.</p>",
+  "body": "",
   "budget": 7983031.25,
   "contact": "",
   "currency": "EUR",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2028-12-31",
-  "excerpt": "",
+  "excerpt": "A collaborative research environment for climate change adaptation within the European Open Science Cloud.",
   "funder": "European Commission",
   "funder_page": "https://cordis.europa.eu/project/id/101188248",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "climate-adapt4eosc",
   "start": "2025-01-01",
   "status": "",
-  "summary": "HORIZON-INFRA-2024-EOSC-01, grant 101188248. Manchester: WP lead (WorkflowHub, RO-Crate) (Census 2026). TO CHECK: Cambridge is also a participant in CORDIS but did not claim it in the Census – confirm whether ELIXIR-rela",
+  "summary": "A collaborative research environment for climate change adaptation within the European Open Science Cloud.",
   "tags": [],
   "website": ""
 }

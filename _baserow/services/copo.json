@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "A portal that helps scientists describe, store and retrieve their data using community standards and public repositories.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -40,7 +40,7 @@
   "slug": "copo",
   "start": "2016-01-01",
   "status": "Selected",
-  "summary": "COPO is a portal for scientists to describe, store and retrieve data easily, using community standards and public repositories that enable the open sharing of results. \n Notably, within both the Darwin Tree of Life (DTOL",
+  "summary": "A portal that helps scientists describe, store and retrieve their data using community standards and public repositories.",
   "tags": [
     "Selected"
   ],

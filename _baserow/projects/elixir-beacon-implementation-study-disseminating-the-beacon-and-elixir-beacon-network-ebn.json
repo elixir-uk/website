@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2023-12-31",
-  "excerpt": "",
+  "excerpt": "Spreads the use of Beacon, a tool for discovering data, and connects new Beacons to the ELIXIR Beacon Network.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -34,7 +34,7 @@
   "slug": "elixir-beacon-implementation-study-disseminating-the-beacon-and-elixir-beacon-network-ebn",
   "start": "2022-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Spreads the use of Beacon, a tool for discovering data, and connects new Beacons to the ELIXIR Beacon Network.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/2022-beacon"
 }

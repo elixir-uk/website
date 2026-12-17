@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "An open source metadata model and tools for describing and sharing life science experiments using community standards.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -32,7 +32,7 @@
   "slug": "isa",
   "start": "2016-01-01",
   "status": "Selected",
-  "summary": "Open source metadata model and authoring tools to describe, share, and publish life science, environmental and biomedical experiments using community-defined reporting standards. This FAIR-enabling framework is embedded ",
+  "summary": "An open source metadata model and tools for describing and sharing life science experiments using community standards.",
   "tags": [
     "Selected",
     "ELIXIR Recommended Interoperability Resource"

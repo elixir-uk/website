@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2023-05-31",
-  "excerpt": "",
+  "excerpt": "Builds tools that show how the shapes of proteins vary, for the PDBe Knowledge Base.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -38,7 +38,7 @@
   "slug": "building-pdbe-kb-chart",
   "start": "2021-06-01",
   "status": "",
-  "summary": "",
+  "summary": "Builds tools that show how the shapes of proteins vary, for the PDBe Knowledge Base.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/building-pdbe-kb-chart"
 }

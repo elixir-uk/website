@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>Follow-on to EuroScienceGateway. HORIZON-INFRA-2025-01, grant 101290798. Earlham Institute: participant (CORDIS); ELIXIR-related, confirmed by Xenia Perez Sitja, November 2026. Source: COG form 2026; CORDIS.</p>",
+  "body": "",
   "budget": 4857802.25,
   "contact": "",
   "currency": "EUR",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2029-10-31",
-  "excerpt": "",
+  "excerpt": "Reduces the environmental footprint of scientific computing and data analysis, building on EuroScienceGateway.",
   "funder": "European Commission",
   "funder_page": "https://cordis.europa.eu/project/id/101290798",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "esg4stars",
   "start": "2026-10-01",
   "status": "",
-  "summary": "Follow-on to EuroScienceGateway. HORIZON-INFRA-2025-01, grant 101290798. Earlham Institute: participant (CORDIS); ELIXIR-related, confirmed by Xenia Perez Sitja, November 2026. Source: COG form 2026; CORDIS.",
+  "summary": "Reduces the environmental footprint of scientific computing and data analysis, building on EuroScienceGateway.",
   "tags": [],
   "website": ""
 }

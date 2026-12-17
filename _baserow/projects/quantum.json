@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>HORIZON-HLTH-2023-TOOL-05-09, grant 101137057. HDR UK: partner. Source: COG form 2026; Census 2026.</p>",
+  "body": "",
   "budget": 3905626.26,
   "contact": "",
   "currency": "EUR",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2026-06-30",
-  "excerpt": "",
+  "excerpt": "Develops a label that shows the quality and usefulness of health datasets across Europe.",
   "funder": "European Commission",
   "funder_page": "https://cordis.europa.eu/project/id/101137057",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "quantum",
   "start": "2024-01-01",
   "status": "",
-  "summary": "HORIZON-HLTH-2023-TOOL-05-09, grant 101137057. HDR UK: partner. Source: COG form 2026; Census 2026.",
+  "summary": "Develops a label that shows the quality and usefulness of health datasets across Europe.",
   "tags": [],
   "website": ""
 }

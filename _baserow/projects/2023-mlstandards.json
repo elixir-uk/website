@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2024-12-31",
-  "excerpt": "",
+  "excerpt": "Develops the DOME recommendations for machine learning in the life sciences, with a registry and tools that help people use them.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -42,7 +42,7 @@
   "slug": "2023-mlstandards",
   "start": "2023-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Develops the DOME recommendations for machine learning in the life sciences, with a registry and tools that help people use them.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/2023-MLstandards"
 }

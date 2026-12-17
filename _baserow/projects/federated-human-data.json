@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2021-12-31",
-  "excerpt": "",
+  "excerpt": "Builds a federated system that gives access to sensitive human data across borders while it stays under national law.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -33,7 +33,7 @@
   "slug": "federated-human-data",
   "start": "2019-06-01",
   "status": "",
-  "summary": "",
+  "summary": "Builds a federated system that gives access to sensitive human data across borders while it stays under national law.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/federated-human-data"
 }

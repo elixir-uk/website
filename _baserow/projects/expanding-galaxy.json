@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2021-05-31",
-  "excerpt": "",
+  "excerpt": "Builds Galaxy workflows and training with five communities, from plant science to proteomics.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -40,7 +40,7 @@
   "slug": "expanding-galaxy",
   "start": "2019-06-01",
   "status": "",
-  "summary": "",
+  "summary": "Builds Galaxy workflows and training with five communities, from plant science to proteomics.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/expanding-galaxy"
 }

@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2019-06-30",
-  "excerpt": "",
+  "excerpt": "Uses the Common Workflow Language to make marine metagenomics analyses reusable, scalable and reproducible.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -43,7 +43,7 @@
   "slug": "cwl-2018",
   "start": "2018-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Uses the Common Workflow Language to make marine metagenomics analyses reusable, scalable and reproducible.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/cwl-2018"
 }

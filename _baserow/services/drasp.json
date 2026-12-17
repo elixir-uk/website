@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "Tools for protein sequence analysis and structure prediction, including the JPred4 and JABAWS web servers.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -31,7 +31,7 @@
   "slug": "drasp",
   "start": "2016-01-01",
   "status": "Selected",
-  "summary": "DRASP: Dundee Resource for Sequence Analysis and Structure Prediction. \n DRSASP's flagship services are the JPred4 web server for protein secondary structure and solvent accessibility prediction and the JABAWS 2.2 webser",
+  "summary": "Tools for protein sequence analysis and structure prediction, including the JPred4 and JABAWS web servers.",
   "tags": [
     "Selected"
   ],

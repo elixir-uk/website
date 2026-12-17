@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2025-12-31",
-  "excerpt": "",
+  "excerpt": "Improves research data management across ELIXIR through knowledge exchange, training and better data brokering.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -57,7 +57,7 @@
   "slug": "datarex",
   "start": "2024-02-02",
   "status": "",
-  "summary": "",
+  "summary": "Improves research data management across ELIXIR through knowledge exchange, training and better data brokering.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/datarex"
 }

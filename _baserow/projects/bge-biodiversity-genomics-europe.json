@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>Horizon Europe, grant 101059492. Manchester: task lead (workflows). Source: COG form 2026; Census 2026.</p>",
+  "body": "",
   "budget": 17159391.25,
   "contact": "",
   "currency": "EUR",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2026-02-28",
-  "excerpt": "",
+  "excerpt": "Brings Europe's DNA barcoding and genome sequencing communities together to understand biodiversity and tackle its decline.",
   "funder": "European Commission",
   "funder_page": "https://cordis.europa.eu/project/id/101059492",
   "funders": [
@@ -31,7 +31,7 @@
   "slug": "bge-biodiversity-genomics-europe",
   "start": "2022-09-01",
   "status": "",
-  "summary": "Horizon Europe, grant 101059492. Manchester: task lead (workflows). Source: COG form 2026; Census 2026.",
+  "summary": "Brings Europe's DNA barcoding and genome sequencing communities together to understand biodiversity and tackle its decline.",
   "tags": [],
   "website": ""
 }

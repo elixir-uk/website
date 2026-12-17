@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2023-12-31",
-  "excerpt": "",
+  "excerpt": "Plans a service that makes human genomic data easier to discover across Europe, without giving access to the data itself.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -33,7 +33,7 @@
   "slug": "2022-beacon-infrastructure",
   "start": "2022-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Plans a service that makes human genomic data easier to discover across Europe, without giving access to the data itself.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/2022-beacon-infrastructure"
 }

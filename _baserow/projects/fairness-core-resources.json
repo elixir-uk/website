@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2019-05-31",
-  "excerpt": "",
+  "excerpt": "Measures how FAIR 12 ELIXIR Core Data Resources are, and helps them improve.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -41,7 +41,7 @@
   "slug": "fairness-core-resources",
   "start": "2018-06-01",
   "status": "",
-  "summary": "",
+  "summary": "Measures how FAIR 12 ELIXIR Core Data Resources are, and helps them improve.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/fairness-core-resources"
 }

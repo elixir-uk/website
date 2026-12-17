@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2019-12-31",
-  "excerpt": "",
+  "excerpt": "Maps the bioinformatics skills that ELIXIR users need to courses in TeSS, and links the courses into learning paths.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -34,7 +34,7 @@
   "slug": "learning-paths-2018",
   "start": "2018-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Maps the bioinformatics skills that ELIXIR users need to courses in TeSS, and links the courses into learning paths.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/learning-paths-2018"
 }

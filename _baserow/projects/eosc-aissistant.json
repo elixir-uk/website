@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>HORIZON-INFRA-2025-01-EOSC-05, grant 101292566. Manchester: WP lead (Census 2026). TO CHECK: the Open University is also a participant in CORDIS but did not claim it in the Census – confirm whether ELIXIR-related (ask Marisa Loach). Source: COG form 2026; Census 2026; CORDIS.</p>",
+  "body": "",
   "budget": 9174788.25,
   "contact": "",
   "currency": "EUR",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2029-08-31",
-  "excerpt": "",
+  "excerpt": "An AI research assistant for the European Open Science Cloud that supports researchers at every stage of their work.",
   "funder": "European Commission",
   "funder_page": "https://cordis.europa.eu/project/id/101292566",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "eosc-aissistant",
   "start": "2026-09-01",
   "status": "",
-  "summary": "HORIZON-INFRA-2025-01-EOSC-05, grant 101292566. Manchester: WP lead (Census 2026). TO CHECK: the Open University is also a participant in CORDIS but did not claim it in the Census – confirm whether ELIXIR-related (ask Ma",
+  "summary": "An AI research assistant for the European Open Science Cloud that supports researchers at every stage of their work.",
   "tags": [],
   "website": ""
 }

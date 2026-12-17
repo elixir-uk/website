@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>Horizon 2020. Source: BBSRC Annual Review 2026.</p>",
+  "body": "",
   "budget": null,
   "contact": "",
   "currency": "",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2021-11-30",
-  "excerpt": "",
+  "excerpt": "Improved the portal where researchers find European Open Science Cloud services.",
   "funder": "European Commission",
   "funder_page": "",
   "funders": [
@@ -26,7 +26,7 @@
   "slug": "eosc-enhance",
   "start": "2019-12-01",
   "status": "",
-  "summary": "Horizon 2020. Source: BBSRC Annual Review 2026.",
+  "summary": "Improved the portal where researchers find European Open Science Cloud services.",
   "tags": [],
   "website": ""
 }

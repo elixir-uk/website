@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "How the UK Node helps researchers design, run and share computational workflows.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -33,7 +33,7 @@
   "slug": "computational-workflows",
   "start": null,
   "status": "",
-  "summary": "Workflows have become essential in research data processing, facilitating key activities such as data collection, cleaning, analytics, and populating public archives with updated data.  \n Recognising their critical role ",
+  "summary": "How the UK Node helps researchers design, run and share computational workflows.",
   "tags": [],
   "website": ""
 }

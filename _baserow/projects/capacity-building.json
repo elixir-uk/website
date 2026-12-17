@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2021-12-31",
-  "excerpt": "",
+  "excerpt": "Creates an online knowledge portal, training and outreach to help people make their data FAIR.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -34,7 +34,7 @@
   "slug": "capacity-building",
   "start": "2019-06-01",
   "status": "",
-  "summary": "",
+  "summary": "Creates an online knowledge portal, training and outreach to help people make their data FAIR.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/capacity-building"
 }

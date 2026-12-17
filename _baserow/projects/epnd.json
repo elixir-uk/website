@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>European Platform for Neurodegenerative Diseases. IMI2-2020-23-03, grant 101034344. Leicester: coordinator (Census 2026). Anthony Brookes linked as likely lead – to confirm. TO CHECK: Oxford and King's College London are also listed as participants in CORDIS but did not claim EPND in the Census – confirm whether their involvement is ELIXIR-related before linking. Source: COG form 2026; Census 2026; CORDIS.</p>",
+  "body": "",
   "budget": 19005501.14,
   "contact": "",
   "currency": "EUR",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2026-10-31",
-  "excerpt": "",
+  "excerpt": "A European platform for sharing data and samples in research on neurodegenerative diseases.",
   "funder": "European Commission and IMI",
   "funder_page": "https://cordis.europa.eu/project/id/101034344",
   "funders": [
@@ -34,7 +34,7 @@
   "slug": "epnd",
   "start": "2021-11-01",
   "status": "",
-  "summary": "European Platform for Neurodegenerative Diseases. IMI2-2020-23-03, grant 101034344. Leicester: coordinator (Census 2026). Anthony Brookes linked as likely lead – to confirm. TO CHECK: Oxford and King's College London are",
+  "summary": "A European platform for sharing data and samples in research on neurodegenerative diseases.",
   "tags": [],
   "website": ""
 }

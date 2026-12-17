@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>Horizon Europe, grant 101057388. Manchester: WP lead (WorkflowHub, RO-Crate). Source: COG form 2026; Census 2026.</p>",
+  "body": "",
   "budget": 3531125.0,
   "contact": "",
   "currency": "EUR",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2025-08-31",
-  "excerpt": "",
+  "excerpt": "Gave researchers access to computing, storage, data and tools across Europe through Galaxy.",
   "funder": "European Commission",
   "funder_page": "https://cordis.europa.eu/project/id/101057388",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "eurosciencegateway",
   "start": "2022-09-01",
   "status": "",
-  "summary": "Horizon Europe, grant 101057388. Manchester: WP lead (WorkflowHub, RO-Crate). Source: COG form 2026; Census 2026.",
+  "summary": "Gave researchers access to computing, storage, data and tools across Europe through Galaxy.",
   "tags": [],
   "website": ""
 }

@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>AI readiness for social impact. HORIZON-INFRA-2025-01-EOSC-03, grant 101292886. Manchester: WP lead (Census 2026). TO CHECK: King's College London is also a participant in CORDIS but did not claim it in the Census – confirm whether ELIXIR-related. Source: COG form 2026; Census 2026; CORDIS.</p>",
+  "body": "",
   "budget": 7486799.08,
   "contact": "",
   "currency": "EUR",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2029-09-30",
-  "excerpt": "",
+  "excerpt": "Prepares the social sciences and humanities for AI, with a readiness framework, tools and infrastructure for the European Open Science Cloud.",
   "funder": "European Commission",
   "funder_page": "https://cordis.europa.eu/project/id/101292886",
   "funders": [
@@ -34,7 +34,7 @@
   "slug": "ai4social",
   "start": "2026-10-01",
   "status": "",
-  "summary": "AI readiness for social impact. HORIZON-INFRA-2025-01-EOSC-03, grant 101292886. Manchester: WP lead (Census 2026). TO CHECK: King's College London is also a participant in CORDIS but did not claim it in the Census – conf",
+  "summary": "Prepares the social sciences and humanities for AI, with a readiness framework, tools and infrastructure for the European Open Science Cloud.",
   "tags": [],
   "website": ""
 }

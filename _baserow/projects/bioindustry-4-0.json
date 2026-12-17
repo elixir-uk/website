@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>RI services to promote deep digitalisation of industrial biotechnology. HORIZON-INFRA-2022-TECH-01, grant 101094287. Manchester: WP co-lead (FAIRDOM-SEEK). Source: COG form 2026; Census 2026 (Newcastle, Manchester).</p>",
+  "body": "",
   "budget": 9439568.25,
   "contact": "",
   "currency": "EUR",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2026-12-31",
-  "excerpt": "",
+  "excerpt": "Research infrastructure services that help industrial biotechnology go digital.",
   "funder": "European Commission",
   "funder_page": "https://cordis.europa.eu/project/id/101094287",
   "funders": [
@@ -31,7 +31,7 @@
   "slug": "bioindustry-4-0",
   "start": "2023-01-01",
   "status": "",
-  "summary": "RI services to promote deep digitalisation of industrial biotechnology. HORIZON-INFRA-2022-TECH-01, grant 101094287. Manchester: WP co-lead (FAIRDOM-SEEK). Source: COG form 2026; Census 2026 (Newcastle, Manchester).",
+  "summary": "Research infrastructure services that help industrial biotechnology go digital.",
   "tags": [],
   "website": ""
 }

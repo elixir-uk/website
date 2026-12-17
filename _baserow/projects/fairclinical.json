@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>EPSRC with ANR and SNSF via CHIST-ERA (CHIST-ERA-22-ORD-02). Nottingham: WP lead; application coordinated through the Health Data Focus Group. Source: COG form 2026; Census 2026.</p>",
+  "body": "",
   "budget": null,
   "contact": "",
   "currency": "",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2027-02-28",
-  "excerpt": "",
+  "excerpt": "Makes the supplementary data behind clinical research publications FAIR.",
   "funder": "EPSRC",
   "funder_page": "",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "fairclinical",
   "start": "2024-03-01",
   "status": "",
-  "summary": "EPSRC with ANR and SNSF via CHIST-ERA (CHIST-ERA-22-ORD-02). Nottingham: WP lead; application coordinated through the Health Data Focus Group. Source: COG form 2026; Census 2026.",
+  "summary": "Makes the supplementary data behind clinical research publications FAIR.",
   "tags": [],
   "website": "https://anr.fr/Project-ANR-23-CHRO-0008"
 }

@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2026-12-31",
-  "excerpt": "",
+  "excerpt": "Turns protein structure analysis tools into reusable Nextflow workflows for PDBe-KB, with hackathons and training.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "pdbe-kb-annotation-workflows",
   "start": "2026-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Turns protein structure analysis tools into reusable Nextflow workflows for PDBe-KB, with hackathons and training.",
   "tags": [],
   "website": "https://elixir-europe.org/how-we-work/scientific-programme/science/cmr/pdbe"
 }

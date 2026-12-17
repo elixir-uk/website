@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>HORIZON-INFRA-2021-EOSC-01, grant 101058427. Manchester: task lead (TeSS, RDMkit, RO-Crate). Source: COG form 2026; Census 2026.</p>",
+  "body": "",
   "budget": 7814549.51,
   "contact": "",
   "currency": "EUR",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2025-05-31",
-  "excerpt": "",
+  "excerpt": "A European infrastructure that brings cancer research data together for analysis across borders.",
   "funder": "European Commission",
   "funder_page": "https://cordis.europa.eu/project/id/101058427",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "eosc4cancer",
   "start": "2022-09-01",
   "status": "",
-  "summary": "HORIZON-INFRA-2021-EOSC-01, grant 101058427. Manchester: task lead (TeSS, RDMkit, RO-Crate). Source: COG form 2026; Census 2026.",
+  "summary": "A European infrastructure that brings cancer research data together for analysis across borders.",
   "tags": [],
   "website": ""
 }

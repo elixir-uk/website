@@ -1,6 +1,6 @@
 {
   "about": {},
-  "body": "<p>Horizon Europe (CL6-2025-01-BIODIV-03), grant 101289347. Manchester: task lead (RO-Crate, WorkflowHub). Source: COG form 2026; Census 2026.</p>",
+  "body": "",
   "budget": 11999887.5,
   "contact": "",
   "currency": "EUR",
@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2029-10-31",
-  "excerpt": "",
+  "excerpt": "Builds on Biodiversity Genomics Europe to scale up genomic evidence and its use in taxonomy, monitoring and policy.",
   "funder": "European Commission",
   "funder_page": "https://cordis.europa.eu/project/id/101289347",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "bge-plus-biodiversity-genomics",
   "start": "2026-05-01",
   "status": "",
-  "summary": "Horizon Europe (CL6-2025-01-BIODIV-03), grant 101289347. Manchester: task lead (RO-Crate, WorkflowHub). Source: COG form 2026; Census 2026.",
+  "summary": "Builds on Biodiversity Genomics Europe to scale up genomic evidence and its use in taxonomy, monitoring and policy.",
   "tags": [],
   "website": ""
 }
