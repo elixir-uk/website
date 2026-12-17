@@ -497,7 +497,7 @@ class Views:
         art = HOME['areaIllustrations'].get(r['slug']) if kind == 'area' else None
         schema = {'services': 'SoftwareApplication', 'collaborations': 'Organization', 'projects': 'ResearchProject', 'area': 'Thing'}[kind]
         return {
-            'network': f"/network/#{kind}/{r['slug']}",
+            'network': None if kind == 'area' else f"/network/#{kind}/{r['slug']}",
             'kind': kind, 'singular': SINGULAR[kind], 'plural': PLURAL[kind],
             'name': t(r['name']), 'stop': needs_stop(r['name']),
             'status': status['title'].replace(' services', '') if status else None,
@@ -789,7 +789,8 @@ class Views:
     WORDS = {'members': ('member', 'members'), 'collaborations': ('collaborator', 'collaborators'), 'activities': ('community', 'communities'),
              'services': ('service', 'services'), 'area': ('thematic area', 'thematic areas'), 'projects': ('project', 'projects')}
     RINGS = [(('members', 'collaborations'), 'Member organisations and collaborators'),
-             (('activities', 'services', 'area'), 'Communities, services and thematic areas'),
+             # Thematic areas are left out until their links are complete; add 'area' back here to bring them in
+             (('activities', 'services'), 'Communities and services'),
              (('projects',), 'Projects')]
 
     def node(self, kind, slug):
