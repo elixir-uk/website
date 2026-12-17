@@ -38,8 +38,8 @@ collections:
       - { label: Title, name: title, widget: string }
       - { label: Date, name: date, widget: datetime, format: YYYY-MM-DD, date_format: YYYY-MM-DD, time_format: false }
       - { label: Type, name: categories, widget: select, options: [News, Blog, Articles], default: News, hint: "Also sets the address: /news/2026/…, /blog/2026/… or /articles/2026/…" }
-      - { label: Standfirst, name: standfirst, widget: text, hint: "One or two sentences under the title" }
-      - { label: Card text, name: excerpt, widget: text, required: false, hint: "Optional – the standfirst is used otherwise" }
+      - { label: Excerpt, name: excerpt, widget: text, hint: "Write one or two sentences that say what the story is about – not the start of the text. Shown on cards, under the title and in search results." }
+      - { label: Different introduction under the title, name: standfirst, widget: text, required: false, hint: "Empty shows the excerpt there" }
       - { label: Lead image, name: image, widget: image, required: false }
       - label: Linked records
         name: related
@@ -92,33 +92,51 @@ collections:
     sortable_fields: [start, title]
     fields:
       - { label: Title, name: title, widget: string }
-      - { label: Start, name: start, widget: datetime, format: "YYYY-MM-DD HH:mm", date_format: "D MMMM YYYY", time_format: "HH:mm", hint: "Date and time the event starts, as the clock reads where it happens (24-hour)" }
-      - { label: End, name: end, widget: datetime, format: "YYYY-MM-DD HH:mm", date_format: "D MMMM YYYY", time_format: "HH:mm", required: false, hint: "Date and time it ends – a later date for events over several days" }
-      - { label: All day, name: allDay, widget: boolean, required: false, default: false, hint: "Tick only when there are no set times; the times above are then ignored" }
-      - { label: Time zone, name: timezone, widget: select, required: false, default: Europe/London, hint: "Where the times above are clock times. Leave as UK for online events run from the UK. Summer time is worked out from the date.", options: [{ label: "UK and Ireland (GMT/BST)", value: Europe/London }, { label: "Portugal (WET/WEST)", value: Europe/Lisbon }, { label: "Central Europe – e.g. France, Germany, Spain, Italy, Netherlands, Sweden (CET/CEST)", value: Europe/Paris }, { label: "Eastern Europe – e.g. Finland, Greece, Estonia (EET/EEST)", value: Europe/Helsinki }, { label: "US Eastern (ET)", value: America/New_York }, { label: "US Pacific (PT)", value: America/Los_Angeles }, { label: "Universal time (UTC)", value: UTC }] }
       - { label: Type, name: type, widget: select, options: [Community Call, Workshop, Webinar, Conference, Short course, Hackathon, Meeting], hint: "Community Calls of a Club show 'Join the Club' as the way to take part" }
-      - { label: Format, name: format, widget: select, options: [{ label: Online, value: online }, { label: In person, value: in-person }, { label: Hybrid, value: hybrid }], default: online }
+      - { label: Organised by, name: organisers, widget: select, multiple: true, required: false, options: [""], options_from: activities, hint: "All the communities running it. Each is shown as an organiser, and the event appears on each one's page. For Community Calls, people can join through any of the Clubs." }
       - { label: Status, name: status, widget: select, options: [scheduled, rescheduled, cancelled], default: scheduled }
-      - { label: Standfirst, name: standfirst, widget: text, required: false }
-      - { label: Registration or joining link, name: registration, widget: string, required: false }
-      - { label: Speakers, name: speakers, widget: select, multiple: true, required: false, options: [""], options_from: people }
-      - { label: Venue, name: venue, widget: string, required: false }
-      - { label: Street, name: street, widget: string, required: false }
-      - { label: Town or city, name: locality, widget: string, required: false }
-      - { label: Postcode, name: postcode, widget: string, required: false }
-      - { label: Country, name: country, widget: string, required: false, default: UK }
-      - { label: Cost in pounds, name: cost, widget: number, value_type: int, default: 0, hint: "0 for free" }
-      - { label: Programme link, name: programme, widget: string, required: false }
-      - { label: Recording link, name: recording, widget: string, required: false }
-      - { label: Slides link, name: slides, widget: string, required: false }
+      - { label: Excerpt, name: standfirst, widget: text, hint: "Write one or two sentences that say what the event is about – not the start of the text. Shown under the title and in search results." }
       - { label: Banner image, name: image, widget: image, required: false }
+      - { label: Start, name: start, widget: datetime, format: "YYYY-MM-DD HH:mm", date_format: "D MMMM YYYY", time_format: "HH:mm", hint: "As the clock reads where it happens. When it starts and ends on the same day, the site shows the date and both times." }
+      - { label: End, name: end, widget: datetime, format: "YYYY-MM-DD HH:mm", date_format: "D MMMM YYYY", time_format: "HH:mm", hint: "Always needed. On a later day than the start, the site shows the dates only, without times." }
+      - { label: Time zone, name: timezone, widget: select, default: Europe/London, hint: "Where the times above are clock times. Leave as UK for online events run from the UK. Summer time is worked out from the date.", options: [{ label: "UK and Ireland (GMT/BST)", value: Europe/London }, { label: "Portugal (WET/WEST)", value: Europe/Lisbon }, { label: "Central Europe – e.g. France, Germany, Spain, Italy, Netherlands, Sweden (CET/CEST)", value: Europe/Paris }, { label: "Eastern Europe – e.g. Finland, Greece, Estonia (EET/EEST)", value: Europe/Helsinki }, { label: "US Eastern (ET)", value: America/New_York }, { label: "US Pacific (PT)", value: America/Los_Angeles }, { label: "Universal time (UTC)", value: UTC }] }
+      - { label: Format, name: format, widget: format, options: [{ label: Online, value: online }, { label: In person, value: in-person }, { label: Hybrid, value: hybrid }], default: online, hint: "In person and hybrid open the address below" }
+      - label: Address
+        name: place
+        widget: place          # a group like the others, hidden for online events (admin/index.html)
+        required: false
+        fields:
+          - { label: Venue, name: venue, widget: string, required: false }
+          - { label: Street, name: street, widget: string, required: false }
+          - { label: Town or city, name: locality, widget: string, required: false }
+          - { label: Postcode, name: postcode, widget: string, required: false }
+          - { label: Country, name: country, widget: string, required: false, default: UK }
+      - { label: Speakers, name: speakers, widget: select, multiple: true, required: false, options: [""], options_from: people }
+      - { label: Description, name: body, widget: markdown, required: false }
+      - label: Registration and cost
+        name: taking_part
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+          - { label: Registration or joining link, name: registration, widget: string, required: false }
+          - { label: Cost in pounds, name: cost, widget: number, value_type: int, default: 0, hint: "0 for free" }
+      - label: Programme, recording and slides
+        name: files
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+          - { label: Programme link, name: programme, widget: string, required: false }
+          - { label: Recording link, name: recording, widget: string, required: false }
+          - { label: Slides link, name: slides, widget: string, required: false }
       - label: Linked records
         name: related
         widget: object
         collapsed: true
         required: false
         fields:
-          - { label: Communities (the first is shown as the organiser), name: activities, widget: select, multiple: true, required: false, options: [""], options_from: activities }
+          - { label: Other communities, name: activities, widget: select, multiple: true, required: false, options: [""], options_from: activities }
           - { label: People, name: people, widget: select, multiple: true, required: false, options: [""], options_from: people }
           - { label: Projects, name: projects, widget: select, multiple: true, required: false, options: [""], options_from: projects }
           - { label: Services, name: services, widget: select, multiple: true, required: false, options: [""], options_from: services }
@@ -127,7 +145,6 @@ collections:
           - { label: Always list these organisations, name: keep_organisations, widget: boolean, required: false, default: false, hint: "An organisation is left out when one of its own people is tagged. Turn on if this is about the organisation itself." }
           - { label: Stories, name: news, widget: select, multiple: true, required: false, options: [""], options_from: news }
       - { label: Sections, name: blocks, widget: list, required: false, hint: "Only for events that need an accordion or tabs (e.g. a programme by day)", types: *blocks }
-      - { label: Description, name: body, widget: markdown, required: false }
       - { label: Online, name: online, widget: hidden, required: false }
       - { label: Currency, name: currency, widget: hidden, default: GBP }
       - { label: Display, name: display, widget: hidden, required: false }
@@ -271,6 +288,22 @@ collections:
               - { label: Heading, name: title, widget: string }
               - { label: Text, name: body, widget: text }
               - { label: Button label, name: label, widget: string, hint: "The form it opens is under Site settings" }
+      - name: list_pages
+        label: List pages – introductions
+        file: _data/list_pages.yml
+        format: yml
+        editor: { preview: false }
+        fields:
+          - { label: Members, name: members, widget: text, required: false, default: "" }
+          - { label: Services, name: services, widget: text, required: false, default: "" }
+          - { label: Projects, name: projects, widget: text, required: false, default: "" }
+          - { label: Communities of practice, name: activities, widget: text, required: false, default: "" }
+          - { label: Thematic areas, name: area, widget: text, required: false, default: "" }
+          - { label: Collaborations, name: collaborations, widget: text, required: false, default: "" }
+          - { label: Opportunities, name: opportunities, widget: text, required: false, default: "" }
+          - { label: Events, name: events, widget: text, required: false, default: "" }
+          - { label: News and stories, name: news, widget: text, required: false, default: "" }
+          - { label: Quick updates, name: updates, widget: text, required: false, default: "" }
 
   - name: webpages
     label: Other pages
