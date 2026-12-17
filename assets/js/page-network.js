@@ -22,7 +22,7 @@ if (raw && svg && side) {
     collaborations: { ring: 0.95, fill: "#5d6d79" },
   };
   const ORDER = ["area", "activities", "services", "members", "projects", "collaborations"];
-  const R = 460;                       // radius of the outer ring in drawing units (the drawing is 1160 × 1160, room for cluster names)
+  const R = 460;                       // radius of the outer ring in drawing units (the drawing is 1000 × 1000)
   const text = (html) => new DOMParser().parseFromString(html, "text/html").body.textContent;
   const el = (tag, attrs = {}, kids = []) => {
     const e = document.createElement(tag);
@@ -106,7 +106,7 @@ if (raw && svg && side) {
   };
 
   // ---------------------------------------------------------------- drawing
-  svg.setAttribute("viewBox", "-580 -580 1160 1160");
+  svg.setAttribute("viewBox", "-500 -500 1000 1000");
   const view = sv("g", { class: "net__view" });
   const ringsG = sv("g", { class: "net__rings", "aria-hidden": "true" });
   [0.24, 0.42, 0.6, 0.8].forEach((f) => ringsG.append(sv("circle", { cx: 0, cy: 0, r: f * R })));
@@ -114,15 +114,6 @@ if (raw && svg && side) {
   slices.forEach((sl) => {
     const a = sl.a0 - GAP / 2;
     groupsG.append(sv("line", { x1: Math.cos(a) * 0.14 * R, y1: Math.sin(a) * 0.14 * R, x2: Math.cos(a) * 0.9 * R, y2: Math.sin(a) * 0.9 * R }));
-    const lx = Math.cos(sl.mid) * 1.0 * R, ly = Math.sin(sl.mid) * 1.0 * R;
-    const name = sv("text", { x: lx.toFixed(1), y: ly.toFixed(1), "text-anchor": "middle" });
-    const words = text(sl.label).split(" ");                     // two lines: "Around" (or the first word) above the name
-    [words[0], words.slice(1).join(" ")].forEach((line, i) => {
-      const ts = sv("tspan", { x: lx.toFixed(1), dy: i ? "1.2em" : "-0.4em" });
-      ts.textContent = line;
-      name.append(ts);
-    });
-    groupsG.append(name);
   });
   ringsG.append(groupsG);
   const linesG = sv("g", { class: "net__lines", "aria-hidden": "true" });
@@ -162,7 +153,7 @@ if (raw && svg && side) {
   };
   const toUnits = (ev) => {                                   // a pointer position in drawing units
     const b = svg.getBoundingClientRect();
-    return { x: ((ev.clientX - b.left) / b.width) * 1160 - 580, y: ((ev.clientY - b.top) / b.height) * 1160 - 580 };
+    return { x: ((ev.clientX - b.left) / b.width) * 1000 - 500, y: ((ev.clientY - b.top) / b.height) * 1000 - 500 };
   };
   const zoomAt = (p, f) => {
     const k = Math.min(6, Math.max(0.8, zoom.k * f));

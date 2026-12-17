@@ -865,8 +865,8 @@ class Views:
             kd, slug = nid.split('/', 1)
             links[nid] = [f'{k}/{s}' for k, ss in self.g.links(kd, slug).items() for s in ss if f'{k}/{s}' in nodes]
         start = max(nodes, key=lambda i: len(links[i]))
-        # Clusters for the layout: each takes a slice of the circle, named after its best-linked community.
-        # Records with no links, and clusters too small to read as one, share a last slice.
+        # Clusters for the layout: each takes a slice of the circle. Records with no links, and clusters too small to read
+        # as one, share a last slice. The slices are not named: a cluster is a pattern in the links, not a group anyone runs.
         found = louvain({nid: set(links[nid]) for nid in nodes})
         sizes = {}
         for nid, g in found.items():
@@ -875,16 +875,14 @@ class Views:
         big = [g for g, n in sorted(sizes.items(), key=lambda x: -x[1]) if n >= 5]
         groups = []
         for g in big:
-            inside = [nid for nid in nodes if found[nid] == g and links[nid]]
-            heads = sorted([nid for nid in inside if nodes[nid]['kind'] == 'activities'] or inside, key=lambda nid: -len(links[nid]))
-            groups.append({'id': len(groups), 'label': t(f"Around {plain(nodes[heads[0]]['name'])}"), 'size': len(inside)})
+            groups.append({'id': len(groups), 'size': sizes[g]})
         rest = len(groups)
         index = {g: i for i, g in enumerate(big)}
         for nid in nodes:
             nodes[nid]['group'] = index.get(found[nid], rest) if links[nid] else rest
         leftover = sum(1 for n in nodes.values() if n['group'] == rest)
         if leftover:
-            groups.append({'id': rest, 'label': 'Loosely linked', 'size': leftover})
+            groups.append({'id': rest, 'size': leftover})
         return {'nodes': nodes, 'links': links, 'start': start, 'groups': groups,
                 'rings': [{'kinds': list(kinds), 'label': label} for kinds, label in self.RINGS],
                 'kinds': {kd: {'one': self.WORDS[kd][0], 'many': self.WORDS[kd][1]} for kd in kinds},

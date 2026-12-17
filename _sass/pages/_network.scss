@@ -50,8 +50,7 @@
   @media (prefers-reduced-motion: reduce) { .net__lines line, .net__node { transition: none; } }
 }
 :where(.pg-network) {
-  // Clusters: a faint divider between slices and the name of each at the edge; hidden while a node is chosen
+  // Clusters: a faint divider between slices, fainter still while a node is chosen
   .net__groups line { stroke: #b8c7d3; stroke-width: 1; stroke-dasharray: 3 5; vector-effect: non-scaling-stroke; }
-  .net__groups text { font-family: var(--font); font-size: calc(14px / var(--k, 1)); font-weight: 700; fill: var(--muted); dominant-baseline: middle; }
   .is-focused .net__groups { opacity: 0.25; }
 }
