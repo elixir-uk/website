@@ -6,6 +6,7 @@ page_class: pg-story
 ---
 {%- assign v = site.data.gen.news[page.slug] -%}
 <article>
+  <div class="a-progress" aria-hidden="true" data-progress><span class="a-progress__bar"><i></i><i></i><i></i><i></i></span></div>
   <header class="a-head">
     <div class="container a-head__inner">
       {% include crumbs.html section="News & stories" href="/news-and-stories/" current=page.title dark=false %}
@@ -45,3 +46,4 @@ page_class: pg-story
     {% include related-cards.html cards=v.more limit=3 %}
   </div>
 </section>
+<script type="module" src="/assets/js/page-story.js"></script>
