@@ -1,0 +1,18 @@
+// Page: Explore the network – applies only on this page (page-network.js draws the orbit)
+:where(.pg-network) {
+  .net__find { display: grid; gap: var(--s2); max-width: 32rem; margin-bottom: var(--s6); }
+  .net__find label { font-weight: 700; color: var(--navy); }
+  .net__find input { min-height: 48px; padding: 0 var(--s4); font: inherit; font-size: 1rem; border: 1px solid #cbd6de; border-radius: 999px; background: var(--white); color: var(--navy); }
+  .net__find input:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+  .net__stage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 360px); gap: clamp(24px, 4vw, 64px); align-items: start; }
+  .net__art { width: 100%; max-width: 680px; justify-self: center; }
+  .net__disc { display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; border-radius: 50%; }
+  .net__disc:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+  .net__side { max-height: 680px; overflow: auto; padding: var(--s5); border-radius: 36px 10px; background: var(--grey-light); }
+  .net__kind { margin: 0; font-size: var(--fs-sm); font-weight: 700; color: var(--orange-text); }
+  .net__name { margin: var(--s1) 0 var(--s3); font-size: var(--fs-h3); }
+  .net__side h3 { margin: var(--s5) 0 var(--s2); font-size: 1rem; }
+  .net__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; font-size: var(--fs-sm); }
+  .net__list .linkish { padding: 2px 0; text-align: left; }
+  @media (max-width: 900px) { .net__stage { grid-template-columns: minmax(0, 1fr); } .net__side { max-height: none; } }
+}

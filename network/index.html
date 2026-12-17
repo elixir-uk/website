@@ -1,0 +1,27 @@
+---
+layout: base
+page_class: pg-network
+title: Explore the network
+description: Every member, community, service, project and collaborator of ELIXIR-UK, and how they connect.
+permalink: /network/
+# Explore the network: one record in the middle, what it links to in rings around it (the same rings as on record
+# pages). Choosing a disc puts that record in the middle. Data from views.network(); drawn by assets/js/page-network.js.
+# The side panel lists every link as text, so the page works without the picture.
+---
+{% include page-header.html title="Explore the network" intro="Pick a member, community, service or project to see what it connects to. Choose anything in its orbit to move there." section=nil href=nil art=nil count=nil count_label=nil size="md" %}
+<section class="section net" data-network>
+  <div class="container">
+    <form class="net__find" role="search" aria-label="Find a record">
+      <label for="net-q">Find a member, community, service or project</label>
+      <input id="net-q" type="search" list="net-names" autocomplete="off" placeholder="Start typing a name">
+      <datalist id="net-names"></datalist>
+    </form>
+    <div class="net__stage">
+      <div class="net__art"><div class="orbit orbit--light net__orbit" data-net-orbit></div></div>
+      <div class="net__side" data-net-side aria-live="polite"></div>
+    </div>
+    <noscript><p>This page needs JavaScript to draw the network. Every record's page lists what it links to.</p></noscript>
+  </div>
+</section>
+<script type="application/json" id="net-data">{{ site.data.gen.pages.network | jsonify }}</script>
+<script type="module" src="/assets/js/page-network.js"></script>
