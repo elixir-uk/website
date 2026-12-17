@@ -1,8 +1,8 @@
 ---
 title: "ELIXIR-UK All Hands 2020"
 date: 2020-12-14
-standfirst: "This year the ELIXIR-UK All Hands meeting looked a little different to usual, as it went virtual for the first time. Held on the 10 th and the 11 th of December, the first online meeting saw record attendance with over 7"
-excerpt: ""
+standfirst: ""
+excerpt: "The first virtual ELIXIR-UK All Hands drew record attendance, with more than 70 people registered."
 categories: News
 image: "/assets/uploads/banner-all-hands.webp"
 ---

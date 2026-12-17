@@ -1,8 +1,8 @@
 ---
 title: "Galaxy Europe monitor COG-UK COVID-19 genomic data"
 date: 2021-04-23
-standfirst: "Galaxy Europe has started to monitor COG-UK data. COG-UK is the COVID-19 Genomics UK Consortium, which was set up in 2020 in response to the Coronavirus pandemic. The consortium sequences SARS-CoV-2 genomes, providing vi"
-excerpt: ""
+standfirst: ""
+excerpt: "Galaxy Europe starts monitoring the SARS-CoV-2 genomes sequenced by the COVID-19 Genomics UK Consortium."
 categories: News
 image: "/assets/uploads/banner-workflow.webp"
 related:

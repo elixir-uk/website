@@ -1,8 +1,8 @@
 ---
 title: "ELIXIR: Open collaborative infrastructure to tackle public health emergencies"
 date: 2020-03-16
-standfirst: "The rapid spread of the COVID-19 virus highlights the need for an open analytics environment so that the global research community can collaborate on developing effective countermeasures. 27 February, Hinxton, UK. Open-a"
-excerpt: ""
+standfirst: ""
+excerpt: "Galaxy teams and ELIXIR show why open data and reproducible analysis matter for a fast response to COVID-19."
 categories: News
 image: "/assets/uploads/banner-abstract-virus.webp"
 related:

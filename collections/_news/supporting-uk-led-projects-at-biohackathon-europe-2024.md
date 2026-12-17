@@ -2,7 +2,7 @@
 title: "Supporting UK-led projects at BioHackathon Europe 2024"
 date: 2024-11-12
 standfirst: "Supporting 22 participants from 11 organisations at BioHackathon Europe 2024"
-excerpt: ""
+excerpt: "ELIXIR-UK supported 22 participants from 11 organisations at BioHackathon Europe 2024, near Barcelona."
 categories: News
 image: "/assets/uploads/photo-biohackathon-2024-uk-team.webp"
 related:

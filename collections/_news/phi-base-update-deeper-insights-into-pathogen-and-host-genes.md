@@ -2,7 +2,7 @@
 title: "PHI-base update: deeper insights into pathogen and host genes"
 date: 2025-03-11
 standfirst: "Advancing pathogen-host interaction research with enhanced data integration and accessibility"
-excerpt: ""
+excerpt: "The new version of the Pathogen-Host Interaction database gives deeper insight into pathogen and host genes."
 categories: News
 image: "/assets/uploads/banner-vessels-microscope.webp"
 related:

@@ -1,8 +1,8 @@
 ---
 title: "HDR UK becomes ELIXIR-UK's 25th member"
 date: 2023-09-20
-standfirst: "ELIXIR-UK are excited to announce that Health Data Research UK (HDR UK) is the newest member of ELIXIR-UK, bringing us to 25 members. HDR UK is the National Institute for Health Data Science whose mission is to unite the"
-excerpt: ""
+standfirst: ""
+excerpt: "Health Data Research UK, the national institute for health data science, joins ELIXIR-UK."
 categories: News
 image: "/assets/uploads/stethoscope-on-graph-paper-finance-account-stat-2023-11-27-05-20-48-utc-2.webp"
 related:

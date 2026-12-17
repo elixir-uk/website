@@ -2,7 +2,7 @@
 title: "Measuring progress on gender balance in ELIXIR leadership"
 date: 2026-02-11
 standfirst: "An ELEAD Impact case study"
-excerpt: ""
+excerpt: "A case study of ELEAD, ELIXIR's leadership and diversity mentoring programme, shows early signs that it helps women move into leadership roles."
 categories: News
 image: "/assets/uploads/banner-gender-balance.webp"
 related:

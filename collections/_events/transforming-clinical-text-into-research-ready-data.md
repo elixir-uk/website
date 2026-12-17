@@ -1,16 +1,17 @@
 ---
 title: "Transforming clinical text into research-ready data: opportunities, risks and good practice"
+standfirst: "Approaches to turning clinical text into data for research: the opportunities, the risks and good practice."
 start: "2025-07-16 11:00"
 end: "2025-07-16 12:00"
 type: "Community Call"
+organisers: ["uk-human-data-community"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
-venue: "UK"
 image: "/assets/uploads/stethoscope-on-charts-and-graphs-spreadsheet-paper-2023-11-27-05-31-53-utc.webp"
 related:
   activities: ["uk-human-data-community"]

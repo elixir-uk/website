@@ -71,7 +71,7 @@ def write(v, news, events, external, opps, updates, today):
     for n in news:
         img = v.img.get(n['image'], 'photo')
         src = (img or {}).get('large', {}).get('src') if img else None
-        rows.append((n['date'], item(n['title'], v.href('news', n['slug']), n['standfirst'] or n['excerpt'] or '', n['date'], src, n['category'])))
+        rows.append((n['date'], item(n['title'], v.href('news', n['slug']), n['excerpt'], n['date'], src, n['category'])))
     for u, card in zip(updates, v.update_cards(updates)):
         link = u['link'] or f"/news/updates/#{card['slug']}"
         rows.append((u['date'], item(u['title'], link, u['text'], u['date'], None, 'Update', guid=f"elixir-uk-update-{u['id']}")))

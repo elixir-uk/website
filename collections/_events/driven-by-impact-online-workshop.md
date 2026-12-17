@@ -1,18 +1,19 @@
 ---
 title: "'Driven by impact' online workshop"
+standfirst: "How to show the long-term value of research infrastructure beyond publications and citations."
 start: "2025-07-02 10:00"
 end: "2025-07-02 12:30"
 type: "Workshop"
+organisers: ["impact-focus-group"]
 online: true
 format: online
-cost: 0
+taking_part:
+  registration: "https://elixir-europe-org.zoom.us/meeting/register/C3qZCHJkRcmlO219tInYXA"
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [117, 60]
 timezone: Europe/London
-venue: "UK"
-registration: "https://elixir-europe-org.zoom.us/meeting/register/C3qZCHJkRcmlO219tInYXA"
 image: "/assets/uploads/banner-building-block.jpg"
 related:
   activities: ["impact-focus-group"]

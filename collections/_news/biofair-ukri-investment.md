@@ -1,8 +1,8 @@
 ---
 title: "Green light for £34M investment in BioFAIR – conceived by ELIXIR-UK"
 date: 2024-07-10
-standfirst: "With UKRI’s £34m investment approved, BioFAIR is poised to revolutionise UK life science research by transforming how we facilitate research data management. Supported by UK Research and Innovation’s (UKRI) Infrastructur"
-excerpt: ""
+standfirst: ""
+excerpt: "UKRI approves a £34 million investment in BioFAIR, a UK-wide digital research infrastructure for life science data."
 categories: News
 image: "/assets/uploads/banner-dna-shape-bridge.webp"
 related:

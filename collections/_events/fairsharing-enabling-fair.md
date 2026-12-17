@@ -1,17 +1,18 @@
 ---
 title: "How FAIRsharing helps you enable FAIR: focus on standards, repositories and policies"
+standfirst: "A course on standards, repositories and policies, to help you make decisions about FAIR data in any discipline."
 start: "2024-06-27 12:00"
 type: "Short course"
 online: true
 format: online
-cost: 0
+taking_part:
+  registration: "https://us02web.zoom.us/meeting/register/tZMsdeiorjsjHNYkNVMlj9zMZ7-L2E02VDr3"
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [10]
 end: "2024-06-27 13:30"
 timezone: Europe/London
-registration: "https://us02web.zoom.us/meeting/register/tZMsdeiorjsjHNYkNVMlj9zMZ7-L2E02VDr3"
 image: "/assets/uploads/banner-connections-2.webp"
 related:
   members: ["university-oxford"]

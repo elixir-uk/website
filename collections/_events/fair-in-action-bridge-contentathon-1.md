@@ -1,16 +1,18 @@
 ---
 title: "FAIR-in-action Bridge: scoping the playbooks (Contentathon #1)"
+standfirst: "Help scope two facilitator-ready playbooks: how to approach FAIRification, and how to communicate and advocate FAIR."
 start: "2026-05-12 10:00"
 type: "Hackathon"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  registration: "https://forms.clickup.com/20526645/f/kjdhn-17852/WRBL9B39JQEWP02HAP"
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 end: "2026-05-12 12:00"
 timezone: Europe/London
-registration: "https://forms.clickup.com/20526645/f/kjdhn-17852/WRBL9B39JQEWP02HAP"
 image: "/assets/uploads/banner-background-geometric.webp"
 related:
   activities: ["uk-rdm-club"]

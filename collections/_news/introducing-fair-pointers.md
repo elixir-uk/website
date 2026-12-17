@@ -1,8 +1,8 @@
 ---
 title: "Introducing FAIR Pointers, a course to embed FAIR data into the life sciences"
 date: 2023-05-18
-standfirst: "The ELIXIR-UK DaSH Fellowship aims to embed Research Data Management (RDM) know-how into UK universities and institutes, the Fellows are creating training and delivering local training as part of this. A new training cou"
-excerpt: ""
+standfirst: ""
+excerpt: "FAIR Pointers is a short online course on FAIR data, written with ELIXIR-UK members and Fellows."
 categories: News
 image: "/assets/uploads/cooperation-2023-11-27-05-00-28-utc-2.webp"
 related:

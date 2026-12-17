@@ -39,6 +39,8 @@ python3 tools/prepare.py && bundle exec jekyll serve   # http://127.0.0.1:4000/
 - Don't change anything in WordPress or Baserow without Xènia's explicit go-ahead.
 - Every page keeps its WordPress address. Anything that moves gets a line in `_redirects`.
 - Organisation rule: when a story or event tags a person and that person's organisation, the organisation tag is dropped unless `related:` has `keep_organisations: true`.
+- Events: start, end and time zone are always needed. One day shows date and times; several days show dates only. Every organising community goes in `organisers:`.
+- Excerpts are always written, never taken from the start of the text.
 - Commits: authored as `Xènia Pérez Sitjà <sitjart@users.noreply.github.com>`, one short line, no description body, no Claude attribution (no Co-Authored-By, no session links, no "Generated with"). Claude is credited in the README only.
 
 ## Writing style for anything on the site

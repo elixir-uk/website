@@ -31,13 +31,9 @@ Development, operation and governance of the Safe People Registry sit entirely w
 
 As part of their open development process, the Safe People Registry team has published a series of public software walkthroughs and a roadmap presentation outlining planned features and opportunities for feedback.
 
-https://youtube.com/playlist?list=PLBI5k9SgYrItRrYeOpErLZ2yuQ4xvoUgM&si=28cotqP0DI7YS25l
+<figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLBI5k9SgYrItRrYeOpErLZ2yuQ4xvoUgM" title="Software walkthrough playlist" loading="lazy" allowfullscreen></iframe><figcaption>Software walkthrough playlist</figcaption></figure>
 
-Software walkthrough playlist
-
-https://youtu.be/ozCPtEGtofw?si=HS5GNFYgUaXDMEa-
-
-Roadmap presentation
+<figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/ozCPtEGtofw" title="Roadmap presentation" loading="lazy" allowfullscreen></iframe><figcaption>Roadmap presentation</figcaption></figure>
 
 ### HDR UK is looking for trialling projects
 

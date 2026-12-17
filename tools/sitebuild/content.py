@@ -76,8 +76,11 @@ class Check:
         return to_date(m.group(1)), (tm.zfill(5) if tm else None)
 
     def timezone(self, key):
-        """A named time zone such as Europe/Paris; UK time when left out."""
-        v = str(self.data.get(key) or 'Europe/London').strip()
+        """A named time zone such as Europe/Paris. Always needed."""
+        v = str(self.data.get(key) or '').strip()
+        if not v:
+            REPORT.error(self.where, f'"{key}" is required, for example Europe/London')
+            return 'Europe/London'
         try:
             from zoneinfo import ZoneInfo
             ZoneInfo(v)
@@ -150,6 +153,14 @@ class Check:
             return {}
         return {k: v for k, v in self.links('related').items() if k in ('members', 'collaborations')}
 
+    def group(self, key):
+        """A group of fields, such as place: {venue: …, locality: …}"""
+        v = self.data.get(key) or {}
+        if not isinstance(v, dict):
+            REPORT.error(self.where, f'"{key}" should be a group of fields')
+            v = {}
+        return Check(self.where, v)
+
     def blocks(self):
         """blocks: an optional list of page sections – text (Markdown), accordion or tabs."""
         v = self.data.get('blocks') or []
@@ -192,7 +203,7 @@ def load_news():
             'title': c.text('title', required=True),
             'date': c.date('date', required=True) or dt.date(1970, 1, 1),
             'standfirst': c.text('standfirst'),
-            'excerpt': c.text('excerpt'),
+            'excerpt': c.text('excerpt', required=True),
             'category': c.choice('categories', ['News', 'Blog', 'Articles'], 'News') if data.get('categories') else c.text('category', default='News'),
             'image': c.text('image') or None,
             'related': c.links('related'),
@@ -210,35 +221,45 @@ def load_events():
         if data is None:
             continue
         c = Check(f.relative_to(ROOT), data)
-        # Start and end are each a date and a time ('2026-11-25 10:00'), as in WordPress. "All day" events have
-        # dates only. Older files with separate startTime/endTime still read correctly.
+        # Start, end and time zone are always needed; start and end are each a date and a time ('2026-11-25 10:00').
+        # The dates decide what the site shows: one day – the date and its times; several days – the dates only.
         start, start_time = c.moment('start', required=True)
-        end, end_time = c.moment('end')
+        end, end_time = c.moment('end', required=True)
         start = start or dt.date(1970, 1, 1)
-        all_day = bool(data.get('allDay'))
-        start_time = None if all_day else (start_time or c.time('startTime'))
-        end_time = None if all_day else (end_time or c.time('endTime'))
+        if end and (end, end_time or '') < (start, start_time or ''):
+            REPORT.error(c.where, f'"end" ({end} {end_time or ""}) is before "start" ({start} {start_time or ""})')
         if end == start:
             end = None
-        if end and end < start:
-            REPORT.error(c.where, f'"end" ({end}) is before "start" ({start})')
+            if end_time and end_time == start_time:
+                REPORT.warn(c.where, 'starts and ends at the same time, so only the start is shown – correct the end')
+                end_time = None
+        elif end:
+            start_time = end_time = None
+        # Three groups in the editor: the place (only for events people go to), taking part, and files
+        fmt = c.choice('format', ['online', 'in-person', 'hybrid'], 'online')
+        place = c.group('place') if fmt != 'online' else Check(c.where, {})
+        taking, files = c.group('taking_part'), c.group('files')
+        # Organisers are linked like any other community, so the event also shows on their pages
+        related, organisers = c.links('related'), [str(x) for x in data.get('organisers') or []]
+        if organisers:
+            related['activities'] = organisers + [x for x in related.get('activities', []) if x not in organisers]
         out.append({
-            'slug': f.stem, 'file': str(f.relative_to(ROOT)), 'body': body,
+            'slug': f.stem, 'file': str(f.relative_to(ROOT)), 'body': body, 'organisers': organisers,
             'title': c.text('title', required=True),
             'start': start, 'end': end,
             'startTime': start_time, 'endTime': end_time, 'timezone': c.timezone('timezone'),
             'type': c.text('type', required=True, default='Event'),
-            'format': c.choice('format', ['online', 'in-person', 'hybrid'], 'online'),
+            'format': fmt,
             'status': c.choice('status', ['scheduled', 'rescheduled', 'cancelled'], 'scheduled'),
-            'standfirst': c.text('standfirst'),
-            'cost': c.number('cost', 0), 'currency': c.text('currency', default='GBP'),
-            'venue': c.text('venue'), 'street': c.text('street'), 'locality': c.text('locality'),
-            'postcode': c.text('postcode'), 'country': c.text('country'),
-            'registration': c.text('registration') or None, 'programme': c.text('programme') or None,
-            'recording': c.text('recording') or None, 'slides': c.text('slides') or None,
+            'standfirst': c.text('standfirst', required=True),      # the excerpt
+            'cost': taking.number('cost', 0), 'currency': c.text('currency', default='GBP'),
+            'venue': place.text('venue'), 'street': place.text('street'), 'locality': place.text('locality'),
+            'postcode': place.text('postcode'), 'country': place.text('country'),
+            'registration': taking.text('registration') or None, 'programme': files.text('programme') or None,
+            'recording': files.text('recording') or None, 'slides': files.text('slides') or None,
             'image': c.text('image') or None,
             'speakers': [int(x) for x in (data.get('speakers') or []) if str(x).isdigit()],  # Baserow rows
-            'related': c.links('related'), 'about': c.about(), 'display': c.display(),
+            'related': related, 'about': c.about(), 'display': c.display(),
             'blocks': c.blocks(),
         })
     return out

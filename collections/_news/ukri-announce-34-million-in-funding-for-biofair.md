@@ -1,8 +1,8 @@
 ---
 title: "UK Research and Innovation have awarded £34 million in funding for BioFAIR"
 date: 2023-06-19
-standfirst: "ELIXIR-UK has conceived BioFAIR , a new digital research infrastructure that enables the data and processing resources of ELIXIR and other partners to be delivered to researchers across the UK. A national BioCommons will"
-excerpt: ""
+standfirst: ""
+excerpt: "BioFAIR, a digital research infrastructure conceived by ELIXIR-UK, will make life science data and workflows easier to find, share and reproduce."
 categories: News
 image: "/assets/uploads/data-center-with-multiple-rows-of-fully-operationa-2023-11-27-05-01-58-utc.webp"
 related:

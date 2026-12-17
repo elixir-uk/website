@@ -1,17 +1,18 @@
 ---
 title: "Enhancing biomedical research with Bioconductor training"
+standfirst: "How Bioconductor's tools and training support genomic data analysis."
 start: "2024-03-18 14:00"
 end: "2024-03-18 15:00"
 type: "Community Call"
+organisers: ["uk-training-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  registration: "https://elixiruknode.org/activities/uk-training-club/"
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
-venue: "Online"
-registration: "https://elixiruknode.org/activities/uk-training-club/"
 image: "/assets/uploads/banner-school-learn-education.webp"
 related:
   activities: ["uk-training-club"]

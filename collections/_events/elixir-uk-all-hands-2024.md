@@ -4,19 +4,21 @@ start: "2024-11-19 09:00"
 type: Conference
 online: false
 format: in-person
+place:
+  venue: "Principality Stadium"
+  street: "Westgate St"
+  locality: "Cardiff "
+  postcode: "CF10 1NS"
+  country: "UK"
+taking_part:
+  registration: "https://forms.clickup.com/20526645/f/kjdhn-14432/WBQO6S7ZXM7E2F9MPI"
+  cost: 0
 standfirst: We are excited to welcome you to the ELIXIR-UK 2024 Annual All Hands Meeting, bringing together representatives from our 28 member institutions.
-cost: 0
 currency: GBP
 status: scheduled
-street: Westgate St
-postcode: CF10 1NS
-country: UK
 speakers: [117, 92, 99, 90, 58, 113, 116, 18, 76, 80, 118, 49]
 end: "2024-11-20 13:00"
 timezone: Europe/London
-venue: Principality Stadium
-locality: 'Cardiff '
-registration: https://forms.clickup.com/20526645/f/kjdhn-14432/WBQO6S7ZXM7E2F9MPI
 image: /assets/uploads/banner-all-hands.webp
 related:
   collaborations:

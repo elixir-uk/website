@@ -1,16 +1,18 @@
 ---
 title: "BBSRC and MRC: funders’ perspectives"
+standfirst: "BBSRC and MRC funders give their perspective on funding opportunities for work on human data."
 start: "2024-06-27 15:00"
 end: "2024-06-27 16:00"
 type: "Community Call"
+organisers: ["uk-human-data-community"]
 online: true
 format: online
-cost: 0
+taking_part:
+  registration: "https://elixiruknode.org/activities/uk-human-data-community/"
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
-registration: "https://elixiruknode.org/activities/uk-human-data-community/"
 image: "/assets/uploads/banner-microphone.webp"
 related:
   activities: ["uk-human-data-community"]

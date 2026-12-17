@@ -1,16 +1,19 @@
 ---
 title: "Time over motivation: Engagement in synchronous vs asynchronous courses"
+standfirst: "Matthew Gemmell, of the University of Liverpool, compares engagement and completion in live and self-paced online courses."
 start: "2025-01-27 14:00"
 end: "2025-01-27 15:00"
 type: "Community Call"
+organisers: ["uk-training-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
+files:
+  recording: "https://youtu.be/MJcRf6x3kk8"
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
-recording: "https://youtu.be/MJcRf6x3kk8"
 image: "/assets/uploads/banner-education-training.webp"
 related:
   activities: ["uk-training-club"]

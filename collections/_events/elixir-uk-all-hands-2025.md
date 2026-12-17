@@ -1,20 +1,23 @@
 ---
 title: ELIXIR-UK All Hands 2025
+standfirst: "The 2025 annual meeting of the ELIXIR-UK community."
 start: "2025-10-23 10:00"
 type: Conference
 online: false
 format: in-person
-cost: 0
+place:
+  venue: "Sandy Park Conference & Banqueting Centre"
+  street: "Sandy Park Way"
+  locality: "Exeter"
+  postcode: "EX2 7NN"
+  country: "UK"
+taking_part:
+  cost: 0
 currency: GBP
 status: scheduled
-street: Sandy Park Way
-postcode: EX2 7NN
-country: UK
 speakers: [92, 117, 116, 22, 21, 75, 34, 93, 18, 33]
 end: "2025-10-24 14:00"
 timezone: Europe/London
-venue: Sandy Park Conference & Banqueting Centre
-locality: Exeter
 image: /assets/uploads/photo-2024-all-hands-uk-18.jpg
 related:
   members:

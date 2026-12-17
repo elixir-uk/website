@@ -1,8 +1,8 @@
 ---
 title: "ELIXIR-UK Fellows showcase their work at NERC Digital Gathering 2023"
 date: 2023-08-07
-standfirst: "Fostering collaborations and upskilling the workforce: ELIXIR-UK Fellows shine. Two ELIXIR-UK Fellows, Gabriela López González from the University of Leeds and Richard Ostler from Rothamsted Research, were invited to spe"
-excerpt: ""
+standfirst: ""
+excerpt: "Gabriela López González and Richard Ostler spoke about their work as ELIXIR-UK Fellows at the NERC Digital Gathering."
 categories: News
 image: "/assets/uploads/aerial-view-of-a-marigold-field-india.webp"
 related:
@@ -48,10 +48,6 @@ Find out more about the [ELIXIR-UK Fellowship](https://fellowship.elixiruknode.o
 
 Watch Gabriela’s and Richard’s talk.
 
-<figure class="video"><div class="video">
-https://youtu.be/GjPY-596mEk
-</div><figcaption>DG23 Gabriela Lopez Gonzalez</figcaption></figure>
+<figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/GjPY-596mEk" title="DG23 Gabriela Lopez Gonzalez" loading="lazy" allowfullscreen></iframe><figcaption>DG23 Gabriela Lopez Gonzalez</figcaption></figure>
 
-<figure class="video"><div class="video">
-https://youtu.be/lM0z-SCfNkA
-</div><figcaption>DG23 Richard Ostler</figcaption></figure>
+<figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/lM0z-SCfNkA" title="DG23 Richard Ostler" loading="lazy" allowfullscreen></iframe><figcaption>DG23 Richard Ostler</figcaption></figure>

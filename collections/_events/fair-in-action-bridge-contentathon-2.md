@@ -1,16 +1,18 @@
 ---
 title: "FAIR-in-action Bridge: how to approach FAIRification (Contentathon #2)"
+standfirst: "Help draft the first FAIR-in-action playbook, a practical guide to approaching FAIRification."
 start: "2026-05-28 09:00"
 type: "Hackathon"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  registration: "https://forms.clickup.com/20526645/f/kjdhn-17852/WRBL9B39JQEWP02HAP"
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 end: "2026-05-28 17:00"
 timezone: Europe/London
-registration: "https://forms.clickup.com/20526645/f/kjdhn-17852/WRBL9B39JQEWP02HAP"
 image: "/assets/uploads/banner-isometrics-data.svg"
 related:
   activities: ["uk-rdm-club"]

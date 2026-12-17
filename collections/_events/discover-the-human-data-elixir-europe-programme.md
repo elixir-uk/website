@@ -1,16 +1,17 @@
 ---
 title: "Rescheduled – discover the human data ELIXIR Europe programme"
+standfirst: "Find out about the ELIXIR Human Data Communities, what they do and how to get involved."
 start: "2025-09-24 11:00"
 end: "2025-09-24 12:00"
 type: "Community Call"
+organisers: ["uk-human-data-community"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
 currency: "GBP"
 status: rescheduled
-country: "UK"
 timezone: Europe/London
-venue: "Online"
 image: "/assets/uploads/photo-lights-tunel.jpg"
 related:
   activities: ["uk-human-data-community"]

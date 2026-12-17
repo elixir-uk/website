@@ -4,19 +4,21 @@ start: "2026-11-25 10:00"
 type: Conference
 online: false
 format: in-person
+place:
+  venue: "Bluecoat"
+  street: "School Lane"
+  locality: "Liverpool"
+  postcode: "L1 3BX"
+  country: "UK"
+taking_part:
+  registration: "https://forms.clickup.com/20526645/f/kjdhn-18212/NOUS06KMEG2UEN443J"
+  cost: 0
 standfirst: Join the ELIXIR-UK community for our 2026 All Hands Meeting – our flagship annual event for life sciences research data management, open science, and infrastructure collaboration. Programme and registration details to follow.
-cost: 0
 currency: GBP
 status: scheduled
-street: School Lane
-postcode: L1 3BX
-country: UK
 speakers: [33, 18]
 end: "2026-11-26 14:00"
 timezone: Europe/London
-venue: Bluecoat
-locality: Liverpool
-registration: https://forms.clickup.com/20526645/f/kjdhn-18212/NOUS06KMEG2UEN443J
 image: /assets/uploads/2025-elixir-uk-all-hands-03.webp
 related:
   members:

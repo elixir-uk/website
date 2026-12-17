@@ -1,13 +1,15 @@
 ---
 title: "AHM Lyon debrief: training across the programme"
+standfirst: "What the ELIXIR All Hands in Lyon had to say about training, from training projects to crediting trainers."
 start: "2026-06-29 12:00"
 type: "Community Call"
+organisers: ["uk-training-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [9, 60, 112]
 end: "2026-06-29 13:00"
 timezone: Europe/London

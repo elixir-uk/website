@@ -3,18 +3,19 @@ title: "Orwellian writing: training and the English language"
 start: "2026-01-26 14:00"
 end: "2026-01-26 15:00"
 type: "Community Call"
+organisers: ["uk-training-club"]
 online: true
 format: online
+taking_part:
+  cost: 0
+files:
+  recording: "https://youtu.be/y9pE7DhqWqQ"
+  slides: "https://docs.google.com/presentation/d/1LikqCTABgQnlcx7wiT6ISKeOn7BFJqRxk4mLC6RIjjw/edit?usp=sharing"
 standfirst: "A practical session on writing clear, effective training materials, inspired by George Orwell’s Politics and the English Language. Through examples and activities, we explore clarity, metaphor, and simplicity in educational writing."
-cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [70]
 timezone: Europe/London
-venue: "online"
-recording: "https://youtu.be/y9pE7DhqWqQ"
-slides: "https://docs.google.com/presentation/d/1LikqCTABgQnlcx7wiT6ISKeOn7BFJqRxk4mLC6RIjjw/edit?usp=sharing"
 image: "/assets/uploads/banner-working-bag.webp"
 related:
   activities: ["uk-training-club"]

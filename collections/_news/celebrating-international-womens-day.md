@@ -2,7 +2,7 @@
 title: "Celebrating International Women's Day"
 date: 2025-03-08
 standfirst: "Empowering gender balance in science: stories from our community"
-excerpt: ""
+excerpt: "For International Women's Day, we share stories from our community and look at the role women play in leading ELIXIR-UK."
 categories: Blog
 image: "/assets/uploads/banner-women.webp"
 ---

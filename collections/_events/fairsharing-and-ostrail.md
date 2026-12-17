@@ -1,17 +1,18 @@
 ---
 title: " FAIRsharing and OSTrails"
+standfirst: "Allyson Lister, of the University of Oxford, talks about FAIRsharing and the OSTrails project."
 start: "2024-03-05 11:00"
 end: "2024-03-05 12:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [10]
 timezone: Europe/London
-venue: "Online"
 image: "/assets/uploads/banner-abstract-stars.webp"
 related:
   activities: ["uk-rdm-club"]

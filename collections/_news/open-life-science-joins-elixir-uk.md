@@ -1,8 +1,8 @@
 ---
 title: "Open Life Science joins ELIXIR-UK"
 date: 2023-04-12
-standfirst: "We are really excited to announce that Open Life Science (OLS) is the newest member of ELIXIR-UK, bringing us to 24 members! Check out our other members here. This mentoring and training programme for those interested in"
-excerpt: ""
+standfirst: ""
+excerpt: "Open Life Science, a mentoring and training programme for future Open Science ambassadors, becomes the 24th member of ELIXIR-UK."
 categories: News
 image: "/assets/uploads/banner-abstract-bubbles.webp"
 related:

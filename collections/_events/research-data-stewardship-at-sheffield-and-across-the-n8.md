@@ -3,15 +3,15 @@ title: "Research data stewardship at Sheffield and across the N8"
 start: "2025-11-04 11:00"
 end: "2025-11-04 12:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
+taking_part:
+  cost: 0
 standfirst: "Sheffield is strengthening data stewardship across its research community. This RDM Club session shares lessons from a FAIR data pilot, mapping activities, and the new N8 Data Stewards Network."
-cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
-venue: "Online"
 image: "/assets/uploads/banner-library-books.webp"
 related:
   activities: ["uk-rdm-club"]

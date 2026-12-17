@@ -1,8 +1,8 @@
 ---
 title: "ELIXIR-UK at the EOSC Symposium 2024: advancing FAIR data and interoperability"
 date: 2024-11-28
-standfirst: "In October 2024, Carole Goble and Nick Juty from ELIXIR-UK ( University of Manchester ) represented our community at the EOSC Symposium, a flagship event driving the European Open Science Cloud (EOSC) initiative . Their"
-excerpt: ""
+standfirst: ""
+excerpt: "Carole Goble and Nick Juty represented ELIXIR-UK at the EOSC Symposium, with sessions on FAIR metrics, data quality and interoperability."
 categories: News
 image: "/assets/uploads/photo-esoc-symposium-2024.webp"
 related:

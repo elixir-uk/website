@@ -1,15 +1,17 @@
 ---
 title: "How FAIR is Bioconductor? Testing its data from publication to reuse"
+standfirst: "A hands-on session with the Bioconductor community to test how FAIR its data is, from publication to reuse."
 start: "2026-12-01 10:00"
 end: "2026-12-01 12:00"
 timezone: Europe/London
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 image: "/assets/uploads/banner-abstract-background-of-gray-hexagons-with-blue.webp"
 related:
   activities: ["uk-rdm-club"]

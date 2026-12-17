@@ -1,17 +1,19 @@
 ---
 title: "Research data stewardship at UCL"
+standfirst: "How UCL built its in-house data steward team, and how the team works with its researchers."
 start: "2025-03-04 11:00"
 end: "2025-03-04 12:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
+files:
+  recording: "https://www.youtube.com/watch?v=icLKa_QLZLg"
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
-venue: "Online"
-recording: "https://www.youtube.com/watch?v=icLKa_QLZLg"
 image: "/assets/uploads/banner-library-books.webp"
 related:
   activities: ["uk-rdm-club"]

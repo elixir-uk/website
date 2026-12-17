@@ -109,9 +109,8 @@ class Views:
             n = self.news_by.get(slug)
             if not n:
                 return None
-            text = n['excerpt'] or n['standfirst']
             return {'kind': kind, 'style': 'story', 'href': self.href('news', slug), 'title': t(n['title']), 'image': self.img.get(n['image'], 'photo'),
-                    'initials': '', 'date': date_parts(n['date']), 'meta': t(n['category']), 'text': t(first_sentence(text, 140)) if text else None}
+                    'initials': '', 'date': date_parts(n['date']), 'meta': t(n['category']), 'text': t(first_sentence(n['excerpt'], 180))}
         if kind == 'events':
             e = self.events_by.get(slug)
             if not e:
@@ -270,7 +269,7 @@ class Views:
         news = []
         for n in self.news_sorted[:3]:
             news.append({'href': self.href('news', n['slug']), 'image': self.img.get(n['image'], 'photo'), 'meta': f"{t(n['category'])} · {date_parts(n['date'])['long']}",
-                         'title': t(n['title']), 'sum': t(first_sentence(n['standfirst'], 140)) if n['standfirst'] else None})
+                         'title': t(n['title']), 'sum': t(first_sentence(n['excerpt'], 180))})
         return {
             'intro': t(HOME['intro']), 'video': yt.group(1) if yt else None, 'stats': stats,
             'mission': [{'title': m['title'], 'text': m['text'], 'href': m['href'], 'art': asset(m['illustration']), 'highlight': bool(m.get('highlight')), 'draft': bool(m.get('draft'))} for m in HOME['mission']],
@@ -625,9 +624,9 @@ class Views:
         for n in rest:
             cats[n['category']] = cats.get(n['category'], 0) + 1
         row = lambda n: {'href': self.href('news', n['slug']), 'image': self.img.get(n['image'], 'photo'), 'category': t(n['category']), 'cat': slugify(n['category']),
-                         'date': date_parts(n['date'])['long'], 'title': t(n['title']), 'sum': t(n['excerpt'] or first_sentence(n['standfirst'], 150)) or None}
+                         'date': date_parts(n['date'])['long'], 'title': t(n['title']), 'sum': t(n['excerpt'])}
         return {
-            'feature': first and {**row(first), 'sum': t(first['excerpt'] or first['standfirst']) or None},
+            'feature': first and row(first),
             'cats': [{'name': c, 'slug': slugify(c), 'n': n} for c, n in sorted(cats.items(), key=lambda x: -x[1])] if len({n['category'] for n in items}) > 1 else [],
             'items': [row(n) for n in rest], 'count': len(rest), 'page': 18,
             # Quick updates from the community: short items, most linking to someone else's page
@@ -672,7 +671,7 @@ class Views:
         if not more:
             more = [x for x in self.news_sorted if x['slug'] != n['slug']][:3]
         return {
-            'blocks': n['blocks'], 'date': date_parts(n['date']), 'minutes': max(1, round(words / 220)), 'stop': needs_stop(n['title']), 'standfirst': t(n['standfirst']) or None,
+            'blocks': n['blocks'], 'date': date_parts(n['date']), 'minutes': max(1, round(words / 220)), 'stop': needs_stop(n['title']), 'standfirst': t(n['standfirst'] or n['excerpt']),
             'image': self.img.get(n['image'], 'photo'),
             'share': {'linkedin': f'https://www.linkedin.com/sharing/share-offsite/?url={q(page_url, safe="")}',
                       'bluesky': f'https://bsky.app/intent/compose?text={q(plain(n["title"]) + " " + page_url, safe="")}',
@@ -682,9 +681,9 @@ class Views:
             'members': [{'href': f'/members/{s}/', 'name': t(self.rec['members'][s]['name'])} for s in links.get('members', [])],
             'tabs': self.tabs('news', n['slug'], n['display'], skip=('people', 'members', 'news'), heading='Related'),
             'more': self.cards('news', [x['slug'] for x in more]),
-            'description': plain(n['excerpt'] or n['standfirst']) or None,
+            'description': plain(n['excerpt']),
             'jsonld': {'@context': 'https://schema.org', '@type': 'NewsArticle', 'headline': plain(n['title']), 'datePublished': n['date'].isoformat(),
-                       'image': n['image'], 'description': plain(n['standfirst']) or None, 'publisher': {'@type': 'Organization', 'name': 'ELIXIR-UK'}},
+                       'image': n['image'], 'description': plain(n['excerpt']), 'publisher': {'@type': 'Organization', 'name': 'ELIXIR-UK'}},
         }
 
     def event_list(self, items, external=None):
@@ -757,11 +756,11 @@ class Views:
         cancelled = e['status'] == 'cancelled'
         call = e['type'] == 'Community Call'
         links = self.g.shown('events', e['slug'], e['display'])
-        org = self.rec['activities'].get((links.get('activities') or [None])[0])
+        orgs = [self.rec['activities'][s] for s in e['organisers'] if s in self.rec['activities']]
         speakers = [self.people_by_row[i] for i in e['speakers'] if i in self.people_by_row]
         # Club Community Calls: you take part by joining the Club, so its join link is the way in
-        club = org if org and 'Club' in org['tags'] and org['joinLink'] else None
-        join = {'href': club['joinLink'], 'club': t(club['name'])} if call and club and not past and not cancelled else None
+        clubs = [o for o in orgs if 'Club' in o['tags'] and o['joinLink']]
+        join = [{'href': o['joinLink'], 'club': t(o['name'])} for o in clubs] if call and not past and not cancelled else []
 
         def iso(d, tm):
             if not tm:
@@ -786,14 +785,14 @@ class Views:
             'cta': 'Join in' if call else 'Register', 'calendar': cal, 'join': join, 'standfirst': t(e['standfirst']) or None,
             'registration': e['registration'], 'programme': e['programme'], 'recording': e['recording'], 'slides': e['slides'],
             'speakers': [self.person(p) for p in speakers],
-            'org': org and {'href': f"/activities/{org['slug']}/", 'name': t(org['name']), 'icon': self.icon(org),
-                            'sum': t(first_sentence(org['summary'])) or None, 'go': 'Find out how to join →' if org['joinLink'] else 'About this community →'},
+            'orgs': [{'href': f"/activities/{o['slug']}/", 'name': t(o['name']), 'icon': self.icon(o),
+                            'sum': t(first_sentence(o['summary'])) or None, 'go': 'Find out how to join →' if o['joinLink'] else 'About this community →'} for o in orgs],
             'tabs': self.tabs('events', e['slug'], e['display'], skip=('people',), heading='Related'),
             'also': [{'href': self.href('events', x['slug']), 'date': date_parts(x['start'])['long'], 'title': t(x['title']), 'type': t(x['type']) + (' · Online' if x['format'] == 'online' else '')} for x in also],
             'description': plain(e['standfirst']) or None,
             'jsonld': {
                 '@context': 'https://schema.org', '@type': 'Event', 'name': plain(e['title']),
-                'description': plain(e['standfirst']) or re.sub(r'\s+', ' ', all_text(e))[:300],
+                'description': plain(e['standfirst']),
                 'image': [e['image']] if e['image'] else None,
                 'startDate': iso(e['start'], e['startTime']), 'endDate': iso(end_d, e['endTime'] or e['startTime']),
                 'eventStatus': f"https://schema.org/{'EventCancelled' if cancelled else 'EventRescheduled' if e['status'] == 'rescheduled' else 'EventScheduled'}",

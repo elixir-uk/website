@@ -1,18 +1,20 @@
 ---
 title: "Showcase & feedback session: HDR Gateway, Safe People Registry & Cohort Discovery"
+standfirst: "A live showcase of three HDR UK technologies: the HDR Gateway, the Safe People Registry and Cohort Discovery."
 start: "2026-02-18 11:00"
 end: "2026-02-18 12:00"
 type: "Community Call"
+organisers: ["uk-human-data-community"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
+files:
+  recording: "https://youtu.be/nphNMU7hdVg"
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [116]
 timezone: Europe/London
-venue: "online"
-recording: "https://youtu.be/nphNMU7hdVg"
 image: "/assets/uploads/banner-secure-data-safe.webp"
 related:
   activities: ["uk-human-data-community"]

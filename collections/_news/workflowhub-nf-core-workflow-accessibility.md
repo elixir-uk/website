@@ -1,8 +1,8 @@
 ---
 title: "WorkflowHub and nf-core collaboration enhances workflow accessibility"
 date: 2024-06-27
-standfirst: "This development marks a major step forward in making high-quality, best-practice workflows more accessible to researchers and stakeholders in the scientific community."
-excerpt: ""
+standfirst: ""
+excerpt: "nf-core community workflows are now listed in WorkflowHub, so researchers can find high-quality, best-practice workflows more easily."
 categories: News
 image: "/assets/uploads/streamline-and-organize-the-process-enhance-effic-2024-02-14-11-09-52-utc-2.webp"
 related:

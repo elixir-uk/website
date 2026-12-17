@@ -1,8 +1,8 @@
 ---
 title: "ELIXIR-UK at the UKRI DRI Community Congress"
 date: 2023-03-10
-standfirst: "On March 6th and 7th, members of ELIXIR-UK (Carole Goble, University of Manchester, Nicola Soranzo, Earlham Institute and Gos Micklem, University of Cambridge) attended the UKRI Digital Research Infrastructure (DRI) Comm"
-excerpt: ""
+standfirst: ""
+excerpt: "Carole Goble, Nicola Soranzo and Gos Micklem represented ELIXIR-UK at the UKRI Digital Research Infrastructure Community Congress."
 categories: News
 image: "/assets/uploads/banner-conference-chairs.webp"
 related:

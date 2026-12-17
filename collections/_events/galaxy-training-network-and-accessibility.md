@@ -1,17 +1,20 @@
 ---
 title: "Galaxy Training Network and accessibility"
+standfirst: "Helena Rasche, of the Galaxy Training Network, shows Galaxy's latest features for more accessible training materials."
 start: "2023-06-12 14:00"
 end: "2023-06-12 15:00"
 type: "Community Call"
+organisers: ["uk-training-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  registration: "https://elixiruknode.org/activities/uk-training-club/"
+  cost: 0
+files:
+  recording: "https://youtu.be/drBPGeXfR6Y"
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
-registration: "https://elixiruknode.org/activities/uk-training-club/"
-recording: "https://youtu.be/drBPGeXfR6Y"
 image: "/assets/uploads/banner-school-learn-education.webp"
 related:
   activities: ["uk-training-club"]

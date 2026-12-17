@@ -3,16 +3,16 @@ title: "Co-creating a proposal for an ELIXIR Staff Exchange"
 start: "2025-11-24 14:00"
 end: "2025-11-24 15:00"
 type: "Community Call"
+organisers: ["uk-training-club"]
 online: true
 format: online
+taking_part:
+  cost: 0
 standfirst: "ELIXIR-UK Training Club will host a community session to co-create a proposal for an ELIXIR Europe staff exchange. Participants will identify key training priorities, shortlist top topics, and shape a UK-led proposal to support knowledge exchange between Nodes. Open to trainers, RSEs, data stewards and anyone involved in training delivery across the UK."
-cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [117]
 timezone: Europe/London
-venue: "online"
 image: "/assets/uploads/2025-elixir-uk-all-hands-15.webp"
 related:
   activities: ["uk-training-club"]

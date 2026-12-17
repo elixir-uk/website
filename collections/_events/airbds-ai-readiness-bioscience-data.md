@@ -2,13 +2,14 @@
 title: "AIRBDS: quantifying AI-readiness in bioscience data"
 start: "2026-06-02 11:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
+taking_part:
+  cost: 0
 standfirst: "Charlie Harrison (AIBIO-UK) introduces AIRBDS-core, a new metric for quantifying the AI-readiness of life sciences data – with an open invitation to feed in before publication."
-cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 end: "2026-06-02 12:00"
 timezone: Europe/London
 image: "/assets/uploads/banner_circuit-board-and-ai-micro-processor-artificial-i.webp"

@@ -1,8 +1,8 @@
 ---
 title: "A new research software skills course will be piloted"
 date: 2023-03-20
-standfirst: "The University of Manchester and the Software Sustainability Institute (SSI) are piloting a new course on intermediate research software skills for Earth, atmospheric and oceanic sciences at a workshop from 27 to 31 Marc"
-excerpt: ""
+standfirst: ""
+excerpt: "The University of Manchester and the Software Sustainability Institute pilot an intermediate research software course for Earth, atmospheric and oceanic sciences."
 categories: News
 image: "/assets/uploads/banner-code.webp"
 related:

@@ -1,17 +1,20 @@
 ---
 title: "FAIR-in-action Bridge: how to communicate and advocate FAIR (Contentathon #3)"
+standfirst: "Help draft the FAIR-in-action playbook on communicating FAIR and overcoming cultural barriers."
 start: "2026-07-01 10:00"
 type: "Hackathon"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  registration: "https://forms.clickup.com/20526645/f/kjdhn-17852/WRBL9B39JQEWP02HAP"
+  cost: 0
+files:
+  programme: "https://docs.google.com/document/d/1jiTMGtxPMU_JHEe_32_ty2drT72Ip4InP0TgEAuAlgo/edit?tab=t.8u9k94fr7rt6"
 currency: "GBP"
 status: scheduled
-country: "UK"
-programme: "https://docs.google.com/document/d/1jiTMGtxPMU_JHEe_32_ty2drT72Ip4InP0TgEAuAlgo/edit?tab=t.8u9k94fr7rt6"
 end: "2026-07-01 15:30"
 timezone: Europe/London
-registration: "https://forms.clickup.com/20526645/f/kjdhn-17852/WRBL9B39JQEWP02HAP"
 image: "/assets/uploads/illustration-isometrics-mechanisms-like-extending-hand-join.svg"
 related:
   activities: ["uk-rdm-club"]

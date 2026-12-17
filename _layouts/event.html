@@ -14,7 +14,7 @@ page_class: pg-event
       {% include crumbs.html section="Events" href="/events/" current=page.title dark=true %}
       <div class="ev-tags">
         <a class="pill" href="/events/type/{{ v.type_slug }}/">{{ v.type }}</a>
-        {%- if v.org %}<a class="pill" href="{{ v.org.href }}">{{ v.org.name }}</a>{% endif %}
+        {%- for o in v.orgs %}<a class="pill" href="{{ o.href }}">{{ o.name }}</a>{% endfor %}
         <span class="pill pill--format">{{ v.format_label }}</span>
         {%- if v.cancelled %}<span class="pill pill--cancel">Cancelled</span>{% endif %}
       </div>
@@ -31,9 +31,11 @@ page_class: pg-event
         <p>{{ v.cost }}</p>
       </div>
       <div class="ev-card__actions">
-        {%- if v.join %}
-        <p class="ev-card__join"><strong>How to take part:</strong> Community calls are for members of the {{ v.join.club }}. Joining is free, and you’ll get the link to this call and every other.</p>
-        <a class="btn" href="{{ v.join.href }}" rel="noopener">Join the {{ v.join.club }}</a>
+        {%- if v.join.size > 0 %}
+        <p class="ev-card__join"><strong>How to take part:</strong> Community calls are for members of the {% for j in v.join %}{% if forloop.first == false %}{% if forloop.last %} and the {% else %}, the {% endif %}{% endif %}{{ j.club }}{% endfor %}. Joining {% if v.join.size > 1 %}any of them {% endif %}is free, and you’ll get the link to this call and every other.</p>
+        {%- for j in v.join %}
+        <a class="btn" href="{{ j.href }}" rel="noopener">Join the {{ j.club }}</a>
+        {%- endfor %}
         {%- elsif v.past == false and v.cancelled == false and v.registration %}<a class="btn" href="{{ v.registration }}" rel="noopener">{{ v.cta }}</a>{% endif %}
         {%- if v.programme %}<a class="btn btn--line" href="{{ v.programme }}" rel="noopener">Programme</a>{% endif %}
         {%- if v.cancelled %}<p class="ev-card__note">This event has been cancelled.</p>{% endif %}
@@ -66,17 +68,17 @@ page_class: pg-event
       <ul class="ev-people">{% for p in v.speakers %}<li>{% include person-line.html p=p size=48 ring="var(--grey-light)" badge=nil %}</li>{% endfor %}</ul>
     </div>
     {%- endif %}
-    {%- if v.org %}
-    <a class="ev-org" href="{{ v.org.href }}">
+    {%- for o in v.orgs %}
+    <a class="ev-org" href="{{ o.href }}">
       <span class="eyebrow-sm">Organised by</span>
       <span class="ev-org__row">
-        {%- if v.org.icon.src %}<span class="avatar avatar--logo" style="width:64px; --ring:var(--grey-light); font-size:10px"><img src="{{ v.org.icon.src }}" alt="{{ v.org.name }} logo" loading="lazy" decoding="async"></span>{% endif %}
-        <strong>{{ v.org.name }}</strong>
+        {%- if o.icon.src %}<span class="avatar avatar--logo" style="width:64px; --ring:var(--grey-light); font-size:10px"><img src="{{ o.icon.src }}" alt="{{ o.name }} logo" loading="lazy" decoding="async"></span>{% endif %}
+        <strong>{{ o.name }}</strong>
       </span>
-      {%- if v.org.sum %}<span class="ev-org__sum">{{ v.org.sum }}</span>{% endif %}
-      <span class="ev-org__go">{{ v.org.go }}</span>
+      {%- if o.sum %}<span class="ev-org__sum">{{ o.sum }}</span>{% endif %}
+      <span class="ev-org__go">{{ o.go }}</span>
     </a>
-    {%- endif %}
+    {%- endfor %}
   </aside>
 </section>
 

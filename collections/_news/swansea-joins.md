@@ -1,8 +1,8 @@
 ---
 title: "ELIXIR UK announces its newest member: Swansea University"
 date: 2024-02-13
-standfirst: "ELIXIR-UK welcomes Swansea University as its newest member, strengthening collaborative efforts in biological data management. The UK Node proudly welcomes Swansea University into its network, further expanding its reach"
-excerpt: ""
+standfirst: ""
+excerpt: "Swansea University joins ELIXIR-UK, bringing the network to 27 UK research organisations."
 categories: News
 related:
   members: ["swansea-university"]

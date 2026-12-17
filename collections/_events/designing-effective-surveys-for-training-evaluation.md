@@ -1,17 +1,18 @@
 ---
 title: "Designing effective surveys for training evaluation"
+standfirst: "An interactive workshop to create a shared template for surveys that evaluate training."
 start: "2025-03-24 14:00"
 end: "2025-03-24 15:00"
 type: "Community Call"
+organisers: ["uk-training-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [116]
 timezone: Europe/London
-venue: "Online"
 image: "/assets/uploads/banner-training-online.webp"
 related:
   activities: ["uk-training-club"]

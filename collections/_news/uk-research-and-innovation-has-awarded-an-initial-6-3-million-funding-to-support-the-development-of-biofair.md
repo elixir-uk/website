@@ -1,8 +1,8 @@
 ---
 title: "UK Research and Innovation has awarded an initial £6.3 million funding to support the development of BioFAIR"
 date: 2022-06-29
-standfirst: "The concept of BioFAIR was developed by ELIXIR-UK ; what started as a pilot study proposal in 2020 led to us working with Technopolis Group to carry out a full Feasibility Study in 2021, and in turn to a successful joint"
-excerpt: ""
+standfirst: ""
+excerpt: "BioFAIR, a data infrastructure for the biological and biomedical sciences developed by ELIXIR-UK, receives its first £6.3 million."
 categories: News
 image: "/assets/uploads/banner-abstract-futuristic-lines.webp"
 ---

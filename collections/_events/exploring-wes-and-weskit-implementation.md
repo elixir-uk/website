@@ -1,18 +1,21 @@
 ---
 title: "Exploring WES and WESkit implementation"
+standfirst: "Sven Twardziok, of the Berlin Institute of Health at Charité, talks about WES and the WESkit implementation."
 start: "2024-10-07 11:00"
 type: "Community Call"
+organisers: ["uk-human-data-community"]
 online: true
 format: online
-cost: 0
+taking_part:
+  registration: "https://elixiruknode.org/activities/uk-human-data-community/"
+  cost: 0
+files:
+  recording: "https://youtu.be/zdjM90-LZ-Y"
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [99, 107]
 end: "2024-10-07 12:00"
 timezone: Europe/London
-registration: "https://elixiruknode.org/activities/uk-human-data-community/"
-recording: "https://youtu.be/zdjM90-LZ-Y"
 image: "/assets/uploads/banner-connecting-dots-neural-networks.webp"
 related:
   activities: ["uk-human-data-community"]

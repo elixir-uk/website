@@ -1,17 +1,20 @@
 ---
 title: "Make like a Snake! A learning path for reproducible and shareable analysis"
+standfirst: "A learning path for Snakemake, to make the analysis of large datasets scalable and repeatable."
 start: "2025-02-24 14:00"
 end: "2025-02-24 15:00"
 type: "Community Call"
+organisers: ["uk-training-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
+files:
+  recording: "https://youtu.be/voEeTgAoJ1c"
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [108]
 timezone: Europe/London
-recording: "https://youtu.be/voEeTgAoJ1c"
 image: "/assets/uploads/banner-photo-snake.webp"
 related:
   activities: ["uk-training-club"]

@@ -1,18 +1,22 @@
 ---
 title: "2023 ELIXIR-UK All Hands"
+standfirst: "The annual meeting of ELIXIR-UK's members, to network and find out how to get involved in ELIXIR."
 start: "2023-11-07 09:00"
 type: "Conference"
 online: false
 format: in-person
-cost: 0
+place:
+  country: "UK"
+taking_part:
+  registration: "https://na.eventscloud.com/ereg/newreg.php?eventid=759164"
+  cost: 0
+files:
+  programme: "https://www.earlham.ac.uk/events/elixir-uk-all-hands-2023"
 currency: "GBP"
 status: scheduled
-country: "UK"
-programme: "https://www.earlham.ac.uk/events/elixir-uk-all-hands-2023"
 speakers: [18]
 end: "2023-11-08 17:00"
 timezone: Europe/London
-registration: "https://na.eventscloud.com/ereg/newreg.php?eventid=759164"
 image: "/assets/uploads/all-hands-2023-group.webp"
 related:
   members: ["earlham-institute"]

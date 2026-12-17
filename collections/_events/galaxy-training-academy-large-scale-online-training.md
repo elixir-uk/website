@@ -3,16 +3,16 @@ title: "From large-scale training to BYOD – extending Galaxy training in pract
 start: "2026-03-23 14:00"
 end: "2026-03-23 15:00"
 type: "Community Call"
+organisers: ["uk-training-club"]
 online: true
 format: online
+taking_part:
+  cost: 0
 standfirst: "Explore how Galaxy training scales from global online events to hands-on BYOD approaches, supporting researchers from tutorials to analysing their own data."
-cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [68]
 timezone: Europe/London
-venue: "Online"
 image: "/assets/uploads/banner-education-training.webp"
 related:
   activities: ["uk-training-club"]

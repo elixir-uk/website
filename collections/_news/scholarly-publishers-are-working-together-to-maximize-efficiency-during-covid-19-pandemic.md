@@ -1,8 +1,8 @@
 ---
 title: "Scholarly publishers are working together to maximise efficiency during COVID-19 pandemic"
 date: 2020-04-28
-standfirst: "Scholarly publishers are working together to maximize the efficiency of peer review, ensuring that key work related to COVID-19 is reviewed and published as quickly and openly as possible. The group of publishers and sch"
-excerpt: ""
+standfirst: ""
+excerpt: "Publishers and scholarly organisations, FAIRsharing among them, work together to review and publish COVID-19 research quickly and openly."
 categories: News
 image: "/assets/uploads/banner-covid-centre.webp"
 ---

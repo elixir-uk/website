@@ -2,7 +2,7 @@
 title: "Maria Traka brings UK leadership to ELIXIR Food & Nutrition Community"
 date: 2025-04-15
 standfirst: "Maria Traka’s appointment strengthens UK efforts in FAIR data, interoperability, and nutrition science."
-excerpt: ""
+excerpt: "Dr Maria Traka becomes co-lead of the ELIXIR Food & Nutrition Community, alongside colleagues from the Netherlands and Switzerland."
 categories: News
 image: "/assets/uploads/photo-maria-traka-lab.jpg"
 related:

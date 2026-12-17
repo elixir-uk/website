@@ -1,8 +1,8 @@
 ---
 title: "Manchester hosts two ELIXIR annual meetings on Interoperability and Tools"
 date: 2024-12-18
-standfirst: "They highlighted the value of showcasing success stories, improving outreach, and engaging communities to ensure the adoption of resources and approaches."
-excerpt: ""
+standfirst: ""
+excerpt: "The ELIXIR Interoperability and Tools Platforms met in Manchester to align their work on FAIR life science resources."
 categories: News
 image: "/assets/uploads/photo-2024-all-hands-uk.jpg"
 related:

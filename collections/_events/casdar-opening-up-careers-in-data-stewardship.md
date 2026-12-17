@@ -1,18 +1,20 @@
 ---
 title: "CaSDaR – Opening up careers in data stewardship"
+standfirst: "An introduction to the Careers and Skills for Data-driven Research Network, and what it means for data stewardship careers in the UK."
 start: "2025-09-02 11:00"
 end: "2025-09-02 12:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
+files:
+  recording: "https://youtu.be/3zNECDf2eEI"
+  slides: "https://doi.org/10.5281/zenodo.17036361"
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
-venue: "Online"
-recording: "https://youtu.be/3zNECDf2eEI"
-slides: "https://doi.org/10.5281/zenodo.17036361"
 image: "/assets/uploads/banner-generic-group-people-minority.jpg"
 related:
   activities: ["uk-rdm-club"]

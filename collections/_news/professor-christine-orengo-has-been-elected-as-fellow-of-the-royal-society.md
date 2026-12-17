@@ -1,8 +1,8 @@
 ---
 title: "Professor Christine Orengo has been elected as Fellow of the Royal Society"
 date: 2019-04-25
-standfirst: "ELIXIR-UK is proud to announce that Professor Christine Orengo, who has been a member of ELIXIR-UK since its foundation, has been elected as a Fellow of the Royal Society. Professor Orengo, from University College London"
-excerpt: ""
+standfirst: ""
+excerpt: "Christine Orengo of University College London, a member of ELIXIR-UK since its foundation, is elected a Fellow of the Royal Society."
 categories: News
 image: "/assets/uploads/banner-gold-award-winner.webp"
 related:

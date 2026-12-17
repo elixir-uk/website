@@ -3,16 +3,18 @@ title: "Formative assessment with MCQs and community updates"
 start: "2025-09-29 14:00"
 end: "2025-09-29 15:00"
 type: "Community Call"
+organisers: ["uk-training-club"]
 online: true
 format: online
+taking_part:
+  cost: 0
+files:
+  recording: "https://youtu.be/QcC-h6mYGJY"
 standfirst: "This ELIXIR-UK Training Club call will focus on formative assessment and the use of multiple-choice questions (MCQs) in digital training materials. We’ll also cover community updates, including All Hands meeting preparation, onboarding new trainers and future training events."
-cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [70]
 timezone: Europe/London
-recording: "https://youtu.be/QcC-h6mYGJY"
 image: "/assets/uploads/banner_male-hand-choosing-one-of-three-options.webp"
 related:
   activities: ["uk-training-club"]

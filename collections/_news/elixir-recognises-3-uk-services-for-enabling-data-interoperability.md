@@ -1,8 +1,8 @@
 ---
 title: "ELIXIR recognises 3 UK services for enabling data interoperability"
 date: 2023-12-14
-standfirst: "ELIXIR announces the addition of three ELIXIR-UK services as Recommended Interoperability Resources (RIR) : FAIR Cookbook, Jalview and RDMkit . Out of the seven selected RIRs this year, three of them are ELIXIR-UK servic"
-excerpt: ""
+standfirst: ""
+excerpt: "FAIR Cookbook, Jalview and RDMkit are named ELIXIR Recommended Interoperability Resources – three of this year's seven."
 categories: News
 related:
   services: ["fair-cookbook", "jalview", "rdmkit"]

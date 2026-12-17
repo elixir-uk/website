@@ -196,35 +196,35 @@ blocks:
 
     Created by ELIXIR-UK Fellows as part of the ELIXIR-UK DaSH project, these short videos reflect real-world experience and provide practical guidance on writing and reviewing DMPs. They are a direct ELIXIR-UK output.
 
-    <iframe allowfullscreen="" class="video" data-autoplay="false" data-controls="false" data-lightbox="false" data-loop="false" data-modestbranding="false" data-mute="false" data-overlay="false" data-playsinline="false" data-provider="youtube" data-src="https://youtu.be/IVdA1617zuI" data-suggested="false" frameborder="0"></iframe>
+    <figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/IVdA1617zuI" title="[User Guide](https://guide.ds-wizard.org/en/latest/)******[Training videos](https://ds-wizard.org/video-tutorials)********[Discord community](https://discord.com/invite/MW3H9tdMcT)******RDMbites" loading="lazy" allowfullscreen></iframe></figure>
 
     **Things to consider when writing a DMP**
 
-    <iframe allowfullscreen="" class="video" data-autoplay="false" data-controls="false" data-lightbox="false" data-loop="false" data-modestbranding="false" data-mute="false" data-overlay="false" data-playsinline="false" data-provider="youtube" data-src="https://youtu.be/XDUPYxP1Cxw" data-suggested="false" frameborder="0"></iframe>
+    <figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/XDUPYxP1Cxw" title="Things to consider when writing a DMP" loading="lazy" allowfullscreen></iframe></figure>
 
     **Description of the Data**
 
-    <iframe allowfullscreen="" class="video" data-autoplay="false" data-controls="false" data-lightbox="false" data-loop="false" data-modestbranding="false" data-mute="false" data-overlay="false" data-playsinline="false" data-provider="youtube" data-src="https://youtu.be/pJve1YxsZF0" data-suggested="false" frameborder="0"></iframe>
+    <figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/pJve1YxsZF0" title="Description of the Data" loading="lazy" allowfullscreen></iframe></figure>
 
     **Data collection / generation**
 
-    <iframe allowfullscreen="" class="video" data-autoplay="false" data-controls="false" data-lightbox="false" data-loop="false" data-modestbranding="false" data-mute="false" data-overlay="false" data-playsinline="false" data-provider="youtube" data-src="https://youtu.be/M8VfcyGufUc" data-suggested="false" frameborder="0"></iframe>
+    <figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/M8VfcyGufUc" title="Data collection / generation" loading="lazy" allowfullscreen></iframe></figure>
 
     **Data management, documentation, and curation**
 
-    <iframe allowfullscreen="" class="video" data-autoplay="false" data-controls="false" data-lightbox="false" data-loop="false" data-modestbranding="false" data-mute="false" data-overlay="false" data-playsinline="false" data-provider="youtube" data-src="https://youtu.be/rtBnAXWoJyU" data-suggested="false" frameborder="0"></iframe>
+    <figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/rtBnAXWoJyU" title="Data management, documentation, and curation" loading="lazy" allowfullscreen></iframe></figure>
 
     **Data sharing and access**
 
-    <iframe allowfullscreen="" class="video" data-autoplay="false" data-controls="false" data-lightbox="false" data-loop="false" data-modestbranding="false" data-mute="false" data-overlay="false" data-playsinline="false" data-provider="youtube" data-src="https://youtu.be/_STLZy6nkac" data-suggested="false" frameborder="0"></iframe>
+    <figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/_STLZy6nkac" title="Data sharing and access" loading="lazy" allowfullscreen></iframe></figure>
 
     **Data security**
 
-    <iframe allowfullscreen="" class="video" data-autoplay="false" data-controls="false" data-lightbox="false" data-loop="false" data-modestbranding="false" data-mute="false" data-overlay="false" data-playsinline="false" data-provider="youtube" data-src="https://youtu.be/DTjf2J3kMK0" data-suggested="false" frameborder="0"></iframe>
+    <figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/DTjf2J3kMK0" title="Data security" loading="lazy" allowfullscreen></iframe></figure>
 
     **Other sections**
 
-    <iframe allowfullscreen="" class="video" data-autoplay="false" data-controls="false" data-lightbox="false" data-loop="false" data-modestbranding="false" data-mute="false" data-overlay="false" data-playsinline="false" data-provider="youtube" data-src="https://youtu.be/rqJbVk01pcQ" data-suggested="false" frameborder="0"></iframe>
+    <figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/rqJbVk01pcQ" title="Other sections" loading="lazy" allowfullscreen></iframe></figure>
 
     **Responsibilities and policies**
 

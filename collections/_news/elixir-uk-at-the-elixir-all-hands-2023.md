@@ -1,8 +1,8 @@
 ---
 title: "ELIXIR-UK at the ELIXIR All Hands 2023 in Dublin"
 date: 2023-06-12
-standfirst: "5-8 June 2023 saw almost 30 delegates from ELIXIR-UK head to Dublin for ELIXIR’s annual All Hands meeting (with more joining sessions remotely). Three of those were Fellows from our ELIXIR-UK DaSH Fellowship , and we wer"
-excerpt: ""
+standfirst: ""
+excerpt: "Almost 30 delegates from ELIXIR-UK travelled to Dublin for the ELIXIR All Hands, presenting posters and co-leading workshops and symposia."
 categories: News
 image: "/assets/uploads/elieixr-all-hands-dublin-2023.webp"
 related:

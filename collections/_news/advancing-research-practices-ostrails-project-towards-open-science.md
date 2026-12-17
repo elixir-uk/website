@@ -1,8 +1,8 @@
 ---
 title: "Advancing research practices: OSTrails project towards open science"
 date: 2024-04-03
-standfirst: "The Oxford e-Research Centre's Data Readiness Group, an essential member of the ELIXIR-UK Node, is driving significant progress in open science and FAIR (Findable, Accessible, Interoperable and Reusable) data as it takes"
-excerpt: ""
+standfirst: ""
+excerpt: "The Oxford e-Research Centre's Data Readiness Group takes on a key role in OSTrails, an EU project on data management plans, open science and FAIR data."
 categories: News
 image: "/assets/uploads/banner-tracks-trails.webp"
 related:

@@ -3,16 +3,17 @@ title: "Open and sustainable AI – models and datasets as key assets"
 start: "2026-03-03 11:00"
 end: "2026-03-03 12:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
+taking_part:
+  cost: 0
+files:
+  recording: "https://youtu.be/fbaVZJxKq9U"
 standfirst: "A practical introduction to Open and Sustainable AI – community guidelines for reusable and sustainable AI assets."
-cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
-venue: "online"
-recording: "https://youtu.be/fbaVZJxKq9U"
 image: "/assets/uploads/banner_circuit-board-and-ai-micro-processor-artificial-i.webp"
 related:
   activities: ["uk-rdm-club"]

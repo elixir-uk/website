@@ -1,17 +1,20 @@
 ---
 title: " GA4GH Task Execution Service (TES) standard within TREs"
+standfirst: "Alexander Kanitz leads a discussion on using the GA4GH Task Execution Service standard within Trusted Research Environments."
 start: "2024-04-11 14:00"
 end: "2024-04-11 14:00"
 type: "Community Call"
+organisers: ["uk-human-data-community"]
 online: true
 format: online
-cost: 0
+taking_part:
+  registration: "https://elixiruknode.org/activities/uk-human-data-community/"
+  cost: 0
+files:
+  slides: "https://docs.google.com/presentation/d/1krB16B4p0ARK140Wr9vbYB0ipqvheMoveYetZbfObrc/edit?usp=sharing"
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
-registration: "https://elixiruknode.org/activities/uk-human-data-community/"
-slides: "https://docs.google.com/presentation/d/1krB16B4p0ARK140Wr9vbYB0ipqvheMoveYetZbfObrc/edit?usp=sharing"
 image: "/assets/uploads/data-center-with-multiple-rows-of-fully-operationa-2023-11-27-05-01-58-utc.webp"
 related:
   activities: ["uk-human-data-community"]

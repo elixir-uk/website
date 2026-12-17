@@ -2,10 +2,12 @@
 title: "Lessons learnt from delivering training for Isambard-AI"
 start: "2026-10-28 14:00"
 type: "Community Call"
+organisers: ["uk-training-club"]
 online: true
 format: online
+taking_part:
+  cost: 0
 standfirst: "This workshop explores the practical challenges and successes of delivering AI and supercomputing training at scale, sharing insights on workshop planning, managing diverse audiences, overcoming technical barriers, and expanding training provision to new user communities."
-cost: 0
 currency: "GBP"
 status: scheduled
 end: "2026-10-28 15:00"

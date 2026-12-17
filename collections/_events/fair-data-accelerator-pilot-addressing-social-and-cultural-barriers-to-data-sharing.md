@@ -1,17 +1,19 @@
 ---
 title: "FAIR Data Accelerator Pilot: addressing social and cultural barriers to data sharing "
+standfirst: "A discussion of the FAIR Data Accelerator Pilot and the social and cultural barriers to sharing data."
 start: "2024-12-03 11:00"
 end: "2024-12-03 12:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
+files:
+  recording: "https://youtu.be/aakc1EpylEs"
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
-venue: "online"
-recording: "https://youtu.be/aakc1EpylEs"
 image: "/assets/uploads/banner-connections-2.webp"
 related:
   activities: ["uk-rdm-club"]

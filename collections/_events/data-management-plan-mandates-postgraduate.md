@@ -1,17 +1,19 @@
 ---
 title: "Data management plan mandates for postgraduate researchers in UK HEIs"
+standfirst: "How UK universities encourage postgraduate researchers to plan their data management, with findings from a recent survey."
 start: "2025-06-03 11:00"
 end: "2025-06-03 12:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
+files:
+  recording: "https://youtu.be/RT_1AmEQg3o"
 currency: "GBP"
 status: rescheduled
-country: "UK"
 timezone: Europe/London
-venue: "Online"
-recording: "https://youtu.be/RT_1AmEQg3o"
 image: "/assets/uploads/banner-tech-data-abstract.jpg"
 related:
   activities: ["uk-rdm-club"]

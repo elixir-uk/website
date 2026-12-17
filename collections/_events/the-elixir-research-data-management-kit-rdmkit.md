@@ -1,17 +1,18 @@
 ---
 title: "The ELIXIR Research Data Management Kit (RDMkit)"
+standfirst: "An introduction to RDMkit, which guides life scientists through managing their data in line with the FAIR principles."
 start: "2024-01-09 11:00"
 end: "2024-01-09 12:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [75]
 timezone: Europe/London
-venue: "Online"
 image: "/assets/uploads/data-center-with-multiple-rows-of-fully-operationa-2023-11-27-05-01-58-utc.webp"
 related:
   activities: ["uk-rdm-club"]

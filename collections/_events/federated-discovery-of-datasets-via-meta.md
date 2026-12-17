@@ -1,17 +1,18 @@
 ---
 title: "Federated discovery of datasets via meta"
+standfirst: "Prof Anthony Brookes, of the University of Leicester, presents ways to discover datasets across organisations."
 start: "2024-04-09 11:00"
 end: "2024-04-09 12:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [15]
 timezone: Europe/London
-venue: "Online"
 image: "/assets/uploads/banner-abstract-big-bang.webp"
 related:
   activities: ["uk-rdm-club"]

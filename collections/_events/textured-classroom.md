@@ -3,16 +3,16 @@ title: "Textured classroom: Introducing friction to promote learning"
 start: "2026-04-27 14:00"
 end: "2026-04-27 15:00"
 type: "Community Call"
+organisers: ["uk-training-club"]
 online: true
 format: online
+taking_part:
+  cost: 0
 standfirst: "Exploring friction in learning – when obstacles promote deeper understanding – through presentation and discussion with Matthew Gemmell."
-cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [70]
 timezone: Europe/London
-venue: "Online"
 image: "/assets/uploads/banner_abstract-the-old-grunge-wall-for-background.webp"
 related:
   activities: ["uk-training-club"]

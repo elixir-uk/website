@@ -1,16 +1,17 @@
 ---
 title: "Human Data Community – 2026 priorities, partnerships and funding"
+standfirst: "Help plan the year ahead for the UK Human Data Community: priorities, partnerships and funding."
 start: "2026-01-21 11:30"
 end: "2026-01-21 12:30"
 type: "Community Call"
+organisers: ["uk-human-data-community"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
-venue: "Online"
 image: "/assets/uploads/banner-connections-multiple.webp"
 related:
   activities: ["uk-human-data-community"]

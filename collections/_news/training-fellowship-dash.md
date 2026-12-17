@@ -1,8 +1,8 @@
 ---
 title: "ELIXIR-UK launches new FAIR Data Stewardship Training Fellowship – apply now"
 date: 2022-04-13
-standfirst: "As part of our new UKRI-funded project in FAIR Data Stewardship Training, ELIXIR-UK has launched a new Fellowship programme which aims to improve FAIR data management in the Life Sciences practiced by UK researchers and"
-excerpt: ""
+standfirst: ""
+excerpt: "A new UKRI-funded Fellowship programme aims to improve FAIR data management among UK researchers and their support staff."
 categories: News
 image: "/assets/uploads/banner-circle-hands-united.webp"
 related:
