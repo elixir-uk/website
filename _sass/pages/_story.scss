@@ -26,3 +26,17 @@
     .a-in { position: static; }
   }
 }
+
+// Reading progress: a thin orange line under the header, led by the logo's chain of four growing circles.
+// page-story.js sets --read (0 to 1) and places it under the sticky header. Decorative: hidden from screen readers.
+:where(.pg-story) {
+  .a-progress { position: fixed; left: 0; right: 0; top: var(--under-header, 0); z-index: 40; height: 0; pointer-events: none; }
+  .a-progress__bar { position: absolute; left: 0; top: 0; height: 2px; width: calc(var(--read, 0) * 100%); background: var(--orange); }
+  .a-progress__bar i { position: absolute; top: 50%; border-radius: 50%; background: var(--orange); transform: translate(50%, -50%); }
+  .a-progress__bar i:nth-child(1) { right: 34px; width: 4px; height: 4px; }
+  .a-progress__bar i:nth-child(2) { right: 24px; width: 6px; height: 6px; }
+  .a-progress__bar i:nth-child(3) { right: 12px; width: 8px; height: 8px; }
+  .a-progress__bar i:nth-child(4) { right: 0; width: 12px; height: 12px; }
+  .a-progress:not(.is-on) { opacity: 0; }
+  .a-progress { transition: opacity 0.3s var(--ease); }
+}

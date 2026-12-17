@@ -16,4 +16,11 @@
   .orbit__item:focus-visible, .orbit__item:hover { outline-color: var(--orange); }
   .orbit:hover .orbit__ring, .orbit:hover .orbit__item, .orbit:focus-within .orbit__ring, .orbit:focus-within .orbit__item { animation-play-state: paused; }
   @keyframes spin { to { transform: rotate(360deg); } }
-  @media (prefers-reduced-motion: reduce) { .orbit__ring, .orbit__item { animation: none; } }
+  /* Scrolling turns the rings a little further, each its own way, and they settle when scrolling stops (page-home.js sets --sr in degrees).
+     The rotate property adds to the spin animation's transform; the logos turn back by the same amount so they stay upright. */
+  .orbit__ring { transition: rotate 0.9s var(--ease); }
+  .orbit__ring[style*='normal'] { rotate: calc(var(--sr, 0) * 1deg); }
+  .orbit__ring[style*='reverse'] { rotate: calc(var(--sr, 0) * -1deg); }
+  .orbit__ring[style*='normal'] .orbit__item { rotate: calc(var(--sr, 0) * -1deg); transition: rotate 0.9s var(--ease); }
+  .orbit__ring[style*='reverse'] .orbit__item { rotate: calc(var(--sr, 0) * 1deg); transition: rotate 0.9s var(--ease); }
+  @media (prefers-reduced-motion: reduce) { .orbit__ring, .orbit__item { animation: none; rotate: none; transition: none; } }

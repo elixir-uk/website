@@ -1,0 +1,56 @@
+// Page: Explore the network – applies only on this page (page-network.js draws the graph)
+:where(.pg-network) {
+  .net__bar { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--s5); margin-bottom: var(--s5); }
+  .net__find { display: grid; gap: var(--s2); flex: 1 1 320px; max-width: 30rem; }
+  .net__find label { font-weight: 700; color: var(--navy); }
+  .net__find input { min-height: 48px; padding: 0 var(--s4); font: inherit; font-size: 1rem; border: 1px solid #cbd6de; border-radius: 999px; background: var(--white); color: var(--navy); }
+  .net__find input:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+
+  // Show or hide each kind
+  .net__kinds { display: flex; flex-wrap: wrap; gap: var(--s2); }
+  .net__chip { display: inline-flex; align-items: center; gap: var(--s2); min-height: 40px; padding: 0 var(--s4) 0 var(--s3); border: 1px solid var(--border); border-radius: 999px; background: var(--white); font: inherit; font-size: var(--fs-sm); color: var(--navy); cursor: pointer; }
+  .net__chip[aria-pressed='false'] { color: var(--muted); background: var(--grey-light); text-decoration: line-through; }
+  .net__chip[aria-pressed='false'] .net__swatch { opacity: 0.3; }
+  .net__swatch { width: 12px; height: 12px; border-radius: 50%; flex: none; }
+  .net__n { color: var(--muted); font-size: var(--fs-xs); }
+
+  .net__stage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 360px); gap: clamp(24px, 3vw, 48px); align-items: start; }
+  .net__art { position: relative; border-radius: 36px 10px; background: var(--grey-light); overflow: hidden; }
+  .net__svg { display: block; width: 100%; aspect-ratio: 1; cursor: grab; touch-action: none; user-select: none; }
+  .net__svg:active { cursor: grabbing; }
+
+  .net__zoom { position: absolute; right: var(--s4); bottom: var(--s4); display: flex; gap: var(--s1); }
+  .net__zoom button { min-width: 40px; min-height: 40px; padding: 0 var(--s3); border: 1px solid #cbd6de; border-radius: 999px; background: var(--white); font: inherit; font-size: var(--fs-sm); font-weight: 700; color: var(--navy); cursor: pointer; }
+  .net__zoom button:hover { border-color: var(--navy); }
+
+  // The drawing: rings, lines, nodes, labels. When a node is chosen or hovered, everything else fades.
+  .net__rings circle { fill: none; stroke: #d5dee5; stroke-width: 1; stroke-dasharray: 2 6; vector-effect: non-scaling-stroke; }
+  .net__lines line { stroke: #9fb3c2; stroke-opacity: 0.35; stroke-width: 0.8; vector-effect: non-scaling-stroke; transition: stroke-opacity 0.3s var(--ease); }
+  .net__node { stroke: var(--white); stroke-width: 1.5; vector-effect: non-scaling-stroke; cursor: pointer; transition: opacity 0.3s var(--ease); }
+  .net__node:hover, .net__node.is-me { stroke: var(--orange); stroke-width: 3; }
+  .net__label { display: none; font-family: var(--font); font-size: calc(13px / var(--k, 1)); font-weight: 700; fill: var(--navy); text-anchor: middle; pointer-events: none;
+                paint-order: stroke; stroke: var(--grey-light); stroke-width: calc(4px / var(--k, 1)); stroke-linejoin: round; }
+  .net__label.is-big, .is-close .net__label, .net__label.is-on { display: block; }
+  .is-focused .net__node:not(.is-on) { opacity: 0.12; }
+  .is-focused .net__lines line { stroke-opacity: 0.06; }
+  .is-focused .net__lines line.is-on { stroke: var(--orange); stroke-opacity: 0.9; stroke-width: 1.4; }
+  .is-focused .net__label:not(.is-on) { display: none; }
+  @each $k in area, activities, services, members, projects, collaborations {
+    .hide-#{$k} .k-#{$k} { display: none !important; }
+  }
+
+  .net__side { max-height: 760px; overflow: auto; padding: var(--s5); border-radius: 36px 10px; background: var(--grey-light); }
+  .net__kind { margin: 0; font-size: var(--fs-sm); font-weight: 700; color: var(--orange-text); }
+  .net__name { margin: var(--s1) 0 var(--s3); font-size: var(--fs-h3); }
+  .net__side h3 { margin: var(--s5) 0 var(--s2); font-size: 1rem; }
+  .net__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; font-size: var(--fs-sm); }
+  .net__list .linkish { padding: 2px 0; text-align: left; }
+  .net__data { margin: var(--s5) 0 0; font-size: var(--fs-sm); color: var(--muted); }
+  @media (max-width: 960px) { .net__stage { grid-template-columns: minmax(0, 1fr); } .net__side { max-height: none; } }
+  @media (prefers-reduced-motion: reduce) { .net__lines line, .net__node { transition: none; } }
+}
+:where(.pg-network) {
+  // Clusters: a faint divider between slices, fainter still while a node is chosen
+  .net__groups line { stroke: #b8c7d3; stroke-width: 1; stroke-dasharray: 3 5; vector-effect: non-scaling-stroke; }
+  .is-focused .net__groups { opacity: 0.25; }
+}

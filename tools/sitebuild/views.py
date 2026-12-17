@@ -49,6 +49,70 @@ def fmt_where(e):
     return e['locality'] or 'In person'
 
 
+FORMAT_LABEL = {'online': 'Online', 'in-person': 'In person', 'hybrid': 'Hybrid'}
+SPELLED = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine']
+
+
+def fact(k, v):
+    return {'k': k, 'v': v}
+
+
+def and_more(names):
+    """'UK RDM Club', 'UK RDM Club and UK Training Club', 'UK RDM Club and two others'."""
+    if len(names) <= 2:
+        return ' and '.join(names)
+    n = len(names) - 1
+    return f"{names[0]} and {SPELLED[n] if n < 10 else n} others"
+
+
+def louvain(adj):
+    """Groups of records that link to each other far more than to everything else (the Louvain method: move each node to the
+    neighbouring group that most improves modularity, merge each group into one node, repeat). Deterministic: nodes are visited
+    in sorted order. adj: {node: set of linked nodes}. Returns {node: group number}."""
+    level = {n: {m: 1.0 for m in adj[n] if m != n} for n in sorted(adj)}
+    members = {n: [n] for n in level}
+    while True:
+        two_m = sum(sum(w.values()) for w in level.values()) or 1.0
+        deg = {n: sum(w.values()) for n, w in level.items()}
+        group = {n: n for n in level}
+        tot = dict(deg)
+        moved = True
+        while moved:
+            moved = False
+            for n in level:
+                old = group[n]
+                tot[old] -= deg[n]
+                links_to = {}
+                for m, w in level[n].items():
+                    if m != n:                                   # a merged group's own links are a loop: not a link to another group
+                        links_to[group[m]] = links_to.get(group[m], 0.0) + w
+                best, gain = old, links_to.get(old, 0.0) - tot[old] * deg[n] / two_m
+                for g, w in sorted(links_to.items(), key=lambda x: str(x[0])):
+                    gg = w - tot[g] * deg[n] / two_m
+                    if gg > gain + 1e-12:
+                        best, gain = g, gg
+                group[n] = best
+                tot[best] += deg[n]
+                if best != old:
+                    moved = True
+        if len(set(group.values())) == len(level):
+            break
+        merged = {}
+        for n, g in group.items():
+            for m, w in level[n].items():                       # links inside a group are kept, as a loop on the merged node
+                h = group[m]
+                merged.setdefault(g, {}).setdefault(h, 0.0)
+                merged[g][h] += w
+            merged.setdefault(g, {})
+        members = {g: [x for n in level if group[n] == g for x in members[n]] for g in set(group.values())}
+        level = {g: merged[g] for g in sorted(merged, key=str)}
+    out = {}
+    for i, g in enumerate(sorted(members, key=lambda g: (-len(members[g]), str(g)))):
+        for n in members[g]:
+            out[n] = i
+    return out
+
+
 def all_text(item):
     """The text of a story, event or page, including text inside its blocks."""
     parts = [item['body']] + [b['body'] for b in item.get('blocks', [])] + [it['body'] for b in item.get('blocks', []) for it in b['items']]
@@ -373,6 +437,7 @@ class Views:
         ev = lambda e: {'href': self.href('events', e['slug']), 'date': date_span(e['start'], e['end'])['short'], 'title': t(e['title']),
                         'meta': fmt_where(e) + (f" · {event_time(e['start'], e['startTime'], '', e.get('timezone'))}" if e['startTime'] else ''), 'recording': bool(e['recording'])}
         return {
+            'network': f"/network/#activities/{r['slug']}",
             'name': t(r['name']), 'stop': needs_stop(r['name']), 'club': club, 'fellowship': fellowship,
             'kind_label': {'Club': 'ELIXIR-UK Club', 'Community': 'ELIXIR Europe', 'Focus Group': 'ELIXIR Europe', 'Platform': 'ELIXIR Europe', 'Fellowship': 'ELIXIR-UK Fellowship'}[kind],
             'leading': 'Leading' in r['tags'],
@@ -428,6 +493,7 @@ class Views:
         city = (LOCATIONS.get(r['slug']) or {}).get('city')
         crew_view = lambda p: {**self.person(p)}
         return {
+            'network': f"/network/#members/{r['slug']}",
             'name': t(r['name']), 'stop': needs_stop(r['name']), 'slug': r['slug'],
             'logo': self.img.get(r['logo'], 'logo'), 'initials': initials(r['name']),
             'city': city, 'since': year(r['start']) or None, 'summary': t(r['summary']) or None, 'website': r['website'] or None,
@@ -482,6 +548,7 @@ class Views:
         if not r['body'] and lead == t(r['summary']):
             lead = None     # with no longer text, the excerpt is already the About section: don't print it twice
         return {
+            'network': None if kind in ('area', 'collaborations') else f"/network/#{kind}/{r['slug']}",
             'kind': kind, 'singular': SINGULAR[kind], 'plural': PLURAL[kind],
             'name': t(r['name']), 'stop': needs_stop(r['name']),
             'status': status['title'].replace(' services', '') if status else None,
@@ -627,7 +694,11 @@ class Views:
         for n in rest:
             cats[n['category']] = cats.get(n['category'], 0) + 1
         row = lambda n: {'href': self.href('news', n['slug']), 'image': self.img.get(n['image'], 'photo'), 'category': t(n['category']), 'cat': slugify(n['category']),
-                         'date': date_parts(n['date'])['long'], 'title': t(n['title']), 'sum': t(n['excerpt'])}
+                         'date': date_parts(n['date'])['long'], 'title': t(n['title']), 'sum': t(n['excerpt']),
+                         # Photo card: no format label or date disc; the facts row under the text
+                         'external': False, 'format': None, 'format_slug': None, 'disc': None,
+                         'facts': [fact('Date', date_parts(n['date'])['short']), fact('Category', t(n['category'])),
+                                   fact('Reading', f"{max(1, round(len(all_text(n).split()) / 220))} min")]}
         return {
             'feature': first and row(first),
             'cats': [{'name': c, 'slug': slugify(c), 'n': n} for c, n in sorted(cats.items(), key=lambda x: -x[1])] if len({n['category'] for n in items}) > 1 else [],
@@ -715,6 +786,7 @@ class Views:
                 mems[x] = mems.get(x, 0) + 1
             if not years or years[-1]['year'] != e['start'].year:
                 years.append({'year': e['start'].year, 'items': []})
+            # Past events stay compact: date circle, type, title, where and what was recorded. Upcoming ones get photo cards.
             years[-1]['items'].append({'href': self.href('events', e['slug']), 'day': date_span(e['start'], e['end'])['day'], 'month': date_span(e['start'], e['end'])['month'], 'title': t(e['title']),
                                        'type': t(e['type']), 'type_slug': slugify(e['type']), 'where': fmt_where(e), 'recording': bool(e['recording']), 'slides': bool(e['slides']),
                                        # for the filters on the page
@@ -731,17 +803,116 @@ class Views:
             'filter_mems': [{'slug': x, 'name': name('members', x)} for x in sorted(mems, key=lambda x: name('members', x).lower())],
         }
 
+    def event_card(self, e):
+        """An event as a photo card: date disc, online / hybrid / in person on the photo, then a row of facts.
+        One day shows its time; several days show the dates only."""
+        span = date_span(e['start'], e['end'])
+        if e['end'] and e['end'] != e['start']:
+            when = fact('Dates', span['short'])
+        elif e['startTime']:
+            when = fact('Time', event_time(e['start'], e['startTime'], e['endTime'], e.get('timezone')))
+        else:
+            when = fact('Date', span['short'])
+        orgs = [plain(self.rec['activities'][s]['name']) for s in e['organisers'] if s in self.rec['activities']]
+        if e['format'] == 'online':
+            who = fact('Organiser', t(and_more(orgs))) if orgs else None
+        else:
+            who = fact('Venue', t(e['venue'] or e['locality'])) if (e['venue'] or e['locality']) else None
+        return {'href': self.href('events', e['slug']), 'external': False, 'image': self.img.get(e['image'], 'photo'),
+                'format': FORMAT_LABEL[e['format']], 'format_slug': e['format'],
+                'disc': {'day': span['day'], 'month': f"{span['month']} {span['year']}", 'range': '–' in span['day']},
+                'title': t(e['title']), 'sum': t(e['standfirst']) or None,
+                'facts': [x for x in (when, fact('Type', t(e['type'])), who) if x]}
+
+    def ext_card(self, x):
+        """Another organisation's event we advertise: no photo of our own, linked straight to the organiser."""
+        span = date_span(x['start'], x['end'])
+        multi = x['end'] and x['end'] != x['start']
+        return {'href': x['url'] or None, 'external': True, 'image': None, 'format': None, 'format_slug': None,
+                'disc': {'day': span['day'], 'month': f"{span['month']} {span['year']}", 'range': '–' in span['day']},
+                'title': t(x['title']), 'sum': None,
+                'facts': [y for y in (fact('Dates' if multi else 'Date', span['short']),
+                                      fact('Hosted by', t(x['host'])) if x['host'] else fact('From', 'The community'),
+                                      fact('Where', t(x['where'])) if x['where'] else None) if y]}
+
+    # ------------------------------------------------------------------ the network (Explore the network page)
+    # Rings, inside out: organisations (members, collaborators); communities, services and thematic areas; projects.
+    WORDS = {'members': ('member', 'members'), 'collaborations': ('collaborator', 'collaborators'), 'activities': ('community', 'communities'),
+             'services': ('service', 'services'), 'area': ('thematic area', 'thematic areas'), 'projects': ('project', 'projects')}
+    # Thematic areas and collaborators are left out until their links are complete: add 'area' to the second ring
+    # or 'collaborations' to the first to bring them back
+    RINGS = [(('members',), 'Member organisations'),
+             (('activities', 'services'), 'Communities and services'),
+             (('projects',), 'Projects')]
+
+    def node(self, kind, slug):
+        """One record as a disc in an orbit: name, address and a small picture (icon or logo), or its first letter."""
+        c = self.card(kind, slug)
+        if not c:
+            return None
+        img = c['image']['small']['src'] if c['image'] else None
+        return {'id': f'{kind}/{slug}', 'kind': kind, 'name': c['title'], 'href': c['href'], 'img': img, 'letter': c['initials'] or plain(c['title'])[:1],
+                'logo': kind in ('members', 'collaborations', 'services', 'projects')}
+
+    def network(self):
+        """Everything for the Explore the network page: every public record and who links to whom. Read by assets/js/page-network.js,
+        so addresses carry the base path (the build adds it to links in pages, not inside data)."""
+        kinds = [kd for kinds, _ in self.RINGS for kd in kinds]
+        nodes, links = {}, {}
+        for kd in kinds:
+            for slug in self.rec[kd]:
+                n = self.node(kd, slug)
+                if n:
+                    nodes[n['id']] = {**n, 'href': BASEURL + n['href'], 'img': (BASEURL + n['img']) if n['img'] and n['img'].startswith('/') else n['img']}
+        for nid in nodes:
+            kd, slug = nid.split('/', 1)
+            links[nid] = [f'{k}/{s}' for k, ss in self.g.links(kd, slug).items() for s in ss if f'{k}/{s}' in nodes]
+        start = max(nodes, key=lambda i: len(links[i]))
+        # Clusters for the layout: each takes a slice of the circle. Records with no links, and clusters too small to read
+        # as one, share a last slice. The slices are not named: a cluster is a pattern in the links, not a group anyone runs.
+        found = louvain({nid: set(links[nid]) for nid in nodes})
+        sizes = {}
+        for nid, g in found.items():
+            if links[nid]:
+                sizes[g] = sizes.get(g, 0) + 1
+        big = [g for g, n in sorted(sizes.items(), key=lambda x: -x[1]) if n >= 5]
+        groups = []
+        for g in big:
+            groups.append({'id': len(groups), 'size': sizes[g]})
+        rest = len(groups)
+        index = {g: i for i, g in enumerate(big)}
+        for nid in nodes:
+            nodes[nid]['group'] = index.get(found[nid], rest) if links[nid] else rest
+        leftover = sum(1 for n in nodes.values() if n['group'] == rest)
+        if leftover:
+            groups.append({'id': rest, 'size': leftover})
+        return {'nodes': nodes, 'links': links, 'start': start, 'groups': groups,
+                'rings': [{'kinds': list(kinds), 'label': label} for kinds, label in self.RINGS],
+                'kinds': {kd: {'one': self.WORDS[kd][0], 'many': self.WORDS[kd][1]} for kd in kinds},
+                'count_nodes': len(nodes), 'count_links': sum(len(v) for v in links.values()) // 2, 'download': '/assets/elixir-uk-graph.jsonld',
+                'description': 'Every member, community, service and project of ELIXIR-UK, and how they connect.', 'jsonld': None}
+
+    def knowledge_graph(self, net):
+        """The network as linked data (JSON-LD, schema.org types), published as /assets/elixir-uk-graph.jsonld and linked from
+        Explore the network. Each record is identified by its address on elixiruknode.org; dct:relation joins linked records."""
+        root = 'https://elixiruknode.org'
+        types = {'members': 'Organization', 'collaborations': 'Organization', 'activities': 'Organization', 'services': 'SoftwareApplication',
+                 'projects': 'ResearchProject', 'area': 'DefinedTerm'}
+        roles = {'members': 'ELIXIR-UK member organisation', 'collaborations': 'ELIXIR-UK collaborator', 'activities': 'Community of practice',
+                 'services': 'ELIXIR-UK endorsed service', 'projects': 'Project', 'area': 'Thematic area'}
+        uri = lambda nid: root + net['nodes'][nid]['href'][len(BASEURL):]
+        graph = [{'@id': uri(nid), '@type': types[n['kind']], 'name': plain(n['name']), 'url': uri(nid), 'additionalType': roles[n['kind']],
+                  'relation': sorted(uri(x) for x in net['links'][nid])} for nid, n in net['nodes'].items()]
+        return {'@context': {'@vocab': 'https://schema.org/', 'dct': 'http://purl.org/dc/terms/', 'relation': {'@id': 'dct:relation', '@type': '@id'}},
+                '@id': f'{root}/network/', 'name': 'ELIXIR-UK knowledge graph',
+                'description': 'Members, communities, services, projects, collaborators and thematic areas of ELIXIR-UK, the UK Node of ELIXIR, and how they link.',
+                'dateModified': TODAY.isoformat(), '@graph': graph}
+
     def upcoming_with_external(self, up, external):
         # Our upcoming events and other organisations' events we advertise, in one list by date.
         # External ones link straight to the organiser and say who hosts them.
-        ours = [{'href': self.href('events', e['slug']), 'external': False, 'start': e['start'],
-                 'month': date_span(e['start'], e['end'])['month'], 'day': date_span(e['start'], e['end'])['day'], 'weekday': date_span(e['start'], e['end'])['weekday'],
-                 'type': t(e['type']), 'title': t(e['title']),
-                 'where': fmt_where(e) + (f" · {event_time(e['start'], e['startTime'], '', e.get('timezone'))}" if e['startTime'] else '')} for e in up]
-        theirs = [{'href': x['url'] or None, 'external': True, 'start': x['start'],
-                   'month': date_span(x['start'], x['end'])['month'], 'day': date_span(x['start'], x['end'])['day'], 'weekday': date_span(x['start'], x['end'])['weekday'],
-                   'type': t(f"Hosted by {x['host']}" if x['host'] else 'From the community'), 'title': t(x['title']), 'where': t(x['where'])}
-                  for x in external if (x['end'] or x['start']) >= TODAY]
+        ours = [{**self.event_card(e), 'start': e['start']} for e in up]
+        theirs = [{**self.ext_card(x), 'start': x['start']} for x in external if (x['end'] or x['start']) >= TODAY]
         rows = sorted(ours + theirs, key=lambda r: r['start'])
         for r in rows:
             r.pop('start')

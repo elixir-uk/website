@@ -1,0 +1,25 @@
+{%- comment -%}
+  Photo card for stories and events: photo under the sliding blue overlay, then title, summary and a row of facts.
+  Events add a round date disc over the photo and say on the photo whether they are online, hybrid or in person.
+  c: a card from views.py (news_list rows, event_card, ext_card). Every key is always present.
+{%- endcomment -%}
+{%- assign _pc = include.c -%}
+{%- if _pc.href %}{% assign _pc_tag = "a" %}{% else %}{% assign _pc_tag = "div" %}{% endif -%}
+<{{ _pc_tag }} class="pcard{% if _pc.external %} pcard--ext{% endif %}"{% if _pc.href %} href="{{ _pc.href }}"{% if _pc.external %} rel="noopener"{% endif %}{% endif %}>
+  <span class="pcard__top">
+    <span class="pcard__media tile">{% if _pc.image %}{% include img.html img=_pc.image size="small" alt="" cls="ph-img" loading="lazy" %}{% else %}<span class="pcard__ph" aria-hidden="true"></span>{% endif %}<span class="ph-slide"></span></span>
+    {%- if _pc.format %}
+    <span class="pcard__format pcard__format--{{ _pc.format_slug }}">{% if _pc.format_slug == "in-person" %}<svg viewBox="0 0 10 12" aria-hidden="true"><path d="M5 11.3S9.3 7.4 9.3 4.6a4.3 4.3 0 0 0-8.6 0C.7 7.4 5 11.3 5 11.3Z" /></svg>{% else %}<svg viewBox="0 0 14 12" aria-hidden="true"><rect x="1" y="1" width="12" height="8" rx="1.5" /><path d="M4.5 11h5" /></svg>{% endif %}{{ _pc.format }}</span>
+    {%- endif %}
+    {%- if _pc.disc %}
+    <span class="pcard__disc"><b{% if _pc.disc.range %} class="is-range"{% endif %}>{{ _pc.disc.day }}</b><span>{{ _pc.disc.month }}</span></span>
+    {%- endif %}
+  </span>
+  <span class="pcard__body{% if _pc.disc %} pcard__body--disc{% endif %}">
+    <span class="pcard__title">{{ _pc.title }}{% if _pc.external and _pc.href %} <span class="pcard__ext" aria-label="(opens the organiser's website)">↗</span>{% endif %}</span>
+    {%- if _pc.sum %}<span class="pcard__sum">{{ _pc.sum }}</span>{% endif %}
+    <dl class="pcard__facts">
+      {%- for _pc_f in _pc.facts %}<div><dt>{{ _pc_f.k }}</dt><dd>{{ _pc_f.v }}</dd></div>{% endfor %}
+    </dl>
+  </span>
+</{{ _pc_tag }}>
