@@ -15,14 +15,14 @@ if (raw && svg && side) {
   // Each kind: its ring (share of the radius) and its colour, from the site's palette – told apart by lightness as well as hue
   const KIND = {
     area: { ring: 0.0, fill: "#b8520a" },
-    activities: { ring: 0.26, fill: "#f47d21" },
+    activities: { ring: 0.24, fill: "#f47d21" },
     services: { ring: 0.42, fill: "#047eaa" },
-    members: { ring: 0.58, fill: "#023452" },
+    members: { ring: 0.6, fill: "#023452" },
     projects: { ring: 0.8, fill: "#9fbcd0" },
     collaborations: { ring: 0.95, fill: "#5d6d79" },
   };
   const ORDER = ["area", "activities", "services", "members", "projects", "collaborations"];
-  const R = 460;                       // radius of the outer ring in drawing units (the drawing is 1000 × 1000)
+  const R = 460;                       // radius of the outer ring in drawing units (the drawing is 1160 × 1160, room for cluster names)
   const text = (html) => new DOMParser().parseFromString(html, "text/html").body.textContent;
   const el = (tag, attrs = {}, kids = []) => {
     const e = document.createElement(tag);
@@ -50,14 +50,29 @@ if (raw && svg && side) {
   nodes.forEach((n) => { n.r = Math.min(18, 3.5 + Math.sqrt(n.deg) * 1.7); });
 
   // ---------------------------------------------------------------- layout
-  // Start each node on its ring at an angle spread by kind, so the simulation has little to undo
+  // Clusters (found at build time, views.louvain) each take a slice of the circle, sized to how many records they hold,
+  // with a small gap between slices. Within its slice a record sits on the ring for its kind.
   const perKind = {};
   nodes.forEach((n) => { (perKind[n.kind] ||= []).push(n); });
-  Object.entries(perKind).forEach(([k, list]) => list.forEach((n, j) => {
-    const a = (j / list.length) * Math.PI * 2 + ORDER.indexOf(k);
-    const rr = KIND[k].ring * R + (j % 3) * 6;
-    n.x = Math.cos(a) * rr; n.y = Math.sin(a) * rr; n.vx = 0; n.vy = 0;
+  const GAP = 0.05;
+  const total = data.groups.reduce((a, g) => a + g.size, 0);
+  let at = -Math.PI / 2;
+  const slices = data.groups.map((g) => {
+    const width = (g.size / total) * (Math.PI * 2 - GAP * data.groups.length);
+    const sl = { ...g, a0: at, a1: at + width, mid: at + width / 2 };
+    at += width + GAP;
+    return sl;
+  });
+  nodes.forEach((n) => { n.sl = slices[n.group] || slices.at(-1); });
+  slices.forEach((sl) => ORDER.forEach((k) => {
+    const list = nodes.filter((n) => n.sl === sl && n.kind === k);
+    list.forEach((n, j) => {
+      const a = sl.a0 + ((j + 0.5) / list.length) * (sl.a1 - sl.a0);
+      const rr = KIND[k].ring * R + ((j % 3) - 1) * 10;
+      n.x = Math.cos(a) * rr; n.y = Math.sin(a) * rr; n.vx = 0; n.vy = 0;
+    });
   }));
+  const wrap = (a) => Math.atan2(Math.sin(a), Math.cos(a));
   let alpha = 1;
   const tick = () => {
     for (let i = 0; i < nodes.length; i++) {                 // everything pushes everything else away, nearby things most
@@ -65,9 +80,9 @@ if (raw && svg && side) {
       for (let j = i + 1; j < nodes.length; j++) {
         const b = nodes[j];
         let dx = b.x - a.x, dy = b.y - a.y, d2 = dx * dx + dy * dy || 0.01;
-        if (d2 > 14400) continue;
+        if (d2 > 6400) continue;
         const min = a.r + b.r + 4;
-        const f = (d2 < min * min ? 2.5 : 1) * 140 * alpha / d2;
+        const f = (d2 < min * min ? 6 : 1) * 45 * alpha / d2;
         a.vx -= dx * f; a.vy -= dy * f; b.vx += dx * f; b.vy += dy * f;
       }
     }
@@ -76,10 +91,14 @@ if (raw && svg && side) {
       const f = ((d - 50) / d) * 0.004 * alpha;
       a.vx += dx * f; a.vy += dy * f; b.vx -= dx * f; b.vy -= dy * f;
     });
-    nodes.forEach((n) => {                                    // and every node is drawn back to its own ring
+    nodes.forEach((n) => {                                    // every node is drawn back to its own ring, inside its own slice
       const d = Math.hypot(n.x, n.y) || 1, target = KIND[n.kind].ring * R;
       const f = ((target - d) / d) * 0.35 * alpha;
       n.vx += n.x * f; n.vy += n.y * f;
+      const half = (n.sl.a1 - n.sl.a0) / 2, off = wrap(Math.atan2(n.y, n.x) - n.sl.mid);
+      const out = Math.abs(off) > half ? off - Math.sign(off) * half : 0;
+      const turn = -(out * 1.2 + off * 0.04) * alpha;            // firmly back if outside the slice, gently towards its middle
+      n.vx += -n.y * turn; n.vy += n.x * turn;
       n.vx *= 0.6; n.vy *= 0.6;
       n.x += n.vx; n.y += n.vy;
     });
@@ -87,10 +106,25 @@ if (raw && svg && side) {
   };
 
   // ---------------------------------------------------------------- drawing
-  svg.setAttribute("viewBox", "-500 -500 1000 1000");
+  svg.setAttribute("viewBox", "-580 -580 1160 1160");
   const view = sv("g", { class: "net__view" });
   const ringsG = sv("g", { class: "net__rings", "aria-hidden": "true" });
-  [0.26, 0.42, 0.58, 0.8, 0.95].forEach((f) => ringsG.append(sv("circle", { cx: 0, cy: 0, r: f * R })));
+  [0.24, 0.42, 0.6, 0.8].forEach((f) => ringsG.append(sv("circle", { cx: 0, cy: 0, r: f * R })));
+  const groupsG = sv("g", { class: "net__groups", "aria-hidden": "true" });
+  slices.forEach((sl) => {
+    const a = sl.a0 - GAP / 2;
+    groupsG.append(sv("line", { x1: Math.cos(a) * 0.14 * R, y1: Math.sin(a) * 0.14 * R, x2: Math.cos(a) * 0.9 * R, y2: Math.sin(a) * 0.9 * R }));
+    const lx = Math.cos(sl.mid) * 1.0 * R, ly = Math.sin(sl.mid) * 1.0 * R;
+    const name = sv("text", { x: lx.toFixed(1), y: ly.toFixed(1), "text-anchor": "middle" });
+    const words = text(sl.label).split(" ");                     // two lines: "Around" (or the first word) above the name
+    [words[0], words.slice(1).join(" ")].forEach((line, i) => {
+      const ts = sv("tspan", { x: lx.toFixed(1), dy: i ? "1.2em" : "-0.4em" });
+      ts.textContent = line;
+      name.append(ts);
+    });
+    groupsG.append(name);
+  });
+  ringsG.append(groupsG);
   const linesG = sv("g", { class: "net__lines", "aria-hidden": "true" });
   const nodesG = sv("g", { class: "net__nodes" });
   const labelsG = sv("g", { class: "net__labels", "aria-hidden": "true" });
@@ -128,7 +162,7 @@ if (raw && svg && side) {
   };
   const toUnits = (ev) => {                                   // a pointer position in drawing units
     const b = svg.getBoundingClientRect();
-    return { x: ((ev.clientX - b.left) / b.width) * 1000 - 500, y: ((ev.clientY - b.top) / b.height) * 1000 - 500 };
+    return { x: ((ev.clientX - b.left) / b.width) * 1160 - 580, y: ((ev.clientY - b.top) / b.height) * 1160 - 580 };
   };
   const zoomAt = (p, f) => {
     const k = Math.min(6, Math.max(0.8, zoom.k * f));

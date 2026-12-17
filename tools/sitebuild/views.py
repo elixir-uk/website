@@ -65,6 +65,54 @@ def and_more(names):
     return f"{names[0]} and {SPELLED[n] if n < 10 else n} others"
 
 
+def louvain(adj):
+    """Groups of records that link to each other far more than to everything else (the Louvain method: move each node to the
+    neighbouring group that most improves modularity, merge each group into one node, repeat). Deterministic: nodes are visited
+    in sorted order. adj: {node: set of linked nodes}. Returns {node: group number}."""
+    level = {n: {m: 1.0 for m in adj[n] if m != n} for n in sorted(adj)}
+    members = {n: [n] for n in level}
+    while True:
+        two_m = sum(sum(w.values()) for w in level.values()) or 1.0
+        deg = {n: sum(w.values()) for n, w in level.items()}
+        group = {n: n for n in level}
+        tot = dict(deg)
+        moved = True
+        while moved:
+            moved = False
+            for n in level:
+                old = group[n]
+                tot[old] -= deg[n]
+                links_to = {}
+                for m, w in level[n].items():
+                    if m != n:                                   # a merged group's own links are a loop: not a link to another group
+                        links_to[group[m]] = links_to.get(group[m], 0.0) + w
+                best, gain = old, links_to.get(old, 0.0) - tot[old] * deg[n] / two_m
+                for g, w in sorted(links_to.items(), key=lambda x: str(x[0])):
+                    gg = w - tot[g] * deg[n] / two_m
+                    if gg > gain + 1e-12:
+                        best, gain = g, gg
+                group[n] = best
+                tot[best] += deg[n]
+                if best != old:
+                    moved = True
+        if len(set(group.values())) == len(level):
+            break
+        merged = {}
+        for n, g in group.items():
+            for m, w in level[n].items():                       # links inside a group are kept, as a loop on the merged node
+                h = group[m]
+                merged.setdefault(g, {}).setdefault(h, 0.0)
+                merged[g][h] += w
+            merged.setdefault(g, {})
+        members = {g: [x for n in level if group[n] == g for x in members[n]] for g in set(group.values())}
+        level = {g: merged[g] for g in sorted(merged, key=str)}
+    out = {}
+    for i, g in enumerate(sorted(members, key=lambda g: (-len(members[g]), str(g)))):
+        for n in members[g]:
+            out[n] = i
+    return out
+
+
 def all_text(item):
     """The text of a story, event or page, including text inside its blocks."""
     parts = [item['body']] + [b['body'] for b in item.get('blocks', [])] + [it['body'] for b in item.get('blocks', []) for it in b['items']]
@@ -817,7 +865,27 @@ class Views:
             kd, slug = nid.split('/', 1)
             links[nid] = [f'{k}/{s}' for k, ss in self.g.links(kd, slug).items() for s in ss if f'{k}/{s}' in nodes]
         start = max(nodes, key=lambda i: len(links[i]))
-        return {'nodes': nodes, 'links': links, 'start': start,
+        # Clusters for the layout: each takes a slice of the circle, named after its best-linked community.
+        # Records with no links, and clusters too small to read as one, share a last slice.
+        found = louvain({nid: set(links[nid]) for nid in nodes})
+        sizes = {}
+        for nid, g in found.items():
+            if links[nid]:
+                sizes[g] = sizes.get(g, 0) + 1
+        big = [g for g, n in sorted(sizes.items(), key=lambda x: -x[1]) if n >= 5]
+        groups = []
+        for g in big:
+            inside = [nid for nid in nodes if found[nid] == g and links[nid]]
+            heads = sorted([nid for nid in inside if nodes[nid]['kind'] == 'activities'] or inside, key=lambda nid: -len(links[nid]))
+            groups.append({'id': len(groups), 'label': t(f"Around {plain(nodes[heads[0]]['name'])}"), 'size': len(inside)})
+        rest = len(groups)
+        index = {g: i for i, g in enumerate(big)}
+        for nid in nodes:
+            nodes[nid]['group'] = index.get(found[nid], rest) if links[nid] else rest
+        leftover = sum(1 for n in nodes.values() if n['group'] == rest)
+        if leftover:
+            groups.append({'id': rest, 'label': 'Loosely linked', 'size': leftover})
+        return {'nodes': nodes, 'links': links, 'start': start, 'groups': groups,
                 'rings': [{'kinds': list(kinds), 'label': label} for kinds, label in self.RINGS],
                 'kinds': {kd: {'one': self.WORDS[kd][0], 'many': self.WORDS[kd][1]} for kd in kinds},
                 'count_nodes': len(nodes), 'count_links': sum(len(v) for v in links.values()) // 2, 'download': '/assets/elixir-uk-graph.jsonld',
