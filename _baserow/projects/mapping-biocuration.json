@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2020-05-31",
-  "excerpt": "",
+  "excerpt": "Maps who does biocuration across ELIXIR, which databases they work on and what training they need.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -39,7 +39,7 @@
   "slug": "mapping-biocuration",
   "start": "2018-12-01",
   "status": "",
-  "summary": "",
+  "summary": "Maps who does biocuration across ELIXIR, which databases they work on and what training they need.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/mapping-biocuration"
 }

@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2021-12-31",
-  "excerpt": "",
+  "excerpt": "Maintains TeSS, ELIXIR's portal for finding training events and materials.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -36,7 +36,7 @@
   "slug": "training-technical-infrastructure-tess",
   "start": "2019-06-01",
   "status": "",
-  "summary": "",
+  "summary": "Maintains TeSS, ELIXIR's portal for finding training events and materials.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/tess"
 }

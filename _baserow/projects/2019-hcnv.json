@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2021-05-31",
-  "excerpt": "",
+  "excerpt": "Develops reliable pipelines, reference datasets and shared formats for detecting human copy number variation.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -36,7 +36,7 @@
   "slug": "2019-hcnv",
   "start": "2019-06-01",
   "status": "",
-  "summary": "",
+  "summary": "Develops reliable pipelines, reference datasets and shared formats for detecting human copy number variation.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/2019-hcnv"
 }

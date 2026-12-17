@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2023-12-31",
-  "excerpt": "",
+  "excerpt": "Maintains the ELIXIR Training Toolkit and encourages Nodes to use it to develop, deliver and evaluate training.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -33,7 +33,7 @@
   "slug": "2022-trp1",
   "start": "2022-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Maintains the ELIXIR Training Toolkit and encourages Nodes to use it to develop, deliver and evaluate training.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/2022-trp1"
 }

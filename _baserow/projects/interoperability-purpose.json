@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2021-12-31",
-  "excerpt": "",
+  "excerpt": "Shows how ELIXIR's interoperability resources support FAIR data in practice, through use cases and work with Nodes.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -33,7 +33,7 @@
   "slug": "interoperability-purpose",
   "start": "2019-06-01",
   "status": "",
-  "summary": "",
+  "summary": "Shows how ELIXIR's interoperability resources support FAIR data in practice, through use cases and work with Nodes.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/interoperability-purpose"
 }

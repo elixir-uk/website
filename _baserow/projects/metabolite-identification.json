@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2021-05-31",
-  "excerpt": "",
+  "excerpt": "Works on software and data resources for identifying metabolites in large metabolomics datasets.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "metabolite-identification",
   "start": "2019-06-01",
   "status": "",
-  "summary": "",
+  "summary": "Works on software and data resources for identifying metabolites in large metabolomics datasets.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/metabolite-identification"
 }

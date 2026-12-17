@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2023-12-31",
-  "excerpt": "",
+  "excerpt": "Develops TeSS, ELIXIR's training portal, into a production-quality service with developers from several Nodes.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -40,7 +40,7 @@
   "slug": "2022-tess",
   "start": "2022-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Develops TeSS, ELIXIR's training portal, into a production-quality service with developers from several Nodes.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/2022-tess"
 }

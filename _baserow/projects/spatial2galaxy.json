@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2026-12-31",
-  "excerpt": "",
+  "excerpt": "Develops a FAIR, reproducible way to analyse spatial transcriptomics data in Galaxy.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -31,7 +31,7 @@
   "slug": "spatial2galaxy",
   "start": "2024-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Develops a FAIR, reproducible way to analyse spatial transcriptomics data in Galaxy.",
   "tags": [],
   "website": "https://elixir-europe.org/how-we-work/scientific-programme/science/cmr/spatial2"
 }

@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2024-12-31",
-  "excerpt": "",
+  "excerpt": "Identifies what keeps systems biology models, data and tools from working together, with use cases and training.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -34,7 +34,7 @@
   "slug": "systems-biology-for-elixir-sybel",
   "start": "2023-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Identifies what keeps systems biology models, data and tools from working together, with use cases and training.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/2023-sybel"
 }

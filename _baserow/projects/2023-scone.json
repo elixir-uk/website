@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2024-12-31",
-  "excerpt": "",
+  "excerpt": "Supports single-cell omics research with more trainers, benchmarking datasets and work on shared data standards.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "2023-scone",
   "start": "2023-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Supports single-cell omics research with more trainers, benchmarking datasets and work on shared data standards.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/2023-SCONE"
 }

@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2025-12-31",
-  "excerpt": "",
+  "excerpt": "Connects the toxicology community with ELIXIR's services, to make toxicology data FAIR and open.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -47,7 +47,7 @@
   "slug": "integrating-the-toxicology-community-into-elixir",
   "start": "2024-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Connects the toxicology community with ELIXIR's services, to make toxicology data FAIR and open.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/integrating-toxicology-community"
 }

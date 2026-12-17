@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2023-05-31",
-  "excerpt": "",
+  "excerpt": "Builds reference datasets and workflows to benchmark tools that detect human copy number variation.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -39,7 +39,7 @@
   "slug": "reference-hcnv-datasets",
   "start": "2021-06-01",
   "status": "",
-  "summary": "",
+  "summary": "Builds reference datasets and workflows to benchmark tools that detect human copy number variation.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/reference-hcnv-datasets"
 }

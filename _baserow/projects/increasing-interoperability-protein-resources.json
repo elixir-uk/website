@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2019-11-30",
-  "excerpt": "",
+  "excerpt": "Connects CATH, SWISS-MODEL, InterPro and PDBe, so that more protein sequences can be linked to 3D models.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -39,7 +39,7 @@
   "slug": "increasing-interoperability-protein-resources",
   "start": "2018-06-01",
   "status": "",
-  "summary": "",
+  "summary": "Connects CATH, SWISS-MODEL, InterPro and PDBe, so that more protein sequences can be linked to 3D models.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/increasing-interoperability-protein-resources"
 }

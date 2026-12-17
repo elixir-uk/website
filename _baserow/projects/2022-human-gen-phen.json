@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2023-12-31",
-  "excerpt": "",
+  "excerpt": "Extends text mining tools to find links between genes and traits in full scientific papers, for databases such as GWAS Central.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -40,7 +40,7 @@
   "slug": "2022-human-gen-phen",
   "start": "2022-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Extends text mining tools to find links between genes and traits in full scientific papers, for databases such as GWAS Central.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/2022-human-gen-phen"
 }

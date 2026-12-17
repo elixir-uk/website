@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2021-05-31",
-  "excerpt": "",
+  "excerpt": "Sets standards for fluxomics data, tools and training, and makes the analysis workflow ready for the cloud.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -40,7 +40,7 @@
   "slug": "fluxomics-workflows",
   "start": "2019-06-01",
   "status": "",
-  "summary": "",
+  "summary": "Sets standards for fluxomics data, tools and training, and makes the analysis workflow ready for the cloud.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/fluxomics-workflows"
 }

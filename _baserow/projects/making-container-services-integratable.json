@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2023-05-31",
-  "excerpt": "",
+  "excerpt": "Connects ELIXIR's container services so that more of the community can adopt them and sustain them.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -34,7 +34,7 @@
   "slug": "making-container-services-integratable",
   "start": "2021-06-01",
   "status": "",
-  "summary": "",
+  "summary": "Connects ELIXIR's container services so that more of the community can adopt them and sustain them.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/making-container-services-integratable"
 }

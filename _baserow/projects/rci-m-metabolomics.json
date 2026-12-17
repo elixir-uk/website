@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2026-12-31",
-  "excerpt": "",
+  "excerpt": "Connects international standards with ELIXIR resources, so that metabolomics data is easier to compare and reuse.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "rci-m-metabolomics",
   "start": "2024-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Connects international standards with ELIXIR resources, so that metabolomics data is easier to compare and reuse.",
   "tags": [],
   "website": "https://elixir-europe.org/how-we-work/scientific-programme/science/cmr/metabolomics"
 }

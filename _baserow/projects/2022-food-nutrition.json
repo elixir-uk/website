@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2023-12-31",
-  "excerpt": "",
+  "excerpt": "Integrates gut microbiome, metabolomics and diet data from nutrition studies, as a first example for the Food and Nutrition Community.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -36,7 +36,7 @@
   "slug": "2022-food-nutrition",
   "start": "2022-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Integrates gut microbiome, metabolomics and diet data from nutrition studies, as a first example for the Food and Nutrition Community.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/2022-food-nutrition"
 }

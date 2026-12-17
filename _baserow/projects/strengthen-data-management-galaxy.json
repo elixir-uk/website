@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2023-05-31",
-  "excerpt": "",
+  "excerpt": "Improves how Galaxy manages data, so that analyses can be exported with a record of how they were done.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -38,7 +38,7 @@
   "slug": "strengthen-data-management-galaxy",
   "start": "2021-06-01",
   "status": "",
-  "summary": "",
+  "summary": "Improves how Galaxy manages data, so that analyses can be exported with a record of how they were done.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/strengthen-data-management-galaxy"
 }

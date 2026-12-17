@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2023-12-31",
-  "excerpt": "",
+  "excerpt": "Maintains and extends BioContainers, so that scientific software is easier to install and results are easier to reproduce.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -33,7 +33,7 @@
   "slug": "2022-etp1",
   "start": "2022-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Maintains and extends BioContainers, so that scientific software is easier to install and results are easier to reproduce.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/2022-etp1"
 }

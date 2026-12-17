@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2026-12-31",
-  "excerpt": "",
+  "excerpt": "Builds an open portal for submitting and accessing sensitive human data held in different countries.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "fhdportal-federated-human-data",
   "start": "2025-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Builds an open portal for submitting and accessing sensitive human data held in different countries.",
   "tags": [],
   "website": "https://elixir-europe.org/how-we-work/scientific-programme/science/hdtr/fhd"
 }

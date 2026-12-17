@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2017-01-31",
-  "excerpt": "",
+  "excerpt": "Helps life scientists define, find and compare the metrics used to evaluate tools, data and activities.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -33,7 +33,7 @@
   "slug": "metrics-discovery",
   "start": "2015-07-01",
   "status": "",
-  "summary": "",
+  "summary": "Helps life scientists define, find and compare the metrics used to evaluate tools, data and activities.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/metrics-discovery"
 }

@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2023-12-31",
-  "excerpt": "",
+  "excerpt": "Connects the registries and services of the ELIXIR Tools Platform, so that information on software tools is in one place.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -36,7 +36,7 @@
   "slug": "tools-platform-ecosystem",
   "start": "2021-06-01",
   "status": "",
-  "summary": "",
+  "summary": "Connects the registries and services of the ELIXIR Tools Platform, so that information on software tools is in one place.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/tools-platform-ecosystem"
 }

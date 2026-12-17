@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2019-12-31",
-  "excerpt": "",
+  "excerpt": "Helps researchers practise good data management, with data stewardship training and a portal.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -31,7 +31,7 @@
   "slug": "data-stewardship-training-portal",
   "start": "2018-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Helps researchers practise good data management, with data stewardship training and a portal.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/towards-data-stewardship"
 }

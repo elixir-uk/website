@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2026-12-31",
-  "excerpt": "",
+  "excerpt": "Develops an AI service that explains complex systems biology models in clear text, backed by the literature.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -30,7 +30,7 @@
   "slug": "tellme-systems-biology-narratives",
   "start": "2026-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Develops an AI service that explains complex systems biology models in clear text, backed by the literature.",
   "tags": [],
   "website": "https://elixir-europe.org/how-we-work/scientific-programme/science/cmr/tellme"
 }

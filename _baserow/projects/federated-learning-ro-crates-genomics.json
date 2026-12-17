@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2026-12-31",
-  "excerpt": "",
+  "excerpt": "Uses federated learning to analyse human genomic data without centralising it, and RO-Crate to track where results come from.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -31,7 +31,7 @@
   "slug": "federated-learning-ro-crates-genomics",
   "start": "2025-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Uses federated learning to analyse human genomic data without centralising it, and RO-Crate to track where results come from.",
   "tags": [],
   "website": "https://elixir-europe.org/how-we-work/scientific-programme/science/hdtr/genomic-data"
 }

@@ -9,7 +9,7 @@
     "show": []
   },
   "end": "2021-12-31",
-  "excerpt": "",
+  "excerpt": "Identifies training gaps across ELIXIR and plans courses and materials with the Platforms, Communities and Nodes that need them.",
   "funder": "ELIXIR",
   "funder_page": "",
   "funders": [
@@ -26,7 +26,7 @@
   "slug": "gap-analysis-training-materials-development-and-training-delivery-223",
   "start": "2019-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Identifies training gaps across ELIXIR and plans courses and materials with the Platforms, Communities and Nodes that need them.",
   "tags": [],
   "website": "https://elixir-europe.org/internal-projects/commissioned-services/gap-analysis"
 }
