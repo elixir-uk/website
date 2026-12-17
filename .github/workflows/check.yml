@@ -1,0 +1,37 @@
+name: Check a contribution
+
+# Runs on drafts from people without access to the repository, such as Club leads using the editor.
+# Same build as deploy.yml, but it publishes nothing and has no secrets: records come from the copy in _baserow/.
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.event.pull_request.head.repo.full_name != github.repository   # our own branches are checked by deploy.yml
+    runs-on: ubuntu-latest
+    env:
+      BASEURL: /website
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: tools/requirements.txt
+      - run: pip install -r tools/requirements.txt
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - name: 1. Prepare and check the content
+        run: python3 tools/prepare.py
+      - name: 2. Build the pages
+        run: bundle exec jekyll build --baseurl "$BASEURL"
+        env:
+          JEKYLL_ENV: production
+      - name: 3. Check the built site
+        run: python3 tools/finish.py

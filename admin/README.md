@@ -1,11 +1,20 @@
 # Content editor (Decap CMS)
 
-Open `/admin/` on the site. Editors sign in with their GitHub account (they need write access to the repository).
+Open `/admin/` on the site and sign in with a GitHub account. What people can do depends on their access to this repository:
+- **Write access (Xènia and Joe):** draft and publish.
+- **No access (Club leads and other contributors):** send drafts for review. They can't publish.
 
 ## How publishing works
 1. **Save** creates a draft: a branch and a pull request, built and checked like any change.
 2. Move it to **In review** on the Workflow board when it's ready.
 3. Xènia or Joe **Publish** it: the pull request is merged and the site updates in a couple of minutes.
+
+## Drafts from Club leads
+1. They sign in with their own GitHub account. The first time, the editor asks to make a copy of the repository in their account.
+   Don't add them to the repository: with write access they could publish.
+2. They write the story or event, save it and move it to **Ready to Review**. That opens a pull request here.
+3. Xènia or Joe open it under **Pull requests** on GitHub (it doesn't show on our Workflow board), check it, and press
+   **Squash and merge** to publish or leave a comment to ask for changes. Someone's first one may need **Approve and run** to start the check.
 
 ## One-off set-up: the login helper
 Signing in with GitHub needs a small helper that holds the GitHub app's secret. We use the free
