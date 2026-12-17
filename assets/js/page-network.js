@@ -179,7 +179,12 @@ if (raw && svg && side) {
     else zoomAt({ x: 0, y: 0 }, b.dataset.zoom === "in" ? 1.4 : 1 / 1.4);
   }));
   let drag = null;
-  svg.addEventListener("pointerdown", (e) => { drag = { p: toUnits(e), z: { ...zoom }, moved: false }; svg.setPointerCapture(e.pointerId); });
+  // Note the node under the pointer when it is pressed: once the drawing captures the pointer (so a drag can pan),
+  // the release is reported on the drawing, not on the node.
+  svg.addEventListener("pointerdown", (e) => {
+    drag = { p: toUnits(e), z: { ...zoom }, moved: false, id: e.target.dataset?.id };
+    svg.setPointerCapture(e.pointerId);
+  });
   svg.addEventListener("pointermove", (e) => {
     if (drag) {
       const p = toUnits(e), dx = p.x - drag.p.x, dy = p.y - drag.p.y;
@@ -193,10 +198,7 @@ if (raw && svg && side) {
   svg.addEventListener("pointerup", (e) => {
     const was = drag;
     drag = null;
-    if (was && !was.moved) {
-      const id = e.target.dataset?.id;
-      if (id && byId.has(id)) go(id); else go(null);
-    }
+    if (was && !was.moved) go(was.id && byId.has(was.id) ? was.id : null);
   });
   svg.addEventListener("pointerleave", () => hover(null));
 
