@@ -40,6 +40,12 @@
 
     [class*="WorkflowTopRow"] [class*="StyledDropdownButton"] { background: var(--orange) !important; color: #011d31 !important; }
 
+    /* Two steps, not three: Draft, then In review, where Xènia and Joe publish. Decap only publishes from its last
+       status ("Ready"), so that one is shown as "In review" and its middle one is hidden. If something does end up
+       in the middle one, its column shows again, so nothing gets lost. */
+    [class*="WorkflowListContainer"] { grid-template-columns: none !important; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
+    [class*="WorkflowListContainer"] > :nth-child(2):not(:has(a)), [class*="StatusDropdownItem"]:nth-child(2) { display: none !important; }
+
     /* Lists and forms */
     .Resizer::before, .Resizer.vertical { background: var(--pale) !important; }
     [class*="ViewControlsButton"], [class*="EditorToggle"] { color: var(--blue) !important; }
@@ -65,6 +71,30 @@
       (f.types || []).forEach((t) => fill(t.fields));
     });
     config.collections.forEach((c) => { fill(c.fields); (c.files || []).forEach((f) => fill(f.fields)); });
+
+    // Only people who can publish (Maintain or Admin access on GitHub) see Publish, Unpublish and Delete published.
+    // This just keeps the screen tidy: what stops everyone else is the "Protect main" rule on GitHub.
+    const token = () => { try { return JSON.parse(localStorage.getItem('decap-cms-user') || '{}').token; } catch (e) { return null; } };
+    const signedInAs = token();
+    let publisher = /^(localhost|127\.0\.0\.1)$/.test(window.location.hostname);
+    if (signedInAs) {
+      try {
+        const r = await fetch(`https://api.github.com/repos/${config.backend.repo}`, { headers: { Authorization: `token ${signedInAs}` }, cache: 'no-store' });
+        const can = (await r.json()).permissions || {};
+        publisher = Boolean(can.admin || can.maintain);
+      } catch (e) { publisher = true; }   // GitHub didn't answer: show the buttons, GitHub still checks
+    } else {
+      const wait = setInterval(() => { if (token()) { clearInterval(wait); window.location.reload(); } }, 500);   // just signed in: start again, knowing who it is
+    }
+    if (!publisher) config.collections.forEach((c) => { c.publish = false; c.delete = false; });
+
+    // Decap's last status is called "In review" here (see the styles above)
+    const words = JSON.parse(JSON.stringify(CMS.getLocale('en')));
+    words.editor.editorToolbar.ready = 'In review';
+    words.workflow.workflowList.readyHeader = 'In review';
+    words.workflow.workflow.description = '%{readyCount} waiting for review';
+    words.editor.editor.onPublishingNotReady = words.workflow.workflowList.onPublishingNotReadyEntry = 'Move it to "In review" before publishing.';
+    CMS.registerLocale('en', words);
     CMS.registerPreviewStyle('../assets/css/site.css');
 
     // Content gives pictures as /assets/uploads/…, from the top of the domain. While the site lives in a folder
