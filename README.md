@@ -20,14 +20,16 @@ The templates contain no logic beyond "print this, repeat that". Anything that n
 |---|---|---|
 | News and stories | `collections/_news/*.md` | the CMS |
 | Events | `collections/_events/*.md` | the CMS |
-| Content pages (What we do, Join in …) | `collections/_webpages/*.md` | the CMS |
+| Main pages – Home, Who we are, Join in, People (the pages with their own design) | `_data/home.json`, `_data/about.yml`, `join-in.md`, `_data/people_page.yml` | the CMS (Main pages) |
+| Other pages (What we do, Become a member, Privacy Policy …) | `collections/_webpages/*.md` | the CMS (Other pages) |
+| Menu, footer, contact details and social media, links to forms | `_data/navigation.json`, `footer.json`, `site.json`, `forms.yml` | the CMS (Site settings) |
 | Services, members, projects, communities, collaborators, thematic areas, opportunities | read from Baserow at build time; a record shows when **Public** is ticked | Baserow |
 | Long page text for those records (community, service, project and opportunity pages) | `_records/<kind>/<name>.md` – without a file, the page shows Baserow's description | GitHub |
 | People | read from Baserow at build time – shown when **Public** is ticked and **Consent status** is "Given"; published profiles are also kept in `_baserow/people/` | Baserow |
 | Coordination office grants (How we are funded page) | Baserow Projects rows with **Coordination office grant** ticked; they never appear as projects | Baserow |
 | Past focus groups | Baserow Activities with **Activity status** "Past": listed at the foot of Communities, with a closed note on their page | Baserow |
-| Menus, footer, home page text, service labels | `_data/*.json` | GitHub |
-| How we are funded – the text, and notes under grants (`/about/funding/`; pointer on About; short note on Projects) | `_data/funding.yml` | the CMS (Site settings) or GitHub |
+| Service labels, icons, display rules | `_data/*.json` | GitHub |
+| How we are funded – the text, and notes under grants (`/about/funding/`; pointer on About; short note on Projects) | `_data/funding.yml` | the CMS (Main pages) or GitHub |
 | Page templates | `_layouts/`, `_includes/`, `index.html`, `about.html`, `*/index.html` | GitHub |
 | Styles | `_sass/` – one file per component, and one per page (applies only to that page) | GitHub |
 | Scripts | `assets/js/` – one file per component or page | GitHub |

@@ -2,7 +2,7 @@
 layout: base
 page_class: pg-join
 # Join in, read as one path: what a person can do, step by step; then what an organisation can do; then the ways to
-# share something with us. The words are in collections/_webpages/join-in.md; the Clubs, the count of open calls and
+# share something with us. The words are in join-in.md; the Clubs, the count of open calls and
 # the next events come from the build (views.join_in). Form links: _data/forms.yml.
 ---
 {%- assign v = site.data.gen.pages.join_in -%}
@@ -10,23 +10,23 @@ page_class: pg-join
 
 <section class="section jn-path-band" aria-labelledby="jn-you">
   <div class="container">
-    <h2 class="section-title" id="jn-you">{{ page.you.title }}<span class="stop">.</span></h2>
-    <p class="jn-lead">{{ page.you.text }}</p>
+    <h2 class="section-title" id="jn-you" data-edit="you.title">{{ page.you.title }}<span class="stop">.</span></h2>
+    <p class="jn-lead" data-edit="you.text">{{ page.you.text }}</p>
     <ol class="jn-path">
       <li id="informed">
         <div class="jn-step__copy">
-          <h3>{{ page.informed.title }}</h3>
-          <p>{{ page.informed.text }}</p>
+          <h3 data-edit="informed.title">{{ page.informed.title }}</h3>
+          <p data-edit="informed.text">{{ page.informed.text }}</p>
           {%- if v.next_events.size > 0 %}
           <ul class="jn-mini">{% for e in v.next_events %}<li><a href="{{ e.href }}"><b>{{ e.date }}</b> {{ e.title }}</a></li>{% endfor %}</ul>
           {%- endif %}
         </div>
-        <div class="jn-step__act"><a class="btn" href="{{ page.informed.subscribe }}" rel="noopener">Subscribe</a><a class="more-link" href="/events/">All events</a><a class="more-link" href="/news/updates/">Quick updates</a></div>
+        <div class="jn-step__act"><a class="btn" href="{{ site.data.forms.subscribe }}" rel="noopener">Subscribe</a><a class="more-link" href="/events/">All events</a><a class="more-link" href="/news/updates/">Quick updates</a></div>
       </li>
       <li id="clubs">
         <div class="jn-step__copy">
-          <h3>{{ page.clubs.title }}</h3>
-          <p>{{ page.clubs.text }}</p>
+          <h3 data-edit="clubs.title">{{ page.clubs.title }}</h3>
+          <p data-edit="clubs.text">{{ page.clubs.text }}</p>
           <ul class="jn-clubs">
             {%- for c in v.clubs %}
             <li>
@@ -39,8 +39,8 @@ page_class: pg-join
       </li>
       <li id="europe">
         <div class="jn-step__copy">
-          <h3>{{ page.europe.title }}</h3>
-          <p>{{ page.europe.text }}</p>
+          <h3 data-edit="europe.title">{{ page.europe.title }}</h3>
+          <p data-edit="europe.text">{{ page.europe.text }}</p>
           {%- if v.leading.size > 0 %}
           <ul class="jn-tags" aria-label="Communities the UK co-leads">{% for c in v.leading %}<li><a href="{{ c.href }}">{{ c.name }}</a></li>{% endfor %}</ul>
           {%- endif %}
@@ -49,8 +49,8 @@ page_class: pg-join
       </li>
       <li id="funding">
         <div class="jn-step__copy">
-          <h3>{{ page.funding.title }}</h3>
-          <p>{{ page.funding.text }}</p>
+          <h3 data-edit="funding.title">{{ page.funding.title }}</h3>
+          <p data-edit="funding.text">{{ page.funding.text }}</p>
           <p class="jn-big"><b>{{ v.open_calls }}</b> <span>{% if v.open_calls == 1 %}call open now{% else %}calls open now{% endif %}</span></p>
         </div>
         <div class="jn-step__act"><a class="btn btn--line" href="/opportunities/">See opportunities</a></div>
@@ -62,11 +62,11 @@ page_class: pg-join
 <section class="section section--navy jn-org" id="member" aria-labelledby="jn-org">
   <div class="container jn-org__grid">
     <div>
-      <h2 class="section-title" id="jn-org">{{ page.member.title }}<span class="stop">.</span></h2>
-      <p>{{ v.members }} UK organisations are members. {{ page.member.text }}</p>
+      <h2 class="section-title" id="jn-org" data-edit="member.title">{{ page.member.title }}<span class="stop">.</span></h2>
+      <p>{{ v.members }} UK organisations are members. <span data-edit="member.text">{{ page.member.text }}</span></p>
     </div>
     <div>
-      <ul class="jn-ticks">{% for b in page.member.benefits %}<li>{{ b }}</li>{% endfor %}</ul>
+      <ul class="jn-ticks" data-edit-list="member.benefits">{% for b in page.member.benefits %}<li data-edit=".">{{ b }}</li>{% endfor %}</ul>
       <p class="jn-org__act"><a class="btn" href="/about/new-members/">Become a member</a> <a class="more-link" href="/members/">Is your organisation a member?</a></p>
     </div>
   </div>
@@ -74,15 +74,15 @@ page_class: pg-join
 
 <section class="section" id="share" aria-labelledby="jn-share">
   <div class="container">
-    <h2 class="section-title" id="jn-share">{{ page.share.title }}<span class="stop">.</span></h2>
-    <p class="jn-lead">{{ page.share.text }}</p>
+    <h2 class="section-title" id="jn-share" data-edit="share.title">{{ page.share.title }}<span class="stop">.</span></h2>
+    <p class="jn-lead" data-edit="share.text">{{ page.share.text }}</p>
     <ul class="jn-share">
-      <li><a href="{{ page.share.profile }}" rel="noopener"><b>Add your profile</b><span>So others in the community can find you</span></a></li>
+      <li><a href="{{ site.data.forms.register_profile }}" rel="noopener"><b>Add your profile</b><span>So others in the community can find you</span></a></li>
       {%- if site.data.forms.submit_news != "" %}<li><a href="{{ site.data.forms.submit_news }}" rel="noopener"><b>Tell us your news</b><span>For a quick update in our weekly brief</span></a></li>{% endif %}
       {%- if site.data.forms.advertise_event != "" %}<li><a href="{{ site.data.forms.advertise_event }}" rel="noopener"><b>Advertise your event</b><span>To the life-science data community</span></a></li>{% endif %}
       {%- if site.data.forms.submit_opportunity != "" %}<li><a href="{{ site.data.forms.submit_opportunity }}" rel="noopener"><b>Submit an opportunity</b><span>A call, bursary or award to share</span></a></li>{% endif %}
       <li><a href="/call-for-services/"><b>Put a service forward</b><span>To be endorsed by ELIXIR-UK</span></a></li>
     </ul>
-    <p class="jn-help">{{ page.help }} <a href="/contact-us/">Contact us</a></p>
+    <p class="jn-help"><span data-edit="help">{{ page.help }}</span> <a href="/contact-us/">Contact us</a></p>
   </div>
 </section>

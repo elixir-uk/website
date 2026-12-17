@@ -1,0 +1,67 @@
+# Who we are (/about/) – the words on the page. Edited in the CMS under Main pages › Who we are.
+title: Who we are
+intro: >-
+  ELIXIR-UK is the United Kingdom’s national Node of ELIXIR, the European infrastructure for bioscience data. We are
+  a distributed research infrastructure and a collaborative network, bringing together leading UK research-performing
+  organisations and the people behind them.
+role:
+  title: Our role
+  text: >-
+    Supporting the UK life science community to build, connect and sustain world-class digital research infrastructure.
+  cards:
+  - title: Enable delivery
+    text: Helping teams and individuals to provide world-class data services, resources and training.
+    icon: /assets/uploads/icon-platform-tools.svg
+  - title: Champion people
+    text: Supporting the researchers and technical professionals behind the work.
+    icon: /assets/uploads/icon-platform-training.svg
+  - title: Amplify voices
+    text: Shaping standards and policy at national and international levels.
+    icon: /assets/uploads/icon-focus-group-comms.svg
+different:
+  title: What makes us different
+  text: >-
+    ELIXIR-UK is not just a network you belong to, but a community you can actively shape. We ensure equitable access
+    to meetings, collaborations, projects and leadership roles – so that contributions come from every level, not only
+    from the top. This means early-career researchers, technical experts and established leaders work side by side, sharing
+    responsibility for decisions and driving progress together.
+  points:
+  - title: Open doors
+    text: Equitable access to meetings, collaborations projects and opportunities.
+  - title: Shared leadership
+    text: Early voices and established leaders work side by side.
+  - title: Real influence
+    text: Contributions at every level shape decisions and influence policy consultations.
+vision:
+  title: Our vision
+  text: >-
+    A UK research ecosystem where every life-science researcher and technical professional shapes and benefits from a
+    world-leading, collaborative and FAIR digital research infrastructure that is AI-ready
+infrastructure:
+  title: What “Infrastructure” means to us
+  body: >-
+    Our infrastructure is not simply a platform, whether digital or physical, it’s the collective expertise, resources
+    and partnerships of our member organisations. ELIXIR-UK’s distributed model ensures that knowledge, innovation and
+    support are accessible across the UK, strengthening both local and national capabilities. We funnel access to funding
+    and community consultations at national and international levels, leveraging our strategic position inside the larger
+    ELIXIR consortium.
+
+
+    As a distributed infrastructure, a network of UK universities and research institutes, the ELIXIR-UK Node doesn’t
+    directly own or run services. Instead, we support and connect the people who deliver these and enable UK life science
+    research to thrive. We ensure no one works in isolation and the interests of the UK bioscience community are jointly
+    represented when we advocate for policy changes and funding strategies.
+consortium:
+  title: Us, the UK Node, inside the larger ELIXIR consortium
+  text: 'The ELIXIR consortium follows a Hub and Spokes model:'
+  points:
+  - >-
+    **The ELIXIR Hub** (the headquarters located at the Wellcome Genome Campus) sets strategy and coordinates activities
+    across Europe.
+  - >-
+    **National Nodes**, like ELIXIR-UK, are the spokes, bringing together local expertise, resources and priorities.
+  closing: >-
+    ELIXIR-UK connects the UK’s research community to the wider European infrastructure and contributes UK excellence
+    and knowledge to the consortium. Being a member of ELIXIR-UK grants organisations access to the benefits of the entire
+    consortium. This approach ensures that UK teams both benefit from and help shape international collaboration, innovation
+    and standards-enhancing life science research across all participating countries.

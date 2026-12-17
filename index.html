@@ -15,7 +15,7 @@ slug: home
     <div class="container hero__grid">
       <div class="hero__copy">
         <h1 class="display hero__title">ELIXIR-UK<span class="stop">.</span></h1>
-        <p class="hero__intro">{{ v.intro }}</p>
+        <p class="hero__intro" data-edit="intro">{{ v.intro }}</p>
         <div class="hero__actions">
           <a class="btn" href="/about/new-members/">Become a member</a>
           {%- if v.video %}
@@ -47,14 +47,14 @@ slug: home
         <p>Four pillars hold the Node together.</p>
       </div>
     </div>
-    <div class="mission">
+    <div class="mission" data-edit-list="mission">
       {%- for m in v.mission %}
       <a class="mission__card{% if m.highlight %} is-highlight{% endif %}" href="{{ m.href }}" data-reveal="fade-up" style="--delay:{{ forloop.index0 | times: 70 }}ms">
         <span class="mission__art"><img src="{{ m.art }}" alt="" loading="lazy" decoding="async"></span>
         <span class="mission__body">
-          <span class="mission__title">{{ m.title }}<span class="stop">.</span></span>
-          <span class="mission__text">{{ m.text }}</span>
-          {%- if m.draft %}<span class="draft">Draft wording</span>{% endif %}
+          <span class="mission__title" data-edit="title">{{ m.title }}<span class="stop">.</span></span>
+          <span class="mission__text" data-edit="text">{{ m.text }}</span>
+          {%- if m.draft %}<span class="draft" data-edit-if="draft">Draft wording</span>{% endif %}
         </span>
       </a>
       {%- endfor %}

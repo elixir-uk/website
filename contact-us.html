@@ -1,0 +1,17 @@
+---
+layout: base
+page_class: pg-webpage
+title: Contact us
+permalink: /contact-us/
+# The details come from _data/site.json (in the editor: Site settings › Contact details and social media)
+---
+{%- assign _ct = site.data.site.contact -%}
+{% include page-header.html title=page.title intro=nil section=nil href=nil art=nil count=nil count_label=nil size="lg" %}
+<section class="section">
+  <div class="container page">
+    <div class="prose page-text" data-content>
+      <div data-edit-md="contact.text">{{ _ct.text | markdownify }}</div>
+      <p><a href="mailto:{{ _ct.email }}" data-edit="contact.email">{{ _ct.email }}</a></p>
+    </div>
+  </div>
+</section>

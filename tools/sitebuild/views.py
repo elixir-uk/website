@@ -20,7 +20,7 @@ LOCATIONS = load_json(DATA / 'member-locations.json')
 # Project tags readers don't need: Leading becomes its own group, and how ELIXIR splits its own projects
 # (Platform-led, Community-led, Strategic) is internal detail. Kept in Baserow, never shown.
 HIDDEN_PROJECT_TAGS = ('Leading', 'Platform-led', 'Community-led', 'Strategic')
-NAV = load_json(DATA / 'navigation.json')
+NAV = load_json(DATA / 'navigation.json')['items']
 SINGULAR = {'services': 'Service', 'members': 'Member', 'projects': 'Project', 'activities': 'Activity', 'collaborations': 'Collaborator', 'area': 'Thematic area'}
 PLURAL = {'services': 'Services', 'members': 'Members', 'projects': 'Projects', 'activities': 'Communities of practice', 'collaborations': 'Collaborations', 'area': 'Thematic areas'}
 COMMUNITY_TYPES = ['Club', 'Community', 'Focus Group', 'Platform']
@@ -238,10 +238,12 @@ class Views:
         items = []
         for i, item in enumerate(NAV):
             mega = item.get('mega')
-            hrefs = [item['href']] + ([l['href'] for c in mega['columns'] for l in c['links']] if mega else [])
+            mega = mega if mega and (mega.get('intro') or mega.get('columns')) else None     # no panel: a plain link
+            columns, cta = (mega or {}).get('columns') or [], (mega or {}).get('cta') or {}
+            hrefs = [item['href']] + ([l['href'] for c in columns for l in c.get('links') or []])
             items.append({**item, 'i': i, 'cta': bool(item.get('cta')), 'mega': mega and {
-                'intro': mega['intro'], 'cta': mega['cta'], 'feature': mega.get('feature'), 'has_columns': len(mega['columns']) > 0,
-                'columns': [{'heading': c['heading'], 'links': [{'label': l['label'], 'href': l['href'], 'desc': l.get('desc')} for l in c['links']]} for c in mega['columns']],
+                'intro': mega.get('intro') or '', 'cta': cta if cta.get('href') else item, 'feature': mega.get('feature') or None, 'has_columns': len(columns) > 0,
+                'columns': [{'heading': c['heading'], 'links': [{'label': l['label'], 'href': l['href'], 'desc': l.get('desc') or None} for l in c.get('links') or []]} for c in columns],
             }, 'section_hrefs': [h for h in hrefs if h != '/']})
         return {
             'items': items,
@@ -805,7 +807,7 @@ class Views:
         }
 
     def webpage(self, pg):
-        art = {'what-we-do': 'illustration-isometrics-mechanisms-working.svg', 'join-in': 'illustration-isometrics-team-rowing.svg',
+        art = {'what-we-do': 'illustration-isometrics-mechanisms-working.svg',
                'new-members': 'illustration-isometrics-construction-robots.svg', 'data-management-planning-in-life-sciences-research': 'illustration-isometrics-data-life-cycle-dmp.svg',
                'recognition-badges': 'illustration-isometrics-training-copy-2.svg', 'call-for-services': 'illustration-isometrics-big-data-cloud.svg',
                'how-our-communities-of-practice-work': 'illustration-isometrics-team-rowing.svg'}.get(pg['slug'])

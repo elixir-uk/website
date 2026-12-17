@@ -132,27 +132,89 @@ collections:
       - { label: Currency, name: currency, widget: hidden, default: GBP }
       - { label: Display, name: display, widget: hidden, required: false }
 
-  - name: webpages
-    label: Pages
-    label_singular: Page
-    folder: collections/_webpages
-    extension: md
-    format: frontmatter
-    create: true
-    slug: "{{slug}}"
-    fields:
-      - { label: Title, name: title, widget: string }
-      - { label: Introduction under the title, name: description, widget: text, required: false }
-      - { label: Sections, name: blocks, widget: list, required: false, hint: "Only for pages that need an accordion or tabs", types: *blocks }
-      - { label: Text, name: body, widget: markdown, required: false }
-      - { label: Address, name: permalink, widget: hidden, required: false }
-
-  - name: settings
-    label: Site settings
-    editor: { preview: false }
+  - name: main_pages
+    label: Main pages
+    description: "Pages with their own design. The preview shows the page with your changes. Members, people, services, projects, communities and opportunities come from Baserow."
     files:
+      - name: home
+        label: Home
+        file: _data/home.json
+        fields:
+          - { label: Introduction, name: intro, widget: text }
+          - { label: "Watch our story – YouTube address", name: storyVideo, widget: string }
+          - label: Our mission
+            name: mission
+            widget: list
+            allow_add: false
+            allow_remove: false
+            summary: "{{title}}"
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: Text, name: text, widget: text }
+              - { label: Links to, name: href, widget: string, hint: "e.g. /people/" }
+              - { label: "Show the 'Draft wording' label", name: draft, widget: boolean, required: false }
+              - { label: Picture, name: illustration, widget: hidden }
+              - { label: Highlight, name: highlight, widget: hidden, required: false }
+      - name: about
+        label: Who we are
+        file: _data/about.yml
+        fields:
+          - { label: Title, name: title, widget: string }
+          - { label: Introduction, name: intro, widget: text }
+          - label: Our role
+            name: role
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Heading, name: title, widget: string }
+              - { label: Text, name: text, widget: text }
+              - label: Cards
+                name: cards
+                widget: list
+                allow_add: false
+                allow_remove: false
+                summary: "{{title}}"
+                fields:
+                  - { label: Title, name: title, widget: string }
+                  - { label: Text, name: text, widget: text }
+                  - { label: Icon, name: icon, widget: hidden }
+          - label: What makes us different
+            name: different
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Heading, name: title, widget: string }
+              - { label: Text, name: text, widget: text }
+              - { label: Points, name: points, widget: list, summary: "{{title}}", fields: [{ label: Title, name: title, widget: string }, { label: Text, name: text, widget: text }] }
+          - { label: Our vision, name: vision, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text, hint: "No full stop at the end – the orange one is added" }] }
+          - { label: Infrastructure, name: infrastructure, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: body, widget: markdown }] }
+          - label: The ELIXIR consortium
+            name: consortium
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Heading, name: title, widget: string }
+              - { label: Text above the points, name: text, widget: text }
+              - { label: Points, name: points, widget: list, field: { label: Point, name: point, widget: text, hint: "**Two stars** make words bold" } }
+              - { label: Text under the points, name: closing, widget: text }
+      - name: join_in
+        label: Join in
+        file: join-in.md
+        format: frontmatter
+        fields:
+          - { label: Title, name: title, widget: string }
+          - { label: Introduction, name: intro, widget: text }
+          - { label: Text for search engines, name: description, widget: text, required: false }
+          - { label: As an individual, name: you, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text }] }
+          - { label: "Step 1 – stay informed", name: informed, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text }], hint: "The next events are added automatically" }
+          - { label: "Step 2 – Clubs", name: clubs, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text }], hint: "The Clubs come from Baserow" }
+          - { label: "Step 3 – ELIXIR Europe", name: europe, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text }], hint: "The Communities come from Baserow" }
+          - { label: "Step 4 – funding", name: funding, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text }], hint: "The number of open calls is counted automatically" }
+          - { label: As an organisation, name: member, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text, hint: "Follows the number of members, e.g. '33 UK organisations are members.'" }, { label: What only members can do, name: benefits, widget: list, field: { label: Benefit, name: benefit, widget: string } }] }
+          - { label: Share with us, name: share, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text }], hint: "The links to forms are under Site settings" }
+          - { label: Last line, name: help, widget: text }
       - name: funding
-        label: How we are funded (its own page and the Projects note)
+        label: How we are funded
         file: _data/funding.yml
         format: yml
         fields:
@@ -197,15 +259,101 @@ collections:
                   - { label: Label, name: label, widget: string }
                   - { label: Address, name: href, widget: string, hint: "e.g. /projects/" }
       - name: people_page
-        label: People page
+        label: People
         file: _data/people_page.yml
         format: yml
         fields:
+          - { label: Introduction, name: intro, widget: text }
           - label: Note for people who are not listed
             name: register
             widget: object
             fields:
               - { label: Heading, name: title, widget: string }
               - { label: Text, name: body, widget: text }
-              - { label: Button label, name: label, widget: string }
-              - { label: Button address, name: href, widget: string, hint: "A page on the site (e.g. /contact-us/) or a full form address" }
+              - { label: Button label, name: label, widget: string, hint: "The form it opens is under Site settings" }
+
+  - name: webpages
+    label: Other pages
+    label_singular: Page
+    description: "Pages of text, for example What we do, Become a member and the privacy policy. A new page also needs a link: add it to the menu or footer in Site settings."
+    folder: collections/_webpages
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Introduction under the title, name: description, widget: text, required: false }
+      - { label: Sections, name: blocks, widget: list, required: false, hint: "Only for pages that need an accordion or tabs", types: *blocks }
+      - { label: Text, name: body, widget: markdown, required: false }
+      - { label: Address, name: permalink, widget: hidden, required: false }
+
+  - name: settings
+    label: Site settings
+    description: "What appears on every page: the menu, the footer, contact details and links to forms."
+    files:
+      - name: menu
+        label: Menu
+        file: _data/navigation.json
+        editor: { preview: false }
+        fields:
+          - label: Menu items
+            name: items
+            label_singular: item
+            widget: list
+            summary: "{{label}}"
+            fields:
+              - { label: Label, name: label, widget: string }
+              - { label: Links to, name: href, widget: string, hint: "e.g. /about/" }
+              - { label: Show as a button, name: cta, widget: boolean, required: false }
+              - label: Panel that opens
+                name: mega
+                widget: object
+                collapsed: true
+                required: false
+                hint: "Leave empty for a plain link"
+                fields:
+                  - { label: Introduction, name: intro, widget: text, required: false }
+                  - { label: Main link, name: cta, widget: object, required: false, fields: [{ label: Label, name: label, widget: string, required: false }, { label: Links to, name: href, widget: string, required: false }] }
+                  - label: Groups of links
+                    name: columns
+                    label_singular: group
+                    widget: list
+                    required: false
+                    summary: "{{heading}}"
+                    fields:
+                      - { label: Heading, name: heading, widget: string }
+                      - { label: Links, name: links, label_singular: link, widget: list, summary: "{{label}}", fields: [{ label: Label, name: label, widget: string }, { label: Links to, name: href, widget: string }, { label: Short description, name: desc, widget: string, required: false }] }
+                  - { label: Shown beside the links, name: feature, widget: select, required: false, options: [{ label: Map of members, value: members }, { label: The Clubs, value: clubs }, { label: Latest stories, value: news }, { label: Next events, value: events }] }
+      - name: footer
+        label: Footer
+        file: _data/footer.json
+        fields:
+          - { label: Line under the logo, name: tagline, widget: text }
+          - { label: Orange box, name: cta, widget: object, fields: [{ label: Heading, name: heading, widget: string }, { label: Text, name: text, widget: string }, { label: Link label, name: label, widget: string }, { label: Links to, name: href, widget: string }] }
+          - label: Groups of links
+            name: columns
+            label_singular: group
+            widget: list
+            summary: "{{heading}}"
+            fields:
+              - { label: Heading, name: heading, widget: string }
+              - { label: Links, name: links, label_singular: link, widget: list, summary: "{{label}}", fields: [{ label: Label, name: label, widget: string }, { label: Links to, name: href, widget: string }] }
+          - { label: Funder, name: funding, widget: object, fields: [{ label: Text, name: text, widget: text }, { label: Logo, name: logo, widget: image }] }
+      - name: contact
+        label: Contact details and social media
+        file: _data/site.json
+        fields:
+          - { label: Contact us page, name: contact, widget: object, fields: [{ label: Text, name: text, widget: markdown }, { label: Email, name: email, widget: string }] }
+          - { label: Social media (foot of every page), name: social, label_singular: link, widget: list, summary: "{{label}}", fields: [{ label: Network, name: label, widget: select, options: [LinkedIn, YouTube, Bluesky, Slack] }, { label: Address, name: href, widget: string }] }
+          - { label: Copyright line, name: copyright, widget: string, hint: "The year is added in front" }
+      - name: forms
+        label: Links to forms
+        file: _data/forms.yml
+        editor: { preview: false }
+        fields:
+          - { label: Subscribe to the weekly brief, name: subscribe, widget: string }
+          - { label: Register your profile, name: register_profile, widget: string }
+          - { label: Submit an opportunity, name: submit_opportunity, widget: string, required: false, default: "", hint: "Empty hides the link" }
+          - { label: Tell us your news, name: submit_news, widget: string, required: false, default: "", hint: "Empty hides the link" }
+          - { label: Advertise your event, name: advertise_event, widget: string, required: false, default: "", hint: "Empty hides the link" }

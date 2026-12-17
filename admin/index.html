@@ -50,6 +50,7 @@
   </style>
   <script src="https://unpkg.com/decap-cms@^3.6/dist/decap-cms.js"></script>
   <script src="https://unpkg.com/js-yaml@4/dist/js-yaml.min.js"></script>
+  <script src="https://unpkg.com/marked@15/marked.min.js"></script>
 </head>
 <body>
 <script>
@@ -63,7 +64,7 @@
       fill(f.fields);
       (f.types || []).forEach((t) => fill(t.fields));
     });
-    config.collections.forEach((c) => fill(c.fields));
+    config.collections.forEach((c) => { fill(c.fields); (c.files || []).forEach((f) => fill(f.fields)); });
     CMS.registerPreviewStyle('../assets/css/site.css');
 
     // Pictures with a caption. Stories keep them as <figure>, which the editor would otherwise show as code.
@@ -111,6 +112,96 @@
       },
     });
     ['news', 'events'].forEach((c) => CMS.registerPreviewTemplate(c, Preview));
+
+    // Pages are previewed as they look on the site: the published page is fetched, and what is in the form is put
+    // into the parts the templates mark – data-edit (words), data-edit-md (Markdown), data-edit-link, data-edit-list.
+    const PAGES = { home: { at: '/' }, about: { at: '/about/' }, join_in: { at: '/join-in/' }, funding: { at: '/about/funding/', intro: 'lede' },
+      people_page: { at: '/people/' }, contact: { at: '/contact-us/' }, footer: { at: '/contact-us/', part: '.site-footer' } };
+    const published = {};
+    const fetchPage = (at) => (published[at] = published[at] || fetch(`..${at}`).then((r) => (r.ok ? r.text() : null))
+      .then((text) => (text ? new DOMParser().parseFromString(text, 'text/html') : fetchPage('/contact-us/'))));   // not published yet: borrow a plain page
+    const markdown = (text) => marked.parse((text || '').replace(/^\{:\s*\.([\w-]+)\s*\}[ \t]*$/gm, '\n<i data-class="$1"></i>\n').replace(/(\]\([^)]*\))\{:\s*\.[\w-]+\s*\}/g, '$1'));
+    const value = (data, path) => (path === '.' ? data : path.split('.').reduce((o, k) => (o == null ? o : o[k]), data));
+    const setWords = (el, text) => {                      // keeps the orange stop after a heading
+      const stop = el.querySelector(':scope > .stop');
+      el.textContent = text == null ? '' : String(text);
+      if (el.matches('.site-footer__tagline')) el.style.whiteSpace = 'pre-line';
+      if (stop) el.append(stop);
+    };
+    const marks = (root, name) => [...(root.matches(`[${name}]`) ? [root] : []), ...root.querySelectorAll(`[${name}]`)];
+    const putIn = (root, data) => {
+      for (let list; (list = root.querySelector('[data-edit-list]'));) {
+        const { editList, editKeep } = list.dataset;
+        const was = [...list.children].slice(Number(editKeep || 0));
+        const items = value(data, editList) || [];
+        list.removeAttribute('data-edit-list');
+        was.forEach((el) => el.remove());
+        items.forEach((item, i) => {
+          const el = (was[i] || was[was.length - 1]).cloneNode(true);
+          if (el.matches('[data-edit-list]')) { const box = document.createElement('div'); box.append(el); putIn(box, item); list.append(box.firstChild); }
+          else { putIn(el, item); list.append(el); }
+        });
+      }
+      marks(root, 'data-edit-if').forEach((el) => { el.hidden = !value(data, el.dataset.editIf); el.removeAttribute('data-edit-if'); });
+      marks(root, 'data-edit-md').forEach((el) => { el.innerHTML = markdown(value(data, el.dataset.editMd)); el.removeAttribute('data-edit-md'); });
+      marks(root, 'data-edit-inline').forEach((el) => { el.innerHTML = marked.parseInline(value(data, el.dataset.editInline) || ''); el.removeAttribute('data-edit-inline'); });
+      marks(root, 'data-edit-link').forEach((el) => {
+        const link = value(data, el.dataset.editLink) || {};
+        el.textContent = link.label || ''; el.hidden = !link.label; if (el.hidden) el.style.display = 'none'; el.removeAttribute('data-edit-link');
+      });
+      marks(root, 'data-edit').forEach((el) => { setWords(el, value(data, el.dataset.edit)); el.removeAttribute('data-edit'); });
+    };
+    const sections = (blocks) => (blocks || []).map((b, n) => (b.type === 'text' ? markdown(b.body)
+      : b.type === 'accordion' ? `<div class="acc-group">${(b.items || []).map((i) => `<details class="acc"><summary>${esc(i.title)}</summary><div class="acc__body">${markdown(i.body)}</div></details>`).join('')}</div>`
+      : `<div class="tabs"><div class="tabs__nav" role="tablist">${(b.items || []).map((i, k) => `<button type="button" role="tab" data-n="${n}" data-k="${k}">${esc(i.title)}</button>`).join('')}</div>${(b.items || []).map((i) => `<div role="tabpanel">${markdown(i.body)}</div>`).join('')}</div>`)).join('');
+
+    const PagePreview = createClass({
+      getInitialState() { return { page: null, tabs: {}, open: {} }; },
+      componentDidMount() { const at = this.at(); fetchPage(at).then((page) => this.setState({ page })); },
+      known() { return this.props.collection.get('name') === 'webpages' ? undefined : PAGES[this.props.entry.get('slug')]; },
+      at() {
+        const { entry } = this.props, known = this.known();
+        return known ? known.at : entry.getIn(['data', 'permalink']) || (entry.get('slug') ? `/${entry.get('slug')}/` : '/contact-us/');
+      },
+      click(e) {
+        const tab = e.target.closest('[role=tab]'), summary = e.target.closest('summary');
+        if (e.target.closest('a, button')) e.preventDefault();
+        if (tab) this.setState({ tabs: { ...this.state.tabs, [tab.dataset.n]: Number(tab.dataset.k) } });
+        if (summary && summary.dataset.n) { e.preventDefault(); this.setState({ open: { ...this.state.open, [summary.dataset.n]: !this.state.open[summary.dataset.n] } }); }
+      },
+      render() {
+        const { entry, getAsset } = this.props, { page, tabs, open } = this.state;
+        if (!page) return h('p', { style: { padding: '24px' } }, 'Loading the page …');
+        const data = entry.get('data').toJS(), known = this.known();
+        const root = page.querySelector((known && known.part) || 'main').cloneNode(true);
+        if (!known || known.intro || 'title' in data) {
+          const title = root.querySelector('.ph__title'), copy = root.querySelector('.ph__copy');
+          if (title && data.title != null) setWords(title, data.title);
+          const intro = data[(known && known.intro) || (known ? 'intro' : 'description')];
+          let p = root.querySelector('.ph__intro');
+          if (!p && intro && copy) { p = document.createElement('p'); p.className = 'ph__intro'; copy.append(p); }
+          if (p) { if (intro) p.textContent = intro; else p.remove(); }
+        } else if (data.intro && root.querySelector('.ph__intro')) root.querySelector('.ph__intro').textContent = data.intro;
+        if (!known) root.querySelector('[data-content]').innerHTML = markdown(data.body) + sections(data.blocks);
+        putIn(root, data);
+        root.querySelectorAll('i[data-class]').forEach((i) => { if (i.previousElementSibling) i.previousElementSibling.classList.add(i.dataset.class); i.remove(); });
+        root.querySelectorAll('[data-reveal]').forEach((el) => el.classList.add('is-visible'));
+        root.querySelectorAll('[data-content] img[src^="/assets/uploads/"]').forEach((img) => {
+          const src = img.getAttribute('src'), file = getAsset(src);                // a new picture isn't on the site yet
+          img.src = /^(blob|data):/.test(String(file || '')) ? String(file) : `${new URL('..', window.location.href).pathname.replace(/\/$/, '')}${src}`;
+        });
+        const toc = root.querySelector('.toc ol');
+        if (toc && !known) toc.innerHTML = [...root.querySelectorAll('[data-content] > h2')].map((x) => `<li><a href="#">${esc(x.textContent)}</a></li>`).join('');
+        root.querySelectorAll('.tabs').forEach((box) => {
+          const n = (box.querySelector('[role=tab]') || { dataset: {} }).dataset.n, at = tabs[n] || 0;
+          box.querySelectorAll('[role=tab]').forEach((b, k) => b.setAttribute('aria-selected', k === at));
+          box.querySelectorAll('[role=tabpanel]').forEach((x, k) => { x.hidden = k !== at; });
+        });
+        root.querySelectorAll('summary').forEach((s, n) => { s.dataset.n = n; s.parentNode.open = !!open[n]; });
+        return h('div', { className: page.body.className, onClick: this.click, dangerouslySetInnerHTML: { __html: root.outerHTML } });
+      },
+    });
+    ['webpages', ...Object.keys(PAGES)].forEach((c) => CMS.registerPreviewTemplate(c, PagePreview));
     CMS.init({ config: { ...config, load_config_file: false } });
   })();
 </script>
