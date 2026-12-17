@@ -32,8 +32,8 @@ collections:
     format: frontmatter
     create: true
     slug: "{{slug}}"
-    summary: "{{title}} – {{categories}} – {{date}}"
-    sortable_fields: [date, title]
+    summary: "{{title}}"
+    sortable_fields: [{ field: date, default_sort: desc }, title]
     fields:
       - { label: Title, name: title, widget: string }
       - { label: Date, name: date, widget: datetime, format: YYYY-MM-DD, date_format: YYYY-MM-DD, time_format: false }
@@ -88,8 +88,8 @@ collections:
     format: frontmatter
     create: true
     slug: "{{slug}}"
-    summary: "{{title}} – {{type}} – {{start}}"
-    sortable_fields: [start, title]
+    summary: "{{title}}"
+    sortable_fields: [{ field: start, default_sort: desc }, title]
     fields:
       - { label: Title, name: title, widget: string }
       - { label: Type, name: type, widget: select, options: [Community Call, Workshop, Webinar, Conference, Short course, Hackathon, Meeting], hint: "Community Calls of a Club show 'Join the Club' as the way to take part" }
