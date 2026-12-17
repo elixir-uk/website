@@ -1,6 +1,6 @@
 // Page: Explore the network – the ELIXIR-UK knowledge graph, drawn in the browser with no library.
 // Layout: a small force simulation. Linked records pull together, all records push apart, and each kind is drawn towards
-// its own ring (communities in the middle, collaborators at the edge), so the picture keeps the orbit of the brand.
+// its own ring (communities in the middle, projects at the edge), so the picture keeps the orbit of the brand.
 // Choosing a node lights up its links and lists them in the side panel; the address keeps it (#members/university-of-manchester).
 // Zoom with the buttons, the wheel or a pinch-free drag to pan. With reduced motion the layout is worked out before it is shown.
 const raw = document.getElementById("net-data");
@@ -210,7 +210,7 @@ if (raw && svg && side) {
       side.replaceChildren(
         el("p", { class: "net__kind", text: "The whole network" }),
         el("h2", { class: "net__name", text: `${data.count_nodes} records, ${data.count_links} links` }),
-        el("p", { text: "Communities sit in the middle, then services and members, with projects and collaborators towards the edge. Larger nodes have more links. Choose one to see what it connects to." }),
+        el("p", { text: "Communities sit in the middle, then services and members, with projects towards the edge. Larger nodes have more links. Choose one to see what it connects to." }),
       );
       return;
     }

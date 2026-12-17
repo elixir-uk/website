@@ -2,11 +2,11 @@
 layout: base
 page_class: pg-network
 title: Explore the network
-description: Every member, community, service, project and collaborator of ELIXIR-UK, and how they connect.
+description: Every member, community, service and project of ELIXIR-UK, and how they connect.
 permalink: /network/
 # Explore the network: the ELIXIR-UK knowledge graph. Every public record is a node and every link a line, laid out in loose
-# rings by kind (communities in the middle, then services, members, projects, collaborators at the edge). Thematic areas
-# are left out until their links are complete (views.RINGS).
+# rings by kind (communities in the middle, then services, members and projects at the edge). Thematic areas and
+# collaborators are left out until their links are complete (views.RINGS).
 # Choosing a node lights up what it links to and lists it in the side panel. Data from views.network(); drawn by
 # assets/js/page-network.js. The same graph is published as linked data (views.knowledge_graph). The side panel and the
 # search box give the same information as text.
@@ -35,7 +35,7 @@ permalink: /network/
       <div class="net__side" data-net-side aria-live="polite">
         <p class="net__kind">The whole network</p>
         <h2 class="net__name">{{ n.count_nodes }} records, {{ n.count_links }} links</h2>
-        <p>Communities sit in the middle, then services and members, with projects and collaborators towards the edge. Larger nodes have more links.</p>
+        <p>Communities sit in the middle, then services and members, with projects towards the edge. Larger nodes have more links.</p>
       </div>
     </div>
     <p class="net__data">The same graph as linked data, with schema.org types: <a href="{{ n.download }}" download>download the ELIXIR-UK knowledge graph (JSON-LD)</a>.</p>

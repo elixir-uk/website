@@ -497,7 +497,7 @@ class Views:
         art = HOME['areaIllustrations'].get(r['slug']) if kind == 'area' else None
         schema = {'services': 'SoftwareApplication', 'collaborations': 'Organization', 'projects': 'ResearchProject', 'area': 'Thing'}[kind]
         return {
-            'network': None if kind == 'area' else f"/network/#{kind}/{r['slug']}",
+            'network': None if kind in ('area', 'collaborations') else f"/network/#{kind}/{r['slug']}",
             'kind': kind, 'singular': SINGULAR[kind], 'plural': PLURAL[kind],
             'name': t(r['name']), 'stop': needs_stop(r['name']),
             'status': status['title'].replace(' services', '') if status else None,
@@ -788,8 +788,9 @@ class Views:
     # Rings, inside out: organisations (members, collaborators); communities, services and thematic areas; projects.
     WORDS = {'members': ('member', 'members'), 'collaborations': ('collaborator', 'collaborators'), 'activities': ('community', 'communities'),
              'services': ('service', 'services'), 'area': ('thematic area', 'thematic areas'), 'projects': ('project', 'projects')}
-    RINGS = [(('members', 'collaborations'), 'Member organisations and collaborators'),
-             # Thematic areas are left out until their links are complete; add 'area' back here to bring them in
+    # Thematic areas and collaborators are left out until their links are complete: add 'area' to the second ring
+    # or 'collaborations' to the first to bring them back
+    RINGS = [(('members',), 'Member organisations'),
              (('activities', 'services'), 'Communities and services'),
              (('projects',), 'Projects')]
 
@@ -820,7 +821,7 @@ class Views:
                 'rings': [{'kinds': list(kinds), 'label': label} for kinds, label in self.RINGS],
                 'kinds': {kd: {'one': self.WORDS[kd][0], 'many': self.WORDS[kd][1]} for kd in kinds},
                 'count_nodes': len(nodes), 'count_links': sum(len(v) for v in links.values()) // 2, 'download': '/assets/elixir-uk-graph.jsonld',
-                'description': 'Every member, community, service, project and collaborator of ELIXIR-UK, and how they connect.', 'jsonld': None}
+                'description': 'Every member, community, service and project of ELIXIR-UK, and how they connect.', 'jsonld': None}
 
     def knowledge_graph(self, net):
         """The network as linked data (JSON-LD, schema.org types), published as /assets/elixir-uk-graph.jsonld and linked from
