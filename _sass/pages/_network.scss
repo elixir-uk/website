@@ -15,4 +15,11 @@
   .net__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; font-size: var(--fs-sm); }
   .net__list .linkish { padding: 2px 0; text-align: left; }
   @media (max-width: 900px) { .net__stage { grid-template-columns: minmax(0, 1fr); } .net__side { max-height: none; } }
+  /* The orbit, drawn light for a white page: the same geometry as the hero orbit (_heroorbit.scss) */
+  .orbit--light .orbit__lines circle { stroke: #cbd6de; stroke-width: 0.25; fill: none; }
+  .orbit--light .orbit__core { width: 20%; background: var(--white); box-shadow: 0 0 0 1px var(--orange-pale), 0 10px 30px rgb(2 52 82 / 0.12); }
+  .orbit--light .orbit__core img { width: 64%; height: 64%; object-fit: contain; }
+  .orbit--light .orbit__item { box-shadow: 0 0 0 1px var(--border), 0 4px 12px rgb(2 52 82 / 0.12); }
+  .orbit--light :is(.orbit__core, .orbit__item) b { font-size: 3.4cqi; font-weight: 900; color: var(--navy); }
+  .orbit--light .orbit__item--logo img { width: 76%; height: 76%; }
 }

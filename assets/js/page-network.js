@@ -68,7 +68,8 @@ if (raw && orbitEl && side) {
     // The side panel: what it is, a link to its page, and everything it links to as text
     const counts = {};
     around.forEach((n) => { counts[n.kind] = (counts[n.kind] || 0) + 1; });
-    const words = Object.entries(counts).map(([k, n]) => count(n, k));
+    // In ring order, inside out
+    const words = rings.flatMap((ring) => ring.kinds).filter((k) => counts[k]).map((k) => count(counts[k], k));
     const summary = words.length ? `Linked to ${words.length > 1 ? `${words.slice(0, -1).join(", ")} and ${words.at(-1)}` : words[0]}.` : "Not linked to anything else yet.";
     side.replaceChildren(
       el("p", { class: "net__kind", text: kinds[me.kind].one[0].toUpperCase() + kinds[me.kind].one.slice(1) }),

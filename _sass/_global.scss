@@ -95,6 +95,8 @@ h2 .stop, h3 .stop { display: none; }
 .more-link { font-weight: 700; font-size: var(--fs-sm); white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; }
 .more-link::after { content: '→'; transition: transform 0.2s var(--ease); }
 .more-link:hover::after { transform: translateX(4px); }
+/* A quiet link from a record page to the same record on Explore the network */
+.net-link { margin: var(--s6) 0 0; }
 
 /* Buttons – 44px minimum target */
 .btn {
