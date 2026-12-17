@@ -38,7 +38,7 @@ python3 tools/prepare.py && bundle exec jekyll serve   # http://127.0.0.1:4000/
 - `_baserow/` is the site's copy of Baserow, used when Baserow can't be read. Don't edit it by hand while Baserow is the source.
 - Don't change anything in WordPress or Baserow without Xènia's explicit go-ahead.
 - Every page keeps its WordPress address. Anything that moves gets a line in `_redirects`.
-- Organisation rule: when a story or event tags a person and that person's organisation, the organisation tag is dropped unless the organisation is listed under `about:`.
+- Organisation rule: when a story or event tags a person and that person's organisation, the organisation tag is dropped unless `related:` has `keep_organisations: true`.
 - Commits: authored as `Xènia Pérez Sitjà <sitjart@users.noreply.github.com>`, one short line, no description body, no Claude attribution (no Co-Authored-By, no session links, no "Generated with"). Claude is credited in the README only.
 
 ## Writing style for anything on the site

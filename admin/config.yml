@@ -17,7 +17,9 @@ local_backend: true            # working on your own computer with "npx decap-se
 
 site_url: https://elixir-uk.github.io/website
 display_url: https://elixir-uk.github.io/website
-logo_url: https://elixir-uk.github.io/website/assets/images/elixir-uk-logo.svg
+logo:
+  src: https://elixir-uk.github.io/website/assets/images/elixir-uk-logo.svg
+  show_in_header: true
 media_folder: assets/uploads
 public_folder: /assets/uploads
 
@@ -49,18 +51,11 @@ collections:
           - { label: Communities, name: activities, widget: select, multiple: true, required: false, options: [""], options_from: activities }
           - { label: Services, name: services, widget: select, multiple: true, required: false, options: [""], options_from: services }
           - { label: Projects, name: projects, widget: select, multiple: true, required: false, options: [""], options_from: projects }
-          - { label: Member organisations, name: members, widget: select, multiple: true, required: false, options: [""], options_from: members, hint: "Not needed if one of their people is tagged – unless the story is about the organisation (below)" }
+          - { label: Member organisations, name: members, widget: select, multiple: true, required: false, options: [""], options_from: members }
           - { label: Collaborators, name: collaborations, widget: select, multiple: true, required: false, options: [""], options_from: collaborations }
+          - { label: Always list these organisations, name: keep_organisations, widget: boolean, required: false, default: false, hint: "An organisation is left out when one of its own people is tagged. Turn on if this is about the organisation itself." }
           - { label: Events, name: events, widget: select, multiple: true, required: false, options: [""], options_from: events }
           - { label: Thematic areas, name: area, widget: select, multiple: true, required: false, options: [""], options_from: area }
-      - label: The story is about these organisations
-        name: about
-        widget: object
-        collapsed: true
-        required: false
-        hint: "Kept even when one of their people is tagged"
-        fields:
-          - { label: Member organisations, name: members, widget: select, multiple: true, required: false, options: [""], options_from: members }
       - label: Sections
         name: blocks
         widget: list
@@ -129,14 +124,8 @@ collections:
           - { label: Services, name: services, widget: select, multiple: true, required: false, options: [""], options_from: services }
           - { label: Member organisations, name: members, widget: select, multiple: true, required: false, options: [""], options_from: members }
           - { label: Collaborators, name: collaborations, widget: select, multiple: true, required: false, options: [""], options_from: collaborations }
+          - { label: Always list these organisations, name: keep_organisations, widget: boolean, required: false, default: false, hint: "An organisation is left out when one of its own people is tagged. Turn on if this is about the organisation itself." }
           - { label: Stories, name: news, widget: select, multiple: true, required: false, options: [""], options_from: news }
-      - label: The event is about these organisations
-        name: about
-        widget: object
-        collapsed: true
-        required: false
-        fields:
-          - { label: Member organisations, name: members, widget: select, multiple: true, required: false, options: [""], options_from: members }
       - { label: Sections, name: blocks, widget: list, required: false, hint: "Only for events that need an accordion or tabs (e.g. a programme by day)", types: *blocks }
       - { label: Description, name: body, widget: markdown, required: false }
       - { label: Online, name: online, widget: hidden, required: false }
