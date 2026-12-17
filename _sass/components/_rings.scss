@@ -3,7 +3,8 @@
 // On hover a linked ring turns orange and a fainter orbit opens around it. --ring sets the size, --ring-n the number.
 // .rings--light for white or pale grounds. A ring with its label underneath: .ringfig (About, where the labels are long).
 .rings { --ring: 168px; --ring-n: 3.75rem; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, var(--ring)); justify-content: space-between; gap: var(--s5); }
-  /* The number sits in the exact middle of every ring; the label hangs just under it, however many lines it has */
+  /* Every number sits at the same height. With a label under it, the number rises a little (padding-bottom) so the pair sits in the middle;
+     the label hangs from the number, however many lines it has. Without a label the number is in the exact centre. */
   .ring { position: relative; display: grid; place-items: center; width: 100%; aspect-ratio: 1; padding: 9%; border-radius: 50%; text-align: center; color: var(--ring-text, var(--on-dark));
     box-shadow: inset 0 0 0 1px var(--ring-line, rgb(255 255 255 / 0.28)); transition: box-shadow 0.4s var(--ease), background 0.5s var(--ease); }
   .ring::after { content: ''; position: absolute; inset: -6%; border-radius: 50%; border: 1px solid var(--ring-halo, rgb(255 179 122 / 0.35)); opacity: 0; transform: scale(0.9); transition: opacity 0.6s var(--ease), transform 0.8s var(--ease); pointer-events: none; }
@@ -12,7 +13,8 @@
   :is(a.ring:hover, a.ring:focus-visible, a:hover > .ring, a:focus-visible > .ring)::after { opacity: 1; transform: none; }
   a.ring:hover, .banner a.ring, .banner a.ring:hover { color: var(--ring-text, var(--on-dark)); }
   .ring__n { margin: 0; font-size: var(--ring-n); font-weight: 900; line-height: 0.95; letter-spacing: -0.03em; color: var(--ring-ink, var(--white)); }
-  .ring__l { position: absolute; left: 50%; top: calc(50% + var(--ring-n) * 0.5); transform: translateX(-50%); width: 76%; margin: 0; font-size: var(--fs-sm); line-height: 1.3; }
+  .ring:has(.ring__l) { padding-bottom: 26%; }
+  .ring__l { position: absolute; left: 50%; top: calc(41.5% + var(--ring-n) * 0.5 + 2px); transform: translateX(-50%); width: 76%; margin: 0; font-size: var(--fs-sm); line-height: 1.3; }
 
 .rings--light { --ring-line: #cbd6de; --ring-halo: var(--orange-pale); --ring-ink: var(--navy); --ring-text: var(--text); --ring-tint: rgb(2 52 82 / 0.04); }
 .ringfig { display: flex; flex-direction: column; align-items: center; gap: var(--s3); text-align: center; color: var(--text); }
