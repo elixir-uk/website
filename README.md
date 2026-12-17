@@ -78,7 +78,7 @@ The site rebuilds every night at 03:17 (UK winter time) with whatever Baserow ho
 
 ## If something breaks
 
-communications@elixiruknode.org gets an email with what went wrong and a link to the run, each time it happens. GitHub calls a small Google script to send it (its address is the `ALERT_URL` secret), so it doesn't depend on anyone's GitHub account. To check it works: Actions › Build and deploy › Run workflow, and tick "Only send a test".
+communications@elixiruknode.org gets an email with what went wrong and a link to the run, each time it happens. GitHub calls a small Google script to send it (its address is the `ALERT_URL` secret, kept in the "live" environment), so it doesn't depend on anyone's GitHub account. To check it works: Actions › Build and deploy › Run workflow, and tick "Only send a test".
 
 - **Baserow is down, or its token stopped working.** The site is still built and published, from its own copy in `_baserow/`: one file per record, with its photo or logo, refreshed after every published build. The copy holds only what the pages show.
 - **Two public rows share an address.** The site is still published: the second row gets its number added to its address, and the build summary asks for a Permalink of its own.

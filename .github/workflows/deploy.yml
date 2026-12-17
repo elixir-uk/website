@@ -43,6 +43,9 @@ jobs:
   build:
     if: ${{ !inputs.test_email }}
     runs-on: ubuntu-latest
+    # The keys are kept in the "live" environment, which only main can use. Other branches, such as drafts from the
+    # editor, are checked with the copy in _baserow/ instead.
+    environment: ${{ github.ref == 'refs/heads/main' && 'live' || '' }}
     outputs:
       source: ${{ steps.data.outputs.source }}   # "baserow", or "copy" when Baserow couldn't be read
     env:
@@ -127,13 +130,14 @@ jobs:
     if: github.ref == 'refs/heads/main' && needs.build.outputs.source == 'baserow'
     needs: [build, deploy]
     runs-on: ubuntu-latest
+    environment: live
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
-          ssh-key: ${{ secrets.SITE_KEY }}   # only needed once main is protected: a deploy key on its bypass list
+          ssh-key: ${{ secrets.SITE_KEY }}   # a deploy key on the bypass list of the "Protect main" rule
       - run: rm -rf _baserow
       - uses: actions/download-artifact@v4
         with:
@@ -182,6 +186,7 @@ jobs:
       always() && (inputs.test_email || (github.ref == 'refs/heads/main' && needs.build.result != 'cancelled' && needs.deploy.result != 'cancelled'))
     needs: [build, deploy, save]
     runs-on: ubuntu-latest
+    environment: live
     permissions:
       contents: read
     steps:
