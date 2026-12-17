@@ -306,3 +306,17 @@ a.card:hover { color: var(--text); transform: translateY(-3px); box-shadow: var(
 /* Markdown in the CMS: [Label](link){: .btn} is a button; a quote marked {: .note} is a note panel */
 .prose a.btn { text-decoration: none; margin: var(--s2) var(--s2) var(--s2) 0; }
 .prose blockquote.note { font-size: var(--fs-base); color: var(--text); border: 1px solid var(--orange-pale); padding: var(--s5) var(--s5) var(--s5) 64px; }
+
+/* Page transitions (browsers that support cross-document view transitions; others just load the page).
+   Pages cross-fade, the new one rising slightly. The photo of a story or event card that was clicked grows into the
+   photo at the top of the page it opens (assets/js/base.js names it vt-photo on click). Off for reduced motion. */
+@view-transition { navigation: auto; }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+.site-header { view-transition-name: site-header; }
+.a-lead img, .ev-hero__img { view-transition-name: vt-photo; }
+::view-transition-old(root) { animation: vt-out 0.25s var(--ease) both; }
+::view-transition-new(root) { animation: vt-in 0.45s var(--ease) both; }
+::view-transition-group(vt-photo) { animation-duration: 0.55s; animation-timing-function: var(--ease); }
+::view-transition-group(site-header) { animation-duration: 0.3s; }
+@keyframes vt-out { to { opacity: 0; } }
+@keyframes vt-in { from { opacity: 0; transform: translateY(12px); } }

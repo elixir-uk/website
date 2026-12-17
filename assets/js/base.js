@@ -70,3 +70,12 @@ document.querySelectorAll(".publication [data-cite]").forEach((cite) => {
   }));
   cite.parentNode.querySelector(".publication__act").append(b);
 });
+
+// Page transitions: name the clicked card's photo so it grows into the photo at the top of the next page (_global.scss).
+// Only one element may carry the name, so it is cleared again when the page comes back from the browser's history.
+document.addEventListener("click", (e) => {
+  const card = e.target.closest?.("a.pcard");
+  const media = card?.querySelector(".pcard__media");
+  if (media) media.style.viewTransitionName = "vt-photo";
+});
+addEventListener("pageshow", () => document.querySelectorAll(".pcard__media").forEach((m) => { m.style.viewTransitionName = ""; }));
