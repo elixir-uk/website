@@ -29,6 +29,8 @@ The templates contain no logic beyond "print this, repeat that". Anything that n
 | Coordination office grants (How we are funded page) | Baserow Projects rows with **Coordination office grant** ticked; they never appear as projects | Baserow |
 | Past focus groups | Baserow Activities with **Activity status** "Past": listed at the foot of Communities, with a closed note on their page | Baserow |
 | Service labels, icons, display rules | `_data/*.json` | GitHub |
+| Explore the network (`/network/`) and the knowledge graph download (`/assets/elixir-uk-graph.jsonld`, JSON-LD with schema.org types) | worked out on every build from the link fields between members, communities, services and projects; thematic areas and collaborators are left out until their links are complete (`RINGS` in `tools/sitebuild/views.py`) | Baserow |
+| Logos | SVG logos are trimmed to their drawing at build time (`tools/sitebuild/images.py`), so a logo made on a square canvas with wide margins still shows at a readable size | Baserow or GitHub |
 | How we are funded – the text, and notes under grants (`/about/funding/`; pointer on About; short note on Projects) | `_data/funding.yml` | the CMS (Main pages) or GitHub |
 | Page templates | `_layouts/`, `_includes/`, `index.html`, `about.html`, `*/index.html` | GitHub |
 | Styles | `_sass/` – one file per component, and one per page (applies only to that page) | GitHub |
@@ -44,6 +46,17 @@ Front matter of a story or event (the block between `---` lines) can also list:
 - `display:` `hide` or `show` linked records on this page only (see `_data/display-rules.json`).
 
 Old WordPress addresses of opportunities are kept in `_data/opportunity-addresses.json`; new opportunities get an address from their title.
+
+## How the design works
+
+The brand's round shapes sit inside a strict grid: the organic side and the data side of ELIXIR-UK together.
+
+- **Figures** sit in whole rings (`_sass/components/_rings.scss`) – never part-filled, as the counts have no total.
+- **Stories and upcoming events** are photo cards (`_includes/photo-card.html`): the photo under the sliding blue overlay, then a row of facts. Events add a round date disc and say on the photo whether they are online, hybrid or in person. Every hover effect is triggered by the whole card.
+- **Past events** are compact cards with the date in a circle.
+- **The logo's chain of growing circles** marks the Join in steps and the reading progress on stories.
+- **The network** is laid out in rings by kind; the Louvain method finds groups of closely linked records, and each group takes a slice of the circle. The groups are a pattern in the links, so they are not named.
+- **Motion** – page transitions, cards rising into view, the hero orbit turning with the scroll – is switched off for anyone whose device asks for reduced motion.
 
 ## Editing in the CMS, with review
 
@@ -75,6 +88,8 @@ The picker's lists come from `/assets/cms-index.json`, which the build publishes
 ## When Baserow changes reach the site
 
 The site rebuilds every night at 03:17 (UK winter time) with whatever Baserow holds then, and on every push to `main`. For a change that can't wait, open Actions › Build and deploy › Run workflow on `main`; the site updates about two minutes later. There is deliberately no automatic rebuild on each Baserow edit, so there's time to spot a mistake before it goes live.
+
+Link fields work the same way: a link added or removed in Baserow changes Explore the network, its groups and the knowledge graph download at the next build. A link entered on either record counts for both.
 
 ## If something breaks
 
