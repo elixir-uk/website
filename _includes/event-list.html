@@ -40,9 +40,13 @@
     {%- for _el_y in _el.years %}
     <section class="year" data-yeargroup>
       <h3 class="year__h">{{ _el_y.year }}</h3>
-      <ul class="pgrid" data-past>
+      <ul class="rc rc--event" data-past>
         {%- for _el_e in _el_y.items %}
-        <li data-type="{{ _el_e.type_slug }}" data-year="{{ _el_y.year }}" data-acts="{{ _el_e.acts }}" data-mems="{{ _el_e.mems }}" data-extras="{{ _el_e.extras }}"{% if _el_e.external %} data-external hidden{% endif %}>{% include photo-card.html c=_el_e %}</li>
+        {%- if _el_e.href %}{% assign _el_tag = "a" %}{% else %}{% assign _el_tag = "div" %}{% endif %}
+        <li data-type="{{ _el_e.type_slug }}" data-year="{{ _el_y.year }}" data-acts="{{ _el_e.acts }}" data-mems="{{ _el_e.mems }}" data-extras="{{ _el_e.extras }}"{% if _el_e.external %} data-external hidden{% endif %}><{{ _el_tag }} class="rc__card{% if _el_e.external %} rc__card--ext{% endif %}"{% if _el_e.href %} href="{{ _el_e.href }}"{% if _el_e.external %} rel="noopener"{% endif %}{% endif %}>
+          <span class="rc__date"><span>{{ _el_e.month }}</span><b{% if _el_e.day contains "–" %} class="is-range"{% endif %}>{{ _el_e.day }}</b><span>{{ _el_y.year }}</span></span>
+          <span class="rc__body"><span class="rc__meta">{{ _el_e.type }}</span><span class="rc__title">{{ _el_e.title }}{% if _el_e.external and _el_e.href %} <span class="rc__ext" aria-label="(opens the organiser's website)">↗</span>{% endif %}</span>{% if _el_e.where != "" %}<span class="rc__sub">{{ _el_e.where }}{% if _el_e.recording %} · ▶ Recording{% endif %}{% if _el_e.slides %} · Slides{% endif %}</span>{% endif %}</span>
+        </{{ _el_tag }}></li>
         {%- endfor %}
       </ul>
     </section>

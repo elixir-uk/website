@@ -642,7 +642,7 @@ class Views:
         row = lambda n: {'href': self.href('news', n['slug']), 'image': self.img.get(n['image'], 'photo'), 'category': t(n['category']), 'cat': slugify(n['category']),
                          'date': date_parts(n['date'])['long'], 'title': t(n['title']), 'sum': t(n['excerpt']),
                          # Photo card: no format label or date disc; the facts row under the text
-                         'external': False, 'format': None, 'format_slug': None, 'disc': None, 'materials': None,
+                         'external': False, 'format': None, 'format_slug': None, 'disc': None,
                          'facts': [fact('Date', date_parts(n['date'])['short']), fact('Category', t(n['category'])),
                                    fact('Reading', f"{max(1, round(len(all_text(n).split()) / 220))} min")]}
         return {
@@ -718,7 +718,9 @@ class Views:
             if kind == 'ext':
                 if not years or years[-1]['year'] != e['start'].year:
                     years.append({'year': e['start'].year, 'items': []})
-                years[-1]['items'].append({**self.ext_card(e), 'type_slug': 'external', 'acts': '', 'mems': '', 'extras': ''})
+                years[-1]['items'].append({'href': e['url'] or None, 'external': True, 'day': date_span(e['start'], e['end'])['day'], 'month': date_span(e['start'], e['end'])['month'],
+                                           'title': t(e['title']), 'type': t(f"Hosted by {e['host']}" if e['host'] else 'From the community'), 'type_slug': 'external',
+                                           'where': t(e['where']), 'recording': False, 'slides': False, 'acts': '', 'mems': '', 'extras': ''})
                 continue
             types[e['type']] = types.get(e['type'], 0) + 1
             links = self.g.links('events', e['slug'])
@@ -730,10 +732,11 @@ class Views:
                 mems[x] = mems.get(x, 0) + 1
             if not years or years[-1]['year'] != e['start'].year:
                 years.append({'year': e['start'].year, 'items': []})
-            materials = ' · '.join(x for x, on in (('▶ Recording', e['recording']), ('Slides', e['slides'])) if on) or None
-            years[-1]['items'].append({**self.event_card(e), 'type_slug': slugify(e['type']), 'materials': materials,
+            # Past events stay compact: date circle, type, title, where and what was recorded. Upcoming ones get photo cards.
+            years[-1]['items'].append({'href': self.href('events', e['slug']), 'day': date_span(e['start'], e['end'])['day'], 'month': date_span(e['start'], e['end'])['month'], 'title': t(e['title']),
+                                       'type': t(e['type']), 'type_slug': slugify(e['type']), 'where': fmt_where(e), 'recording': bool(e['recording']), 'slides': bool(e['slides']),
                                        # for the filters on the page
-                                       'acts': ' '.join(a), 'mems': ' '.join(m), 'extras': ' '.join(x for x, on in (('recording', e['recording']), ('slides', e['slides'])) if on)})
+                                       'acts': ' '.join(a), 'mems': ' '.join(m), 'extras': ' '.join(x for x, on in (('recording', e['recording']), ('slides', e['slides'])) if on), 'external': False})
         name = lambda kind, slug: plain(self.rec[kind][slug]['name'])
         return {
             'upcoming': self.upcoming_with_external(up, external or []),
@@ -764,7 +767,7 @@ class Views:
         return {'href': self.href('events', e['slug']), 'external': False, 'image': self.img.get(e['image'], 'photo'),
                 'format': FORMAT_LABEL[e['format']], 'format_slug': e['format'],
                 'disc': {'day': span['day'], 'month': f"{span['month']} {span['year']}", 'range': '–' in span['day']},
-                'title': t(e['title']), 'sum': t(e['standfirst']) or None, 'materials': None,
+                'title': t(e['title']), 'sum': t(e['standfirst']) or None,
                 'facts': [x for x in (when, fact('Type', t(e['type'])), who) if x]}
 
     def ext_card(self, x):
@@ -773,7 +776,7 @@ class Views:
         multi = x['end'] and x['end'] != x['start']
         return {'href': x['url'] or None, 'external': True, 'image': None, 'format': None, 'format_slug': None,
                 'disc': {'day': span['day'], 'month': f"{span['month']} {span['year']}", 'range': '–' in span['day']},
-                'title': t(x['title']), 'sum': None, 'materials': None,
+                'title': t(x['title']), 'sum': None,
                 'facts': [y for y in (fact('Dates' if multi else 'Date', span['short']),
                                       fact('Hosted by', t(x['host'])) if x['host'] else fact('From', 'The community'),
                                       fact('Where', t(x['where'])) if x['where'] else None) if y]}

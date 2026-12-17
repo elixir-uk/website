@@ -33,7 +33,6 @@
   a.pcard:hover .pcard__title { color: var(--orange-text); }
   .pcard__ext { color: var(--orange-text); font-weight: 700; }
   .pcard__sum { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; margin-bottom: var(--s2); font-size: var(--fs-sm); line-height: 1.5; }
-  .pcard__materials { font-size: var(--fs-xs); font-weight: 700; color: var(--blue-dark); }
 
   .pcard__facts { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); margin: auto 0 0; padding-top: 14px; border-top: 1px solid #d5dee5; }
   .pcard__facts div { padding: 0 10px; }
