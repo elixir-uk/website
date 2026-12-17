@@ -818,7 +818,24 @@ class Views:
         return {'nodes': nodes, 'links': links, 'start': start,
                 'rings': [{'kinds': list(kinds), 'label': label} for kinds, label in self.RINGS],
                 'kinds': {kd: {'one': self.WORDS[kd][0], 'many': self.WORDS[kd][1]} for kd in kinds},
+                'count_nodes': len(nodes), 'count_links': sum(len(v) for v in links.values()) // 2, 'download': '/assets/elixir-uk-graph.jsonld',
                 'description': 'Every member, community, service, project and collaborator of ELIXIR-UK, and how they connect.', 'jsonld': None}
+
+    def knowledge_graph(self, net):
+        """The network as linked data (JSON-LD, schema.org types), published as /assets/elixir-uk-graph.jsonld and linked from
+        Explore the network. Each record is identified by its address on elixiruknode.org; dct:relation joins linked records."""
+        root = 'https://elixiruknode.org'
+        types = {'members': 'Organization', 'collaborations': 'Organization', 'activities': 'Organization', 'services': 'SoftwareApplication',
+                 'projects': 'ResearchProject', 'area': 'DefinedTerm'}
+        roles = {'members': 'ELIXIR-UK member organisation', 'collaborations': 'ELIXIR-UK collaborator', 'activities': 'Community of practice',
+                 'services': 'ELIXIR-UK endorsed service', 'projects': 'Project', 'area': 'Thematic area'}
+        uri = lambda nid: root + net['nodes'][nid]['href'][len(BASEURL):]
+        graph = [{'@id': uri(nid), '@type': types[n['kind']], 'name': plain(n['name']), 'url': uri(nid), 'additionalType': roles[n['kind']],
+                  'relation': sorted(uri(x) for x in net['links'][nid])} for nid, n in net['nodes'].items()]
+        return {'@context': {'@vocab': 'https://schema.org/', 'dct': 'http://purl.org/dc/terms/', 'relation': {'@id': 'dct:relation', '@type': '@id'}},
+                '@id': f'{root}/network/', 'name': 'ELIXIR-UK knowledge graph',
+                'description': 'Members, communities, services, projects, collaborators and thematic areas of ELIXIR-UK, the UK Node of ELIXIR, and how they link.',
+                'dateModified': TODAY.isoformat(), '@graph': graph}
 
     def upcoming_with_external(self, up, external):
         # Our upcoming events and other organisations' events we advertise, in one list by date.

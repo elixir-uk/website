@@ -146,6 +146,7 @@ def main():
         with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
             f.write(f"source={tables['_source']}\n")
     write_json(ROOT / 'assets/cms-index.json', v.cms_index())
+    write_json(ROOT / 'assets/elixir-uk-graph.jsonld', v.knowledge_graph(out['pages']['network']))   # the network as linked data
 
     def drop_empty(x):
         # JSON-LD: leave out empty values rather than printing null

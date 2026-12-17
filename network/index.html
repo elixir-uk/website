@@ -4,24 +4,42 @@ page_class: pg-network
 title: Explore the network
 description: Every member, community, service, project and collaborator of ELIXIR-UK, and how they connect.
 permalink: /network/
-# Explore the network: one record in the middle, what it links to in rings around it (the same rings as on record
-# pages). Choosing a disc puts that record in the middle. Data from views.network(); drawn by assets/js/page-network.js.
-# The side panel lists every link as text, so the page works without the picture.
+# Explore the network: the ELIXIR-UK knowledge graph. Every public record is a node and every link a line, laid out in loose
+# rings by kind (thematic areas in the middle, then communities, services, members, projects, collaborators at the edge).
+# Choosing a node lights up what it links to and lists it in the side panel. Data from views.network(); drawn by
+# assets/js/page-network.js. The same graph is published as linked data (views.knowledge_graph). The side panel and the
+# search box give the same information as text.
 ---
-{% include page-header.html title="Explore the network" intro="Pick a member, community, service or project to see what it connects to. Choose anything in its orbit to move there." section=nil href=nil art=nil count=nil count_label=nil size="md" %}
+{%- assign n = site.data.gen.pages.network -%}
+{% include page-header.html title="Explore the network" intro="The ELIXIR-UK knowledge graph: every member, community, service and project, and how they link. Choose a node to see its connections." section=nil href=nil art=nil count=nil count_label=nil size="md" %}
 <section class="section net" data-network>
   <div class="container">
-    <form class="net__find" role="search" aria-label="Find a record">
-      <label for="net-q">Find a member, community, service or project</label>
-      <input id="net-q" type="search" list="net-names" autocomplete="off" placeholder="Start typing a name">
-      <datalist id="net-names"></datalist>
-    </form>
-    <div class="net__stage">
-      <div class="net__art"><div class="orbit orbit--light net__orbit" data-net-orbit></div></div>
-      <div class="net__side" data-net-side aria-live="polite"></div>
+    <div class="net__bar">
+      <form class="net__find" role="search" aria-label="Find a record">
+        <label for="net-q">Find a member, community, service or project</label>
+        <input id="net-q" type="search" list="net-names" autocomplete="off" placeholder="Start typing a name">
+        <datalist id="net-names"></datalist>
+      </form>
+      <div class="net__kinds" role="group" aria-label="Show or hide each kind" data-net-kinds></div>
     </div>
+    <div class="net__stage">
+      <div class="net__art">
+        <svg class="net__svg" data-net-svg role="img" aria-label="The ELIXIR-UK network: {{ n.count_nodes }} records and {{ n.count_links }} links. Use the search box or the list beside it to explore it as text."></svg>
+        <div class="net__zoom" role="group" aria-label="Zoom">
+          <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+          <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+          <button type="button" data-zoom="reset">Whole network</button>
+        </div>
+      </div>
+      <div class="net__side" data-net-side aria-live="polite">
+        <p class="net__kind">The whole network</p>
+        <h2 class="net__name">{{ n.count_nodes }} records, {{ n.count_links }} links</h2>
+        <p>Thematic areas sit in the middle, then communities, services and members, with projects and collaborators towards the edge. Larger nodes have more links.</p>
+      </div>
+    </div>
+    <p class="net__data">The same graph as linked data, with schema.org types: <a href="{{ n.download }}" download>download the ELIXIR-UK knowledge graph (JSON-LD)</a>.</p>
     <noscript><p>This page needs JavaScript to draw the network. Every record's page lists what it links to.</p></noscript>
   </div>
 </section>
-<script type="application/json" id="net-data">{{ site.data.gen.pages.network | jsonify }}</script>
+<script type="application/json" id="net-data">{{ n | jsonify }}</script>
 <script type="module" src="/assets/js/page-network.js"></script>
