@@ -5,8 +5,8 @@ both pages then show it. Three rules shape what each page shows:
 
 1. The organisation rule. When a story or event is tagged with a person AND with that person's
    organisation, the organisation tag is dropped: the organisation is there because of the person.
-   Keep it by listing the organisation under `about:` in the story or event – it is then about the
-   organisation itself. An organisation's own page still lists stories and events about its people.
+   Keep it with `keep_organisations: true` under `related:` in the story or event – it is then about
+   the organisation itself. An organisation's own page still lists stories and events about its people.
 2. Display rules (_data/display-rules.json and per-record `display:`) decide which kinds of links a
    page lists. Links stay two-way; hiding only stops one side listing them.
 """

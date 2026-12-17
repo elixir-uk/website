@@ -35,7 +35,7 @@ The templates contain no logic beyond "print this, repeat that". Anything that n
 Front matter of a story or event (the block between `---` lines) can also list:
 
 - `related:` records it links to, by kind and slug, for example `members: [university-of-oxford]`;
-- `about:` organisations the item is **about**. A story tagged with a person *and* their organisation drops the organisation – it is there because of the person – unless the organisation is listed here;
+- `keep_organisations: true`, under `related:`, for an item **about** the organisations it tags. Without it, a story tagged with a person *and* their organisation drops the organisation – it is there because of the person;
 - `display:` `hide` or `show` linked records on this page only (see `_data/display-rules.json`).
 
 Old WordPress addresses of opportunities are kept in `_data/opportunity-addresses.json`; new opportunities get an address from their title.

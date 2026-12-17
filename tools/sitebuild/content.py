@@ -126,13 +126,15 @@ class Check:
         return v
 
     def links(self, key):
-        """related: / about: – a list of record slugs per kind, e.g. members: [university-of-oxford]"""
+        """related: – a list of record slugs per kind, e.g. members: [university-of-oxford]"""
         v = self.data.get(key) or {}
         out = {}
         if not isinstance(v, dict):
             REPORT.error(self.where, f'"{key}" should list record slugs by kind, e.g. members: [university-of-oxford]')
             return out
         for kind, slugs in v.items():
+            if kind == 'keep_organisations':
+                continue
             if kind not in LINK_KINDS:
                 REPORT.error(self.where, f'"{key}" has an unknown kind "{kind}" (use one of {", ".join(sorted(LINK_KINDS))})')
                 continue
@@ -140,6 +142,13 @@ class Check:
                 slugs = [slugs]
             out[kind] = [str(s) for s in (slugs or [])]
         return out
+
+    def about(self):
+        """The organisations the item is about: those tagged, when keep_organisations is ticked."""
+        related = self.data.get('related')
+        if not isinstance(related, dict) or related.get('keep_organisations') is not True:
+            return {}
+        return {k: v for k, v in self.links('related').items() if k in ('members', 'collaborations')}
 
     def blocks(self):
         """blocks: an optional list of page sections – text (Markdown), accordion or tabs."""
@@ -187,7 +196,7 @@ def load_news():
             'category': c.choice('categories', ['News', 'Blog', 'Articles'], 'News') if data.get('categories') else c.text('category', default='News'),
             'image': c.text('image') or None,
             'related': c.links('related'),
-            'about': c.links('about'),
+            'about': c.about(),
             'display': c.display(),
             'blocks': c.blocks(),
         })
@@ -229,7 +238,7 @@ def load_events():
             'recording': c.text('recording') or None, 'slides': c.text('slides') or None,
             'image': c.text('image') or None,
             'speakers': [int(x) for x in (data.get('speakers') or []) if str(x).isdigit()],  # Baserow rows
-            'related': c.links('related'), 'about': c.links('about'), 'display': c.display(),
+            'related': c.links('related'), 'about': c.about(), 'display': c.display(),
             'blocks': c.blocks(),
         })
     return out
