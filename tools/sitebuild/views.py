@@ -478,11 +478,14 @@ class Views:
             return {'href': u, 'label': label}
         art = HOME['areaIllustrations'].get(r['slug']) if kind == 'area' else None
         schema = {'services': 'SoftwareApplication', 'collaborations': 'Organization', 'projects': 'ResearchProject', 'area': 'Thing'}[kind]
+        lead = t(r['excerpt'] or (first_sentence(r['summary'], 240) if not r['body'] else '')) or None
+        if not r['body'] and lead == t(r['summary']):
+            lead = None     # with no longer text, the excerpt is already the About section: don't print it twice
         return {
             'kind': kind, 'singular': SINGULAR[kind], 'plural': PLURAL[kind],
             'name': t(r['name']), 'stop': needs_stop(r['name']),
             'status': status['title'].replace(' services', '') if status else None,
-            'lead_text': t(r['excerpt'] or (first_sentence(r['summary'], 240) if not r['body'] else '')) or None,
+            'lead_text': lead,
             'recognitions': [{'slug': slugify(x['tag']), 'short': x['short'], 'text': x['text']} for x in recognitions],
             'website': r['website'] or None, 'join': r['joinLink'] or None,
             'funder_page': funder_page(r.get('funder_page')),
