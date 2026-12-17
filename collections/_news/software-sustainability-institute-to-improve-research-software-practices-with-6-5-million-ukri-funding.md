@@ -1,8 +1,8 @@
 ---
 title: "Software Sustainability Institute to improve research software practices with £6.5 million UKRI funding"
 date: 2019-02-28
-standfirst: "The Software Sustainability Institute , a team of software experts, from the universities of Edinburgh, Manchester, Oxford and Southampton, has been awarded £6.5 million funding, from the seven UK Research Councils that"
-excerpt: ""
+standfirst: ""
+excerpt: "The Software Sustainability Institute receives £6.5 million from the UK Research Councils to continue helping researchers with software."
 categories: News
 image: "/assets/uploads/banner-abstract-big-bang.webp"
 related:

@@ -1,17 +1,18 @@
 ---
 title: "Making clinical datasets FAIR"
+standfirst: "How to make the clinical data and metadata that go with omics datasets FAIR."
 start: "2024-05-17 12:00"
 type: "Short course"
 online: true
 format: online
-cost: 0
+taking_part:
+  registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZIlc-mhqDwjE9eqsgE-WiD6TEBshic1sGDQ"
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [95, 54]
 end: "2024-05-17 14:00"
 timezone: Europe/London
-registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZIlc-mhqDwjE9eqsgE-WiD6TEBshic1sGDQ"
 image: "/assets/uploads/stethoscope-on-charts-and-graphs-spreadsheet-paper-2023-11-27-05-31-53-utc.webp"
 related:
   members: ["qmul", "university-of-bradford"]

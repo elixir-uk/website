@@ -1,14 +1,16 @@
 ---
 title: "Elevenses and data horror stories"
+standfirst: "Our Halloween special: a panel of professionals shares the horrors of not doing data stewardship."
 start: "2025-10-07 11:00"
 end: "2025-10-07 12:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
 image: "/assets/uploads/banner-halloween.webp"
 related:

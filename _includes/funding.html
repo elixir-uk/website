@@ -6,18 +6,18 @@
 {%- assign _fd = site.data.funding -%}
 <section class="section funding" aria-labelledby="h-funders">
   <div class="container">
-    <h2 class="section-title funding__heading" id="h-funders">{{ _fd.funders_title }}<span class="stop">.</span></h2>
-    <ul class="funding__ways">
+    <h2 class="section-title funding__heading" id="h-funders" data-edit="funders_title">{{ _fd.funders_title }}<span class="stop">.</span></h2>
+    <ul class="funding__ways" data-edit-list="ways">
       {%- for _fd_w in _fd.ways %}
       <li class="card funding__way">
-        <h3>{{ _fd_w.title }}</h3>
-        <div class="funding__body">{{ _fd_w.body | markdownify }}</div>
-        {%- if _fd_w.link and _fd_w.link.href != "" %}<a class="btn btn--line" href="{{ _fd_w.link.href }}">{{ _fd_w.link.label }}</a>{% endif %}
+        <h3 data-edit="title">{{ _fd_w.title }}</h3>
+        <div class="funding__body" data-edit-md="body">{{ _fd_w.body | markdownify }}</div>
+        {%- if _fd_w.link and _fd_w.link.href != "" %}<a class="btn btn--line" data-edit-link="link" href="{{ _fd_w.link.href }}">{{ _fd_w.link.label }}</a>{% endif %}
       </li>
       {%- endfor %}
     </ul>
-    <h3 class="funding__h" id="grants">{{ _fd.grants_title }}</h3>
-    <p class="funding__intro">{{ _fd.grants_intro | smartify }}</p>
+    <h3 class="funding__h" id="grants" data-edit="grants_title">{{ _fd.grants_title }}</h3>
+    <p class="funding__intro" data-edit="grants_intro">{{ _fd.grants_intro | smartify }}</p>
     <div class="funding__scroll">
       <table class="funding__table">
         <thead><tr><th scope="col">Years</th><th scope="col">Grant</th><th scope="col">Funder</th><th scope="col">Reference</th><th scope="col">Value</th></tr></thead>
@@ -39,10 +39,10 @@
 
 <section class="section section--grey funding-members" aria-labelledby="h-members">
   <div class="container funding-members__grid">
-    <h2 class="section-title" id="h-members">{{ _fd.members.title }}<span class="stop">.</span></h2>
+    <h2 class="section-title" id="h-members" data-edit="members.title">{{ _fd.members.title }}<span class="stop">.</span></h2>
     <div>
-      <div class="funding-members__body">{{ _fd.members.body | markdownify }}</div>
-      <p class="funding-members__links">{% for _fd_l in _fd.members.links %}<a class="btn{% if forloop.first == false %} btn--line{% endif %}" href="{{ _fd_l.href }}">{{ _fd_l.label }}</a>{% endfor %}</p>
+      <div class="funding-members__body" data-edit-md="members.body">{{ _fd.members.body | markdownify }}</div>
+      <p class="funding-members__links" data-edit-list="members.links">{% for _fd_l in _fd.members.links %}<a class="btn{% if forloop.first == false %} btn--line{% endif %}" data-edit-link="." href="{{ _fd_l.href }}">{{ _fd_l.label }}</a>{% endfor %}</p>
     </div>
   </div>
 </section>

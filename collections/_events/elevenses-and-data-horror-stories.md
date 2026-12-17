@@ -1,19 +1,21 @@
 ---
 title: "Elevenses and data horror stories"
+standfirst: "Data stewards from across the UK talk about how they came into their roles, and the data horror stories they have lived through."
 start: "2024-10-01 11:00"
 end: "2024-10-01 12:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  registration: "https://elixiruknode.org/activities/uk-rdm-club/"
+  cost: 0
+files:
+  recording: "https://youtu.be/zW32V3syfM0"
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [92, 90, 10, 33]
 timezone: Europe/London
-venue: "Online"
-registration: "https://elixiruknode.org/activities/uk-rdm-club/"
-recording: "https://youtu.be/zW32V3syfM0"
 image: "/assets/uploads/banner-halloween-pumpkin-horror.webp"
 related:
   activities: ["uk-rdm-club"]

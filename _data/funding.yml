@@ -1,6 +1,6 @@
 # How ELIXIR-UK is funded – its own page, /about/funding/. The title and lede also make the short pointer on /about/;
 # projects_note is shown at the top of /projects/. The page answers two questions: who funds the Node (ways + the grants
-# table) and how members are funded (members). Text fields are Markdown. Edit in /admin/ (Site settings › Funding) or here.
+# table) and how members are funded (members). Text fields are Markdown. Edit in /admin/ (Main pages › How we are funded) or here.
 # The grants themselves (years, references, values) come from Baserow: Projects rows with "Coordination office grant"
 # ticked. Rows titled "Name – part" with the same Name show as one line. grant_notes adds a line under a grant,
 # keyed by the title as shown on the site.

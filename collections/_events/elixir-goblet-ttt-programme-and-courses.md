@@ -1,18 +1,20 @@
 ---
 title: "The ELIXIR-GOBLET Train-the-Trainer: programme and courses"
+standfirst: "Patricia Palagi, of the Swiss Institute of Bioinformatics, presents the ELIXIR-GOBLET Train-the-Trainer programme and its courses."
 start: "2024-11-25 14:00"
 end: "2024-11-25 15:00"
 type: "Community Call"
+organisers: ["uk-training-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  registration: "https://elixiruknode.org/activities/uk-training-club/"
+  cost: 0
+files:
+  recording: "https://youtu.be/g4wUMy4T5Nk"
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
-venue: "Online"
-registration: "https://elixiruknode.org/activities/uk-training-club/"
-recording: "https://youtu.be/g4wUMy4T5Nk"
 image: "/assets/uploads/banner-training-keyboard.webp"
 related:
   activities: ["uk-training-club"]

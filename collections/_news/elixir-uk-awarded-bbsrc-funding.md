@@ -2,7 +2,7 @@
 title: "ELIXIR-UK awarded BBSRC funding to deepen member engagement and support UK life sciences data community"
 date: 2025-06-17
 standfirst: "~2M grant to strengthen the national life sciences data infrastructure, enabling FAIR AI-readiness and increasing the UK’s competitiveness in research"
-excerpt: ""
+excerpt: "A five-year BBSRC grant will help ELIXIR-UK support its members and the people behind the UK's life science data infrastructure."
 categories: News
 image: "/assets/uploads/banner-tech-data-abstract.jpg"
 ---

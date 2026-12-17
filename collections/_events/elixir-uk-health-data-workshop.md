@@ -2,10 +2,12 @@
 title: "ELIXIR-UK health data workshop"
 start: "2021-06-21 11:00"
 type: "Workshop"
+organisers: ["uk-human-data-community"]
 online: false
 format: in-person
+taking_part:
+  cost: 0
 standfirst: "This workshop is the first step in forming a UK health data community which identifies with the goals of ELIXIR. This event is aimed at those working in health data within the UK, including those working in academic institutions, healthcare and life science companies."
-cost: 0
 currency: "GBP"
 status: scheduled
 speakers: [107, 86, 77, 18, 60]

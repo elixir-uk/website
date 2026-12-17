@@ -1,189 +1,191 @@
-[
-  {
-    "label": "Who we are",
-    "href": "/about/",
-    "mega": {
-      "intro": "The UK Node of ELIXIR, Europe’s infrastructure for bioscience research data objects.",
-      "cta": {
-        "label": "About ELIXIR-UK",
-        "href": "/about/"
-      },
-      "columns": [
-        {
-          "heading": "The Node",
-          "links": [
-            {
-              "label": "About ELIXIR-UK",
-              "href": "/about/",
-              "desc": "Our role, vision and how the Node works"
-            },
-            {
-              "label": "People",
-              "href": "/people/",
-              "desc": "The people behind ELIXIR-UK"
-            },
-            {
-              "label": "How we are funded",
-              "href": "/about/funding/",
-              "desc": "Where the Node’s funding comes from"
-            },
-            {
-              "label": "Collaborations",
-              "href": "/collaborations/",
-              "desc": "Organisations we work with"
-            }
-          ]
+{
+  "items": [
+    {
+      "label": "Who we are",
+      "href": "/about/",
+      "mega": {
+        "intro": "The UK Node of ELIXIR, Europe’s infrastructure for bioscience research data objects.",
+        "cta": {
+          "label": "About ELIXIR-UK",
+          "href": "/about/"
         },
-        {
-          "heading": "Membership",
-          "links": [
-            {
-              "label": "Our members",
-              "href": "/members/",
-              "desc": "Research organisations across the UK"
-            },
-            {
-              "label": "Become a member",
-              "href": "/about/new-members/",
-              "desc": "How to join and what it brings"
-            }
-          ]
-        }
-      ],
-      "feature": "members"
-    }
-  },
-  {
-    "label": "What we do",
-    "href": "/what-we-do/",
-    "mega": {
-      "intro": "Services, communities and projects that make UK bioscience data FAIR and AI-ready.",
-      "cta": {
-        "label": "What we do",
-        "href": "/what-we-do/"
-      },
-      "columns": [
-        {
-          "heading": "What we offer",
-          "links": [
-            {
-              "label": "Endorsed services",
-              "href": "/services/"
-            },
-            {
-              "label": "Opportunities",
-              "href": "/opportunities/",
-              "desc": "Calls, bursaries, fellowships and awards"
-            },
-            {
-              "label": "Call for services",
-              "href": "/call-for-services/"
-            }
-          ]
+        "columns": [
+          {
+            "heading": "The Node",
+            "links": [
+              {
+                "label": "About ELIXIR-UK",
+                "href": "/about/",
+                "desc": "Our role, vision and how the Node works"
+              },
+              {
+                "label": "People",
+                "href": "/people/",
+                "desc": "The people behind ELIXIR-UK"
+              },
+              {
+                "label": "How we are funded",
+                "href": "/about/funding/",
+                "desc": "Where the Node’s funding comes from"
+              },
+              {
+                "label": "Collaborations",
+                "href": "/collaborations/",
+                "desc": "Organisations we work with"
+              }
+            ]
+          },
+          {
+            "heading": "Membership",
+            "links": [
+              {
+                "label": "Our members",
+                "href": "/members/",
+                "desc": "Research organisations across the UK"
+              },
+              {
+                "label": "Become a member",
+                "href": "/about/new-members/",
+                "desc": "How to join and what it brings"
+              }
+            ]
+          }
+        ],
+        "feature": "members"
+      }
+    },
+    {
+      "label": "What we do",
+      "href": "/what-we-do/",
+      "mega": {
+        "intro": "Services, communities and projects that make UK bioscience data FAIR and AI-ready.",
+        "cta": {
+          "label": "What we do",
+          "href": "/what-we-do/"
         },
-        {
-          "heading": "Communities",
-          "links": [
-            {
-              "label": "Communities of practice",
-              "href": "/activities/",
-              "desc": "Clubs, ELIXIR Communities and Focus Groups"
-            },
-            {
-              "label": "How our communities work",
-              "href": "/how-our-communities-of-practice-work/"
-            }
-          ]
+        "columns": [
+          {
+            "heading": "What we offer",
+            "links": [
+              {
+                "label": "Endorsed services",
+                "href": "/services/"
+              },
+              {
+                "label": "Opportunities",
+                "href": "/opportunities/",
+                "desc": "Calls, bursaries, fellowships and awards"
+              },
+              {
+                "label": "Call for services",
+                "href": "/call-for-services/"
+              }
+            ]
+          },
+          {
+            "heading": "Communities",
+            "links": [
+              {
+                "label": "Communities of practice",
+                "href": "/activities/",
+                "desc": "Clubs, ELIXIR Communities and Focus Groups"
+              },
+              {
+                "label": "How our communities work",
+                "href": "/how-our-communities-of-practice-work/"
+              }
+            ]
+          },
+          {
+            "heading": "Research",
+            "links": [
+              {
+                "label": "Projects",
+                "href": "/projects/",
+                "desc": "ELIXIR, European and national projects"
+              },
+              {
+                "label": "Thematic areas",
+                "href": "/area/",
+                "desc": "Research data management, workflows, training"
+              }
+            ]
+          }
+        ],
+        "feature": "clubs"
+      }
+    },
+    {
+      "label": "Members",
+      "href": "/members/"
+    },
+    {
+      "label": "News & stories",
+      "href": "/news-and-stories/",
+      "mega": {
+        "intro": "What the Node, its members and communities are doing.",
+        "cta": {
+          "label": "All news and stories",
+          "href": "/news-and-stories/"
         },
-        {
-          "heading": "Research",
-          "links": [
-            {
-              "label": "Projects",
-              "href": "/projects/",
-              "desc": "ELIXIR, European and national projects"
-            },
-            {
-              "label": "Thematic areas",
-              "href": "/area/",
-              "desc": "Research data management, workflows, training"
-            }
-          ]
-        }
-      ],
-      "feature": "clubs"
+        "columns": [
+          {
+            "heading": "Read",
+            "links": [
+              {
+                "label": "All news and stories",
+                "href": "/news-and-stories/"
+              },
+              {
+                "label": "Quick updates",
+                "href": "/news/updates/",
+                "desc": "Short news from ELIXIR and the community"
+              }
+            ]
+          }
+        ],
+        "feature": "news"
+      }
+    },
+    {
+      "label": "Events",
+      "href": "/events/",
+      "mega": {
+        "intro": "Community calls, workshops, hackathons and the All Hands meeting.",
+        "cta": {
+          "label": "All events",
+          "href": "/events/"
+        },
+        "columns": [
+          {
+            "heading": "By type",
+            "links": [
+              {
+                "label": "Community calls",
+                "href": "/events/type/community-call/"
+              },
+              {
+                "label": "Workshops",
+                "href": "/events/type/workshop/"
+              },
+              {
+                "label": "Conferences",
+                "href": "/events/type/conference/"
+              },
+              {
+                "label": "Hackathons",
+                "href": "/events/type/hackathon/"
+              }
+            ]
+          }
+        ],
+        "feature": "events"
+      }
+    },
+    {
+      "label": "Join in",
+      "href": "/join-in/",
+      "cta": true
     }
-  },
-  {
-    "label": "Members",
-    "href": "/members/"
-  },
-  {
-    "label": "News & stories",
-    "href": "/news-and-stories/",
-    "mega": {
-      "intro": "What the Node, its members and communities are doing.",
-      "cta": {
-        "label": "All news and stories",
-        "href": "/news-and-stories/"
-      },
-      "columns": [
-        {
-          "heading": "Read",
-          "links": [
-            {
-              "label": "All news and stories",
-              "href": "/news-and-stories/"
-            },
-            {
-              "label": "Quick updates",
-              "href": "/news/updates/",
-              "desc": "Short news from ELIXIR and the community"
-            }
-          ]
-        }
-      ],
-      "feature": "news"
-    }
-  },
-  {
-    "label": "Events",
-    "href": "/events/",
-    "mega": {
-      "intro": "Community calls, workshops, hackathons and the All Hands meeting.",
-      "cta": {
-        "label": "All events",
-        "href": "/events/"
-      },
-      "columns": [
-        {
-          "heading": "By type",
-          "links": [
-            {
-              "label": "Community calls",
-              "href": "/events/type/community-call/"
-            },
-            {
-              "label": "Workshops",
-              "href": "/events/type/workshop/"
-            },
-            {
-              "label": "Conferences",
-              "href": "/events/type/conference/"
-            },
-            {
-              "label": "Hackathons",
-              "href": "/events/type/hackathon/"
-            }
-          ]
-        }
-      ],
-      "feature": "events"
-    }
-  },
-  {
-    "label": "Join in",
-    "href": "/join-in/",
-    "cta": true
-  }
-]
+  ]
+}

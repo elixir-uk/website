@@ -1,8 +1,8 @@
 ---
 title: "Announcing a joint effort to improve research transparency: FAIRSharing and TOP Guidelines"
 date: 2019-09-19
-standfirst: "FAIRsharing (an ELIXIR-UK Resource) and the Center for Open Science aim to advance and enable open and FAIR research and are happy to announce an effort to jointly achieve their shared goals. FAIRsharing and the Transpar"
-excerpt: ""
+standfirst: ""
+excerpt: "FAIRsharing and the Center for Open Science work together to help journals and funders adopt policies that encourage data sharing."
 categories: News
 image: "/assets/uploads/banner-meeting.webp"
 related:

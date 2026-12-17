@@ -1,18 +1,20 @@
 ---
 title: "DOME recommendations for reporting machine learning–based analyses"
+standfirst: "Tim Beck introduces the DOME guidelines and how to use them to report machine-learning analyses of health data."
 start: "2024-01-24 14:00"
 end: "2024-01-24 15:00"
 type: "Community Call"
+organisers: ["uk-human-data-community"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
+files:
+  slides: "https://docs.google.com/presentation/d/1JDyxBqmbZe-ox0ODi19ugYnCAMjnTSWkn2btbTOFBYs/edit?usp=sharing"
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [107]
 timezone: Europe/London
-venue: "online"
-slides: "https://docs.google.com/presentation/d/1JDyxBqmbZe-ox0ODi19ugYnCAMjnTSWkn2btbTOFBYs/edit?usp=sharing"
 image: "/assets/uploads/banner-code.webp"
 related:
   activities: ["uk-human-data-community"]

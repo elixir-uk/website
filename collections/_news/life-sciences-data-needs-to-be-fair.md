@@ -1,8 +1,8 @@
 ---
 title: "Life sciences data needs to be FAIR"
 date: 2018-02-02
-standfirst: "By Justin Clark-Casey, Research Software Engineer, Department of Genetics, University of Cambridge InterMine is an open-source life sciences data integration platform created at the University of Cambridge in the UK. It"
-excerpt: ""
+standfirst: ""
+excerpt: "Justin Clark-Casey, of the University of Cambridge, explains how the InterMine data integration platform works towards FAIR life science data."
 categories: News
 image: "/assets/uploads/banner-abstract-people.webp"
 ---

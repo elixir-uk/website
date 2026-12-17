@@ -1,8 +1,8 @@
 ---
 title: "Fostering collaboration at the second ELIXIR-UK hackathon"
 date: 2021-04-20
-standfirst: "Last week, we ran the second ELIXIR-UK Hackathon, which saw three days of collaboration on a range of ELIXIR-UK projects and services. Overall, 18 people from over half of our member organisations attended the event. The"
-excerpt: ""
+standfirst: ""
+excerpt: "Eighteen people from over half of our member organisations spent three days working together on ELIXIR-UK projects and services."
 categories: News
 image: "/assets/uploads/banners-hackathon-laptops.webp"
 related:

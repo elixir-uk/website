@@ -293,6 +293,16 @@ a.card:hover { color: var(--text); transform: translateY(-3px); box-shadow: var(
 .prose .cover-link { position: absolute; inset: 0; z-index: 1; }
 .prose .video iframe, .prose video.video { width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0; }
 
+.prose figure.video { margin: var(--s5) 0; }
+
+/* A publication with a DOI, from the editor: title, citation with a copy button (assets/js/base.js), DOI and link */
+.publication { margin: var(--s6) 0; padding: var(--s5); border: 1px solid var(--orange-pale); border-radius: 36px 10px; background: var(--cream); }
+.publication p { margin: 0 0 var(--s3); }
+.publication__title { font-size: var(--fs-md, 1.15rem); font-weight: 700; color: var(--navy); }
+.publication__cite, .publication__doi { font-size: var(--fs-sm); }
+.publication__act { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s4); }
+.publication p:last-child { margin-bottom: 0; }
+
 /* Markdown in the CMS: [Label](link){: .btn} is a button; a quote marked {: .note} is a note panel */
 .prose a.btn { text-decoration: none; margin: var(--s2) var(--s2) var(--s2) 0; }
 .prose blockquote.note { font-size: var(--fs-base); color: var(--text); border: 1px solid var(--orange-pale); padding: var(--s5) var(--s5) var(--s5) 64px; }

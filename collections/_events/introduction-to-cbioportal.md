@@ -1,17 +1,18 @@
 ---
 title: "Introduction to cBioPortal"
+standfirst: "An introduction to cBioPortal, a browser-based database for exploring cancer datasets, including sequencing and clinical data."
 start: "2024-03-21 12:30"
 type: "Short course"
 online: true
 format: online
-cost: 0
+taking_part:
+  registration: "https://us02web.zoom.us/meeting/register/tZAlcuurqTgoGdDvOsqhLvir7KlNrVsVVvrG#/registration"
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [11]
 end: "2024-03-21 14:00"
 timezone: Europe/London
-registration: "https://us02web.zoom.us/meeting/register/tZAlcuurqTgoGdDvOsqhLvir7KlNrVsVVvrG#/registration"
 image: "/assets/uploads/scientist-holding-a-dna-sample-with-the-results-on-2023-11-27-05-15-49-utc-1.webp"
 related:
   members: ["university-of-bradford", "earlham-institute", "university-of-york"]

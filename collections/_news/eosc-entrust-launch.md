@@ -1,8 +1,8 @@
 ---
 title: "From fragmentation to integration: EOSC-ENTRUST launches to unite European TREs"
 date: 2024-03-05
-standfirst: "On 1 March 2024, the EU-funded EOSC-ENTRUST project launched to enhance European interoperability for sensitive data access and analysis. Led by ELIXIR and the EUDAT Collaborative Data Infrastructure (CDI) , this collabo"
-excerpt: ""
+standfirst: ""
+excerpt: "The EU-funded EOSC-ENTRUST project starts work on connecting Trusted Research Environments across 15 European countries, with several ELIXIR-UK members taking part."
 categories: News
 image: "/assets/uploads/banner-eu-collaboration.webp"
 related:

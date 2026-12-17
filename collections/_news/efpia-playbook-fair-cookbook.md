@@ -2,7 +2,7 @@
 title: "EFPIA playbook recognises FAIR Cookbook as essential for data sharing"
 date: 2024-09-03
 standfirst: "An important highlight for a service of the ELIXIR-UK Node, co-run with and recognised by the wider ELIXIR community"
-excerpt: ""
+excerpt: "The European pharmaceutical industry federation recommends the FAIR Cookbook, an ELIXIR-UK service, in its data-sharing playbook for IMI and IHI projects."
 categories: News
 image: "/assets/uploads/photo-datasharing-playbook-imi-ihi.webp"
 related:

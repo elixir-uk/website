@@ -29,7 +29,7 @@ ELIXIR-UK members can join our UK clubs or ELIXIR’s Europe-wide groups. Here�
 
 The more you contribute, the more you get out of any group – but most contribution is in-kind, so expect to give a significant amount of your own time before you see the benefits.
 
-Active club members are well placed for our internal funding [opportunities](/opportunities-past/), which offer flexible funds to attend conferences, run workshops or support your services. To apply, you need to work at one of our [member organisations](/members/).
+Active club members are well placed for our internal funding [opportunities](/opportunities/), which offer flexible funds to attend conferences, run workshops or support your services. To apply, you need to work at one of our [member organisations](/members/).
 
 ## **New to ELIXIR communities?**
 

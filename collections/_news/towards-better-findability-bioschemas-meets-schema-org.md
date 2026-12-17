@@ -1,8 +1,8 @@
 ---
 title: "Towards better findability: Bioschemas meets Schema.org"
 date: 2021-07-09
-standfirst: "Schema.org has included five Bioschemas types for representing life sciences data in their latest release. It includes types for providing high-level descriptions of genes, proteins, molecular entities, chemical substanc"
-excerpt: ""
+standfirst: ""
+excerpt: "Schema.org adds five Bioschemas types, so genes, proteins, molecular entities, chemical substances and taxons are easier to find online."
 categories: News
 image: "/assets/uploads/banner-working-on-schema.webp"
 related:

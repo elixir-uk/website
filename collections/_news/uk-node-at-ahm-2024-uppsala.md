@@ -2,7 +2,7 @@
 title: "UK Node's collaborative presence at 2024 ELIXIR All Hands"
 date: 2024-07-02
 standfirst: "UK Node members spread across the meeting, leading or presenting in more than half of the workshops and mini-symposia"
-excerpt: ""
+excerpt: "Twenty-five ELIXIR-UK members from 13 organisations attended the ELIXIR All Hands in Uppsala."
 categories: News
 image: "/assets/uploads/img_1912-2-3.webp"
 related:

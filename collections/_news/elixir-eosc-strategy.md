@@ -1,8 +1,8 @@
 ---
 title: "ELIXIR EOSC Strategy"
 date: 2023-04-24
-standfirst: "‘The ambition of the European Open Science Cloud (EOSC) is to develop a “Web of FAIR Data and services” for science in Europe. EOSC will be a multi-disciplinary environment where researchers can publish, find and re-use"
-excerpt: ""
+standfirst: ""
+excerpt: "What the ELIXIR EOSC Focus Group does, and how ELIXIR plans to work with the European Open Science Cloud."
 categories: News
 image: "/assets/uploads/banner-tube-internet-abstract.webp"
 related:

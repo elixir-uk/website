@@ -1,17 +1,20 @@
 ---
 title: "Showcasing example data management plans with Data Stewardship Wizard"
+standfirst: "Work from the ELIXIR-UK DaSH Fellowship and BioFAIR that brings user stories and tools together to support data management plans."
 start: "2025-07-01 11:00"
 end: "2025-07-01 12:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
+files:
+  recording: "https://youtu.be/1vUDXs9Xnv8"
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [92, 10]
 timezone: Europe/London
-recording: "https://youtu.be/1vUDXs9Xnv8"
 image: "/assets/uploads/data-center-with-multiple-rows-of-fully-operationa-2023-11-27-05-01-58-utc.webp"
 related:
   activities: ["uk-rdm-club"]

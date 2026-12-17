@@ -1,8 +1,8 @@
 ---
 title: "ELIXIR-UK announces seven new services"
 date: 2021-09-27
-standfirst: "Following the 2021 call for new services, we are pleased to announce seven new ELIXIR-UK services. These were selected by our panel to ensure high service quality and match UK priorities as identified by its funders. The"
-excerpt: ""
+standfirst: ""
+excerpt: "FlyBase, NEOF, FAIR Cookbook, KnetMiner, COPO, VEuPathDB and WorkflowHub become ELIXIR-UK services after the 2021 call."
 categories: News
 image: "/assets/uploads/banner-connection-close-up.webp"
 related:

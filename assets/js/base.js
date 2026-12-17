@@ -56,3 +56,17 @@ document.querySelectorAll("[data-tabs]").forEach((box) => {
     t.after(local);
   });
 }
+
+// Publications with a DOI: a button to copy the citation
+document.querySelectorAll(".publication [data-cite]").forEach((cite) => {
+  if (!navigator.clipboard) return;
+  const b = document.createElement("button");
+  b.type = "button";
+  b.className = "linkish";
+  b.textContent = "Copy citation";
+  b.addEventListener("click", () => navigator.clipboard.writeText(cite.textContent.trim()).then(() => {
+    b.textContent = "Copied";
+    setTimeout(() => { b.textContent = "Copy citation"; }, 2000);
+  }));
+  cite.parentNode.querySelector(".publication__act").append(b);
+});

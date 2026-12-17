@@ -2,10 +2,12 @@
 title: "Data horror stories: what core facilities see when FAIR goes wrong"
 start: "2026-10-06 11:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
+taking_part:
+  cost: 0
 standfirst: "Core facility leads from Warwick, York and Cambridge share what bad FAIR looks like from the inside, in the RDM Club's annual Halloween panel featuring BioinfoCoreLeaders Club"
-cost: 0
 currency: "GBP"
 status: scheduled
 speakers: [33, 7]

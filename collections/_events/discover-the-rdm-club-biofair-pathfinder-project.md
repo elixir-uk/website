@@ -3,16 +3,16 @@ title: "Discover the RDM Club BioFAIR Pathfinder project"
 start: "2026-04-14 11:00"
 end: "2026-04-14 12:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
+taking_part:
+  cost: 0
 standfirst: "The RDM Club community call introduces the BioFAIR Pathfinder project and the new opportunities it brings for FAIR implementation, training, and advocacy at institutional level."
-cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [92, 117, 75]
 timezone: Europe/London
-venue: "Online"
 image: "/assets/uploads/logo-biofair.svg"
 related:
   activities: ["uk-rdm-club"]

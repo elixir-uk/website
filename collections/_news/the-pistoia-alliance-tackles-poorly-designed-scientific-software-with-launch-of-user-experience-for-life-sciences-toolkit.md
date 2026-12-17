@@ -1,8 +1,8 @@
 ---
 title: "Pistoia Alliance tackles poorly designed scientific software with launch of user experience for life sciences toolkit"
 date: 2018-02-14
-standfirst: "The Pistoia Alliance , a global, not-for-profit alliance that works to lower barriers to innovation in life sciences R&D has today announced the launch of the User Experience (UX) for Life Sciences (LS) Toolkit , to help"
-excerpt: ""
+standfirst: ""
+excerpt: "The Pistoia Alliance releases a toolkit to help life science companies improve the user experience of scientific software."
 categories: News
 image: "/assets/uploads/banner-hands-united.webp"
 ---

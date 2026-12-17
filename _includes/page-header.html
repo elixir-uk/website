@@ -8,7 +8,7 @@
     <div class="ph__copy">
       {% include crumbs.html section=include.section href=include.href current=include.title dark=true %}
       <h1 class="display ph__title">{{ include.title }}{% include stop.html title=include.title %}</h1>
-      {%- if include.intro %}<p class="ph__intro">{{ include.intro }}</p>{% endif %}
+      {%- if include.intro and include.intro != "" %}<p class="ph__intro">{{ include.intro }}</p>{% endif %}
       {%- if include.count %}<p class="ph__count"><b>{{ include.count }}</b><span>{{ include.count_label }}</span></p>{% endif %}
     </div>
     {%- if include.art %}

@@ -1,17 +1,18 @@
 ---
 title: "Introduction to data management for peatland research and monitoring"
+standfirst: "An introduction to FAIR data management, the data lifecycle and data management plans for peatland research and monitoring."
 start: "2024-06-06 11:00"
 type: "Workshop"
 online: true
 format: online
-cost: 0
+taking_part:
+  registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZYkcuGppjksHNMfeAEfY7Ut1pPPczA7nLMx"
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [38, 54]
 end: "2024-06-06 13:00"
 timezone: Europe/London
-registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZYkcuGppjksHNMfeAEfY7Ut1pPPczA7nLMx"
 image: "/assets/uploads/banner-peatland-landscape.webp"
 related:
   collaborations: ["university-of-leeds"]

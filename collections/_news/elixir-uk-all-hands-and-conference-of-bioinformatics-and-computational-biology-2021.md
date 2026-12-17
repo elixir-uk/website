@@ -1,8 +1,8 @@
 ---
 title: "ELIXIR-UK All Hands and Conference of Bioinformatics and Computational Biology 2021"
 date: 2021-10-01
-standfirst: "This year the annual ELIXIR-UK All Hands was held in partnership with the UK Conference of Bioinformatics and Computational Biology (UK CBCB), organised by the Earlham Institute. This was done to highlight the role of EL"
-excerpt: ""
+standfirst: ""
+excerpt: "The 2021 All Hands was held alongside the UK Conference of Bioinformatics and Computational Biology to reach a wider audience of life scientists."
 categories: News
 image: "/assets/uploads/banner-all-hands.webp"
 related:

@@ -1,8 +1,8 @@
 ---
 title: "FAIRsharing has launched a new Educational infographics database"
 date: 2023-04-18
-standfirst: "FAIRsharing is a manually curated, informative resource on data and metadata standards, inter-related databases and data policies. FAIRsharing is an ELIXIR Recommended Interoperability Resource and an intrinsic registry"
-excerpt: ""
+standfirst: ""
+excerpt: "FAIRsharing releases a set of infographics and factsheets that explain its content and features to users in all disciplines."
 categories: News
 image: "/assets/uploads/banner-blackboard-shapes.webp"
 related:

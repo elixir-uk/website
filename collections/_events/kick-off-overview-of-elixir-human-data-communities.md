@@ -1,17 +1,19 @@
 ---
 title: "Kick off & overview of ELIXIR Human Data Communities"
+standfirst: "The first Human Data Community call: explore the ELIXIR human data networks and how to take part in them from the UK."
 start: "2023-12-01 14:00"
 end: "2023-12-01 15:00"
 type: "Community Call"
+organisers: ["uk-human-data-community"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
+files:
+  slides: "https://docs.google.com/presentation/d/1XnioC2F4FlXkwo9KkKadph6iWgm4QLQamJByswNx9CY/edit?usp=sharing"
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
-venue: "online"
-slides: "https://docs.google.com/presentation/d/1XnioC2F4FlXkwo9KkKadph6iWgm4QLQamJByswNx9CY/edit?usp=sharing"
 image: "/assets/uploads/stream-of-binary-matrix-code-numbers-on-the-screen-2023-11-27-05-34-02-utc.webp"
 related:
   activities: ["uk-human-data-community"]

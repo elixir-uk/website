@@ -1,17 +1,18 @@
 ---
 title: "Exploring diverse data science roles and their skills"
+standfirst: "Emma Karoune, of the Alan Turing Institute, presents research on professionalising data science roles."
 start: "2024-05-07 11:00"
 end: "2024-05-07 12:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [31]
 timezone: Europe/London
-venue: "Online"
 image: "/assets/uploads/banner-abstract-people.webp"
 related:
   activities: ["uk-rdm-club", "fellowship"]

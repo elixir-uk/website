@@ -1,8 +1,8 @@
 ---
 title: "Health-RI exchange offers insights into shaping a national BioCommons"
 date: 2024-11-21
-standfirst: "In October 2024, ELIXIR-UK and its conceived initiative – BioFAIR – engaged in a knowledge exchange with the Netherlands' Health-RI (ELIXIR-NL) to refine governance and operational strategies for national research data i"
-excerpt: ""
+standfirst: ""
+excerpt: "ELIXIR-UK and BioFAIR met the Netherlands' Health-RI to compare how national research data infrastructures are governed and run."
 categories: News
 image: "/assets/uploads/img_5093.jpg"
 related:

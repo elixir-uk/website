@@ -1,8 +1,8 @@
 ---
 title: "The latest Nature Biotechnology publication about FAIRsharing"
 date: 2019-04-04
-standfirst: "FAIRsharing presents its community approach to mapping and tracking the development of data standards and policies across scientific fields. In an article published today in Nature Biotechnology, the team behind FAIRshar"
-excerpt: ""
+standfirst: ""
+excerpt: "A Nature Biotechnology article describes how FAIRsharing maps data standards and policies across scientific fields."
 categories: News
 image: "/assets/uploads/banner-workshop-collaboration.webp"
 ---

@@ -3,16 +3,17 @@ title: "From data silos to a federated cancer data network "
 start: "2026-03-18 11:00"
 end: "2026-03-18 12:00"
 type: "Community Call"
+organisers: ["uk-human-data-community"]
 online: true
 format: online
+taking_part:
+  cost: 0
+files:
+  recording: "https://youtu.be/HjB6yMy5EmI"
 standfirst: "An overview of federated cancer data initiatives in Ireland, including national cancer data nodes, alignment with the European Health Data Space and participation in international standards such as OHDSI OMOP, HL7’s European common cancer model and the GDI minimal data model."
-cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
-venue: "Online"
-recording: "https://youtu.be/HjB6yMy5EmI"
 image: "/assets/uploads/scientist-holding-a-dna-sample-with-the-results-on-2023-11-27-05-15-49-utc-1.webp"
 related:
   activities: ["uk-human-data-community"]

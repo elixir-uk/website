@@ -3,17 +3,18 @@ title: "Dr Strangelove or: how I learned to stop worrying and love the learning 
 start: "2025-10-27 14:00"
 end: "2025-10-27 15:00"
 type: "Community Call"
+organisers: ["uk-training-club"]
 online: true
 format: online
+taking_part:
+  cost: 0
+files:
+  recording: "https://youtu.be/nFYztmRMUD0"
 standfirst: "Explore how SOLO and Bloom’s taxonomies can make learning outcomes meaningful in higher education. Join Matthew Gemmell for our next Training Club session."
-cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [70]
 timezone: Europe/London
-venue: "Online"
-recording: "https://youtu.be/nFYztmRMUD0"
 image: "/assets/uploads/2023-13-01-fellows-retreat-photo-13.webp"
 related:
   activities: ["uk-training-club"]

@@ -2,7 +2,7 @@
 title: "Bioinformatics projects learning pathway for students"
 date: 2025-03-10
 standfirst: "New insights from public data!"
-excerpt: ""
+excerpt: "A new Galaxy Learning Pathway, funded by the ELIXIR-UK DaSH Fellowship, teaches students to draw new insights from old bulk RNA-seq data."
 categories: Blog
 image: "/assets/uploads/banner-logic-connections.webp"
 related:

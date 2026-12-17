@@ -1,17 +1,18 @@
 ---
 title: "Three stories, many lessons"
+standfirst: "Three real projects show what happens when good intentions meet complex realities in human research data."
 start: "2025-05-28 11:00"
 end: "2025-05-28 12:00"
 type: "Community Call"
+organisers: ["uk-human-data-community"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [33]
 timezone: Europe/London
-venue: "Online"
 image: "/assets/uploads/banner-sticky-notes-1-2.webp"
 related:
   activities: ["uk-human-data-community"]

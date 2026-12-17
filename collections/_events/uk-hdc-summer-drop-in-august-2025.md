@@ -1,17 +1,18 @@
 ---
 title: "Summer drop-in session with the Human Data Community"
+standfirst: "An informal summer drop-in with the UK Human Data Community – no speaker this month."
 start: "2025-08-20 11:00"
 end: "2025-08-20 12:00"
 type: "Community Call"
+organisers: ["uk-human-data-community"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [107, 99]
 timezone: Europe/London
-venue: "Online"
 image: "/assets/uploads/banner-hello-hi-orange.jpg"
 related:
   activities: ["uk-human-data-community"]

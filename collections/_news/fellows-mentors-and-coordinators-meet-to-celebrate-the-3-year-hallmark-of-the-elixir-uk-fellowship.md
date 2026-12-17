@@ -1,8 +1,8 @@
 ---
 title: "Fellows, mentors and coordinators meet to celebrate three years of the ELIXIR-UK Fellowship"
 date: 2023-09-21
-standfirst: "On 15 September 2023, the ELIXIR-UK Fellowship reached a significant milestone, celebrating three years of extraordinary accomplishments at a unique retreat. The event, which united 20 dedicated participants, including F"
-excerpt: ""
+standfirst: ""
+excerpt: "Fellows, mentors and the coordination team met to look back on three years of the ELIXIR-UK Fellowship and share plans for the future."
 categories: News
 image: "/assets/uploads/2023-13-01-fellows-retreat-photo-08.webp"
 related:

@@ -1,8 +1,8 @@
 ---
 title: "Advancing FAIR Data in toxicology: ELIXIR-UK collaborates in international workshops"
 date: 2025-05-08
-standfirst: "ELIXIR-UK demonstrates its commitment to advancing FAIR (Findable, Accessible, Interoperable, Reusable) data practices in toxicology by participating in and organising several workshops as part of the ELIXIR Toxicology C"
-excerpt: ""
+standfirst: ""
+excerpt: "Workshops run with the ELIXIR Toxicology Community bring toxicologists, bioinformaticians and data managers together to make toxicology data more accessible."
 categories: News
 image: "/assets/uploads/photo-intoxicom-project-workshop-2025.webp"
 related:

@@ -1,8 +1,8 @@
 ---
 title: "ELIXIR-UK announces 4 new Services"
 date: 2023-02-23
-standfirst: "Following the 2022 call for new services, we are pleased to announce four new ELIXIR-UK services. These were selected by our panel to ensure high service quality and match UK priorities as identified by its funders. The"
-excerpt: ""
+standfirst: ""
+excerpt: "RDMkit, Cafe Variome, Missense 3D and Variant Validator become ELIXIR-UK services after the 2022 call."
 categories: News
 image: "/assets/uploads/banner-four-shapes.webp"
 related:

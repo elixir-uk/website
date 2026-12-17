@@ -2,10 +2,12 @@
 title: "Platforms for genetic scores: PGS Catalog and OmicsPred"
 start: "2026-10-21 11:00"
 type: "Community Call"
+organisers: ["uk-human-data-community"]
 online: true
 format: online
+taking_part:
+  cost: 0
 standfirst: "This UK Human Data & Tech Club community call will introduce two platforms for genetic scores – PGS Catalog and OmicsPred – and the standards and infrastructure that keep them useful across research and clinical settings."
-cost: 0
 currency: "GBP"
 status: scheduled
 end: "2026-10-21 12:00"

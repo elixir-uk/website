@@ -1,17 +1,19 @@
 ---
 title: "Data management in medicinal chemistry"
+standfirst: "A workshop on managing research data in medicinal chemistry."
 start: "2024-04-11 13:00"
 type: "Short course"
+organisers: ["fellowship"]
 online: true
 format: online
-cost: 0
+taking_part:
+  registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZcsde-orjgiEtaABzdnAIXXiKJruIpgAB5N"
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [53, 54]
 end: "2024-04-11 15:00"
 timezone: Europe/London
-registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZcsde-orjgiEtaABzdnAIXXiKJruIpgAB5N"
 image: "/assets/uploads/chemist-working-with-formulas-in-the-lab-2023-11-27-05-11-33-utc-1.webp"
 related:
   activities: ["fellowship"]

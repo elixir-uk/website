@@ -1,8 +1,8 @@
 ---
 title: "ELIXIR-STEERS launches: UK Node bolsters green strategies, workflows and training"
 date: 2024-02-08
-standfirst: "On February 1st 2024, ELIXIR initiated the EU-funded ELIXIR-STEERS project, propelling European research infrastructure forward with a substantial €4M budget. This collaborative three-year initiative aims to enhance larg"
-excerpt: ""
+standfirst: ""
+excerpt: "The three-year, €4 million ELIXIR-STEERS project starts, supporting large-scale federated analysis across Europe's life sciences."
 categories: News
 image: "/assets/uploads/banner-abstract-futuristic-lines.webp"
 related:

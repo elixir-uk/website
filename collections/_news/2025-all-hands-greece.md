@@ -2,7 +2,7 @@
 title: "Working together across ELIXIR: UK Node at the 2025 All Hands"
 date: 2025-06-17
 standfirst: "A collaborative meeting deepening connections with other Nodes and RIs"
-excerpt: ""
+excerpt: "Colleagues from UK institutes took part across the ELIXIR All Hands 2025 in Thessaloniki, strengthening collaborations with other Nodes."
 categories: News
 image: "/assets/uploads/photo-2025-all-hands-greece-10.jpg"
 related:

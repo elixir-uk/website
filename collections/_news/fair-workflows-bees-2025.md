@@ -1,8 +1,8 @@
 ---
 title: "FAIR workflows for biodiversity – Carole Goble at BEeS 2025"
 date: 2025-07-07
-standfirst: "On June 30 2025, Professor Carole Goble , Head of Node of ELIXIR-UK, was invited to deliver a keynote at the LifeWatch Biodiversity and Ecosystem eScience (BEeS) Conference 2025 , hosted by the Hellenic Centre for Marine"
-excerpt: ""
+standfirst: ""
+excerpt: "Carole Goble gave a keynote in Crete on how open, reusable workflows support biodiversity research and environmental monitoring."
 categories: News
 image: "/assets/uploads/photo-bees-2025.webp"
 related:

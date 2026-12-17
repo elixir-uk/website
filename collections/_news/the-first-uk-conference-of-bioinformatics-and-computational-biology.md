@@ -1,8 +1,8 @@
 ---
 title: "The first UK Conference of Bioinformatics and Computational Biology"
 date: 2020-10-05
-standfirst: "Last week Earlham Institute hosted the inaugural UK Conference of Bioinformatics and Computational Biology in association with ELIXIR-UK. This was originally planned to be a physical event; however, given the current sit"
-excerpt: ""
+standfirst: ""
+excerpt: "The Earlham Institute and ELIXIR-UK held the first UK Conference of Bioinformatics and Computational Biology, fully online."
 categories: News
 image: "/assets/uploads/banner-online-meeting-conference.webp"
 ---

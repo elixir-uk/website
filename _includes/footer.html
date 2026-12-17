@@ -5,29 +5,29 @@
     <div class="site-footer__brand">
       <div data-reveal="fade-up-blur">
         <img class="site-footer__logo" src="/assets/images/elixir-uk-logo.svg" alt="ELIXIR United Kingdom" width="220" height="74">
-        <p class="site-footer__tagline">{{ _footer.tagline }}</p>
+        <p class="site-footer__tagline" data-edit="tagline">{{ _footer.tagline | strip | newline_to_br }}</p>
       </div>
       <a class="site-footer__cta" href="{{ _footer.cta.href }}" data-reveal="fade-right">
-        <strong>{{ _footer.cta.heading }}</strong>
-        <span class="site-footer__cta-text">{{ _footer.cta.text }}</span>
+        <strong data-edit="cta.heading">{{ _footer.cta.heading }}</strong>
+        <span class="site-footer__cta-text" data-edit="cta.text">{{ _footer.cta.text }}</span>
         <span class="site-footer__cta-link">
-          {{ _footer.cta.label }}
+          <span data-edit="cta.label">{{ _footer.cta.label }}</span>
           <svg viewBox="0 0 896 1024" width="14" height="16" aria-hidden="true"><path fill="currentColor" d="M436.202 76.202l-39.598 39.598c-9.372 9.372-9.372 24.568 0 33.942l310.26 310.26h-682.864c-13.254 0-24 10.746-24 24v56c0 13.254 10.746 24 24 24h682.864l-310.26 310.26c-9.372 9.372-9.372 24.568 0 33.942l39.598 39.598c9.372 9.372 24.568 9.372 33.942 0l418.828-418.828c9.372-9.372 9.372-24.568 0-33.942l-418.828-418.83c-9.374-9.372-24.57-9.372-33.942 0z" /></svg>
         </span>
       </a>
     </div>
     <div class="site-footer__nav">
-      <div class="site-footer__cols" data-reveal="fade-down-blur">
+      <div class="site-footer__cols" data-reveal="fade-down-blur" data-edit-list="columns">
         {%- for _ft_col in _footer.columns %}
-        <ul>
-          <li class="site-footer__heading">{{ _ft_col.heading }}</li>
-          {%- for _ft_l in _ft_col.links %}<li><a href="{{ _ft_l.href }}">{{ _ft_l.label }}</a></li>{% endfor %}
+        <ul data-edit-list="links" data-edit-keep="1">
+          <li class="site-footer__heading" data-edit="heading">{{ _ft_col.heading }}</li>
+          {%- for _ft_l in _ft_col.links %}<li><a href="{{ _ft_l.href }}" data-edit="label">{{ _ft_l.label }}</a></li>{% endfor %}
         </ul>
         {%- endfor %}
       </div>
       <div class="site-footer__funding" data-reveal="fade-up">
         <img src="{{ _footer.funding.logo }}" alt="Biotechnology and Biological Sciences Research Council" width="150" height="40" loading="lazy">
-        <p>{{ _footer.funding.text }}</p>
+        <p data-edit="funding.text">{{ _footer.funding.text }}</p>
       </div>
     </div>
   </div>

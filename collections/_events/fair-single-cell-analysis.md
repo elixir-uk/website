@@ -1,17 +1,18 @@
 ---
 title: "FAIR data management in single-cell analysis"
+standfirst: "A hands-on course on the Galaxy platform for processing single-cell data."
 start: "2024-06-18 13:00"
 type: "Short course"
 online: true
 format: online
-cost: 0
+taking_part:
+  registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZwtfuihrz0pGNLVbpJi_5v85NktsmcZl2T3"
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [116, 54, 74]
 end: "2024-06-18 15:00"
 timezone: Europe/London
-registration: "https://bradford-ac-uk.zoom.us/meeting/register/tZwtfuihrz0pGNLVbpJi_5v85NktsmcZl2T3"
 image: "/assets/uploads/banner-cell-bacteria-microbe.webp"
 related:
   members: ["university-of-bradford", "the-open-university"]

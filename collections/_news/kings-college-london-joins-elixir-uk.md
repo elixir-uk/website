@@ -1,8 +1,8 @@
 ---
 title: "King's College London joins ELIXIR-UK"
 date: 2021-11-26
-standfirst: "We are very pleased to announce that King's College London has become the most recent organisation to join ELIXIR-UK, bringing our total number of member organisations to 21. You can view the full list of member organisa"
-excerpt: ""
+standfirst: ""
+excerpt: "King's College London becomes the 21st member of ELIXIR-UK."
 categories: News
 image: "/assets/uploads/banner-abstract-lights.webp"
 related:

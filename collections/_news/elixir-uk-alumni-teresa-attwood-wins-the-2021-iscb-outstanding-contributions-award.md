@@ -1,8 +1,8 @@
 ---
 title: "ELIXIR-UK Alumni Teresa Attwood wins the 2021 ISCB Outstanding Contributions Award"
 date: 2021-08-02
-standfirst: "Teresa Attwood has been awarded the 2021 Outstanding Contributions to ISCB Award. This award recognizes an ISCB member for outstanding service contributions toward the betterment of ISCB through exemplary leadership, edu"
-excerpt: ""
+standfirst: ""
+excerpt: "Teresa Attwood, who led the development of the TeSS training platform, is recognised by ISCB for her leadership, education and service."
 categories: News
 image: "/assets/uploads/banner-award-winner.webp"
 related:

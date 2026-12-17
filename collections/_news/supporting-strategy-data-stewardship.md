@@ -2,7 +2,7 @@
 title: "Interoperability,  data stewardship and skills at the ELITma course"
 date: 2025-06-17
 standfirst: "UK Node contributes to shaping cross-community strategy and resources to support and professionalise digital research roles"
-excerpt: ""
+excerpt: "Xènia Pérez Sitjà and Nick Juty took part in the ELITMa course on data management strategy for ELIXIR Nodes, held in Tartu, Estonia."
 categories: News
 image: "/assets/uploads/photo-2025-elitma-tartu-estonia.jpg"
 related:

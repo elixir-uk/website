@@ -50,6 +50,7 @@
   </style>
   <script src="https://unpkg.com/decap-cms@^3.6/dist/decap-cms.js"></script>
   <script src="https://unpkg.com/js-yaml@4/dist/js-yaml.min.js"></script>
+  <script src="https://unpkg.com/marked@15/marked.min.js"></script>
 </head>
 <body>
 <script>
@@ -63,8 +64,28 @@
       fill(f.fields);
       (f.types || []).forEach((t) => fill(t.fields));
     });
-    config.collections.forEach((c) => fill(c.fields));
+    config.collections.forEach((c) => { fill(c.fields); (c.files || []).forEach((f) => fill(f.fields)); });
     CMS.registerPreviewStyle('../assets/css/site.css');
+
+    // Content gives pictures as /assets/uploads/…, from the top of the domain. While the site lives in a folder
+    // (elixir-uk.github.io/website/), the editor has to add that folder to find them. On the real domain this does nothing.
+    const folder = new URL('..', window.location.href).pathname.replace(/\/$/, '');
+    const findPictures = (doc) => {
+      if (!folder || !doc || doc.findsPictures) return;
+      doc.findsPictures = true;
+      doc.addEventListener('error', (e) => {
+        const src = e.target.tagName === 'IMG' && e.target.getAttribute('src');
+        if (src && src.startsWith('/assets/uploads/')) e.target.src = folder + src;
+      }, true);
+    };
+    findPictures(document);
+    if (folder) {                                        // the cards in the grid have background pictures
+      new MutationObserver(() => document.querySelectorAll('[data-testid="entry-card-image"]').forEach((card) => {
+        const now = card.style.backgroundImage, right = now.replace(/url\((["']?)\/assets\/uploads\//, `url($1${folder}/assets/uploads/`);
+        if (right !== now) card.style.backgroundImage = right;
+      })).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['style'] });
+    }
+    const inPreview = (node) => findPictures(node && node.ownerDocument);
 
     // Pictures with a caption. Stories keep them as <figure>, which the editor would otherwise show as code.
     const esc = (t) => (t || '').replace(/&(?!#?\w+;)/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -86,6 +107,74 @@
       toPreview: (d, getAsset, fields) => figure(d, d.src ? getAsset(d.src, fields.find((f) => f.get('widget') === 'image')) : ''),
     });
 
+    CMS.registerEditorComponent({
+      id: 'button', label: 'Button',
+      fields: [
+        { name: 'label', label: 'Words on the button', widget: 'string', hint: 'Say what it does, e.g. Register now' },
+        { name: 'href', label: 'Address', widget: 'string', hint: 'A page on the site (e.g. /join-in/) or a full address' },
+      ],
+      pattern: /^\[([^\]\n]+)\]\(([^)\s]+)\)\{: ?\.btn\}(?=\s*(?:\n|$))/,
+      fromBlock: (m) => ({ label: m[1], href: m[2] }),
+      toBlock: (d) => `[${d.label || ''}](${d.href || ''}){: .btn}`,
+      toPreview: (d) => `<p><a class="btn" href="${esc(d.href)}">${esc(d.label)}</a></p>`,
+    });
+    CMS.registerEditorComponent({
+      id: 'note', label: 'Note panel',
+      fields: [{ name: 'text', label: 'Text', widget: 'text', hint: '**Two stars** make words bold. For a link, put the words in [square brackets] and the address straight after in (round brackets)' }],
+      pattern: /^((?:>[^\n]*\n)+)\{: ?\.note\}/,
+      fromBlock: (m) => ({ text: m[1].replace(/^> ?/gm, '').trim() }),
+      toBlock: (d) => `${(d.text || '').trim().split('\n').map((l) => `> ${l}`.trimEnd()).join('\n')}\n{: .note}`,
+      toPreview: (d) => `<blockquote class="note">${marked.parse(d.text || '')}</blockquote>`,
+    });
+    const youtube = (url) => {
+      const list = /[?&]list=([\w-]+)/.exec(url || ''), id = !/videoseries/.test(url) && /(?:youtu\.be\/|[?&]v=|embed\/|shorts\/|live\/)([\w-]{11})/.exec(url || '');
+      return id ? `https://www.youtube-nocookie.com/embed/${id[1]}` : list ? `https://www.youtube-nocookie.com/embed/videoseries?list=${list[1]}` : '';
+    };
+    const video = (d) => `<figure class="video"><iframe src="${youtube(d.url)}" title="${esc(d.title)}" loading="lazy" allowfullscreen></iframe>${d.caption ? `<figcaption>${toHtml(d.caption)}</figcaption>` : ''}</figure>`;
+    CMS.registerEditorComponent({
+      id: 'video', label: 'YouTube video',
+      fields: [
+        { name: 'url', label: 'YouTube address', widget: 'string', hint: 'Copied from YouTube – a video or a playlist' },
+        { name: 'title', label: 'What the video is', widget: 'string', hint: 'Read out to people who can\'t see it' },
+        { name: 'caption', label: 'Caption', widget: 'string', required: false },
+      ],
+      pattern: /^<figure class="video"><iframe src="([^"]*)" title="([^"]*)" loading="lazy" allowfullscreen><\/iframe>(?:<figcaption>([^\n]*?)<\/figcaption>)?<\/figure>/,
+      fromBlock: (m) => ({ url: m[1], title: toMarkdown(m[2]), caption: toMarkdown(m[3]) }),
+      toBlock: video, toPreview: video,
+    });
+    const doi = (t) => { const m = /10\.\d{4,9}\/[^\s"<>]+/.exec(t || ''); return m ? m[0] : ''; };
+    const publication = (d) => `<div class="publication"><p class="publication__title">${esc(d.title)}</p>${d.cite ? `<p class="publication__cite" data-cite>${toHtml(d.cite)}</p>` : ''}<p class="publication__doi">DOI: <a href="https://doi.org/${esc(doi(d.doi))}">${esc(doi(d.doi))}</a></p><p class="publication__act"><a class="btn" href="https://doi.org/${esc(doi(d.doi))}">${esc(d.label || 'Download it')}</a></p></div>`;
+    CMS.registerEditorComponent({
+      id: 'publication', label: 'Publication with a DOI',
+      fields: [
+        { name: 'title', label: 'Title', widget: 'string', hint: 'Of the report, article, dataset, slides or poster' },
+        { name: 'doi', label: 'DOI', widget: 'string', hint: 'e.g. 10.5281/zenodo.17597799, or its full address' },
+        { name: 'cite', label: 'How to cite it', widget: 'text', required: false, hint: 'On Zenodo, copy it from the Citation box. Readers get a button to copy it.' },
+        { name: 'label', label: 'Words on the button', widget: 'select', options: ['Download it', 'Read it', 'See it'], default: 'Download it' },
+      ],
+      pattern: /^<div class="publication"><p class="publication__title">([^\n]*?)<\/p>(?:<p class="publication__cite" data-cite>([^\n]*?)<\/p>)?<p class="publication__doi">DOI: <a href="[^"]*">([^<]*)<\/a><\/p><p class="publication__act"><a class="btn" href="[^"]*">([^<]*)<\/a><\/p><\/div>/,
+      fromBlock: (m) => ({ title: toMarkdown(m[1]), cite: toMarkdown(m[2]), doi: m[3], label: m[4] }),
+      toBlock: publication, toPreview: publication,
+    });
+
+    // The address of an event: an ordinary group of fields that is only there when people go somewhere
+    const ObjectControl = CMS.getWidget('object').control;
+    let address = null, format = null;
+    const showAddress = () => {
+      const box = address && address.closest('[class*="ControlContainer"]');
+      if (box) box.style.display = format === 'online' ? 'none' : '';
+    };
+    CMS.registerWidget('place', createClass({
+      componentDidMount() { showAddress(); },
+      render() { return h('div', { ref: (node) => { address = node; } }, h(ObjectControl, this.props)); },
+    }));
+    const SelectControl = CMS.getWidget('select').control;
+    CMS.registerWidget('format', createClass({           // the Format list, which also opens and closes the address
+      componentDidMount() { format = this.props.value; showAddress(); },
+      componentDidUpdate() { format = this.props.value; showAddress(); },
+      render() { return h(SelectControl, this.props); },
+    }));
+
     // The preview beside the form: the text as it will read, and the names (not numbers) of everyone and everything tagged
     const KINDS = { speakers: ['Speakers', 'people'], people: ['People', 'people'], activities: ['Communities', 'activities'],
       services: ['Services', 'services'], projects: ['Projects', 'projects'], members: ['Member organisations', 'members'],
@@ -99,11 +188,14 @@
         const image = get('image') && getAsset(get('image'));
         const tagged = Object.entries(KINDS).map(([key, [label, kind]]) => [label, names(kind, key === 'speakers' ? get('speakers') : get('related', key))])
           .filter(([, list]) => list.length);
-        const when = [get('date') || get('start'), get('end')].filter(Boolean).map(String).join(' – ');
-        return h('main', { style: { padding: '24px', maxWidth: '760px' } },
+        // As on the site: one day shows its times, several days show the dates only
+        const [day, from] = String(get('date') || get('start') || '').split(/[ T]/), [last, to] = String(get('end') || '').split(/[ T]/);
+        const long = (d) => (d ? new Date(`${d}T12:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : '');
+        const when = last && last !== day ? `${long(day)} – ${long(last)}` : [long(day), from && [from, to].filter(Boolean).join(' – '), from && get('timezone')].filter(Boolean).join(', ');
+        return h('main', { className: 'prose', ref: inPreview, style: { padding: '24px', maxWidth: '760px' } },
           h('p', {}, [get('categories') || get('type'), when].filter(Boolean).join(' · ')),
           h('h1', {}, get('title')),
-          get('standfirst') && h('p', { style: { fontSize: '1.2em' } }, get('standfirst')),
+          (get('standfirst') || get('excerpt')) && h('p', { style: { fontSize: '1.2em' } }, get('standfirst') || get('excerpt')),
           image && h('img', { src: image.toString(), alt: '', style: { maxWidth: '100%', height: 'auto' } }),
           widgetFor('body'), get('blocks') && get('blocks').size > 0 && widgetFor('blocks'),
           tagged.length > 0 && h('hr'),
@@ -111,6 +203,96 @@
       },
     });
     ['news', 'events'].forEach((c) => CMS.registerPreviewTemplate(c, Preview));
+
+    // Pages are previewed as they look on the site: the published page is fetched, and what is in the form is put
+    // into the parts the templates mark – data-edit (words), data-edit-md (Markdown), data-edit-link, data-edit-list.
+    const PAGES = { home: { at: '/' }, about: { at: '/about/' }, join_in: { at: '/join-in/' }, funding: { at: '/about/funding/', intro: 'lede' },
+      people_page: { at: '/people/' }, contact: { at: '/contact-us/' }, footer: { at: '/contact-us/', part: '.site-footer' } };
+    const published = {};
+    const fetchPage = (at) => (published[at] = published[at] || fetch(`..${at}`).then((r) => (r.ok ? r.text() : null))
+      .then((text) => (text ? new DOMParser().parseFromString(text, 'text/html') : fetchPage('/contact-us/'))));   // not published yet: borrow a plain page
+    const markdown = (text) => marked.parse((text || '').replace(/^\{:\s*\.([\w-]+)\s*\}[ \t]*$/gm, '\n<i data-class="$1"></i>\n').replace(/\[([^\]\n]+)\]\(([^)\s]+)\)\{:\s*\.btn\s*\}/g, '<a class="btn" href="$2">$1</a>'));
+    const value = (data, path) => (path === '.' ? data : path.split('.').reduce((o, k) => (o == null ? o : o[k]), data));
+    const setWords = (el, text) => {                      // keeps the orange stop after a heading
+      const stop = el.querySelector(':scope > .stop');
+      el.textContent = text == null ? '' : String(text);
+      if (el.matches('.site-footer__tagline')) el.style.whiteSpace = 'pre-line';
+      if (stop) el.append(stop);
+    };
+    const marks = (root, name) => [...(root.matches(`[${name}]`) ? [root] : []), ...root.querySelectorAll(`[${name}]`)];
+    const putIn = (root, data) => {
+      for (let list; (list = root.querySelector('[data-edit-list]'));) {
+        const { editList, editKeep } = list.dataset;
+        const was = [...list.children].slice(Number(editKeep || 0));
+        const items = value(data, editList) || [];
+        list.removeAttribute('data-edit-list');
+        was.forEach((el) => el.remove());
+        items.forEach((item, i) => {
+          const el = (was[i] || was[was.length - 1]).cloneNode(true);
+          if (el.matches('[data-edit-list]')) { const box = document.createElement('div'); box.append(el); putIn(box, item); list.append(box.firstChild); }
+          else { putIn(el, item); list.append(el); }
+        });
+      }
+      marks(root, 'data-edit-if').forEach((el) => { el.hidden = !value(data, el.dataset.editIf); el.removeAttribute('data-edit-if'); });
+      marks(root, 'data-edit-md').forEach((el) => { el.innerHTML = markdown(value(data, el.dataset.editMd)); el.removeAttribute('data-edit-md'); });
+      marks(root, 'data-edit-inline').forEach((el) => { el.innerHTML = marked.parseInline(value(data, el.dataset.editInline) || ''); el.removeAttribute('data-edit-inline'); });
+      marks(root, 'data-edit-link').forEach((el) => {
+        const link = value(data, el.dataset.editLink) || {};
+        el.textContent = link.label || ''; el.hidden = !link.label; if (el.hidden) el.style.display = 'none'; el.removeAttribute('data-edit-link');
+      });
+      marks(root, 'data-edit').forEach((el) => { setWords(el, value(data, el.dataset.edit)); el.removeAttribute('data-edit'); });
+    };
+    const sections = (blocks) => (blocks || []).map((b, n) => (b.type === 'text' ? markdown(b.body)
+      : b.type === 'accordion' ? `<div class="acc-group">${(b.items || []).map((i) => `<details class="acc"><summary>${esc(i.title)}</summary><div class="acc__body">${markdown(i.body)}</div></details>`).join('')}</div>`
+      : `<div class="tabs"><div class="tabs__nav" role="tablist">${(b.items || []).map((i, k) => `<button type="button" role="tab" data-n="${n}" data-k="${k}">${esc(i.title)}</button>`).join('')}</div>${(b.items || []).map((i) => `<div role="tabpanel">${markdown(i.body)}</div>`).join('')}</div>`)).join('');
+
+    const PagePreview = createClass({
+      getInitialState() { return { page: null, tabs: {}, open: {} }; },
+      componentDidMount() { const at = this.at(); fetchPage(at).then((page) => this.setState({ page })); },
+      known() { return this.props.collection.get('name') === 'webpages' ? undefined : PAGES[this.props.entry.get('slug')]; },
+      at() {
+        const { entry } = this.props, known = this.known();
+        return known ? known.at : entry.getIn(['data', 'permalink']) || (entry.get('slug') ? `/${entry.get('slug')}/` : '/contact-us/');
+      },
+      click(e) {
+        const tab = e.target.closest('[role=tab]'), summary = e.target.closest('summary');
+        if (e.target.closest('a, button')) e.preventDefault();
+        if (tab) this.setState({ tabs: { ...this.state.tabs, [tab.dataset.n]: Number(tab.dataset.k) } });
+        if (summary && summary.dataset.n) { e.preventDefault(); this.setState({ open: { ...this.state.open, [summary.dataset.n]: !this.state.open[summary.dataset.n] } }); }
+      },
+      render() {
+        const { entry, getAsset } = this.props, { page, tabs, open } = this.state;
+        if (!page) return h('p', { style: { padding: '24px' } }, 'Loading the page …');
+        const data = entry.get('data').toJS(), known = this.known();
+        const root = page.querySelector((known && known.part) || 'main').cloneNode(true);
+        if (!known || known.intro || 'title' in data) {
+          const title = root.querySelector('.ph__title'), copy = root.querySelector('.ph__copy');
+          if (title && data.title != null) setWords(title, data.title);
+          const intro = data[(known && known.intro) || (known ? 'intro' : 'description')];
+          let p = root.querySelector('.ph__intro');
+          if (!p && intro && copy) { p = document.createElement('p'); p.className = 'ph__intro'; copy.append(p); }
+          if (p) { if (intro) p.textContent = intro; else p.remove(); }
+        } else if (data.intro && root.querySelector('.ph__intro')) root.querySelector('.ph__intro').textContent = data.intro;
+        if (!known) root.querySelector('[data-content]').innerHTML = markdown(data.body) + sections(data.blocks);
+        putIn(root, data);
+        root.querySelectorAll('i[data-class]').forEach((i) => { if (i.previousElementSibling) i.previousElementSibling.classList.add(i.dataset.class); i.remove(); });
+        root.querySelectorAll('[data-reveal]').forEach((el) => el.classList.add('is-visible'));
+        root.querySelectorAll('[data-content] img[src^="/assets/uploads/"]').forEach((img) => {
+          const src = img.getAttribute('src'), file = getAsset(src);                // a new picture isn't on the site yet
+          img.src = /^(blob|data):/.test(String(file || '')) ? String(file) : folder + src;
+        });
+        const toc = root.querySelector('.toc ol');
+        if (toc && !known) toc.innerHTML = [...root.querySelectorAll('[data-content] > h2')].map((x) => `<li><a href="#">${esc(x.textContent)}</a></li>`).join('');
+        root.querySelectorAll('.tabs').forEach((box) => {
+          const n = (box.querySelector('[role=tab]') || { dataset: {} }).dataset.n, at = tabs[n] || 0;
+          box.querySelectorAll('[role=tab]').forEach((b, k) => b.setAttribute('aria-selected', k === at));
+          box.querySelectorAll('[role=tabpanel]').forEach((x, k) => { x.hidden = k !== at; });
+        });
+        root.querySelectorAll('summary').forEach((s, n) => { s.dataset.n = n; s.parentNode.open = !!open[n]; });
+        return h('div', { ref: inPreview, className: page.body.className, onClick: this.click, dangerouslySetInnerHTML: { __html: root.outerHTML } });
+      },
+    });
+    ['webpages', ...Object.keys(PAGES)].forEach((c) => CMS.registerPreviewTemplate(c, PagePreview));
     CMS.init({ config: { ...config, load_config_file: false } });
   })();
 </script>

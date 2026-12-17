@@ -1,10 +1,13 @@
 ---
 title: "Building phenomics infrastructure around community needs"
+standfirst: "What the community needs from metadata, repositories and discovery to find, compare and reuse phenotype definitions."
 start: "2026-11-18 11:00"
 type: "Community Call"
+organisers: ["uk-human-data-community"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
 currency: "GBP"
 status: scheduled
 end: "2026-11-18 12:00"

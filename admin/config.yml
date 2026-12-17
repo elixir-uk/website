@@ -38,8 +38,8 @@ collections:
       - { label: Title, name: title, widget: string }
       - { label: Date, name: date, widget: datetime, format: YYYY-MM-DD, date_format: YYYY-MM-DD, time_format: false }
       - { label: Type, name: categories, widget: select, options: [News, Blog, Articles], default: News, hint: "Also sets the address: /news/2026/…, /blog/2026/… or /articles/2026/…" }
-      - { label: Standfirst, name: standfirst, widget: text, hint: "One or two sentences under the title" }
-      - { label: Card text, name: excerpt, widget: text, required: false, hint: "Optional – the standfirst is used otherwise" }
+      - { label: Excerpt, name: excerpt, widget: text, hint: "Write one or two sentences that say what the story is about – not the start of the text. Shown on cards, under the title and in search results." }
+      - { label: Different introduction under the title, name: standfirst, widget: text, required: false, hint: "Empty shows the excerpt there" }
       - { label: Lead image, name: image, widget: image, required: false }
       - label: Linked records
         name: related
@@ -92,33 +92,51 @@ collections:
     sortable_fields: [start, title]
     fields:
       - { label: Title, name: title, widget: string }
-      - { label: Start, name: start, widget: datetime, format: "YYYY-MM-DD HH:mm", date_format: "D MMMM YYYY", time_format: "HH:mm", hint: "Date and time the event starts, as the clock reads where it happens (24-hour)" }
-      - { label: End, name: end, widget: datetime, format: "YYYY-MM-DD HH:mm", date_format: "D MMMM YYYY", time_format: "HH:mm", required: false, hint: "Date and time it ends – a later date for events over several days" }
-      - { label: All day, name: allDay, widget: boolean, required: false, default: false, hint: "Tick only when there are no set times; the times above are then ignored" }
-      - { label: Time zone, name: timezone, widget: select, required: false, default: Europe/London, hint: "Where the times above are clock times. Leave as UK for online events run from the UK. Summer time is worked out from the date.", options: [{ label: "UK and Ireland (GMT/BST)", value: Europe/London }, { label: "Portugal (WET/WEST)", value: Europe/Lisbon }, { label: "Central Europe – e.g. France, Germany, Spain, Italy, Netherlands, Sweden (CET/CEST)", value: Europe/Paris }, { label: "Eastern Europe – e.g. Finland, Greece, Estonia (EET/EEST)", value: Europe/Helsinki }, { label: "US Eastern (ET)", value: America/New_York }, { label: "US Pacific (PT)", value: America/Los_Angeles }, { label: "Universal time (UTC)", value: UTC }] }
       - { label: Type, name: type, widget: select, options: [Community Call, Workshop, Webinar, Conference, Short course, Hackathon, Meeting], hint: "Community Calls of a Club show 'Join the Club' as the way to take part" }
-      - { label: Format, name: format, widget: select, options: [{ label: Online, value: online }, { label: In person, value: in-person }, { label: Hybrid, value: hybrid }], default: online }
+      - { label: Organised by, name: organisers, widget: select, multiple: true, required: false, options: [""], options_from: activities, hint: "All the communities running it. Each is shown as an organiser, and the event appears on each one's page. For Community Calls, people can join through any of the Clubs." }
       - { label: Status, name: status, widget: select, options: [scheduled, rescheduled, cancelled], default: scheduled }
-      - { label: Standfirst, name: standfirst, widget: text, required: false }
-      - { label: Registration or joining link, name: registration, widget: string, required: false }
-      - { label: Speakers, name: speakers, widget: select, multiple: true, required: false, options: [""], options_from: people }
-      - { label: Venue, name: venue, widget: string, required: false }
-      - { label: Street, name: street, widget: string, required: false }
-      - { label: Town or city, name: locality, widget: string, required: false }
-      - { label: Postcode, name: postcode, widget: string, required: false }
-      - { label: Country, name: country, widget: string, required: false, default: UK }
-      - { label: Cost in pounds, name: cost, widget: number, value_type: int, default: 0, hint: "0 for free" }
-      - { label: Programme link, name: programme, widget: string, required: false }
-      - { label: Recording link, name: recording, widget: string, required: false }
-      - { label: Slides link, name: slides, widget: string, required: false }
+      - { label: Excerpt, name: standfirst, widget: text, hint: "Write one or two sentences that say what the event is about – not the start of the text. Shown under the title and in search results." }
       - { label: Banner image, name: image, widget: image, required: false }
+      - { label: Start, name: start, widget: datetime, format: "YYYY-MM-DD HH:mm", date_format: "D MMMM YYYY", time_format: "HH:mm", hint: "As the clock reads where it happens. When it starts and ends on the same day, the site shows the date and both times." }
+      - { label: End, name: end, widget: datetime, format: "YYYY-MM-DD HH:mm", date_format: "D MMMM YYYY", time_format: "HH:mm", hint: "Always needed. On a later day than the start, the site shows the dates only, without times." }
+      - { label: Time zone, name: timezone, widget: select, default: Europe/London, hint: "Where the times above are clock times. Leave as UK for online events run from the UK. Summer time is worked out from the date.", options: [{ label: "UK and Ireland (GMT/BST)", value: Europe/London }, { label: "Portugal (WET/WEST)", value: Europe/Lisbon }, { label: "Central Europe – e.g. France, Germany, Spain, Italy, Netherlands, Sweden (CET/CEST)", value: Europe/Paris }, { label: "Eastern Europe – e.g. Finland, Greece, Estonia (EET/EEST)", value: Europe/Helsinki }, { label: "US Eastern (ET)", value: America/New_York }, { label: "US Pacific (PT)", value: America/Los_Angeles }, { label: "Universal time (UTC)", value: UTC }] }
+      - { label: Format, name: format, widget: format, options: [{ label: Online, value: online }, { label: In person, value: in-person }, { label: Hybrid, value: hybrid }], default: online, hint: "In person and hybrid open the address below" }
+      - label: Address
+        name: place
+        widget: place          # a group like the others, hidden for online events (admin/index.html)
+        required: false
+        fields:
+          - { label: Venue, name: venue, widget: string, required: false }
+          - { label: Street, name: street, widget: string, required: false }
+          - { label: Town or city, name: locality, widget: string, required: false }
+          - { label: Postcode, name: postcode, widget: string, required: false }
+          - { label: Country, name: country, widget: string, required: false, default: UK }
+      - { label: Speakers, name: speakers, widget: select, multiple: true, required: false, options: [""], options_from: people }
+      - { label: Description, name: body, widget: markdown, required: false }
+      - label: Registration and cost
+        name: taking_part
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+          - { label: Registration or joining link, name: registration, widget: string, required: false }
+          - { label: Cost in pounds, name: cost, widget: number, value_type: int, default: 0, hint: "0 for free" }
+      - label: Programme, recording and slides
+        name: files
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+          - { label: Programme link, name: programme, widget: string, required: false }
+          - { label: Recording link, name: recording, widget: string, required: false }
+          - { label: Slides link, name: slides, widget: string, required: false }
       - label: Linked records
         name: related
         widget: object
         collapsed: true
         required: false
         fields:
-          - { label: Communities (the first is shown as the organiser), name: activities, widget: select, multiple: true, required: false, options: [""], options_from: activities }
+          - { label: Other communities, name: activities, widget: select, multiple: true, required: false, options: [""], options_from: activities }
           - { label: People, name: people, widget: select, multiple: true, required: false, options: [""], options_from: people }
           - { label: Projects, name: projects, widget: select, multiple: true, required: false, options: [""], options_from: projects }
           - { label: Services, name: services, widget: select, multiple: true, required: false, options: [""], options_from: services }
@@ -127,32 +145,93 @@ collections:
           - { label: Always list these organisations, name: keep_organisations, widget: boolean, required: false, default: false, hint: "An organisation is left out when one of its own people is tagged. Turn on if this is about the organisation itself." }
           - { label: Stories, name: news, widget: select, multiple: true, required: false, options: [""], options_from: news }
       - { label: Sections, name: blocks, widget: list, required: false, hint: "Only for events that need an accordion or tabs (e.g. a programme by day)", types: *blocks }
-      - { label: Description, name: body, widget: markdown, required: false }
       - { label: Online, name: online, widget: hidden, required: false }
       - { label: Currency, name: currency, widget: hidden, default: GBP }
       - { label: Display, name: display, widget: hidden, required: false }
 
-  - name: webpages
-    label: Pages
-    label_singular: Page
-    folder: collections/_webpages
-    extension: md
-    format: frontmatter
-    create: true
-    slug: "{{slug}}"
-    fields:
-      - { label: Title, name: title, widget: string }
-      - { label: Introduction under the title, name: description, widget: text, required: false }
-      - { label: Sections, name: blocks, widget: list, required: false, hint: "Only for pages that need an accordion or tabs", types: *blocks }
-      - { label: Text, name: body, widget: markdown, required: false }
-      - { label: Address, name: permalink, widget: hidden, required: false }
-
-  - name: settings
-    label: Site settings
-    editor: { preview: false }
+  - name: main_pages
+    label: Main pages
+    description: "Pages with their own design. The preview shows the page with your changes. Members, people, services, projects, communities and opportunities come from Baserow."
     files:
+      - name: home
+        label: Home
+        file: _data/home.json
+        fields:
+          - { label: Introduction, name: intro, widget: text }
+          - { label: "Watch our story – YouTube address", name: storyVideo, widget: string }
+          - label: Our mission
+            name: mission
+            widget: list
+            allow_add: false
+            allow_remove: false
+            summary: "{{title}}"
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: Text, name: text, widget: text }
+              - { label: Links to, name: href, widget: string, hint: "e.g. /people/" }
+              - { label: "Show the 'Draft wording' label", name: draft, widget: boolean, required: false }
+              - { label: Picture, name: illustration, widget: hidden }
+              - { label: Highlight, name: highlight, widget: hidden, required: false }
+      - name: about
+        label: Who we are
+        file: _data/about.yml
+        fields:
+          - { label: Title, name: title, widget: string }
+          - { label: Introduction, name: intro, widget: text }
+          - label: Our role
+            name: role
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Heading, name: title, widget: string }
+              - { label: Text, name: text, widget: text }
+              - label: Cards
+                name: cards
+                widget: list
+                allow_add: false
+                allow_remove: false
+                summary: "{{title}}"
+                fields:
+                  - { label: Title, name: title, widget: string }
+                  - { label: Text, name: text, widget: text }
+                  - { label: Icon, name: icon, widget: hidden }
+          - label: What makes us different
+            name: different
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Heading, name: title, widget: string }
+              - { label: Text, name: text, widget: text }
+              - { label: Points, name: points, widget: list, summary: "{{title}}", fields: [{ label: Title, name: title, widget: string }, { label: Text, name: text, widget: text }] }
+          - { label: Our vision, name: vision, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text, hint: "No full stop at the end – the orange one is added" }] }
+          - { label: Infrastructure, name: infrastructure, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: body, widget: markdown }] }
+          - label: The ELIXIR consortium
+            name: consortium
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Heading, name: title, widget: string }
+              - { label: Text above the points, name: text, widget: text }
+              - { label: Points, name: points, widget: list, field: { label: Point, name: point, widget: text, hint: "**Two stars** make words bold" } }
+              - { label: Text under the points, name: closing, widget: text }
+      - name: join_in
+        label: Join in
+        file: join-in.md
+        format: frontmatter
+        fields:
+          - { label: Title, name: title, widget: string }
+          - { label: Introduction, name: intro, widget: text }
+          - { label: Text for search engines, name: description, widget: text, required: false }
+          - { label: As an individual, name: you, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text }] }
+          - { label: "Step 1 – stay informed", name: informed, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text }], hint: "The next events are added automatically" }
+          - { label: "Step 2 – Clubs", name: clubs, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text }], hint: "The Clubs come from Baserow" }
+          - { label: "Step 3 – ELIXIR Europe", name: europe, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text }], hint: "The Communities come from Baserow" }
+          - { label: "Step 4 – funding", name: funding, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text }], hint: "The number of open calls is counted automatically" }
+          - { label: As an organisation, name: member, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text, hint: "Follows the number of members, e.g. '33 UK organisations are members.'" }, { label: What only members can do, name: benefits, widget: list, field: { label: Benefit, name: benefit, widget: string } }] }
+          - { label: Share with us, name: share, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text }], hint: "The links to forms are under Site settings" }
+          - { label: Last line, name: help, widget: text }
       - name: funding
-        label: How we are funded (its own page and the Projects note)
+        label: How we are funded
         file: _data/funding.yml
         format: yml
         fields:
@@ -171,8 +250,8 @@ collections:
                 widget: object
                 required: false
                 fields:
-                  - { label: Label, name: label, widget: string }
-                  - { label: Address, name: href, widget: string, hint: "e.g. /about/new-members/" }
+                  - { label: Label, name: label, widget: string, required: false, default: "", hint: "Empty for no button" }
+                  - { label: Address, name: href, widget: string, required: false, default: "", hint: "e.g. /about/new-members/" }
           - { label: Note at the top of the Projects page, name: projects_note, widget: text }
           - { label: Grants heading, name: grants_title, widget: string }
           - { label: Grants introduction, name: grants_intro, widget: text }
@@ -197,15 +276,117 @@ collections:
                   - { label: Label, name: label, widget: string }
                   - { label: Address, name: href, widget: string, hint: "e.g. /projects/" }
       - name: people_page
-        label: People page
+        label: People
         file: _data/people_page.yml
         format: yml
         fields:
+          - { label: Introduction, name: intro, widget: text }
           - label: Note for people who are not listed
             name: register
             widget: object
             fields:
               - { label: Heading, name: title, widget: string }
               - { label: Text, name: body, widget: text }
-              - { label: Button label, name: label, widget: string }
-              - { label: Button address, name: href, widget: string, hint: "A page on the site (e.g. /contact-us/) or a full form address" }
+              - { label: Button label, name: label, widget: string, hint: "The form it opens is under Site settings" }
+      - name: list_pages
+        label: List pages – introductions
+        file: _data/list_pages.yml
+        format: yml
+        editor: { preview: false }
+        fields:
+          - { label: Members, name: members, widget: text, required: false, default: "" }
+          - { label: Services, name: services, widget: text, required: false, default: "" }
+          - { label: Projects, name: projects, widget: text, required: false, default: "" }
+          - { label: Communities of practice, name: activities, widget: text, required: false, default: "" }
+          - { label: Thematic areas, name: area, widget: text, required: false, default: "" }
+          - { label: Collaborations, name: collaborations, widget: text, required: false, default: "" }
+          - { label: Opportunities, name: opportunities, widget: text, required: false, default: "" }
+          - { label: Events, name: events, widget: text, required: false, default: "" }
+          - { label: News and stories, name: news, widget: text, required: false, default: "" }
+          - { label: Quick updates, name: updates, widget: text, required: false, default: "" }
+
+  - name: webpages
+    label: Other pages
+    label_singular: Page
+    description: "Pages of text, for example What we do, Become a member and the privacy policy. A new page also needs a link: add it to the menu or footer in Site settings."
+    folder: collections/_webpages
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Introduction under the title, name: description, widget: text, required: false }
+      - { label: Sections, name: blocks, widget: list, required: false, hint: "Only for pages that need an accordion or tabs. Open one to edit it.", types: *blocks }
+      - { label: Text, name: body, widget: markdown, required: false, hint: "Shown above the sections. Empty when the whole page is written in Sections." }
+      - { label: Address, name: permalink, widget: hidden, required: false }
+
+  - name: settings
+    label: Site settings
+    description: "What appears on every page: the menu, the footer, contact details and links to forms."
+    files:
+      - name: menu
+        label: Menu
+        file: _data/navigation.json
+        editor: { preview: false }
+        fields:
+          - label: Menu items
+            name: items
+            label_singular: item
+            widget: list
+            summary: "{{label}}"
+            fields:
+              - { label: Label, name: label, widget: string }
+              - { label: Links to, name: href, widget: string, hint: "e.g. /about/" }
+              - { label: Show as a button, name: cta, widget: boolean, required: false }
+              - label: Panel that opens
+                name: mega
+                widget: object
+                collapsed: true
+                required: false
+                hint: "Leave empty for a plain link"
+                fields:
+                  - { label: Introduction, name: intro, widget: text, required: false }
+                  - { label: Main link, name: cta, widget: object, required: false, fields: [{ label: Label, name: label, widget: string, required: false }, { label: Links to, name: href, widget: string, required: false }] }
+                  - label: Groups of links
+                    name: columns
+                    label_singular: group
+                    widget: list
+                    required: false
+                    summary: "{{heading}}"
+                    fields:
+                      - { label: Heading, name: heading, widget: string }
+                      - { label: Links, name: links, label_singular: link, widget: list, summary: "{{label}}", fields: [{ label: Label, name: label, widget: string }, { label: Links to, name: href, widget: string }, { label: Short description, name: desc, widget: string, required: false }] }
+                  - { label: Shown beside the links, name: feature, widget: select, required: false, options: [{ label: Map of members, value: members }, { label: The Clubs, value: clubs }, { label: Latest stories, value: news }, { label: Next events, value: events }] }
+      - name: footer
+        label: Footer
+        file: _data/footer.json
+        fields:
+          - { label: Line under the logo, name: tagline, widget: text }
+          - { label: Box with a link, name: cta, widget: object, fields: [{ label: Heading, name: heading, widget: string }, { label: Text, name: text, widget: string }, { label: Link label, name: label, widget: string }, { label: Links to, name: href, widget: string }] }
+          - label: Groups of links
+            name: columns
+            label_singular: group
+            widget: list
+            summary: "{{heading}}"
+            fields:
+              - { label: Heading, name: heading, widget: string }
+              - { label: Links, name: links, label_singular: link, widget: list, summary: "{{label}}", fields: [{ label: Label, name: label, widget: string }, { label: Links to, name: href, widget: string }] }
+          - { label: Funder, name: funding, widget: object, fields: [{ label: Text, name: text, widget: text }, { label: Logo, name: logo, widget: image }] }
+      - name: contact
+        label: Contact details and social media
+        file: _data/site.json
+        fields:
+          - { label: Contact us page, name: contact, widget: object, fields: [{ label: Text, name: text, widget: markdown }, { label: Email, name: email, widget: string }] }
+          - { label: Social media (foot of every page), name: social, label_singular: link, widget: list, summary: "{{label}}", fields: [{ label: Network, name: label, widget: select, options: [LinkedIn, YouTube, Bluesky, Slack] }, { label: Address, name: href, widget: string }] }
+          - { label: Copyright line, name: copyright, widget: string, hint: "The year is added in front" }
+      - name: forms
+        label: Links to forms
+        file: _data/forms.yml
+        editor: { preview: false }
+        fields:
+          - { label: Subscribe to the weekly brief, name: subscribe, widget: string }
+          - { label: Register your profile, name: register_profile, widget: string }
+          - { label: Submit an opportunity, name: submit_opportunity, widget: string, required: false, default: "", hint: "Empty hides the link" }
+          - { label: Tell us your news, name: submit_news, widget: string, required: false, default: "", hint: "Empty hides the link" }
+          - { label: Advertise your event, name: advertise_event, widget: string, required: false, default: "", hint: "Empty hides the link" }

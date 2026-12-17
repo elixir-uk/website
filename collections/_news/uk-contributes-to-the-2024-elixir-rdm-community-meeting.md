@@ -1,8 +1,8 @@
 ---
 title: "UK contributes to the 2024 ELIXIR RDM Community meeting"
 date: 2024-12-18
-standfirst: "In December 2024, ELIXIR-UK members participated in a key meeting of the wider ELIXIR Europe RDM community , held in Luxembourg, thanks to colleagues from the Luxembourg National Data Service. The intensive week brought"
-excerpt: ""
+standfirst: ""
+excerpt: "ELIXIR-UK members joined experts from across Europe in Luxembourg to advance the work of the ELIXIR Research Data Management Community."
 categories: News
 image: "/assets/uploads/photo-2024-rdm-community-luxembourg-2.jpg"
 related:

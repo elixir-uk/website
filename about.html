@@ -4,22 +4,23 @@ page_class: pg-about
 title: Who we are
 description: ELIXIR-UK is the United Kingdom’s national Node of ELIXIR.
 permalink: /about/
-# The WordPress "About" copy, word for word, given a layout. Figures, people and the diagram come
-# from _data/gen/pages.json (about); the copy is below.
+# The words are in _data/about.yml (in the editor: Main pages › Who we are). Figures, people and the diagram
+# come from _data/gen/pages.json (about).
 ---
 {%- assign v = site.data.gen.pages.about -%}
 {%- assign s = v.stats -%}
 {%- assign d = v.diagram -%}
-{% include page-header.html title="Who we are" intro="ELIXIR-UK is the United Kingdom’s national Node of ELIXIR, the European infrastructure for bioscience data. We are a distributed research infrastructure and a collaborative network, bringing together leading UK research-performing organisations and the people behind them." section=nil href=nil art="/assets/uploads/illustration-isometrics-mechanisms-like-extending-hand-join.svg" count=nil count_label=nil size="lg" %}
+{%- assign _ab = site.data.about -%}
+{% include page-header.html title=_ab.title intro=_ab.intro section=nil href=nil art="/assets/uploads/illustration-isometrics-mechanisms-like-extending-hand-join.svg" count=nil count_label=nil size="lg" %}
 
 <section class="section">
   <div class="container">
     <div class="split">
-      <div><h2 class="section-title">Our role<span class="stop">.</span></h2><p class="lead">Supporting the UK life science community to build, connect and sustain world-class digital research infrastructure.</p></div>
-      <ul class="three">
-        <li class="card"><span class="icon-disc"><img src="/assets/uploads/icon-platform-tools.svg" alt=""></span><b>Enable delivery</b><span>Helping teams and individuals to provide world-class data services, resources and training.</span></li>
-        <li class="card"><span class="icon-disc"><img src="/assets/uploads/icon-platform-training.svg" alt=""></span><b>Champion people</b><span>Supporting the researchers and technical professionals behind the work.</span></li>
-        <li class="card"><span class="icon-disc"><img src="/assets/uploads/icon-focus-group-comms.svg" alt=""></span><b>Amplify voices</b><span>Shaping standards and policy at national and international levels.</span></li>
+      <div><h2 class="section-title" data-edit="role.title">{{ _ab.role.title }}<span class="stop">.</span></h2><p class="lead" data-edit="role.text">{{ _ab.role.text }}</p></div>
+      <ul class="three" data-edit-list="role.cards">
+        {%- for c in _ab.role.cards %}
+        <li class="card"><span class="icon-disc"><img src="{{ c.icon }}" alt=""></span><b data-edit="title">{{ c.title }}</b><span data-edit="text">{{ c.text }}</span></li>
+        {%- endfor %}
       </ul>
     </div>
   </div>
@@ -28,31 +29,28 @@ permalink: /about/
 <section class="section section--grey">
   <div class="container split">
     <div>
-      <h2 class="section-title">What makes us different<span class="stop">.</span></h2>
-      <p>ELIXIR-UK is not just a network you belong to, but a community you can actively shape. We ensure equitable access to meetings, collaborations, projects and leadership roles – so that contributions come from every level, not only from the top. This means early-career researchers, technical experts and established leaders work side by side, sharing responsibility for decisions and driving progress together.</p>
+      <h2 class="section-title" data-edit="different.title">{{ _ab.different.title }}<span class="stop">.</span></h2>
+      <p data-edit="different.text">{{ _ab.different.text }}</p>
     </div>
-    <ol class="diff">
-      <li><span class="diff__n">1</span><span><b>Open doors</b><span>Equitable access to meetings, collaborations projects and opportunities.</span></span></li>
-      <li><span class="diff__n">2</span><span><b>Shared leadership</b><span>Early voices and established leaders work side by side.</span></span></li>
-      <li><span class="diff__n">3</span><span><b>Real influence</b><span>Contributions at every level shape decisions and influence policy consultations.</span></span></li>
+    <ol class="diff" data-edit-list="different.points">
+      {%- for c in _ab.different.points %}
+      <li><span class="diff__n">{{ forloop.index }}</span><span><b data-edit="title">{{ c.title }}</b><span data-edit="text">{{ c.text }}</span></span></li>
+      {%- endfor %}
     </ol>
   </div>
 </section>
 
 <section class="banner vision">
   <div class="container">
-    <p class="vision__label">Our vision</p>
-    <p class="vision__text">A UK research ecosystem where every life-science researcher and technical professional shapes and benefits from a world-leading, collaborative and FAIR digital research infrastructure that is AI-ready<span class="stop">.</span></p>
+    <p class="vision__label" data-edit="vision.title">{{ _ab.vision.title }}</p>
+    <p class="vision__text" data-edit="vision.text">{{ _ab.vision.text }}<span class="stop">.</span></p>
   </div>
 </section>
 
 <section class="section">
   <div class="container split">
-    <h2 class="section-title">What “Infrastructure” means to us<span class="stop">.</span></h2>
-    <div class="prose">
-      <p>Our infrastructure is not simply a platform, whether digital or physical, it’s the collective expertise, resources and partnerships of our member organisations. ELIXIR-UK’s distributed model ensures that knowledge, innovation and support are accessible across the UK, strengthening both local and national capabilities. We funnel access to funding and community consultations at national and international levels, leveraging our strategic position inside the larger ELIXIR consortium.</p>
-      <p>As a distributed infrastructure, a network of UK universities and research institutes, the ELIXIR-UK Node doesn’t directly own or run services. Instead, we support and connect the people who deliver these and enable UK life science research to thrive. We ensure no one works in isolation and the interests of the UK bioscience community are jointly represented when we advocate for policy changes and funding strategies.</p>
-    </div>
+    <h2 class="section-title" data-edit="infrastructure.title">{{ _ab.infrastructure.title }}<span class="stop">.</span></h2>
+    <div class="prose" data-edit-md="infrastructure.body">{{ _ab.infrastructure.body | markdownify }}</div>
   </div>
 </section>
 
@@ -76,13 +74,10 @@ permalink: /about/
       </ul>
     </figure>
     <div>
-      <h2 class="section-title">Us, the UK Node, inside the larger ELIXIR consortium<span class="stop">.</span></h2>
-      <p>The ELIXIR consortium follows a Hub and Spokes model:</p>
-      <ul class="hub__list">
-        <li><b>The ELIXIR Hub</b> (the headquarters located at the Wellcome Genome Campus) sets strategy and coordinates activities across Europe.</li>
-        <li><b>National Nodes</b>, like ELIXIR-UK, are the spokes, bringing together local expertise, resources and priorities.</li>
-      </ul>
-      <p>ELIXIR-UK connects the UK’s research community to the wider European infrastructure and contributes UK excellence and knowledge to the consortium. Being a member of ELIXIR-UK grants organisations access to the benefits of the entire consortium. This approach ensures that UK teams both benefit from and help shape international collaboration, innovation and standards-enhancing life science research across all participating countries.</p>
+      <h2 class="section-title" data-edit="consortium.title">{{ _ab.consortium.title }}<span class="stop">.</span></h2>
+      <p data-edit="consortium.text">{{ _ab.consortium.text }}</p>
+      <ul class="hub__list" data-edit-list="consortium.points">{% for c in _ab.consortium.points %}<li data-edit-inline=".">{{ c | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endfor %}</ul>
+      <p data-edit="consortium.closing">{{ _ab.consortium.closing }}</p>
     </div>
   </div>
 </section>

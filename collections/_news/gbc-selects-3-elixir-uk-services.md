@@ -1,8 +1,8 @@
 ---
 title: "GBC selects 3 ELIXIR-UK services as key biodata resources"
 date: 2023-12-18
-standfirst: "ELIXIR-UK is pleased to announce the inclusion of three UK Node services in the 2023 cohort of Global Core Biodata Resources. The recognition given to CATH , IUPHAR/BPS guide to pharmacology , LIPID MAPS ® , further ampl"
-excerpt: ""
+standfirst: ""
+excerpt: "CATH, the IUPHAR/BPS Guide to Pharmacology and LIPID MAPS are named Global Core Biodata Resources."
 categories: News
 image: "/assets/uploads/blank-yellow-sticky-note-on-navy-blue-table-backgr-2023-11-27-05-22-36-utc.webp"
 related:

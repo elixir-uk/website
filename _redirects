@@ -3,6 +3,7 @@
 # (tools/wordpress-urls.txt) either still works or is listed here.
 /news/                                           /news-and-stories/ 301
 /type-of-opportunity/service-call/               /call-for-services/  301
-/type-of-opportunity/external-call/              /opportunities-past/ 301
-/type-of-opportunity/internal-call-members-only/ /opportunities-past/ 301
+/type-of-opportunity/external-call/              /opportunities/ 301
+/type-of-opportunity/internal-call-members-only/ /opportunities/ 301
 /activities/fellowship/                          /project/elixir-uk-dash/  301
+/opportunities-past/                             /opportunities/ 301

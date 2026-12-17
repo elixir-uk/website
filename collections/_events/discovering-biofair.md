@@ -1,14 +1,16 @@
 ---
 title: "Discovering BioFAIR"
+standfirst: "An introduction to BioFAIR, the £34 million digital research infrastructure proposed for the UK life sciences."
 start: "2024-02-06 11:00"
 end: "2024-02-06 12:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
 image: "/assets/uploads/banner-creating-connections.webp"
 related:

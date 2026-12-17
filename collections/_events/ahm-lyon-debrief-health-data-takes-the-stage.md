@@ -2,13 +2,14 @@
 title: "AHM Lyon debrief: health data takes the stage"
 start: "2026-06-24 11:00"
 type: "Community Call"
+organisers: ["uk-human-data-community"]
 online: true
 format: online
+taking_part:
+  cost: 0
 standfirst: "Members of the ELIXIR-UK Human Data & Tech Club are leading two workshops at the ELIXIR All Hands Meeting in Lyon this June – on health data standards and pan-European community collaboration. Join our community call to hear what happened."
-cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [107, 99, 116]
 end: "2026-06-24 12:00"
 timezone: Europe/London

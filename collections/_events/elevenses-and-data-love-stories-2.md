@@ -1,16 +1,17 @@
 ---
 title: "Elevenses and data love stories"
+standfirst: "An annual conversation about data stewardship in practice: routes into the role, the work we enjoy and the resources people love."
 start: "2026-02-03 11:00"
 end: "2026-02-03 12:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
-venue: "Online"
 image: "/assets/uploads/banner-valentines-day-1.webp"
 related:
   activities: ["uk-rdm-club"]

@@ -1,17 +1,18 @@
 ---
 title: "ISMB/ECCB unpacked: conference debrief and digest"
+standfirst: "An informal overview of what stood out in the Education track of ISMB/ECCB 2025."
 start: "2025-07-28 14:00"
 end: "2025-07-28 15:00"
 type: "Community Call"
+organisers: ["uk-training-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [60]
 timezone: Europe/London
-venue: "UK"
 image: "/assets/uploads/banner-conference-stock.webp"
 related:
   activities: ["uk-training-club"]

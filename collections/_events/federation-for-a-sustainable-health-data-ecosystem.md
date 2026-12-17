@@ -2,18 +2,19 @@
 title: "Federation for a sustainable health data ecosystem"
 start: "2026-04-15 11:00"
 type: "Community Call"
+organisers: ["uk-human-data-community"]
 online: true
 format: online
+taking_part:
+  cost: 0
+files:
+  recording: "https://youtu.be/274VBvOgrGQ"
+  slides: "https://drive.google.com/file/d/1RR49tTtrh2DCUFoKyc68MpOA9f3HkZMA/view?usp=sharing"
 standfirst: "The HDR UK Federated Analytics programme explores how federation can sustain health data research — including a live demo of federated querying using Five Safes TES."
-cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 end: "2026-04-15 12:00"
 timezone: Europe/London
-venue: "Online"
-recording: "https://youtu.be/274VBvOgrGQ"
-slides: "https://drive.google.com/file/d/1RR49tTtrh2DCUFoKyc68MpOA9f3HkZMA/view?usp=sharing"
 image: "/assets/uploads/banner-digital-societ-human-data-1.webp"
 related:
   activities: ["uk-human-data-community"]

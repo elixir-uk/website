@@ -2,18 +2,19 @@
 title: "Introducing RO-Crate: A better way to package research data"
 start: "2026-05-05 11:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
+taking_part:
+  cost: 0
+files:
+  recording: "https://youtu.be/iiuNHLroH1w"
 standfirst: "An informal introduction to RO-Crate with Eli Chadwick from the University of Manchester. This session will explain what RO-Crate is, why they matter, and how they support research data management."
-cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 speakers: [25]
 end: "2026-05-05 12:00"
 timezone: Europe/London
-venue: "Online"
-recording: "https://youtu.be/iiuNHLroH1w"
 image: "/assets/uploads/ro-crate-wide.svg"
 related:
   activities: ["uk-rdm-club"]

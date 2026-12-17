@@ -1,14 +1,16 @@
 ---
 title: "EuroBioImaging's guide to FAIR bioimage data"
+standfirst: "Isabel Kemmer, of EuroBioImaging ERIC, introduces bioimage data and the image data services EuroBioImaging offers."
 start: "2024-07-01 11:00"
 end: "2024-07-01 12:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
 image: "/assets/uploads/banner-microbes-2.webp"
 related:

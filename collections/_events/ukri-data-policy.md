@@ -1,17 +1,19 @@
 ---
 title: "The future UKRI Research Data Policy and its implications for the biosciences"
+standfirst: "UKRI is updating its research data policy. Find out what it could mean for the biosciences."
 start: "2025-12-02 11:00"
 end: "2025-12-02 12:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  cost: 0
+files:
+  recording: "https://youtu.be/9US10UKxzJs"
 currency: "GBP"
 status: scheduled
-country: "UK"
 timezone: Europe/London
-venue: "Online"
-recording: "https://youtu.be/9US10UKxzJs"
 image: "/assets/uploads/photo-all-hands-bbsrc.webp"
 related:
   activities: ["uk-rdm-club"]

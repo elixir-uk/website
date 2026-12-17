@@ -1,20 +1,24 @@
 ---
 title: "2018 ELIXIR UK All Hands"
+standfirst: "A two-day meeting in Birmingham for people working at ELIXIR-UK member organisations."
 start: "2018-11-28 09:00"
 type: "Conference"
 online: false
 format: in-person
-cost: 0
+place:
+  venue: "University of Birmingham"
+  locality: "Birmingham"
+  country: "UK"
+taking_part:
+  registration: "https://www.earlham.ac.uk/events/elixir-uk-all-hands-2018#Programme-2"
+  cost: 0
+files:
+  programme: "https://www.earlham.ac.uk/events/elixir-uk-all-hands-2018#Programme-2"
 currency: "GBP"
 status: scheduled
-country: "UK"
-programme: "https://www.earlham.ac.uk/events/elixir-uk-all-hands-2018#Programme-2"
 speakers: [18]
 end: "2018-11-29 17:30"
 timezone: Europe/London
-venue: "University of Birmingham"
-locality: "Birmingham"
-registration: "https://www.earlham.ac.uk/events/elixir-uk-all-hands-2018#Programme-2"
 image: "/assets/uploads/banner-all-hands.webp"
 related:
   members: ["university-of-birmingham"]

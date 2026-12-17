@@ -145,6 +145,6 @@ As key stakeholders of ELIXIR Europe, ELIXIR-UK will feed these findings into th
 
 **The conversations captured here reflect the community’s current thinking, questions and concerns around AI in research. They are intended as background material to inform the next phases of ELIXIR-UK’s AI work, including future consultations and strategy development.**
 
-[Donwload it](https://doi.org/10.5281/zenodo.17817519){: .btn}
+[Download it](https://doi.org/10.5281/zenodo.17817519){: .btn}
 
 Farrell, G., Reed, P., Pérez Sitjà, X., Miquel-Clopés, A., Goble, C., Carla, G., Singh, D., Helmy, M., Harrison, J., Andrews, R., Caamaño Gutiérrez, E., & Craig, W. (2025). Community insights on AI: reflections from the ELIXIR-UK All Hands 2025. 2025 ELIXIR UK All Hands, Exeter, UK. Zenodo.

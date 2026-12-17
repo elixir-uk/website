@@ -1,21 +1,24 @@
 ---
 title: Bioinformatics in the UK Track at ISMB / ECCB 2025
+standfirst: "A track dedicated to bioinformatics in the UK at the ISMB/ECCB 2025 conference."
 start: "2025-07-21 '11:20'"
 end: "2025-07-21 '20:00'"
 type: Conference
 online: false
 format: in-person
-cost: 0
+place:
+  venue: "ACC Liverpool"
+  street: "King's Dock, Port of Liverpool, Kings Dock St"
+  locality: "Liverpool"
+  postcode: "L3 4FP"
+  country: "UK"
+taking_part:
+  registration: "https://www.iscb.org/ismbeccb2025/register"
+  cost: 0
 currency: GBP
 status: scheduled
-street: King's Dock, Port of Liverpool, Kings Dock St
-postcode: L3 4FP
-country: UK
 speakers: [18, 76, 30, 17]
 timezone: Europe/London
-venue: ACC Liverpool
-locality: Liverpool
-registration: https://www.iscb.org/ismbeccb2025/register
 image: /assets/uploads/banner-liverpool-front.webp
 blocks:
 - type: tabs

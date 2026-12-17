@@ -1,8 +1,8 @@
 ---
 title: "ELIXIR-UK members at the 2024 RDA Plenary"
 date: 2024-12-18
-standfirst: "LIXIR-UK members actively participated at the 2024 Research Data Alliance (RDA) Plenary, engaging in critical discussions on global research data infrastructure. The event, known for bringing together international stake"
-excerpt: ""
+standfirst: ""
+excerpt: "ELIXIR-UK members shared their expertise on FAIR data and global research data infrastructure at the 2024 Research Data Alliance Plenary."
 categories: News
 image: "/assets/uploads/photo-2024-all-hands-uk-42.jpg"
 related:

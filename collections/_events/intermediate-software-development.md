@@ -1,21 +1,24 @@
 ---
 title: "Intermediate software development"
+standfirst: "A course on intermediate software development skills for working in a research team, using Python as the example."
 start: "2024-05-20 09:00"
 type: "Workshop"
 online: false
 format: in-person
-cost: 50
+place:
+  venue: "University of Bradford"
+  street: "Richmond Rd"
+  locality: "Bradford"
+  postcode: "BD7 1DP"
+  country: "UK"
+taking_part:
+  registration: "https://na.eventscloud.com/researchdevelopment2024bradford"
+  cost: 50
 currency: "GBP"
 status: cancelled
-street: "Richmond Rd"
-postcode: "BD7 1DP"
-country: "UK"
 speakers: [79, 57, 54, 69]
 end: "2024-05-24 15:00"
 timezone: Europe/London
-venue: "University of Bradford"
-locality: "Bradford"
-registration: "https://na.eventscloud.com/researchdevelopment2024bradford"
 image: "/assets/uploads/aerial-shot-of-an-old-mill-in-the-city-of-bradford-2023-11-27-05-16-26-utc.webp"
 related:
   members: ["earlham-institute", "university-of-bradford"]

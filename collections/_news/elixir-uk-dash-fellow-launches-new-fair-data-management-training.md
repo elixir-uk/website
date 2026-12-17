@@ -1,8 +1,8 @@
 ---
 title: "ELIXIR-UK Fellow launches Galaxy FAIR training"
 date: 2023-06-22
-standfirst: "Katarzyna Kamieniecka, a member of the ELIXIR-UK Fellowship Programme, has just launched a new series of Galaxy Training Materials. She is aiming to improve FAIR data management in the life sciences with lessons designed"
-excerpt: ""
+standfirst: ""
+excerpt: "Katarzyna Kamieniecka launches a series of Galaxy Training lessons that help researchers and support staff apply FAIR data management."
 categories: News
 image: "/assets/uploads/top-view-online-training-written-on-sticky-note-on-2023-11-27-05-37-15-utc.webp"
 related:

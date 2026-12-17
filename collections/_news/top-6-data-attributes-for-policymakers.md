@@ -1,8 +1,8 @@
 ---
 title: "Top 6 data attributes for policymakers"
 date: 2024-04-16
-standfirst: "Since 2016, when the FAIR Principles (Findable, Accessible, Interoperable, and Reusable) were first published to address data reusability, the concept has gone a long way towards becoming a well-established foundation fo"
-excerpt: ""
+standfirst: ""
+excerpt: "Six data attributes that help policymakers put the FAIR principles into practice."
 categories: Articles
 image: "/assets/uploads/banner-connecting-dots-neural-networks.webp"
 related:

@@ -2,13 +2,14 @@
 title: "Standardising and safeguarding sensitive-data research: SATRE and SACRO"
 start: "2026-07-21 10:00"
 type: "Community Call"
+organisers: ["uk-human-data-community"]
 online: true
 format: online
+taking_part:
+  cost: 0
 standfirst: "SATRE and SACRO explained – standardising how Trusted Research Environments are built and how research outputs get checked. UK Human Data and Tech Club, 21 July 2026 at 10 am"
-cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 end: "2026-07-21 11:00"
 timezone: Europe/London
 image: "/assets/uploads/banner-digital-societ-human-data-1.webp"

@@ -2,16 +2,19 @@
 title: "FAIR assessment at scale: an introduction to bulk FAIR assessment for research data infrastructures"
 start: "2026-09-08 11:00"
 type: "Community Call"
+organisers: ["uk-rdm-club"]
 online: true
 format: online
+taking_part:
+  cost: 0
+files:
+  recording: "https://youtu.be/mC509vYTIhw"
+  slides: "https://drive.google.com/file/d/1yG7jOTq6__AhsxuB4pv9_tQRnBuflw71/view?usp=drive_link"
 standfirst: "Single-record FAIR checkers do not scale to institutional collections. John Shepherdson (CESSDA ERIC) introduces bulk FAIR assessment, demonstrates the FAIR Assessment Dashboard and asks how the room is tackling repository FAIRness."
-cost: 0
 currency: "GBP"
 status: scheduled
 end: "2026-09-08 12:00"
 timezone: Europe/London
-recording: "https://youtu.be/mC509vYTIhw"
-slides: "https://drive.google.com/file/d/1yG7jOTq6__AhsxuB4pv9_tQRnBuflw71/view?usp=drive_link"
 image: "/assets/uploads/banner-abstract-stars.webp"
 related:
   activities: ["uk-rdm-club"]

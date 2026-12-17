@@ -1,8 +1,8 @@
 ---
 title: "ELIXIR-UK DaSH Fellows attend the Bioinformatics Education Summit"
 date: 2023-06-14
-standfirst: "The Bioinformatics Education Summit is created and hosted by Wellcome Connecting Science , based at the Wellcome Genome Campus in the UK. The goal of this working meeting was to promote the advancement of training and ed"
-excerpt: ""
+standfirst: ""
+excerpt: "ELIXIR-UK DaSH Fellows joined a working meeting on best practice in bioinformatics training, hosted by Wellcome Connecting Science."
 categories: News
 image: "/assets/uploads/BioEduSum23.webp"
 related:

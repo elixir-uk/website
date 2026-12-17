@@ -1,8 +1,8 @@
 ---
 title: "ELIXIR Innovation and SME Forum promotes discoverability of biomedical data"
 date: 2018-02-07
-standfirst: "The challenge of enabling optimal use and reuse of public research data, tools and training materials is a complex one and involves multiple stakeholders: consumers and users of data in academia and industry, operators o"
-excerpt: ""
+standfirst: ""
+excerpt: "An ELIXIR forum brought academia and industry together to discuss what the FAIR principles mean for finding and reusing biomedical data."
 categories: News
 image: "/assets/uploads/banner-microphone.webp"
 ---

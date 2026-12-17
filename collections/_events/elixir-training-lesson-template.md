@@ -1,16 +1,18 @@
 ---
 title: "ELIXIR training lesson template"
+standfirst: "Geert van Geest, of ELIXIR Switzerland, shows how to use the ELIXIR lesson template for your own training materials."
 start: "2024-06-03 14:00"
 type: "Community Call"
+organisers: ["uk-training-club"]
 online: true
 format: online
-cost: 0
+taking_part:
+  registration: "https://elixiruknode.org/activities/uk-training-club/"
+  cost: 0
 currency: "GBP"
 status: scheduled
-country: "UK"
 end: "2024-06-03 15:00"
 timezone: Europe/London
-registration: "https://elixiruknode.org/activities/uk-training-club/"
 image: "/assets/uploads/banner-e-learning-laptop.webp"
 related:
   activities: ["uk-training-club"]
