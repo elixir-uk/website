@@ -233,8 +233,8 @@ collections:
                 widget: object
                 required: false
                 fields:
-                  - { label: Label, name: label, widget: string }
-                  - { label: Address, name: href, widget: string, hint: "e.g. /about/new-members/" }
+                  - { label: Label, name: label, widget: string, required: false, default: "", hint: "Empty for no button" }
+                  - { label: Address, name: href, widget: string, required: false, default: "", hint: "e.g. /about/new-members/" }
           - { label: Note at the top of the Projects page, name: projects_note, widget: text }
           - { label: Grants heading, name: grants_title, widget: string }
           - { label: Grants introduction, name: grants_intro, widget: text }
@@ -284,8 +284,8 @@ collections:
     fields:
       - { label: Title, name: title, widget: string }
       - { label: Introduction under the title, name: description, widget: text, required: false }
-      - { label: Sections, name: blocks, widget: list, required: false, hint: "Only for pages that need an accordion or tabs", types: *blocks }
-      - { label: Text, name: body, widget: markdown, required: false }
+      - { label: Sections, name: blocks, widget: list, required: false, hint: "Only for pages that need an accordion or tabs. Open one to edit it.", types: *blocks }
+      - { label: Text, name: body, widget: markdown, required: false, hint: "Shown above the sections. Empty when the whole page is written in Sections." }
       - { label: Address, name: permalink, widget: hidden, required: false }
 
   - name: settings
@@ -330,7 +330,7 @@ collections:
         file: _data/footer.json
         fields:
           - { label: Line under the logo, name: tagline, widget: text }
-          - { label: Orange box, name: cta, widget: object, fields: [{ label: Heading, name: heading, widget: string }, { label: Text, name: text, widget: string }, { label: Link label, name: label, widget: string }, { label: Links to, name: href, widget: string }] }
+          - { label: Box with a link, name: cta, widget: object, fields: [{ label: Heading, name: heading, widget: string }, { label: Text, name: text, widget: string }, { label: Link label, name: label, widget: string }, { label: Links to, name: href, widget: string }] }
           - label: Groups of links
             name: columns
             label_singular: group

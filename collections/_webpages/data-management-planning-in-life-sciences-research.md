@@ -7,8 +7,6 @@ blocks:
 
     **Data Management Plans** (DMPs) are a required part of funding applications to UKRI and other major funders. They outline how data will be collected, documented, shared, stored, and preserved — aligning with the **FAIR principles**: **Findable, Accessible, Interoperable, and Reusable**.Yet DMPs often fall into a “set and forget” mindset. ELIXIR-UK and the wider ELIXIR consortium are working to change this by promoting DMPs as **living, machine-actionable documents** that support the project or data throughout its lifecycle.
 - type: text
-  body: TemplatesExamplesCase studiesVideosGuidanceAcknowledgements
-- type: text
   body: |-
     ## Custom DMP templates using the Data Stewardship Wizard
 
