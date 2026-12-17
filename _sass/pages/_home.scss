@@ -25,9 +25,8 @@
   .hero__intro { margin: var(--s5) 0 var(--s6); max-width: 34rem; font-size: var(--fs-lead); line-height: 1.55; color: var(--on-dark); }
   .hero__actions { display: flex; gap: var(--s3); flex-wrap: wrap; }
   .hero__facts-wrap { margin-top: auto; }
-  /* Figures in rings (components/_rings.scss), smaller here and kept to the left under the title */
-  .hero__facts { --ring: 128px; --ring-n: 2.5rem; justify-content: start; gap: var(--s5); margin: 0; padding-block: var(--s5) var(--s6); }
-  .hero__facts .ring { flex-direction: column-reverse; }
+  /* Figures in rings (components/_rings.scss), smaller here and centred across the hero */
+  .hero__facts { --ring: 128px; --ring-n: 2.5rem; justify-content: center; gap: var(--s5); margin: 0; padding-block: var(--s5) var(--s6); }
   .hero__facts .ring__l { font-size: var(--fs-xs); color: #9fbcd0; }
   .numbers__top { display: grid; grid-template-columns: minmax(220px, 0.7fr) minmax(0, 2fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
   .numbers__map { max-width: 320px; }
