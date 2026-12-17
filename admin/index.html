@@ -66,6 +66,26 @@
     config.collections.forEach((c) => fill(c.fields));
     CMS.registerPreviewStyle('../assets/css/site.css');
 
+    // Pictures with a caption. Stories keep them as <figure>, which the editor would otherwise show as code.
+    const esc = (t) => (t || '').replace(/&(?!#?\w+;)/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const toMarkdown = (t) => (t || '').replace(/<a [^>]*?href="([^"]*)"[^>]*>(.*?)<\/a>/g, '[$2]($1)')
+      .replace(/<(em|i)>(\s*)(.*?)(\s*)<\/\1>/g, '$2*$3*$4').replace(/<(strong|b)>(\s*)(.*?)(\s*)<\/\1>/g, '$2**$3**$4').replace(/<br ?\/?>/g, ' ').replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+    const toHtml = (t) => (t || '').replace(/\s*\n\s*/g, ' ').replace(/&(?!#?\w+;)/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, words, url) => `<a href="${url.replace(/"/g, '%22')}">${words}</a>`).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>');
+    const figure = (d, src) => `<figure><img alt="${esc(d.alt)}" src="${src}"/>${d.caption ? `<figcaption>${toHtml(d.caption)}</figcaption>` : ''}</figure>`;
+    CMS.registerEditorComponent({
+      id: 'figure', label: 'Picture with caption',
+      fields: [
+        { name: 'src', label: 'Picture', widget: 'image', hint: 'Under 2 MB, about 2000 pixels wide' },
+        { name: 'alt', label: 'Description for people who can\'t see it', widget: 'string', required: false, hint: 'What the picture shows' },
+        { name: 'caption', label: 'Caption', widget: 'text', required: false, hint: 'Optional. For a link, put the words in [square brackets] and the address straight after in (round brackets)' },
+      ],
+      pattern: /^<figure><img alt="([^"]*)" src="([^"]*)" ?\/?>(?:<figcaption>((?:(?!<figcaption|<figure)[^\n])*?)<\/figcaption>)?<\/figure>/,
+      fromBlock: (m) => ({ alt: toMarkdown(m[1]), src: m[2], caption: toMarkdown(m[3]) }),
+      toBlock: (d) => figure(d, d.src || ''),
+      toPreview: (d, getAsset, fields) => figure(d, d.src ? getAsset(d.src, fields.find((f) => f.get('widget') === 'image')) : ''),
+    });
+
     // The preview beside the form: the text as it will read, and the names (not numbers) of everyone and everything tagged
     const KINDS = { speakers: ['Speakers', 'people'], people: ['People', 'people'], activities: ['Communities', 'activities'],
       services: ['Services', 'services'], projects: ['Projects', 'projects'], members: ['Member organisations', 'members'],

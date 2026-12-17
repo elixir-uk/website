@@ -15,11 +15,11 @@ Hosted at the Jubilee Hotel and Conferences in Nottingham last week, the event b
 
 The Hackathon officially kicked off with a warm welcome from [Tim Beck](/people/tim-beck/), both an organiser and participant, setting the scene for three days of innovation, collaboration, and fun. His introduction was followed by opening remarks from [Emily Jefferson](/people/emily-jefferson/) (Chief Technology Officer at HDR UK) and [Carole Goble](/people/carole-goble/) (Head of Node at ELIXIR-UK), two leading voices in the field, who highlighted the importance of community and teamwork in tackling shared technical challenges.
 
-<figure>
 <figure><img alt="" src="/assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-01-2-edited.webp"/><figcaption>Tim Beck</figcaption></figure>
+
 <figure><img alt="" src="/assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-03-2-edited.webp"/><figcaption>Carole Goble</figcaption></figure>
+
 <figure><img alt="" src="/assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-04-2.webp"/><figcaption>Emily Jefferson</figcaption></figure>
-</figure>
 
 Following the opening remarks, project leads took the stage for flash presentations, delivering three-minute pitches to showcase their ideas and attract collaborators. The Hackathon projects, shaped around HDR UK and ELIXIR-UK’s technical priorities, ranged from refining data pipelines to improving interoperability and building new analytical tools to accelerate scientific discovery. Sparked by shared purpose, curiosity, and excitement, attendees explored their options – connections ensued, teams formed, and the first hacking sessions began!
 
