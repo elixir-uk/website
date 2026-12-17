@@ -49,6 +49,22 @@ def fmt_where(e):
     return e['locality'] or 'In person'
 
 
+FORMAT_LABEL = {'online': 'Online', 'in-person': 'In person', 'hybrid': 'Hybrid'}
+SPELLED = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine']
+
+
+def fact(k, v):
+    return {'k': k, 'v': v}
+
+
+def and_more(names):
+    """'UK RDM Club', 'UK RDM Club and UK Training Club', 'UK RDM Club and two others'."""
+    if len(names) <= 2:
+        return ' and '.join(names)
+    n = len(names) - 1
+    return f"{names[0]} and {SPELLED[n] if n < 10 else n} others"
+
+
 def all_text(item):
     """The text of a story, event or page, including text inside its blocks."""
     parts = [item['body']] + [b['body'] for b in item.get('blocks', [])] + [it['body'] for b in item.get('blocks', []) for it in b['items']]
@@ -624,7 +640,11 @@ class Views:
         for n in rest:
             cats[n['category']] = cats.get(n['category'], 0) + 1
         row = lambda n: {'href': self.href('news', n['slug']), 'image': self.img.get(n['image'], 'photo'), 'category': t(n['category']), 'cat': slugify(n['category']),
-                         'date': date_parts(n['date'])['long'], 'title': t(n['title']), 'sum': t(n['excerpt'])}
+                         'date': date_parts(n['date'])['long'], 'title': t(n['title']), 'sum': t(n['excerpt']),
+                         # Photo card: no format label or date disc; the facts row under the text
+                         'external': False, 'format': None, 'format_slug': None, 'disc': None, 'materials': None,
+                         'facts': [fact('Date', date_parts(n['date'])['short']), fact('Category', t(n['category'])),
+                                   fact('Reading', f"{max(1, round(len(all_text(n).split()) / 220))} min")]}
         return {
             'feature': first and row(first),
             'cats': [{'name': c, 'slug': slugify(c), 'n': n} for c, n in sorted(cats.items(), key=lambda x: -x[1])] if len({n['category'] for n in items}) > 1 else [],
@@ -698,9 +718,7 @@ class Views:
             if kind == 'ext':
                 if not years or years[-1]['year'] != e['start'].year:
                     years.append({'year': e['start'].year, 'items': []})
-                years[-1]['items'].append({'href': e['url'] or None, 'external': True, 'day': date_span(e['start'], e['end'])['day'], 'month': date_span(e['start'], e['end'])['month'],
-                                           'title': t(e['title']), 'type': t(f"Hosted by {e['host']}" if e['host'] else 'From the community'), 'type_slug': 'external',
-                                           'where': t(e['where']), 'recording': False, 'slides': False, 'acts': '', 'mems': '', 'extras': ''})
+                years[-1]['items'].append({**self.ext_card(e), 'type_slug': 'external', 'acts': '', 'mems': '', 'extras': ''})
                 continue
             types[e['type']] = types.get(e['type'], 0) + 1
             links = self.g.links('events', e['slug'])
@@ -712,10 +730,10 @@ class Views:
                 mems[x] = mems.get(x, 0) + 1
             if not years or years[-1]['year'] != e['start'].year:
                 years.append({'year': e['start'].year, 'items': []})
-            years[-1]['items'].append({'href': self.href('events', e['slug']), 'day': date_span(e['start'], e['end'])['day'], 'month': date_span(e['start'], e['end'])['month'], 'title': t(e['title']),
-                                       'type': t(e['type']), 'type_slug': slugify(e['type']), 'where': fmt_where(e), 'recording': bool(e['recording']), 'slides': bool(e['slides']),
+            materials = ' · '.join(x for x, on in (('▶ Recording', e['recording']), ('Slides', e['slides'])) if on) or None
+            years[-1]['items'].append({**self.event_card(e), 'type_slug': slugify(e['type']), 'materials': materials,
                                        # for the filters on the page
-                                       'acts': ' '.join(a), 'mems': ' '.join(m), 'extras': ' '.join(x for x, on in (('recording', e['recording']), ('slides', e['slides'])) if on), 'external': False})
+                                       'acts': ' '.join(a), 'mems': ' '.join(m), 'extras': ' '.join(x for x, on in (('recording', e['recording']), ('slides', e['slides'])) if on)})
         name = lambda kind, slug: plain(self.rec[kind][slug]['name'])
         return {
             'upcoming': self.upcoming_with_external(up, external or []),
@@ -728,17 +746,43 @@ class Views:
             'filter_mems': [{'slug': x, 'name': name('members', x)} for x in sorted(mems, key=lambda x: name('members', x).lower())],
         }
 
+    def event_card(self, e):
+        """An event as a photo card: date disc, online / hybrid / in person on the photo, then a row of facts.
+        One day shows its time; several days show the dates only."""
+        span = date_span(e['start'], e['end'])
+        if e['end'] and e['end'] != e['start']:
+            when = fact('Dates', span['short'])
+        elif e['startTime']:
+            when = fact('Time', event_time(e['start'], e['startTime'], e['endTime'], e.get('timezone')))
+        else:
+            when = fact('Date', span['short'])
+        orgs = [plain(self.rec['activities'][s]['name']) for s in e['organisers'] if s in self.rec['activities']]
+        if e['format'] == 'online':
+            who = fact('Organiser', t(and_more(orgs))) if orgs else None
+        else:
+            who = fact('Venue', t(e['venue'] or e['locality'])) if (e['venue'] or e['locality']) else None
+        return {'href': self.href('events', e['slug']), 'external': False, 'image': self.img.get(e['image'], 'photo'),
+                'format': FORMAT_LABEL[e['format']], 'format_slug': e['format'],
+                'disc': {'day': span['day'], 'month': f"{span['month']} {span['year']}", 'range': '–' in span['day']},
+                'title': t(e['title']), 'sum': t(e['standfirst']) or None, 'materials': None,
+                'facts': [x for x in (when, fact('Type', t(e['type'])), who) if x]}
+
+    def ext_card(self, x):
+        """Another organisation's event we advertise: no photo of our own, linked straight to the organiser."""
+        span = date_span(x['start'], x['end'])
+        multi = x['end'] and x['end'] != x['start']
+        return {'href': x['url'] or None, 'external': True, 'image': None, 'format': None, 'format_slug': None,
+                'disc': {'day': span['day'], 'month': f"{span['month']} {span['year']}", 'range': '–' in span['day']},
+                'title': t(x['title']), 'sum': None, 'materials': None,
+                'facts': [y for y in (fact('Dates' if multi else 'Date', span['short']),
+                                      fact('Hosted by', t(x['host'])) if x['host'] else fact('From', 'The community'),
+                                      fact('Where', t(x['where'])) if x['where'] else None) if y]}
+
     def upcoming_with_external(self, up, external):
         # Our upcoming events and other organisations' events we advertise, in one list by date.
         # External ones link straight to the organiser and say who hosts them.
-        ours = [{'href': self.href('events', e['slug']), 'external': False, 'start': e['start'],
-                 'month': date_span(e['start'], e['end'])['month'], 'day': date_span(e['start'], e['end'])['day'], 'weekday': date_span(e['start'], e['end'])['weekday'],
-                 'type': t(e['type']), 'title': t(e['title']),
-                 'where': fmt_where(e) + (f" · {event_time(e['start'], e['startTime'], '', e.get('timezone'))}" if e['startTime'] else '')} for e in up]
-        theirs = [{'href': x['url'] or None, 'external': True, 'start': x['start'],
-                   'month': date_span(x['start'], x['end'])['month'], 'day': date_span(x['start'], x['end'])['day'], 'weekday': date_span(x['start'], x['end'])['weekday'],
-                   'type': t(f"Hosted by {x['host']}" if x['host'] else 'From the community'), 'title': t(x['title']), 'where': t(x['where'])}
-                  for x in external if (x['end'] or x['start']) >= TODAY]
+        ours = [{**self.event_card(e), 'start': e['start']} for e in up]
+        theirs = [{**self.ext_card(x), 'start': x['start']} for x in external if (x['end'] or x['start']) >= TODAY]
         rows = sorted(ours + theirs, key=lambda r: r['start'])
         for r in rows:
             r.pop('start')

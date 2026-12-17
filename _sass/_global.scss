@@ -222,8 +222,8 @@ a.card:hover { color: var(--text); transform: translateY(-3px); box-shadow: var(
 .draft { background: #fff3cd; color: #7a5a00; font-size: var(--fs-xs); font-weight: 700; padding: 1px 6px; border-radius: 3px; }
 [hidden] { display: none !important; }
 /* Links on grey panels use the darker blue to keep 4.5:1 */
-.section--grey a:not(.btn):not(.card):not(.tag):not(.pill), .services-band a.more-link { color: var(--blue-dark); }
-.section--grey a:not(.btn):not(.card):not(.tag):not(.pill):hover { color: var(--orange-text); }
+.section--grey a:not(.btn):not(.card):not(.pcard):not(.tag):not(.pill), .services-band a.more-link { color: var(--blue-dark); }
+.section--grey a:not(.btn):not(.card):not(.pcard):not(.tag):not(.pill):hover { color: var(--orange-text); }
 
 /* Accordions (native <details>) – grey panels */
 .acc-group { display: grid; gap: var(--s2); margin-block: var(--s5); }

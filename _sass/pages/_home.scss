@@ -25,10 +25,10 @@
   .hero__intro { margin: var(--s5) 0 var(--s6); max-width: 34rem; font-size: var(--fs-lead); line-height: 1.55; color: var(--on-dark); }
   .hero__actions { display: flex; gap: var(--s3); flex-wrap: wrap; }
   .hero__facts-wrap { margin-top: auto; }
-  .hero__facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--s5); margin: 0; padding-block: var(--s5) var(--s6); }
-  .hero__facts div { display: flex; flex-direction: column-reverse; gap: 4px; padding-top: var(--s3); border-top: 2px solid var(--orange); }
-  .hero__facts dt { font-size: var(--fs-sm); color: #9fbcd0; }
-  .hero__facts dd { margin: 0; font-size: clamp(2rem, 1.4rem + 2vw, 3.25rem); font-weight: 900; line-height: 1; color: var(--white); letter-spacing: -0.02em; }
+  /* Figures in rings (components/_rings.scss), smaller here and kept to the left under the title */
+  .hero__facts { --ring: 128px; --ring-n: 2.5rem; justify-content: start; gap: var(--s5); margin: 0; padding-block: var(--s5) var(--s6); }
+  .hero__facts .ring { flex-direction: column-reverse; }
+  .hero__facts .ring__l { font-size: var(--fs-xs); color: #9fbcd0; }
   .numbers__top { display: grid; grid-template-columns: minmax(220px, 0.7fr) minmax(0, 2fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
   .numbers__map { max-width: 320px; }
   .numbers__hint { margin: var(--s3) 0 0; text-align: center; font-size: var(--fs-xs); color: #8fa9bc; }
@@ -50,11 +50,8 @@
   /* Numbers */
   .numbers { padding-block: var(--section-pad); }
   .numbers__sub { color: #9fbcd0; }
-  .kpis { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--s5); }
-  .kpis a { display: flex; flex-direction: column; gap: var(--s2); padding-top: var(--s4); border-top: 2px solid var(--orange); color: var(--on-dark); }
-  .kpis strong { font-size: clamp(2.5rem, 1.6rem + 3vw, 4.25rem); font-weight: 900; line-height: 0.95; color: var(--white); letter-spacing: -0.03em; transition: color 0.2s; }
-  .kpis span { font-size: var(--fs-sm); line-height: 1.35; }
-  .kpis a:hover strong { color: var(--orange); }
+  /* Figures in rings (components/_rings.scss) */
+  .kpis { --ring: 144px; --ring-n: 3rem; gap: var(--s4); align-self: center; }
 
   /* Areas */
   .areas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s5); }
