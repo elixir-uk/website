@@ -74,6 +74,7 @@ def main():
         'home': v.home(stats), 'about': v.about(stats), 'activities': v.activities_index(), 'services': v.services_index(),
         'people': v.people_index(), 'news': v.news_list(news, tables['_updates']), 'events': v.event_list(events, tables['_external']),
         **{k: v.directory_list(k) for k in ['members', 'projects', 'collaborations', 'area']},
+        'network': v.network(),
     }
     for vm in out['pages'].values():
         vm.setdefault('description', None)

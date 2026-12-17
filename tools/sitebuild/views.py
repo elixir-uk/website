@@ -375,6 +375,7 @@ class Views:
 
     def activity(self, r):
         links = self.g.links('activities', r['slug'])
+        orbit = self.record_orbit('activities', r['slug'])
         events = [self.events_by[s] for s in links.get('events', []) if s in self.events_by]
         upcoming = sorted([e for e in events if is_upcoming(e)], key=lambda e: e['start'])
         past = sorted([e for e in events if not is_upcoming(e)], key=lambda e: e['start'], reverse=True)
@@ -389,6 +390,7 @@ class Views:
         ev = lambda e: {'href': self.href('events', e['slug']), 'date': date_span(e['start'], e['end'])['short'], 'title': t(e['title']),
                         'meta': fmt_where(e) + (f" · {event_time(e['start'], e['startTime'], '', e.get('timezone'))}" if e['startTime'] else ''), 'recording': bool(e['recording'])}
         return {
+            'orbit': orbit,
             'name': t(r['name']), 'stop': needs_stop(r['name']), 'club': club, 'fellowship': fellowship,
             'kind_label': {'Club': 'ELIXIR-UK Club', 'Community': 'ELIXIR Europe', 'Focus Group': 'ELIXIR Europe', 'Platform': 'ELIXIR Europe', 'Fellowship': 'ELIXIR-UK Fellowship'}[kind],
             'leading': 'Leading' in r['tags'],
@@ -444,6 +446,7 @@ class Views:
         city = (LOCATIONS.get(r['slug']) or {}).get('city')
         crew_view = lambda p: {**self.person(p)}
         return {
+            'orbit': self.record_orbit('members', r['slug']),
             'name': t(r['name']), 'stop': needs_stop(r['name']), 'slug': r['slug'],
             'logo': self.img.get(r['logo'], 'logo'), 'initials': initials(r['name']),
             'city': city, 'since': year(r['start']) or None, 'summary': t(r['summary']) or None, 'website': r['website'] or None,
@@ -495,6 +498,7 @@ class Views:
         art = HOME['areaIllustrations'].get(r['slug']) if kind == 'area' else None
         schema = {'services': 'SoftwareApplication', 'collaborations': 'Organization', 'projects': 'ResearchProject', 'area': 'Thing'}[kind]
         return {
+            'orbit': self.record_orbit(kind, r['slug']),
             'kind': kind, 'singular': SINGULAR[kind], 'plural': PLURAL[kind],
             'name': t(r['name']), 'stop': needs_stop(r['name']),
             'status': status['title'].replace(' services', '') if status else None,
@@ -780,6 +784,62 @@ class Views:
                 'facts': [y for y in (fact('Dates' if multi else 'Date', span['short']),
                                       fact('Hosted by', t(x['host'])) if x['host'] else fact('From', 'The community'),
                                       fact('Where', t(x['where'])) if x['where'] else None) if y]}
+
+    # ------------------------------------------------------------------ the network: rings of linked records
+    # Rings, inside out: organisations (members, collaborators); communities, services and thematic areas; projects.
+    WORDS = {'members': ('member', 'members'), 'collaborations': ('collaborator', 'collaborators'), 'activities': ('community', 'communities'),
+             'services': ('service', 'services'), 'area': ('thematic area', 'thematic areas'), 'projects': ('project', 'projects')}
+    RINGS = [(('members', 'collaborations'), 'Member organisations and collaborators'),
+             (('activities', 'services', 'area'), 'Communities, services and thematic areas'),
+             (('projects',), 'Projects')]
+
+    def node(self, kind, slug):
+        """One record as a disc in an orbit: name, address and a small picture (icon or logo), or its first letter."""
+        c = self.card(kind, slug)
+        if not c:
+            return None
+        img = c['image']['small']['src'] if c['image'] else None
+        return {'id': f'{kind}/{slug}', 'kind': kind, 'name': c['title'], 'href': c['href'], 'img': img, 'letter': c['initials'] or plain(c['title'])[:1],
+                'logo': kind in ('members', 'collaborations', 'services', 'projects')}
+
+    def record_orbit(self, kind, slug):
+        """A record in the middle with what it links to around it (record pages). None when it links to nothing."""
+        links = self.g.links(kind, slug)
+        geo = [(24, 11, 9), (36, 9.5, 14), (47, 8, 20)]          # radius and disc size (% of the square), most discs a ring holds
+        rings, counts = [], {}
+        for k, ((kinds, label), (r, size, most)) in enumerate(zip(self.RINGS, geo)):
+            nodes = [n for kd in kinds for n in (self.node(kd, s) for s in links.get(kd, [])) if n]
+            for n in nodes:
+                counts[n['kind']] = counts.get(n['kind'], 0) + 1
+            shown = nodes[:most]
+            if shown:
+                rings.append({'k': k, 'r': r, 'size': size, 'dur': 140 + 50 * k, 'dir': 'reverse' if k % 2 else 'normal', 'label': label,
+                              'items': [{**n, 'deg': round(i / len(shown) * 360 + k * 23, 2)} for i, n in enumerate(shown)],
+                              'more': len(nodes) - len(shown)})
+        if not rings:
+            return None
+        words = [f"{SPELLED[n] if n < 10 else n} {self.WORDS[kd][0 if n == 1 else 1]}" for kd, n in counts.items()]
+        return {'centre': self.node(kind, slug), 'rings': rings, 'network': f'/network/#{kind}/{slug}',
+                'summary': t('Linked to ' + (', '.join(words[:-1]) + ' and ' + words[-1] if len(words) > 1 else words[0]) + '.')}
+
+    def network(self):
+        """Everything for the Explore the network page: every public record and who links to whom. Read by assets/js/page-network.js,
+        so addresses carry the base path (the build adds it to links in pages, not inside data)."""
+        kinds = [kd for kinds, _ in self.RINGS for kd in kinds]
+        nodes, links = {}, {}
+        for kd in kinds:
+            for slug in self.rec[kd]:
+                n = self.node(kd, slug)
+                if n:
+                    nodes[n['id']] = {**n, 'href': BASEURL + n['href'], 'img': (BASEURL + n['img']) if n['img'] and n['img'].startswith('/') else n['img']}
+        for nid in nodes:
+            kd, slug = nid.split('/', 1)
+            links[nid] = [f'{k}/{s}' for k, ss in self.g.links(kd, slug).items() for s in ss if f'{k}/{s}' in nodes]
+        start = max(nodes, key=lambda i: len(links[i]))
+        return {'nodes': nodes, 'links': links, 'start': start,
+                'rings': [{'kinds': list(kinds), 'label': label} for kinds, label in self.RINGS],
+                'kinds': {kd: {'one': self.WORDS[kd][0], 'many': self.WORDS[kd][1]} for kd in kinds},
+                'description': 'Every member, community, service, project and collaborator of ELIXIR-UK, and how they connect.', 'jsonld': None}
 
     def upcoming_with_external(self, up, external):
         # Our upcoming events and other organisations' events we advertise, in one list by date.

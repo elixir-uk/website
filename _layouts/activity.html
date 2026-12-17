@@ -90,6 +90,8 @@ page_class: pg-activity
 </section>
 {%- endif %}
 
+{% include record-orbit.html o=v.orbit cls="container" %}
+
 <section class="container c-related">
   {% include smart-tabs.html tabs=v.tabs bio=nil %}
 </section>

@@ -59,6 +59,8 @@ page_class: pg-record
   {%- endif %}
 </div>
 
+{% include record-orbit.html o=v.orbit cls="container" %}
+
 <section class="container rec-related">
   {% include smart-tabs.html tabs=v.tabs bio=nil %}
 </section>
