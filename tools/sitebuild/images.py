@@ -32,7 +32,8 @@ def trimmed_svg(path):
     try:
         from svgelements import SVG
         text = path.read_text()
-        out = OUT / f"logo-{hashlib.sha1(text.encode()).hexdigest()[:16]}.svg"
+        # Readable name first; the short fingerprint changes with the file, so browsers never keep an old version.
+        out = OUT / f"{path.stem}-{hashlib.sha1(text.encode()).hexdigest()[:8]}.svg"
         if out.exists():
             return f'/assets/img/{out.name}'
         svg = SVG.parse(str(path), reify=True)
