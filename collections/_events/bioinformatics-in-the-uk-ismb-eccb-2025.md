@@ -73,70 +73,43 @@ blocks:
       For more information about the conference, please visit the [ISMB/ECCB 2025 site](https://www.iscb.org/ismbeccb2025/home).
   - title: Agenda
     body: |-
-      > 09:00
-      {: .note}
+      09:00 Conference Plenary Keynote at the ISMB/ECCB 2025
 
-      **Conference Plenary Keynote** at the ISMB/ECCB 2025
-
-      > 10:45
-      {: .note}
-
-      Conference break and conference poster session
+      10:45 Conference break and conference poster session
 
       #### Bioinformatics in the UK track starts
 
-      **Session 1**. **Biodiversity and agritech and the UK**
+      #### Session 1 – Biodiversity and agritech and the UK
 
       Chair: **Neil Hall**, Director, *Earlham Institute*, and Joint Head of Node, *ELIXIR-UK*
 
-      > 11:20
-      {: .note}
-
-      KEYNOTE. Molecular digitisation and biodiversity bioinformatics
+      11:20 KEYNOTE. Molecular digitisation and biodiversity bioinformatics
 
       **Paul Kersey** – Director of Research, *Royal Botanical Gardens Kew*
 
-      > 12:00
-      {: .note}
-
-      AI‑enhanced knowledge mining with KnetMiner: A bioinformatics platform for crop gene discovery
+      12:00 AI‑enhanced knowledge mining with KnetMiner: A bioinformatics platform for crop gene discovery
 
       **Arne De Klerk,** Marco Brandizi, Sam Holegar, Alex Warr, Sardor Asatillaev and Keywan Hassani-Pak – ***Rothamsted Research***
 
-      > 12:20
-      {: .note}
-
-      Lichen Cell Atlas: Tools for exploring photosymbiotic associations
+      12:20 Lichen Cell Atlas: Tools for exploring photosymbiotic associations
 
       **Ellen Cameron,** Gulnara Tagirdzhanova, Nicholas Talbot, Robert Finn, Mark Blaxter and Irene Papatheodorou – ***Earlham Institute,** The Sainsbury Laboratory, EMBL-EBI, Wellcome Sanger*
 
-      > 12:40
-      {: .note}
-
-      How can emerging AI technologies benefit multi-omic analysis for crop and soil sustainability
+      12:40 How can emerging AI technologies benefit multi-omic analysis for crop and soil sustainability
 
       **Laura-Jayne Gardiner**, Senior Research Scientist: AI and informatics for life sciences – *IBM*
 
-      > 13:00
-      {: .note}
+      13:00 Lunch
 
-      Lunch
-
-      **Session 2.** **Health and the UK**
+      #### Session 2 – Health and the UK
 
       Chair: **Peter Harrison**, Deputy CTO, *Health Data Research UK (HDR UK)*
 
-      > 14:00
-      {: .note}
-
-      Civic data-driven innovation for global health and AI for all
+      14:00 Civic data-driven innovation for global health and AI for all
 
       **Iain Buchan** – W.H. Duncan Chair in Public Health Systems, Associate Pro Vice Chancellor for Innovation, *Civic Health Innovation Labs (CHIL)*, Director, Public Health, Policy & Systems, *The University of Liverpool*
 
-      > 14:20
-      {: .note}
-
-      KEYNOTE. Health data organisation and landscape across the UK.
+      14:20 KEYNOTE. Health data organisation and landscape across the UK.
 
       **Emily Jefferson** – CTO, *Health Data Research UK (HDR UK)*
 
@@ -144,96 +117,57 @@ blocks:
 
       **Angela Wood** – Professor of Health Data Science, Department of Public Health and Primary Care, *University of Cambridge*
 
-      > 15:00
-      {: .note}
-
-      TRE-FX platform for federated analytics of sensitive data in Trusted Research Environments
+      15:00 TRE-FX platform for federated analytics of sensitive data in Trusted Research Environments
 
       **Tim Beck,** Justin Biddle, Jonathan Couldridge, Grazziela Figueredo, Alexander Hambley, Alexandra Lee, Hazel Lockhart-Jones, Douglas Lowe, Chris Orton, Vasiliki Panagi, Andy Rae, Stian Soiland-Reyes, Simon Thompson, Carole Goble and Philip Quinlan – ***University of Nottingham**, University of Manchester, Swansea University*
 
-      > 15:20
-      {: .note}
-
-      SurvivEHR: A primary care foundation prediction model for multiple long-term conditions
+      15:20 SurvivEHR: A primary care foundation prediction model for multiple long-term conditions
 
       **Charles Gadd,** Francesca Crowe, Krishnarajah Nirantharakumar and Christopher Yau – ***University of Oxford**, University of Birmingham, King's College London*
 
-      > 15:40
-      {: .note}
-
-      Pathogen Analysis System (PAS): A scalable genomic data processing framework integrated with the European Nucleotide Archive
+      15:40 Pathogen Analysis System (PAS): A scalable genomic data processing framework integrated with the European Nucleotide Archive
 
       Eugene Ivanov, Senthilnathan Vijayaraja, Tony Burdett and **David Yuan** – ***EMBL-EBI**, Earlham Institute*
 
-      > 15:50
-      {: .note}
-
-      AI in Histopathology Explorer for comprehensive analysis of the evolving AI landscape in histopathology
+      15:50 AI in Histopathology Explorer for comprehensive analysis of the evolving AI landscape in histopathology
 
       Yingrui Ma, Shivprasad Jamdade, Lakshmi Konduri and **Heba Sailem** – ***King's College London***
 
-      > 16:00
-      {: .note}
+      16:00 Conference break and conference poster session
 
-      Conference break and conference poster session
-
-      **Session 3.** **Trends in AI: A UK perspective**
+      #### Session 3 – Trends in AI: A UK perspective
 
       Chairs: **Lucia Marucci**, *University of Bristol*, UK, **Eva Caamano Gutierrez**, *University of Liverpool* and **Urmi Trivedi,** *University of Edinburgh*
 
-      > 16:40
-      {: .note}
-
-      Generative machine learning to model cellular perturbations
+      16:40 Generative machine learning to model cellular perturbations
 
       **Mo Lotfollahi** – *Wellcome Sanger Institute*
 
-      > 17:00
-      {: .note}
-
-      Building the world’s largest, ethically-sourced database of biological information to pioneer a new class of foundational AI models
+      17:00 Building the world’s largest, ethically-sourced database of biological information to pioneer a new class of foundational AI models
 
       **Carla Greco** and William Chow – *Basecamp Research*
 
-      > 17:10
-      {: .note}
-
-      Multimodal generative machine learning for non-clinical safety evaluations in drug discovery and development
+      17:10 Multimodal generative machine learning for non-clinical safety evaluations in drug discovery and development
 
       **Arijit Patra** – *UCB*
 
-      > 17:20
-      {: .note}
-
-      CUPiD: a machine learning approach for determining tissue-of-origin in cancers of unknown primary from cell-free DNA methylation profiles
+      17:20 CUPiD: a machine learning approach for determining tissue-of-origin in cancers of unknown primary from cell-free DNA methylation profiles
 
       Alicia-Marie Conway, Simon P. Pearce, Alexandra Clipson, **Steven Hill**, Holly Cassell, Vsevolod J. Makeev, Caroline Dive, Natalie Cook and Dominic G. Rothwell – *Cancer Research UK National Biomarker Centre, Christie NHS Foundation Trust and The University of Manchester*
 
-      > 17:30
-      {: .note}
-
-      Introduction to AIBIO UK
+      17:30 Introduction to AIBIO UK
 
       **Charlie Harrison** – *Aberystwyth University, UK*
 
-      > 17:35
-      {: .note}
-
-      PANEL DISCUSSION: Careers and trajectories
+      17:35 PANEL DISCUSSION: Careers and trajectories
 
       - **Mo Lotfollahi**, *Wellcome Sanger Institute*
       - **Gabriella Rustici**, *AstraZeneca*
       - **Harpreet Saini**, *Astex Pharmaceuticals*
 
-      > 18:00
-      {: .note}
+      18:00 Poster session and networking event
 
-      Poster session and networking event
-
-      > 20:00
-      {: .note}
-
-      End of day
+      20:00 End of day
   - title: Speakers
     body: |-
       - **Emily Jefferson**, Chief Technology Officer, HDR UK

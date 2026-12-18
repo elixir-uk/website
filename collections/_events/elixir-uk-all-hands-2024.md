@@ -59,15 +59,9 @@ blocks:
       In 2024, we will continue to ensure that every voice is heard. Our theme of inclusivity reflects the importance of our members' diverse skills, perspectives, and knowledge. Whether you’ve recently joined the ELIXIR-UK community or have been deeply involved for years, this event meets your needs and enhances your experience within the network.
   - title: Day 1
     body: |-
-      > 09:30
-      {: .note}
+      09:30 Registration opens
 
-      Registration opens
-
-      > 10:00
-      {: .note}
-
-      **Session one**. **Welcome and introduction**
+      10:00 Session one – Welcome and introduction
 
       An Introduction from our hosts
 
@@ -79,15 +73,9 @@ blocks:
       - Carole Goble, The University of Manchester
       - Neil Hall, Earlham Institute
 
-      > 10:45
-      {: .note}
+      10:45 Coffee break
 
-      Coffee Break
-
-      > 11:15
-      {: .note}
-
-      **Session two**. **Celebrating successes and searching for new ones with ELIXIR-UK**
+      11:15 Session two – Celebrating successes and searching for new ones with ELIXIR-UK
 
       A series of lightning talks that highlight the successes achieved through ELIXIR-UK and explore the potential for future collaborations. Learn how our speakers became involved, the benefits they've gained, and the unique partnerships they've formed.
 
@@ -106,15 +94,9 @@ blocks:
       - Peter Harrison and Emily Jefferson, HDR UK
       - Jamie Harrison, University of Exeter
 
-      > 13:00
-      {: .note}
+      13:00 Lunch
 
-      Lunch
-
-      > 14:30
-      {: .note}
-
-      **Session three. Flash talks and panel discussion. DRIs and sister networks. How can ELIXIR-UK interact with them?**
+      14:30 Session three – Flash talks and panel discussion. DRIs and sister networks. How can ELIXIR-UK interact with them?
 
       How can ELIXIR-UK collaborate with key Digital Research Infrastructures (DRIs) and sister networks? This session will explore potential collaboration areas, focusing on intersections where shared expertise and goals can drive forward new partnerships.
 
@@ -126,59 +108,32 @@ blocks:
       - Lucia Marucci, AIBIO-UK
       - Tony Pridmore, PhenomUK
 
-      > 15:30
-      {: .note}
+      15:30 Coffee break
 
-      Coffee Break
-
-      > 16:00
-      {: .note}
-
-      **Session four. Open discussion on collaboration strategies and dedicated conversations with session three representatives.**
+      16:00 Session four – Open discussion on collaboration strategies and dedicated conversations with session three representatives.
 
       Allowing all to participate in round tables, this session will explore collaboration strategies and the unique challenges, limitations, and successes encountered when applying AI to the life sciences, digital twinning, bioimage data and plant phenomics.
 
       **Chairs:** Korneel Hens, *Oxford Brookes University* and Xenia Perez Sitja*, Earlham Institute*
 
-      > 17:45
-      {: .note}
+      17:45 Poster presentations
 
-      **Poster presentation**s
+      18:30 Rugby ground tour & Group photo
 
-      > 18:30
-      {: .note}
-
-      Rugby ground tour & Group photo
-
-      > 19:00
-      {: .note}
-
-      Dinner at the venue
+      19:00 Dinner at the venue
   - title: Day 2
     body: |-
-      > 09:00
-      {: .note}
+      09:00 Arrival tea/coffee & muffins
 
-      Arrival tea/coffee & muffins
-
-      > 09:30
-      {: .note}
-
-      **Session five**:  **An update and an open discussion on how ELIXIR-UK contributes to BioFAIR**
+      09:30 Session five – An update and an open discussion on how ELIXIR-UK contributes to BioFAIR
 
       **Chair**: Carole Goble, The University of Manchester
 
       **Speaker**: Gerry Reilly, BioFAIR
 
-      > 10:40
-      {: .note}
+      10:40 Break
 
-      Break
-
-      > 11:00
-      {: .note}
-
-      **Session six**:  **World café: What opportunities inspire me? What new initiatives or changes should we consider?**
+      11:00 Session six – World café: What opportunities inspire me? What new initiatives or changes should we consider?
 
       Engage in World Café-style discussions, reflecting on what you’ve seen and explored throughout the event. The focus will be on identifying areas to get more involved and brainstorming new or different initiatives that could enhance collaboration and innovation.
 
@@ -186,25 +141,16 @@ blocks:
 
       **Chair**: Xènia Pérez Sitjà, Earlham Institute
 
-      > 12:30
-      {: .note}
-
-      **Closing remarks from our Joint Heads of Node**
+      12:30 Closing remarks from our Joint Heads of Node
 
       Speakers:
 
       - Carole Goble, The University of Manchester
       - Neil Hall, Earlham Institute
 
-      > 12:45
-      {: .note}
+      12:45 Lunch & Networking
 
-      Lunch & Networking
-
-      > 14:00
-      {: .note}
-
-      **Co-located – Scientific and Industry Advisory Board yearly meeting**
+      14:00 Co-located – Scientific and Industry Advisory Board yearly meeting
 
       For our SIAB and Management Committee only
 

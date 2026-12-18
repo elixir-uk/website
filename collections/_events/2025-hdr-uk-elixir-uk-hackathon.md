@@ -111,135 +111,57 @@ blocks:
       HDR UK is offering a number of travel and accommodation grants to support participant attendance from outside the Institute's strategic programmes, particularly early-career researchers. Please get in touch with us to learn more and discuss your eligibility.
   - title: Day 1
     body: |-
-      > 12:00
-      {: .note}
+      12:00 Arrival and lunch
 
-      Arrival and lunch
+      13:00 Welcome and introduction
 
-      > 13:00
-      {: .note}
+      13:15 Project flash presentations
 
-      **Welcome and introduction**
+      14:00 Hacking session 1
 
-      > 13:15
-      {: .note}
+      15:30 Coffee break
 
-      **Project flash presentations**
+      15:50 Hacking session 2
 
-      > 14:00
-      {: .note}
+      18:00 Dinner
 
-      **Hacking session 1**
-
-      > 15:30
-      {: .note}
-
-      Coffee Break
-
-      > 15:50
-      {: .note}
-
-      **Hacking session 2**
-
-      > 18:00
-      {: .note}
-
-      Dinner
-
-      > 19:30
-      {: .note}
-
-      Social activity – Team Quiz
+      19:30 Social activity – Team Quiz
   - title: Day 2
     body: |-
-      > 08:00
-      {: .note}
+      08:00 Breakfast
 
-      Breakfast
+      09:00 Hacking session 3
 
-      > 09:00
-      {: .note}
+      11:00 Coffee break
 
-      **Hacking session 3**
+      11:20 Hacking session 4 and prepare project reporting
 
-      > 11:00
-      {: .note}
+      13:00 Lunch
 
-      Coffee Break
+      14:00 Project reporting – goals and challenges
 
-      > 11:20
-      {: .note}
+      14:30 Hacking session 5
 
-      **Hacking session 4 and prepare project reporting**
+      15:30 Coffee break
 
-      > 13:00
-      {: .note}
+      15:50 Hacking session 6
 
-      Lunch
+      17:30 Networking drinks
 
-      > 14:00
-      {: .note}
+      18:00 Dinner
 
-      **Project reporting – goals and challenges**
-
-      > 14:30
-      {: .note}
-
-      **Hacking session 5**
-
-      > 15:30
-      {: .note}
-
-      Coffee Break
-
-      > 15:50
-      {: .note}
-
-      **Hacking session 6**
-
-      > 17:30
-      {: .note}
-
-      Networking drinks
-
-      > 18:00
-      {: .note}
-
-      Dinner
-
-      > 19:30
-      {: .note}
-
-      Social activity – Escape Room
+      19:30 Social activity – Escape Room
   - title: Day 3
     body: |-
-      > 08:00
-      {: .note}
+      08:00 Breakfast
 
-      Breakfast
+      09:00 Hacking session 7
 
-      > 09:00
-      {: .note}
+      11:00 Coffee break
 
-      **Hacking session 7**
+      11:20 Final project presentations
 
-      > 11:00
-      {: .note}
+      13:00 Wrap-up and close
 
-      Coffee Break
-
-      > 11:20
-      {: .note}
-
-      **Final project presentations**
-
-      > 13:00
-      {: .note}
-
-      **Wrap-up and close**
-
-      > 13:15
-      {: .note}
-
-      Lunch (until 14:30)
+      13:15 Lunch (until 14:30)
 ---

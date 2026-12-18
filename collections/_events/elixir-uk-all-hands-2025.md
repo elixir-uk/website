@@ -100,15 +100,9 @@ blocks:
     body: |-
       Preliminary agenda subject to changes
 
-      > 09:30
-      {: .note}
+      09:30 Registration opens with tea/coffee & snacks
 
-      Registration opens with tea/coffee & snacks
-
-      > 10:00
-      {: .note}
-
-      **Session one**. **Welcome and introduction**
+      10:00 Session one – Welcome and introduction
 
       Our Heads of Node reflect on where ELIXIR-UK has come from and where it’s heading, followed by our hosts, who will put research and innovation in Exeter in the spotlight.
 
@@ -126,15 +120,9 @@ blocks:
       - Craig Willis, University of Exeter
       - Katie Finch, University of Exeter
 
-      > 11:15
-      {: .note}
+      11:15 Coffee break
 
-      Coffee Break
-
-      > 11:45
-      {: .note}
-
-      **Session two**. **ELIXIR-UK success and Future**
+      11:45 Session two – ELIXIR-UK success and future
 
       This session celebrates achievements and welcomes new voices. From hackathon success stories and new members to services and community initiatives, speakers will share what ELIXIR-UK has achieved and what lies ahead.
 
@@ -153,15 +141,9 @@ blocks:
       - Eva Caamaño Gutiérrez, University of Liverpool
       - Marisa Loach, The Open University
 
-      > 13:00
-      {: .note}
+      13:00 Lunch
 
-      Lunch
-
-      > 14:00
-      {: .note}
-
-      **Session three. Funding futures: policy, priorities and opportunities**
+      14:00 Session three – Funding futures: policy, priorities and opportunities
 
       A practical look at the changing funding environment. Hear from BBSRC, MRC and NERC's future funding focus, learn how BioFAIR is opening opportunities, and join a roundtable discussion using live Mentimeter input.
 
@@ -174,15 +156,9 @@ blocks:
       - NERC
       - Nishadi De Silva, BioFAIR
 
-      > 15:30
-      {: .note}
+      15:30 Coffee break & Group Photo
 
-      Coffee Break & Group Photo
-
-      > 15:45
-      {: .note}
-
-      **Session four. World Café – conversations with the community to shape ELIXIR-UK**
+      15:45 Session four – World Café – conversations with the community to shape ELIXIR-UK
 
       An interactive space to connect across topics and groups. Join small rotating discussions to share experiences, surface challenges and spark new ideas.
 
@@ -195,62 +171,32 @@ blocks:
       - EOSC and international alignment
       - The future of AI in research and ELIXIR-UK's strategy
 
-      > 17:00
-      {: .note}
-
-      **Poster presentation with an ECR focus**
+      17:00 Poster presentation with an ECR focus
 
       Posters from across the community, alongside dedicated time for Early Career Researchers to share funding needs and ideas. Informal discussion continues as the bar opens.
 
-      > 18:00
-      {: .note}
+      18:00 Break
 
-      Break
-
-      > 19:00
-      {: .note}
-
-      Dinner at the venue
+      19:00 Dinner at the venue
   - title: Day 2
     body: |-
       Preliminary agenda subject to changes
 
-      > 09:00
-      {: .note}
+      09:00 Arrival tea/coffee & snacks
 
-      Arrival tea/coffee & snacks
-
-      > 09:30
-      {: .note}
-
-      **Session six**:  **Live conversation – AI in practice: reality, assumptions and reflections**
+      09:30 Session six – Live conversation – AI in practice: reality, assumptions and reflections
 
       An interactive, conversational session designed to make AI approachable and relevant. We’ll explore how AI is being understood, applied, and questioned in the life sciences, while also connecting to broader societal conversations. The session combines rapid audience interaction with candid panel reflections to spark honest debate and practical takeaways.
 
-      > 10:45
-      {: .note}
+      10:45 Break
 
-      Break
+      11:15 Session seven – Responsible AI (TBD)
 
-      > 11:15
-      {: .note}
+      12:45 Closing remarks from our Joint Heads of Node
 
-      **Session seven**:  **Responsible AI (TBD)**
+      13:00 Lunch
 
-      > 12:45
-      {: .note}
-
-      **Closing remarks from our Joint Heads of Node**
-
-      > 13:00
-      {: .note}
-
-      Lunch
-
-      > 14:00
-      {: .note}
-
-      **Co-located – Scientific and Industry Advisory Board yearly meeting**
+      14:00 Co-located – Scientific and Industry Advisory Board yearly meeting
 
       For our SIAB and Management Committee only
 
