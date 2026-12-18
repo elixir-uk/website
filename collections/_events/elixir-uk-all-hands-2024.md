@@ -16,7 +16,8 @@ taking_part:
 standfirst: We are excited to welcome you to the ELIXIR-UK 2024 Annual All Hands Meeting, bringing together representatives from our 28 member institutions.
 currency: GBP
 status: scheduled
-speakers: [117, 92, 99, 90, 58, 113, 116, 18, 76, 80, 118, 49]
+speakers: [117, 92, 99, 90, 58, 113, 116, 18, 76, 80, 118, 49, 30, 31, 41, 46, 55, 64, 83, 100, 105, 109, 110]
+show_speakers: false
 end: "2024-11-20 13:00"
 timezone: Europe/London
 image: /assets/uploads/banner-all-hands.webp

@@ -15,7 +15,8 @@ taking_part:
   cost: 0
 currency: GBP
 status: scheduled
-speakers: [92, 117, 116, 22, 21, 75, 34, 93, 18, 33]
+speakers: [92, 117, 116, 22, 21, 75, 34, 93, 18, 33, 49, 68, 76, 83, 95, 107, 221]
+show_speakers: false
 end: "2025-10-24 14:00"
 timezone: Europe/London
 image: /assets/uploads/photo-2024-all-hands-uk-18.jpg

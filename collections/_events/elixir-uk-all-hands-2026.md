@@ -16,7 +16,8 @@ taking_part:
 standfirst: Join the ELIXIR-UK community for our 2026 All Hands Meeting – our flagship annual event for life sciences research data management, open science, and infrastructure collaboration. Programme and registration details to follow.
 currency: GBP
 status: scheduled
-speakers: [33, 18]
+speakers: [33, 18, 76, 92, 117, 219, 272]
+show_speakers: false
 end: "2026-11-26 14:00"
 timezone: Europe/London
 image: /assets/uploads/2025-elixir-uk-all-hands-03.webp

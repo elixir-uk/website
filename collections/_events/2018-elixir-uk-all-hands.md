@@ -14,6 +14,7 @@ place:
   locality: Birmingham
   country: UK
 speakers: null
+show_speakers: false
 taking_part:
   registration: https://www.earlham.ac.uk/events/elixir-uk-all-hands-2018#Programme-2
   cost: 0
