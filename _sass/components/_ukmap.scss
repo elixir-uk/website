@@ -19,8 +19,8 @@
   @media (prefers-reduced-motion: reduce) { .ukmap__dot { animation: none; } }
   a.ukmap__dot.is-picked .ukmap__pt { fill: var(--navy); }
   .ukmap--dark a.ukmap__dot.is-picked .ukmap__pt { fill: var(--white); }
-  .ukmap__pop::before { content: ''; position: absolute; left: -18px; top: 0; bottom: 0; width: 18px; }
-  .ukmap__pop.is-left::before { left: auto; right: -18px; }
+  // Hovering shows a preview the pointer passes through, so it never covers a neighbouring dot. Clicking pins it.
+  .ukmap__pop:not(.is-pinned) { pointer-events: none; }
   .ukmap__pop { position: absolute; z-index: 5; transform: translate(18px, -50%); min-width: 200px; max-width: 280px; padding: 14px 16px; background: var(--white); color: var(--text); border-radius: 8px; box-shadow: 0 12px 32px rgb(0 0 0 / 0.25); font-size: 14px; line-height: 1.35; }
   .ukmap__pop.is-left { transform: translate(calc(-100% - 18px), -50%); }
   .ukmap__pop .ukmap__city { margin: 0 0 6px; font-size: var(--fs-sm); font-weight: 700; letter-spacing: 0;  color: var(--orange-text); }

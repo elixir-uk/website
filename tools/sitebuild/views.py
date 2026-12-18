@@ -274,11 +274,15 @@ class Views:
             c = cities.setdefault(loc['city'], {'city': loc['city'], 'x': round(A * loc['lon'] + B, 2), 'y': round(C * merc(loc['lat']) + D, 2), 'members': []})
             c['members'].append({'slug': m['slug'], 'name': t(m['name']), 'href': f"/members/{m['slug']}/", 'abs': f"{BASEURL}/members/{m['slug']}/"})
         out = []
+        size = lambda c: 11 + min(len(c['members']), 6) * 2.2 if len(c['members']) > 1 else 10
         for i, c in enumerate(sorted(cities.values(), key=lambda c: c['y'])):
             n = len(c['members'])
-            r = 11 + min(n, 6) * 2.2 if n > 1 else 10
+            r = size(c)
+            # Hover area: a little past the dot, but never into the gap's far half, so neighbours never overlap.
+            gaps = [math.dist((c['x'], c['y']), (o['x'], o['y'])) - r - size(o) for o in cities.values() if o is not c]
+            hit = max(r, min(r + 6, r + min(gaps, default=12) / 2))
             names = ', '.join(plain(m['name']) for m in c['members'])
-            out.append({**c, 'i': i, 'n': n, 'r': round(r, 1), 'hit': round(r + 14, 1), 'halo': round(r + 16, 1), 'ty': round(c['y'] + 6, 2),
+            out.append({**c, 'i': i, 'n': n, 'r': round(r, 1), 'hit': round(hit, 1), 'halo': round(r + 16, 1), 'ty': round(c['y'] + 6, 2),
                         'single_href': c['members'][0]['href'] if n == 1 else None,
                         'label': t(f"{plain(c['members'][0]['name'])}, {c['city']}" if n == 1 else f"{c['city']}: {n} members – {names}")})
         data = [{'city': c['city'], 'x': c['x'], 'y': c['y'], 'members': [{'name': plain(m['name']), 'slug': m['slug'], 'href': m['abs']} for m in c['members']]} for c in out]
