@@ -71,6 +71,9 @@ video or a publication with a DOI (with a button to copy the citation). By hand:
 - a button: `[Fill in the form](https://…){: .btn}`
 - a note panel: a quote followed by `{: .note}`
 - accordions and tabs: **Sections** in the editor (`blocks:` in the file).
+- an agenda: start each line with a time – `10:00 Session one – Welcome` or `10:00 – 11:30 …` – and write the details, lists and
+  `Chair:` or `Speakers:` lines under it. Two or more time lines make an agenda; a slot named lunch, coffee, break or registration
+  is shown as a short break line, and a `####` heading starts a new group.
 
 People are tagged with a picker that shows names but stores numbers, so a story follows the person even if their name or address changes.
 The picker's lists come from `/assets/cms-index.json`, which the build publishes (published profiles only).

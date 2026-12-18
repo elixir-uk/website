@@ -1,0 +1,20 @@
+// Agendas (tools/sitebuild/content.py → agenda): times in a column on the left, hairlines between slots,
+// breaks as short muted rows. Like a printed programme.
+.agenda { margin: var(--s5) 0 var(--s6); border-bottom: 1px solid var(--border); }
+.agenda__slot { display: grid; grid-template-columns: 5.5rem 1fr; gap: var(--s5); padding: 18px 0; border-top: 1px solid var(--border); }
+.agenda__time { margin: 0; font-weight: 900; color: var(--navy); font-size: var(--fs-base); line-height: 1.35; font-variant-numeric: tabular-nums; }
+.agenda__time span { display: block; font-weight: 400; color: var(--muted); font-size: var(--fs-xs); }
+.agenda__body > :first-child { margin-top: 0; }
+.agenda__body > :last-child { margin-bottom: 0; }
+.agenda__body p, .agenda__body ul, .agenda__body ol { margin: 6px 0 0; font-size: var(--fs-sm); }
+.agenda__body li { margin: 2px 0; }
+.agenda__body p.agenda__title { margin: 0; font-size: var(--fs-base); font-weight: 700; color: var(--navy); line-height: 1.35; }
+.agenda__body p.agenda__who { margin-top: 10px; color: var(--muted); }
+.agenda__body p.agenda__who strong { color: var(--navy); margin-right: 4px; }
+.agenda__body p.agenda__who + ul { color: var(--muted); }
+.agenda__slot.is-break { padding: 10px 0; }
+.agenda__slot.is-break .agenda__time { font-size: var(--fs-sm); font-weight: 700; color: var(--muted); }
+.agenda__slot.is-break p.agenda__title { font-weight: 400; color: var(--muted); font-size: var(--fs-sm); }
+@media (max-width: 520px) {
+  .agenda__slot { grid-template-columns: 4.25rem 1fr; gap: var(--s4); }
+}
