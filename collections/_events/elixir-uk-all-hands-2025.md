@@ -48,20 +48,29 @@ blocks:
 
       This year’s programme is still under preparation, and you can help shape it. Expect a mix of flash talks, interactive panels, world cafés and community-led sessions. Some themes we’re excited to explore include:
 
-      **Community and collaboration**Building and sustaining emerging communities and needs
-      Identifying gaps and supporting new roles in the life sciences
-      Flash talks from new members and services
-      Celebrating wins and uncovering what comes next
+      **Community and collaboration**
 
-      **Funding and policy**A spotlight on ELIXIR-UK’s new flexible funding callsThe future of UKRI data policy and funding avenues (with invited input from BBSRC)
-      BioFAiR new horizons and how the ELIXIR-UK community fits in
-      Mentoring opportunities for early-career researchers
+      - Building and sustaining emerging communities and needs
+      - Identifying gaps and supporting new roles in the life sciences
+      - Flash talks from new members and services
+      - Celebrating wins and uncovering what comes next
 
-      **Open contributions**Poster presentations across science, policy, and infrastructure
-      Lightning talks on new services and lessons
-      Calls for collaboration or support
+      **Funding and policy**
 
-      **Host spotlight: Exeter**We’ll hear from the Exeter team about their work, such as data ethics and the role of Research Software Engineers in infrastructure and research environments.
+      - A spotlight on ELIXIR-UK’s new flexible funding calls
+      - The future of UKRI data policy and funding avenues (with invited input from BBSRC)
+      - BioFAiR new horizons and how the ELIXIR-UK community fits in
+      - Mentoring opportunities for early-career researchers
+
+      **Open contributions**
+
+      - Poster presentations across science, policy, and infrastructure
+      - Lightning talks on new services and lessons
+      - Calls for collaboration or support
+
+      **Host spotlight: Exeter**
+
+      We’ll hear from the Exeter team about their work, such as data ethics and the role of Research Software Engineers in infrastructure and research environments.
 
       ### Contribute to the programme
 
@@ -106,12 +115,15 @@ blocks:
       - An Introduction from our hosts
       - The Ethical Data Initiative: Putting values at the heart of data
       - Showcasing the work of the Data Analytics team at Exeter
-      Carole Goble*, The University of Manchester*
-      Neil Hall, *Earlham Institute*
-      David Studholme*, University of Exeter*
-      Kate Bailey, *University of Exeter*
-      Craig Willis*, University of Exeter*
-      Katie Finch*, University of Exeter*
+
+      Speakers:
+
+      - Carole Goble, The University of Manchester
+      - Neil Hall, Earlham Institute
+      - David Studholme, University of Exeter
+      - Kate Bailey, University of Exeter
+      - Craig Willis, University of Exeter
+      - Katie Finch, University of Exeter
 
       > 11:15
       {: .note}
@@ -121,7 +133,7 @@ blocks:
       > 11:45
       {: .note}
 
-      **Session two**. ****ELIXIR-UK success and Future****
+      **Session two**. **ELIXIR-UK success and Future**
 
       This session celebrates achievements and welcomes new voices. From hackathon success stories and new members to services and community initiatives, speakers will share what ELIXIR-UK has achieved and what lies ahead.
 
@@ -129,13 +141,16 @@ blocks:
       - Joint ELIXIR-UK HDR UK Hackathon – A success story of the type of activities we expect to fund
       - New member: Queen Mary
       - New member: Warwick
-      Xenia Perez Sitja , Earlham Institute
-      Tim Beck, University of Nottingham TBC
-      Sandra Ng, Queen Mary University London
-      Richard Stark, University *of Warwick*
-      Peter Harrison, *HDR UK*
-      Eva Caamano, *University of Liverpool* TBC
-      Marisa Loach,  *The Open University* TBC
+
+      Speakers:
+
+      - Xènia Pérez Sitjà, Earlham Institute
+      - Tim Beck, University of Nottingham
+      - Sandra Ng, Queen Mary University of London
+      - Richard Stark, University of Warwick
+      - Peter Harrison, HDR UK
+      - Eva Caamaño Gutiérrez, University of Liverpool
+      - Marisa Loach, The Open University
 
       > 13:00
       {: .note}
@@ -149,11 +164,14 @@ blocks:
 
       A practical look at the changing funding environment. Hear from BBSRC, MRC and NERC's future funding focus, learn how BioFAIR is opening opportunities, and join a roundtable discussion using live Mentimeter input.
 
-      **Chair**: Robert Andrews, *Cardiff University*
-      Richard Brown, *BBSRC*
-      Sam Rowley *MRC*
-      TBC, *NERC* 
-      Nishadi De Silva, *BioFAIR*
+      **Chair**: Robert Andrews, Cardiff University
+
+      Speakers:
+
+      - Richard Brown, BBSRC
+      - Sam Rowley, MRC
+      - NERC
+      - Nishadi De Silva, BioFAIR
 
       > 15:30
       {: .note}
@@ -163,7 +181,7 @@ blocks:
       > 15:45
       {: .note}
 
-      **Session four. **World Café – conversations with the community to shape ELIXIR-UK****
+      **Session four. World Café – conversations with the community to shape ELIXIR-UK**
 
       An interactive space to connect across topics and groups. Join small rotating discussions to share experiences, surface challenges and spark new ideas.
 
@@ -205,6 +223,7 @@ blocks:
       {: .note}
 
       **Session six**:  **Live conversation – AI in practice: reality, assumptions and reflections**
+
       An interactive, conversational session designed to make AI approachable and relevant. We’ll explore how AI is being understood, applied, and questioned in the life sciences, while also connecting to broader societal conversations. The session combines rapid audience interaction with candid panel reflections to spark honest debate and practical takeaways.
 
       > 10:45
@@ -239,7 +258,25 @@ blocks:
     body: |-
       ### Speakers from ELIXIR-UK
 
-      ### Organising Committee
+      - Prof Carole Goble, University of Manchester
+      - Prof Neil Hall, Earlham Institute
+      - Dr David Studholme, University of Exeter
+      - Dr Craig Willis, University of Exeter
+      - Dr Tim Beck, University of Nottingham
+      - Sandra Ng, Queen Mary University of London
+      - Dr Eva Caamaño Gutiérrez, University of Liverpool
+
+      ### Organising committee
+
+      - Dr David Studholme, University of Exeter
+      - Xènia Pérez Sitjà, Earlham Institute
+      - Dr Robert Andrews, Cardiff University
+      - Dr Wendi Bacon, HDR UK
+      - Dr Craig Willis, University of Exeter
+      - Dr Munazah Andrabi, University of Manchester
+      - Dr Felix Shaw, Earlham Institute
+      - Jamie Harrison, University of Exeter
+      - Dr Eva Caamaño Gutiérrez, University of Liverpool
   - title: Sponsors
-    body: '[![](/assets/uploads/logo-base-camp-research.svg)](https://basecamp-research.com/ "HDR UK")Basecamp Reseaerch'
+    body: '[![](/assets/uploads/logo-base-camp-research.svg)](https://basecamp-research.com/ "Basecamp Research")Basecamp Research'
 ---

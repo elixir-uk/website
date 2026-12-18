@@ -80,7 +80,7 @@ blocks:
     > 11:45
     {: .note}
 
-    **Session two**. ****ELIXIR-UK success and future****
+    **Session two**. **ELIXIR-UK success and future**
 
     This session celebrates what the community has achieved and welcomes new voices into it. Expect flash talks from our newest member institutions, new Node Services, updates from our BioFAIR Pathfinder projects, a look at the BioFAIR Method Commons, and news/projects/developments from across our community.
 
@@ -104,7 +104,7 @@ blocks:
     > 15:45
     {: .note}
 
-    **Session four. **World Café – conversations with the community to shape ELIXIR-UK****
+    **Session four. World Café – conversations with the community to shape ELIXIR-UK**
 
     An interactive format to connect and hear about different activities in ELIXIR-UK. Join small, rotating discussions to share experiences, surface challenges and spark new ideas.
 

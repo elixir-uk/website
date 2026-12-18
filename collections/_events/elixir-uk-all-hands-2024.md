@@ -72,9 +72,11 @@ blocks:
 
       A year in review and a glimpse into the future with our Heads of Nodes
 
-      Robert Andrews, *Cardiff University*
-      Carole Goble*, The Univerity of Manchester*
-      Neil Hall, *Earlham Institute*
+      Speakers:
+
+      - Robert Andrews, Cardiff University
+      - Carole Goble, The University of Manchester
+      - Neil Hall, Earlham Institute
 
       > 10:45
       {: .note}
@@ -90,15 +92,18 @@ blocks:
 
       We’ll also introduce the new areas of research that our latest members bring to the table, offering a chance to identify common interests and discover potential for new collaborations.
 
-      **Chair**: Neil Hall, *Earlham Institute*
-      Saskia Lawson-Tovey, *The University of Manchester*
-      Emma Karoune*, The Alan Turing Institute*
-      Wendi Bacon, *The Open University*
-      Yo Yehudi, *OLS*
-      Nicos Angelopoulos, *Pirbright Institute*
-      Simon Thompson & Ian Perry, *Swansea University*
-      Peter Harrison & Emily Jefferson, *HDR UK*
-      Jamie Harrison, University of Exeter
+      **Chair**: Neil Hall, Earlham Institute
+
+      Speakers:
+
+      - Saskia Lawson-Tovey, The University of Manchester
+      - Emma Karoune, The Alan Turing Institute
+      - Wendi Bacon, The Open University
+      - Yo Yehudi, OLS
+      - Nicos Angelopoulos, Pirbright Institute
+      - Simon Thompson and Ian Perry, Swansea University
+      - Peter Harrison and Emily Jefferson, HDR UK
+      - Jamie Harrison, University of Exeter
 
       > 13:00
       {: .note}
@@ -113,9 +118,12 @@ blocks:
       How can ELIXIR-UK collaborate with key Digital Research Infrastructures (DRIs) and sister networks? This session will explore potential collaboration areas, focusing on intersections where shared expertise and goals can drive forward new partnerships.
 
       **Chair**: Susanna-Assunta Sansone, University of Oxford
-      Kenneth Ho & Todd Fallesen, *EuroBioimaging UK Node*
-      Lucia Marucci, *AIBIO-UK*
-      Tony Pridomore, *PhenomUK*
+
+      Speakers:
+
+      - Kenneth Ho and Todd Fallesen, EuroBioimaging UK Node
+      - Lucia Marucci, AIBIO-UK
+      - Tony Pridmore, PhenomUK
 
       > 15:30
       {: .note}
@@ -157,8 +165,9 @@ blocks:
 
       **Session five**:  **An update and an open discussion on how ELIXIR-UK contributes to BioFAIR**
 
-      **Chair**: Carole Goble*, The Univerity of Manchester*
-      Speaker: Gerry Reilly, *BioFAIR*
+      **Chair**: Carole Goble, The University of Manchester
+
+      **Speaker**: Gerry Reilly, BioFAIR
 
       > 10:40
       {: .note}
@@ -174,15 +183,17 @@ blocks:
 
       We will leave the floor open to any participant to start their own world-cafe table discussion.
 
-      **Chair**: Xenia Perez Sitja*, Earlham Institute*
+      **Chair**: Xènia Pérez Sitjà, Earlham Institute
 
       > 12:30
       {: .note}
 
       **Closing remarks from our Joint Heads of Node**
 
-      Carole Goble*, The Univerity of Manchester*
-      Neil Hall, *Earlham Institute*
+      Speakers:
+
+      - Carole Goble, The University of Manchester
+      - Neil Hall, Earlham Institute
 
       > 12:45
       {: .note}
@@ -201,7 +212,30 @@ blocks:
     body: |-
       ### Speakers
 
-      ### Organising Committee
+      - Prof Carole Goble, University of Manchester
+      - Prof Neil Hall, Earlham Institute
+      - Dr Wendi Bacon, HDR UK
+      - Dr Emma Karoune, Open Life Sciences (OLS) and The Alan Turing Institute
+      - Dr Yo Yehudi, Open Life Sciences (OLS)
+      - Prof Lucia Marucci, AIBIO-UK
+      - Prof Tony Pridmore, University of Nottingham and PhenomUK
+      - Gerry Reilly, BioFAIR
+      - Dr Nicos Angelopoulos, The Pirbright Institute
+      - Todd Fallesen, Euro-BioImaging UK Node
+      - Kenneth Ho, Euro-BioImaging UK Node
+      - Prof Simon Thompson, Swansea University
+      - Prof Susanna-Assunta Sansone, University of Oxford
+      - Prof Emily Jefferson, HDR UK
+      - Ian Perry, Swansea University
+
+      ### Organising committee
+
+      - Dr Robert Andrews, Cardiff University
+      - Xènia Pérez Sitjà, Earlham Institute
+      - Saskia Lawson-Tovey, University of Manchester
+      - Dr Korneel Hens, Oxford Brookes University
+      - Dr Valerie Wood, University of Cambridge
+      - Dr Richard Ostler, Rothamsted Research
   - title: Posters
     body: |-
       1. 3 years of ELIXIR-UK Fellowship
