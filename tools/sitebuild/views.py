@@ -962,7 +962,7 @@ class Views:
         return {
             'blocks': e['blocks'], 'past': past, 'cancelled': cancelled, 'stop': needs_stop(e['title']), 'image': self.img.get(e['image'], 'photo'),
             'type': t(e['type']), 'type_slug': slugify(e['type']), 'format_label': formats[e['format']], 'online': e['format'] == 'online', 'hybrid': e['format'] == 'hybrid',
-            'month': date_span(e['start'], e['end'])['month'], 'day': date_span(e['start'], e['end'])['day'], 'year': e['start'].year, 'when': when, 'when_card': when if multi else date_parts(e['start'])['full'],
+            'month': date_span(e['start'], e['end'])['month'], 'day': date_span(e['start'], e['end'])['day'], 'when': when, 'when_card': when if multi else date_parts(e['start'])['full'],
             'time': time, 'where': t(where) if where else None, 'cost': cost,
             'where_card': 'Online' if e['format'] == 'online' else (t(where) + (' and online' if e['format'] == 'hybrid' else '') if where else formats[e['format']]),
             'cta': 'Join in' if call else 'Register', 'calendar': cal, 'join': join, 'standfirst': t(e['standfirst']) or None,
