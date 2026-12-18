@@ -53,6 +53,13 @@ class Graph:
         for src, keys in dangling.items():
             REPORT.warn(src, f'links to records that do not exist: {", ".join(sorted(set(keys)))}')
         self._organisation_rule()
+        # Speakers get the event on their profile. Linked after the organisation rule, so naming
+        # a speaker never takes their organisation's tag off the event.
+        for e in events:
+            for n in e.get('speakers', []):
+                key = f"people/{by_number.get(str(n), n)}"
+                if key in self.nodes:
+                    self._link(f"events/{e['slug']}", key)
 
     def _add(self, kind, slug, record, related, about, pending):
         key = f'{kind}/{slug}'

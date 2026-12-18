@@ -259,6 +259,7 @@ def load_events():
             'recording': files.text('recording') or None, 'slides': files.text('slides') or None,
             'image': c.text('image') or None,
             'speakers': [int(x) for x in (data.get('speakers') or []) if str(x).isdigit()],  # Baserow rows
+            'show_speakers': data.get('show_speakers') is not False,   # untick to list speakers only on their profiles
             'related': related, 'about': c.about(), 'display': c.display(),
             'blocks': c.blocks(),
         })
