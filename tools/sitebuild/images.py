@@ -26,6 +26,14 @@ SIZES = {               # name: (small width, large width)
 _local_names = {p.name for p in LOCAL_COPIES.iterdir()} if LOCAL_COPIES.exists() else set()
 
 
+def readable(src, length=8):
+    """File name for a prepared copy: the original name first, so it's easy to recognise, then a short fingerprint
+    of the source address, which keeps two files with the same name apart and changes when the source changes."""
+    stem = re.sub(r'\.[a-z0-9]+$', '', src.split('?')[0].split('#')[0].rstrip('/').rsplit('/', 1)[-1].lower())
+    stem = re.sub(r'[^a-z0-9]+', '-', stem).strip('-')[:60].strip('-') or 'image'
+    return f"{stem}-{hashlib.sha1(src.encode()).hexdigest()[:length]}"
+
+
 def trimmed_svg(path):
     """A copy of an SVG logo whose canvas (viewBox) fits the drawing, with a hair of margin so strokes are not cut.
     Returns the new file's address, or None when the drawing can't be measured (the original is then used)."""
@@ -97,7 +105,7 @@ class Images:
         local = local_asset(src)
         if local.lower().split('?')[0].endswith('.svg') and local.startswith('http'):
             # A remote SVG (Baserow serves SVGs as plain downloads, which an <img> won't show): copy it here
-            out = OUT / f"{hashlib.sha1(src.encode()).hexdigest()[:16]}.svg"
+            out = OUT / f"{readable(src)}.svg"
             if not out.exists():
                 try:
                     out.write_bytes(fetch(src))
@@ -137,7 +145,7 @@ class Images:
                 im.load()
                 if im.mode not in ('RGB', 'RGBA'):
                     im = im.convert('RGBA')
-                name = hashlib.sha1(f'{src}'.encode()).hexdigest()[:16]
+                name = readable(src)
                 for v, width in zip(('small', 'large'), SIZES[kind]):
                     w = min(width, im.width)
                     h = round(im.height * w / im.width)
