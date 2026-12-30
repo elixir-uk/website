@@ -244,9 +244,16 @@ a.card:hover { color: var(--text); transform: translateY(-3px); box-shadow: var(
 
 /* Tabs */
 .tabs { margin-block: var(--s6); }
-.tabs__nav { display: flex; flex-wrap: wrap; gap: var(--s2); margin-bottom: var(--s5); }
-.tabs__nav button { font: inherit; font-size: var(--fs-sm); font-weight: 700; min-height: 44px; padding: 0 var(--s4); border: 1px solid var(--border); border-radius: 999px; background: var(--white); color: var(--navy); cursor: pointer; }
-.tabs__nav button[aria-selected='true'] { background: var(--navy); border-color: var(--navy); color: var(--white); }
+// One tab style for the site (content tabs and the related tabs): bold labels on a thin navy line,
+// the open tab marked by a short orange leaf-shaped bar. On narrow screens the row scrolls sideways.
+:is(.tabs__nav, .smart-tabs-nav) { display: flex; gap: 28px; margin: 0 -4px var(--s5); padding: 4px 4px 0; overflow-x: auto; scrollbar-width: none; background: linear-gradient(var(--navy), var(--navy)) 4px 100% / calc(100% - 8px) 1px no-repeat; }
+:is(.tabs__nav, .smart-tabs-nav)::-webkit-scrollbar { display: none; }
+:is(.tabs__nav, .smart-tabs-nav) button { position: relative; flex: none; min-height: 48px; padding: 0; border: 0; background: none; font: inherit; font-size: var(--fs-base); font-weight: 900; white-space: nowrap; color: var(--muted); cursor: pointer; transition: color 0.2s var(--ease); }
+:is(.tabs__nav, .smart-tabs-nav) button:hover, .tabs__nav button[aria-selected='true'], .smart-tab-btn.active { color: var(--navy); }
+:is(.tabs__nav, .smart-tabs-nav) button::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 5px; border-radius: 5px 1px 5px 1px; background: var(--orange); transform: scaleX(0); transform-origin: left; transition: transform 0.25s var(--ease); }
+.tabs__nav button[aria-selected='true']::after, .smart-tab-btn.active::after { transform: scaleX(1); }
+:is(.tabs__nav, .smart-tabs-nav) button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { :is(.tabs__nav, .smart-tabs-nav) button::after { transition: none; } }
 .tabs__print { display: none; }
 @media print { .tabs [role='tabpanel'] { display: block !important; } .tabs__print { display: block; } .tabs__nav { display: none; } }
 

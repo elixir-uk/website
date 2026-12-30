@@ -1,34 +1,11 @@
 // SmartTabs
 .smart-tabs__h { margin-bottom: var(--s5); }
-  /* Tab styles taken from the live site's custom CSS (.smart-tabs-nav / .smart-tab-btn) */
-  .smart-tabs-nav {
-    display: flex;
-    flex-wrap: wrap;
-    border-bottom: 2px solid var(--border);
-    margin-bottom: 1.5rem;
-  }
-  .smart-tab-btn {
-    font-family: var(--font);
-    font-size: var(--fs-base);
-    font-weight: 700;
-    letter-spacing: 0;
-    color: var(--text);
-    background: none;
-    border: none;
-    border-bottom: 2px solid transparent;
-    padding: 0.6rem 1rem;
-    margin-bottom: -2px;
-    cursor: pointer;
-    white-space: nowrap;
-    transition: color 160ms ease;
-  }
-  .smart-tab-btn:hover { color: var(--blue); }
-  .smart-tab-btn.active { color: var(--navy); border-bottom-color: var(--blue); font-weight: 700; }
   .smart-tabs.is-enhanced .tab-panel { display: none; }
   .smart-tabs.is-enhanced .tab-panel.active { display: block; animation: tab-in 0.25s var(--ease); }
   @keyframes tab-in { from { opacity: 0; transform: translateY(6px); } }
 
-  .smart-tab-count { margin-left: 6px; opacity: 0.6; font-weight: 400; }
+  .smart-tab-count { margin-left: 8px; font-size: 13px; font-weight: 700; color: var(--muted); }
+  .smart-tab-btn.active .smart-tab-count { color: var(--orange-text); }
   .tab-list { list-style: none; margin: 0; padding: 0; }
   .tab-item { display: grid; grid-template-columns: 110px 24px minmax(0, 1fr); gap: 0 20px; }
   .tab-item[hidden] { display: none; }
