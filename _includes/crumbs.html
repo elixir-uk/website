@@ -4,7 +4,7 @@
 {%- endcomment -%}
 <nav class="crumbs{% if include.dark %} crumbs--dark{% endif %}" aria-label="Breadcrumb">
   <ol>
-    <li><a href="/">Home</a></li>
+    <li><a class="crumbs__home" href="/" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.2 12 4l9 7.2V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1z" fill="currentColor"/></svg></a></li>
     {%- if include.section %}<li><a href="{{ include.href }}">{{ include.section }}</a></li>{% endif %}
     <li><span aria-current="page">{{ include.current }}</span></li>
   </ol>
