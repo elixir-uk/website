@@ -74,6 +74,8 @@ video or a publication with a DOI (with a button to copy the citation). By hand:
 - an agenda: start each line with a time – `10:00 Session one – Welcome` or `10:00 – 11:30 …` – and write the details, lists and
   `Chair:` or `Speakers:` lines under it. Two or more time lines make an agenda; a slot named lunch, coffee, break or registration
   is shown as a short break line, and a `####` heading starts a new group.
+- sponsors on an event: **Sponsors** in the editor (`sponsors:` in the file) – name, logo, link and an optional tier. Sponsors with
+  the same tier, one after another, are grouped under it; without tiers the logos form one grid at the end of the page.
 
 People are tagged with a picker that shows names but stores numbers, so a story follows the person even if their name or address changes.
 The picker's lists come from `/assets/cms-index.json`, which the build publishes (published profiles only).
