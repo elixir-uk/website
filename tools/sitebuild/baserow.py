@@ -301,6 +301,7 @@ class Mapper:
             'currency': text(r.get('Budget currency')) if kind == 'projects' else '',
             'contact': text(r.get('Email')) if kind == 'activities' else '',
             'leads': lead_people,
+            'location': _location(r) if kind == 'members' else None,
             'related': related,
             'display': {'hide': [], 'show': []}, 'about': {},
         }
@@ -389,6 +390,12 @@ def _gtr(ref):
     """The grant's record on UKRI Gateway to Research. Research council references have slashes (BB/X011100/1,
     BBS/E/T/000GP081); newer UKRI-style ones (UKRI1384) are not always listed there yet, so they get no link."""
     return f"https://gtr.ukri.org/projects?ref={quote(ref, safe='')}" if '/' in ref else ''
+
+
+def _location(r):
+    """A member's place on the map, from the City, Latitude and Longitude fields. None until all three are filled in."""
+    city, lat, lon = text(r.get('City')), _num(r.get('Latitude')), _num(r.get('Longitude'))
+    return {'city': city, 'lat': lat, 'lon': lon} if city and lat is not None and lon is not None else None
 
 
 def grants(tables):

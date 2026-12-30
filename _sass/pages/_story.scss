@@ -1,42 +1,67 @@
-// Page: story – applies only on this page
+// Page: story – applies only on this page.
+// A full-width lead photo with the headline on a white panel over its lower left. The panel and the body share two
+// columns: on the left the story's meta and, below, a side column that stays in view ("In this story", share links);
+// on the right the headline, the standfirst and the text, all starting at the same edge.
 :where(.pg-story) {
-.a-head { background: var(--grey-light); padding-block: clamp(32px, 4vw, 56px) clamp(48px, 6vw, 88px); }
-  .a-head .crumb a { color: var(--blue-dark); }
-  .a-meta { display: flex; gap: var(--s4); margin: 0 0 var(--s4); font-size: var(--fs-sm); color: var(--muted); }
-  .a-meta time { font-weight: 700; color: var(--orange-text); }
-  .a-title { font-size: clamp(1.9rem, 1.4rem + 1.6vw, 2.75rem); margin: 0; color: var(--navy); text-wrap: pretty; }
-  .a-stand { margin: var(--s5) 0 0; font-size: clamp(1.2rem, 1.05rem + 0.6vw, 1.5rem); line-height: 1.45; color: #2f3e49; max-width: 60rem; }
-  .a-lead { margin: calc(-1 * clamp(32px, 5vw, 80px)) auto 0; }
-  .a-lead img { width: 100%; max-height: 620px; object-fit: cover; border-radius: var(--radius-lg); box-shadow: var(--shadow); }
-  // Header, photo, text and side column all share the photo's edges
-  .a-body { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: clamp(32px, 4vw, 56px); padding-block: var(--s8) var(--s7); align-items: start; }
-  .a-text { font-size: 1.125rem; line-height: 1.75; }
-  .a-text p:first-child { font-size: 1.2rem; }
-  .a-share { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3); margin: var(--s7) 0 0; padding-top: var(--s5); border-top: 1px solid var(--border); font-size: var(--fs-sm); font-weight: 700; color: var(--navy); }
-  .a-share a { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
-  .a-in { position: sticky; top: 110px; padding: var(--s5); border-radius: var(--radius-lg); background: var(--grey-light); }
-  .a-in__h { margin: 0 0 var(--s3); font-size: var(--fs-sm); font-weight: 700; letter-spacing: 0;  color: var(--navy); }
-  .a-in ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
-  .a-in ul + ul { margin-top: var(--s4); padding-top: var(--s4); border-top: 1px solid var(--border); }
-  .a-in__list a { display: flex; align-items: center; gap: var(--s3); padding: 6px 0; font-weight: 700; font-size: var(--fs-sm); color: var(--navy); }
+  --a-side: 300px;
+  --a-gap: clamp(40px, 5vw, 88px);
+  .a-crumbs { padding-block: clamp(20px, 2vw, 32px); }
+  .a-crumbs .crumbs { margin: 0; }
+
+  // Lead photo: drifts a little inside its frame as the page scrolls (page-story.js)
+  .a-lead { position: relative; overflow: hidden; height: min(calc(64 * var(--vh)), 680px); padding: 0; border-radius: 36px 10px; }
+  .a-lead img { position: absolute; left: 0; top: -7%; width: 100%; height: 114%; object-fit: cover; object-position: 50% 40%; transform: translate3d(0, var(--py, 0%), 0); will-change: transform; }
+  .a-lead { width: calc(100% - 2 * var(--gutter)); max-width: none; margin-inline: auto; }
+
+  // Headline panel: the same two columns as the body below
+  .a-head { position: relative; z-index: 1; }
+  .a-panel { display: grid; grid-template-columns: var(--a-side) minmax(0, 1fr); column-gap: var(--a-gap); align-items: start; padding-block: clamp(28px, 3vw, 44px) 0; }
+  .a-head.has-lead .a-panel { width: min(100%, calc(var(--a-side) + var(--a-gap) + 52rem)); margin-top: clamp(-220px, -14vw, -120px); padding: clamp(28px, 3vw, 44px) clamp(28px, 3vw, 52px) 0 0; background: var(--white); border-radius: 0 36px 0 0; }
+  .a-meta { display: flex; flex-direction: column; gap: 6px; margin: 0; padding-top: 0.6em; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  .a-meta__cat { color: var(--orange-text); }
+  .a-title { margin: 0; font-size: clamp(2.3rem, 1.4rem + 2.6vw, 4.2rem); font-weight: 300; line-height: 1.08; letter-spacing: -0.02em; color: var(--navy); text-wrap: balance; }
+  .a-stand { margin: 20px 0 0; max-width: 40rem; font-size: clamp(1.15rem, 1rem + 0.45vw, 1.4rem); line-height: 1.45; color: var(--text); }
+
+  // Body: side column on the left (stays in view), text on the right
+  .a-body { display: grid; grid-template-columns: var(--a-side) minmax(0, 1fr); column-gap: var(--a-gap); align-items: start; padding-block: clamp(40px, 4vw, 72px) clamp(56px, 6vw, 96px); }
+  .a-side { position: sticky; top: 108px; }
+  .a-in { margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--border); }
+  .a-in__h { margin: 0 0 12px; font-size: var(--fs-sm); font-weight: 700; color: var(--orange-text); }
+  .a-in ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  .a-in ul + ul { margin-top: 16px; }
+  .a-in__list a { display: flex; align-items: center; gap: 10px; font-size: var(--fs-sm); font-weight: 700; color: var(--navy); text-decoration: none; }
   .a-in__list .icon-disc { width: 36px; border: 0; }
+  .a-share { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; font-size: var(--fs-sm); color: var(--muted); }
+  .a-share span { width: 100%; }
+  .a-share a { padding: 6px 14px; border: 1px solid var(--border); border-radius: 999px; font-weight: 700; color: var(--navy); text-decoration: none; }
+  .a-share a:hover { border-color: var(--orange); color: var(--orange-text); }
+
+  // Text: larger and darker; lines kept readable, pictures as wide as the column
+  .a-text { font-size: clamp(1.1rem, 1.02rem + 0.3vw, 1.22rem); line-height: 1.72; color: #1d2b36; }
+  .a-text > * { max-width: 46rem; }
+  .a-text > p:first-child { font-size: 1.16em; line-height: 1.6; color: var(--navy); }
+  .a-text h2 { margin: 2em 0 0.6em; font-size: clamp(1.5rem, 1.2rem + 0.8vw, 2rem); font-weight: 900; line-height: 1.15; letter-spacing: -0.02em; color: var(--navy); }
+  .a-text hr { margin: 2.4em 0; border: 0; border-top: 1px solid var(--border); }
+  .a-text > p:has(> img:only-child) { max-width: none; margin-block: 1.8em; }
+  .a-text > p > img:only-child { display: block; width: 100%; max-height: calc(78 * var(--vh)); margin: 0; object-fit: cover; border-radius: 24px 8px; }
+  // A picture that links to a document (a report cover, a screenshot) stays a small thumbnail
+  .a-text a > img { display: block; width: min(240px, 60%); height: auto; margin: 0; object-fit: contain; border: 1px solid var(--border); border-radius: 12px 4px; box-shadow: 0 10px 30px rgb(2 52 82 / 0.08); }
+
   .a-related { padding-bottom: var(--s8); }
-  @media (max-width: 1100px) {
+
+  @media (max-width: 1000px) {
+    .a-panel, .a-head.has-lead .a-panel { display: block; width: auto; margin-top: 0; padding: clamp(20px, 4vw, 32px) 0 0; border-radius: 0; background: none; }
+    .a-meta { flex-direction: row; flex-wrap: wrap; column-gap: 16px; margin-bottom: 14px; padding: 0; font-size: 12px; letter-spacing: 0.06em; }
+    .a-lead { height: min(calc(42 * var(--vh)), 420px); border-radius: 24px 8px; }
     .a-body { grid-template-columns: minmax(0, 1fr); }
-    .a-in { position: static; }
+    .a-side { position: static; order: 2; margin-top: var(--s6); padding-top: var(--s5); border-top: 1px solid var(--border); }
   }
+  @media (prefers-reduced-motion: reduce) { .a-lead img { transform: none; } }
 }
 
-// Reading progress: a thin orange line under the header, led by the logo's chain of four growing circles.
-// page-story.js sets --read (0 to 1) and places it under the sticky header. Decorative: hidden from screen readers.
-:where(.pg-story) {
-  .a-progress { position: fixed; left: 0; right: 0; top: var(--under-header, 0); z-index: 40; height: 0; pointer-events: none; }
-  .a-progress__bar { position: absolute; left: 0; top: 0; height: 2px; width: calc(var(--read, 0) * 100%); background: var(--orange); }
-  .a-progress__bar i { position: absolute; top: 50%; border-radius: 50%; background: var(--orange); transform: translate(50%, -50%); }
-  .a-progress__bar i:nth-child(1) { right: 34px; width: 4px; height: 4px; }
-  .a-progress__bar i:nth-child(2) { right: 24px; width: 6px; height: 6px; }
-  .a-progress__bar i:nth-child(3) { right: 12px; width: 8px; height: 8px; }
-  .a-progress__bar i:nth-child(4) { right: 0; width: 12px; height: 12px; }
-  .a-progress:not(.is-on) { opacity: 0; }
-  .a-progress { transition: opacity 0.3s var(--ease); }
-}
+// Reading progress: a plain orange bar along the bottom edge of the menu bar (page-story.js moves it into the header
+// and sets --read from 0 to 1). Decorative: hidden from screen readers.
+.site-header .a-progress { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; pointer-events: none; transition: opacity 0.3s var(--ease); }
+.site-header .a-progress__bar { position: absolute; left: 0; top: 0; bottom: 0; width: calc(var(--read, 0) * 100%); background: var(--orange); }
+.site-header .a-progress:not(.is-on) { opacity: 0; }
+.a > .a-progress { display: none; }

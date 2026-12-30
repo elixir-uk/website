@@ -42,5 +42,38 @@
     "training": "illustration-isometrics-training.svg"
   },
   "heroEyebrow": "The UK Node of ELIXIR",
-  "storyVideo": "https://www.youtube.com/watch?v=Y67jAmdB1fg"
+  "storyVideo": "https://www.youtube.com/watch?v=Y67jAmdB1fg",
+  "ways": [
+    {
+      "who": "For researchers and technical professionals",
+      "title": "Use our services and training",
+      "text": "Open-access tools, databases and courses endorsed by the Node.",
+      "label": "Find services",
+      "href": "/services/",
+      "illustration": "illustration-isometrics-mechanisms-working.svg"
+    },
+    {
+      "who": "For anyone",
+      "title": "Join a Club or community",
+      "text": "Make your work visible, keep up with what’s changing and hear about funds and opportunities first.",
+      "label": "Our communities",
+      "href": "/activities/",
+      "illustration": "illustration-isometrics-team-rowing.svg"
+    },
+    {
+      "who": "For organisations",
+      "title": "Become a member",
+      "text": "Bring your organisation into the UK Node and ELIXIR.",
+      "label": "How to join",
+      "href": "/about/new-members/",
+      "illustration": "illustration-isometrics-mechanisms-like-extending-hand-join.svg"
+    }
+  ],
+  "amplifier": {
+    "title": "The Node acts as an amplifier",
+    "text": "We don’t own or run services. We connect the people and organisations who do, across the UK and into Europe.",
+    "clubPeople": "500+",
+    "clubLabel": "people in our Clubs",
+    "clubChecked": 2026
+  }
 }

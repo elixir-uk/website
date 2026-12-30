@@ -123,7 +123,7 @@
 
   @media (max-width: 900px) {
     .members { grid-template-columns: 1fr; }
-    .members__map { position: static; max-width: 280px; margin-inline: auto; }
+    .members__map { position: static; max-width: 280px; margin-inline: auto; order: 2; }   // after the members on phones
     .plist__row { grid-template-columns: 80px minmax(0, 1fr); }
   }
 

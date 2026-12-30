@@ -1,38 +1,43 @@
 ---
 layout: base
 page_class: pg-story
-# News story (collections/_news, written in the CMS): header with date and reading time, headline and standfirst;
-# a wide lead image; the text with "In this story" alongside; share links; related records; more stories.
+# News story (collections/_news, written in the CMS): a full-width lead photo with the headline on a white panel over its
+# lower left; then two columns – a side column that stays in view (date, "In this story", share links) and the text,
+# whose left edge the headline shares; related records; more stories.
 ---
 {%- assign v = site.data.gen.news[page.slug] -%}
-<article>
-  <div class="a-progress" aria-hidden="true" data-progress><span class="a-progress__bar"><i></i><i></i><i></i><i></i></span></div>
-  <header class="a-head">
-    <div class="container a-head__inner">
-      {% include crumbs.html section="News & stories" href="/news-and-stories/" current=page.title dark=false %}
-      <p class="a-meta"><time datetime="{{ v.date.iso }}">{{ v.date.long }}</time><span>{{ v.minutes }} min read</span></p>
-      <h1 class="display a-title">{{ page.title }}{% if v.stop %}<span class="stop">.</span>{% endif %}</h1>
-      {%- if v.standfirst %}<p class="a-stand">{{ v.standfirst }}</p>{% endif %}
+<article class="a">
+  <div class="a-progress" aria-hidden="true" data-progress><span class="a-progress__bar"></span></div>
+  <div class="container a-crumbs">{% include crumbs.html section="News & stories" href="/news-and-stories/" current=page.title dark=false %}</div>
+  {%- if v.image %}<figure class="container a-lead">{% include img.html img=v.image size="large" alt="" cls=nil loading="eager" %}</figure>{% endif %}
+  <header class="container a-head{% if v.image %} has-lead{% endif %}">
+    <div class="a-panel">
+      <p class="a-meta"><span class="a-meta__cat">{{ v.category }}</span><time datetime="{{ v.date.iso }}">{{ v.date.long }}</time><span>{{ v.minutes }} min read</span></p>
+      <div class="a-headline">
+        <h1 class="a-title">{{ page.title }}</h1>
+        {%- if v.standfirst %}<p class="a-stand">{{ v.standfirst }}</p>{% endif %}
+      </div>
     </div>
   </header>
-  {%- if v.image %}<figure class="container a-lead">{% include img.html img=v.image size="large" alt="" cls=nil loading="eager" %}</figure>{% endif %}
   <div class="container a-body">
-    <div class="a-main">
-      <div class="prose a-text" data-content>{{ content }}{% include blocks.html blocks=v.blocks %}</div>
-      <p class="a-share">Share this story:
+    <aside class="a-side" aria-label="About this story">
+      {%- if v.people.size > 0 or v.communities.size > 0 or v.members.size > 0 %}
+      <div class="a-in">
+        <p class="a-in__h">In this story</p>
+        {%- if v.people.size > 0 %}<ul class="a-in__people">{% for p in v.people %}<li>{% include person-line.html p=p size=40 ring="var(--white)" badge=nil %}</li>{% endfor %}</ul>{% endif %}
+        {%- if v.communities.size > 0 %}<ul class="a-in__list">{% for c in v.communities %}<li><a href="{{ c.href }}">{% include icon-disc.html icon=c.icon lazy=false %}{{ c.name }}</a></li>{% endfor %}</ul>{% endif %}
+        {%- if v.members.size > 0 %}<ul class="a-in__list">{% for m in v.members %}<li><a href="{{ m.href }}">{{ m.name }}</a></li>{% endfor %}</ul>{% endif %}
+      </div>
+      {%- endif %}
+      <p class="a-share"><span>Share this story</span>
         <a href="{{ v.share.linkedin }}" rel="noopener">LinkedIn</a>
         <a href="{{ v.share.bluesky }}" rel="noopener">Bluesky</a>
         <a href="{{ v.share.email }}">Email</a>
       </p>
-    </div>
-    {%- if v.people.size > 0 or v.communities.size > 0 or v.members.size > 0 %}
-    <aside class="a-in" aria-label="In this story">
-      <p class="a-in__h">In this story</p>
-      {%- if v.people.size > 0 %}<ul class="a-in__people">{% for p in v.people %}<li>{% include person-line.html p=p size=40 ring="var(--white)" badge=nil %}</li>{% endfor %}</ul>{% endif %}
-      {%- if v.communities.size > 0 %}<ul class="a-in__list">{% for c in v.communities %}<li><a href="{{ c.href }}">{% include icon-disc.html icon=c.icon lazy=false %}{{ c.name }}</a></li>{% endfor %}</ul>{% endif %}
-      {%- if v.members.size > 0 %}<ul class="a-in__list">{% for m in v.members %}<li><a href="{{ m.href }}">{{ m.name }}</a></li>{% endfor %}</ul>{% endif %}
     </aside>
-    {%- endif %}
+    <div class="a-main">
+      <div class="prose a-text" data-content>{{ content }}{% include blocks.html blocks=v.blocks %}</div>
+    </div>
   </div>
 </article>
 

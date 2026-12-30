@@ -9,14 +9,19 @@ import re
 import urllib.parse
 from zoneinfo import ZoneInfo
 
-from .common import BASEURL, DATA, KINDS, TODAY, UK, date_parts, date_span, event_time, first_sentence, load_json, needs_stop, plain, slugify, surname_key, t
+from .common import BASEURL, DATA, REPORT, KINDS, TODAY, UK, date_parts, date_span, event_time, first_sentence, load_json, needs_stop, plain, slugify, surname_key, t
 from .graph import LABELS, TAB_ORDER
 from .images import local_asset
 from .people import is_current
 
 HOME = load_json(DATA / 'home.json')
 LABELS_SVC = load_json(DATA / 'service-labels.json')
+# Where each member is: Baserow's City, Latitude and Longitude fields; this file only fills the gap until they are filled in.
 LOCATIONS = load_json(DATA / 'member-locations.json')
+loc_of = lambda r: r.get('location') or LOCATIONS.get(r['slug'])
+# For "UK nations" on the home page: member cities outside England (everywhere else counts as England)
+NATION_OF_CITY = {'Belfast': 'Northern Ireland', 'Derry': 'Northern Ireland', 'Cardiff': 'Wales', 'Swansea': 'Wales', 'Aberystwyth': 'Wales', 'Bangor': 'Wales',
+                  'Edinburgh': 'Scotland', 'Glasgow': 'Scotland', 'Dundee': 'Scotland', 'Aberdeen': 'Scotland', 'St Andrews': 'Scotland', 'Stirling': 'Scotland', 'Inverness': 'Scotland'}
 # Project tags readers don't need: Leading becomes its own group, and how ELIXIR splits its own projects
 # (Platform-led, Community-led, Strategic) is internal detail. Kept in Baserow, never shown.
 HIDDEN_PROJECT_TAGS = ('Leading', 'Platform-led', 'Community-led', 'Strategic')
@@ -268,8 +273,9 @@ class Views:
         merc = lambda lat: math.log(math.tan(math.pi / 4 + lat * math.pi / 360))
         cities = {}
         for m in self.d['members']:
-            loc = LOCATIONS.get(m['slug'])
+            loc = loc_of(m)
             if not loc:
+                REPORT.warn(f"members/{m['slug']}", 'no City, Latitude and Longitude in Baserow, so it is missing from the member maps')
                 continue
             c = cities.setdefault(loc['city'], {'city': loc['city'], 'x': round(A * loc['lon'] + B, 2), 'y': round(C * merc(loc['lat']) + D, 2), 'members': []})
             c['members'].append({'slug': m['slug'], 'name': t(m['name']), 'href': f"/members/{m['slug']}/", 'abs': f"{BASEURL}/members/{m['slug']}/"})
@@ -286,7 +292,7 @@ class Views:
                         'single_href': c['members'][0]['href'] if n == 1 else None,
                         'label': t(f"{plain(c['members'][0]['name'])}, {c['city']}" if n == 1 else f"{c['city']}: {n} members – {names}")})
         data = [{'city': c['city'], 'x': c['x'], 'y': c['y'], 'members': [{'name': plain(m['name']), 'slug': m['slug'], 'href': m['abs']} for m in c['members']]} for c in out]
-        return {'cities': out, 'city_of': {m: l['city'] for m, l in LOCATIONS.items()}, 'popup_data': data,
+        return {'cities': out, 'city_of': {m['slug']: loc_of(m)['city'] for m in self.d['members'] if loc_of(m)}, 'popup_data': data,
                 'outline': (DATA.parent / 'tools/geo/uk-outline.txt').read_text().strip()}
 
     def orbit(self):
@@ -317,7 +323,7 @@ class Views:
             columns, cta = (mega or {}).get('columns') or [], (mega or {}).get('cta') or {}
             hrefs = [item['href']] + ([l['href'] for c in columns for l in c.get('links') or []])
             items.append({**item, 'i': i, 'cta': bool(item.get('cta')), 'mega': mega and {
-                'intro': mega.get('intro') or '', 'cta': cta if cta.get('href') else item, 'feature': mega.get('feature') or None, 'has_columns': len(columns) > 0,
+                'intro': mega.get('intro') or '', 'art': mega.get('art') or None, 'cta': cta if cta.get('href') else item, 'feature': mega.get('feature') or None, 'has_columns': len(columns) > 0,
                 'columns': [{'heading': c['heading'], 'links': [{'label': l['label'], 'href': l['href'], 'desc': l.get('desc') or None} for l in c.get('links') or []]} for c in columns],
             }, 'section_hrefs': [h for h in hrefs if h != '/']})
         return {
@@ -346,8 +352,14 @@ class Views:
         for n in self.news_sorted[:3]:
             news.append({'href': self.href('news', n['slug']), 'image': self.img.get(n['image'], 'photo'), 'meta': f"{t(n['category'])} · {date_parts(n['date'])['long']}",
                          'title': t(n['title']), 'sum': t(first_sentence(n['excerpt'], 180))})
+        amp = HOME.get('amplifier') or {}
+        if amp.get('clubChecked') and int(amp['clubChecked']) < TODAY.year - 1:
+            REPORT.warn('home', f"the Club reach figure ({amp.get('clubPeople')}) was last checked in {amp['clubChecked']}: update it in Main pages → Home")
         return {
             'intro': t(HOME['intro']), 'video': yt.group(1) if yt else None, 'stats': stats,
+            'ways': [{'who': w['who'], 'title': w['title'], 'text': t(w['text']), 'label': w['label'], 'href': w['href'], 'art': asset(w['illustration'])} for w in HOME.get('ways') or []],
+            'amplifier': {'title': t(amp.get('title') or ''), 'text': t(amp.get('text') or ''), 'club_people': amp.get('clubPeople') or None, 'club_label': amp.get('clubLabel') or ''},
+            'nations': len({NATION_OF_CITY.get(loc['city'], 'England') for loc in (loc_of(m) for m in self.d['members']) if loc}),
             'mission': [{'title': m['title'], 'text': m['text'], 'href': m['href'], 'art': asset(m['illustration']), 'highlight': bool(m.get('highlight')), 'draft': bool(m.get('draft'))} for m in HOME['mission']],
             'areas': areas,
             'leads': [{'href': f"/activities/{a['slug']}/", 'name': t(a['name']), 'icon': self.icon(a), 'kind': 'ELIXIR-UK Club' if 'Club' in a['tags'] else 'ELIXIR Community'} for a in leads],
@@ -390,8 +402,14 @@ class Views:
                 mesh.add((min(i, j), max(i, j)))
         r2 = lambda v: round(v, 2)
         members = [{'x': r2(uk['x'] + (26 + (i % 2) * 6) * math.cos(i / 10 * math.pi * 2)), 'y': r2(uk['y'] + (26 + (i % 2) * 6) * math.sin(i / 10 * math.pi * 2))} for i in range(10)]
+        steering = sorted([p for p in self.current if 'Steering Committee' in p['governance']], key=lambda p: (plain(p['institution'] or '').lower(), surname_key(p['name'])))
+        groups = {g['name']: g['people'] for g in gov}
         return {
             'stats': stats, 'gov': gov,
+            # Organigram: each body's people, the Steering Committee being one representative per member organisation
+            'org': {'steering': [self.person(p) for p in steering], 'heads': groups.get('Heads of Node', []),
+                    'office': groups.get('Coordination office', []), 'management': groups.get('Management Committee', []),
+                    'sdg': groups.get('Scientific Development Group', []), 'siab': groups.get('Scientific and Industry Advisory Board', [])},
             'diagram': {
                 'hub': {'x': 150, 'y': 150},
                 'nodes': [{'x': r2(n['x']), 'y': r2(n['y']), 'r': 11 if n['uk'] else 7, 'uk': n['uk']} for n in nodes],
@@ -502,7 +520,7 @@ class Views:
             n = acts[c['href'].split('/')[2]]
             c['meta'] = t(f"{n} {'person' if n == 1 else 'people'} from {plain(r['name'])}")
         act_cards.sort(key=lambda c: (-acts[c['href'].split('/')[2]], c['title']))
-        city = (LOCATIONS.get(r['slug']) or {}).get('city')
+        city = (loc_of(r) or {}).get('city')
         crew_view = lambda p: {**self.person(p)}
         return {
             'network': f"/network/#members/{r['slug']}",
@@ -579,14 +597,37 @@ class Views:
                        'description': plain(r['excerpt'] or r['summary']) or None},
         }
 
+    def members_timeline(self, recs):
+        """Members page: every member by the year it joined, from "Year membership started". One column per year up to now,
+        the running total for the step line, and the logos of that year's new members."""
+        dated = [r for r in recs if r['start']]
+        for r in recs:
+            if not r['start']:
+                REPORT.warn(f"members/{r['slug']}", 'no "Year membership started" in Baserow, so it is missing from the membership timeline')
+        if not dated:
+            return None
+        first, last = min(r['start'].year for r in dated), max(TODAY.year, max(r['start'].year for r in dated))
+        total, years = 0, []
+        for y in range(first, last + 1):
+            joined = sorted((r for r in dated if r['start'].year == y), key=lambda r: plain(r['name']).lower())
+            total += len(joined)
+            years.append({'year': y, 'added': len(joined), 'total': total,
+                          'joined': [{'href': self.href('members', r['slug']), 'name': plain(r['name']), 'logo': self.img.get(r['logo'], 'logo'),
+                                      'letter': plain(r['name'])[:1]} for r in joined]})
+        for c in years:
+            c['height'] = round(c['total'] / total * 0.82, 3)     # share of the chart's height; the top stays clear for the number
+            c['wide'] = c['added'] > 6                            # a year with many members (the founding year) gets a wider column
+        return {'first': first, 'first_total': years[0]['total'], 'total': total, 'years': years}
+
     def directory_list(self, kind):
         recs = sorted(self.d[kind], key=lambda r: plain(r['name']).lower())
         href = lambda r: self.href(kind, r['slug'])
         sum_ = lambda r, n: t(r['excerpt'] or first_sentence(r['summary'], n)) or None
-        out = {'count': len(recs), 'members': [], 'collaborations': [], 'areas': [], 'project_groups': []}
+        out = {'count': len(recs), 'members': [], 'timeline': None, 'collaborations': [], 'areas': [], 'project_groups': []}
         if kind == 'members':
             out['members'] = [{'slug': r['slug'], 'href': href(r), 'name': t(r['name']), 'logo': self.img.get(r['logo'], 'logo'), 'letter': plain(r['name'])[:1],
-                               'meta': ' · '.join(x for x in [(LOCATIONS.get(r['slug']) or {}).get('city'), f"since {year(r['start'])}" if r['start'] else ''] if x)} for r in recs]
+                               'meta': ' · '.join(x for x in [(loc_of(r) or {}).get('city'), f"since {year(r['start'])}" if r['start'] else ''] if x)} for r in recs]
+            out['timeline'] = self.members_timeline(recs)
         if kind == 'collaborations':
             out['collaborations'] = [{'href': href(r), 'name': t(r['name']), 'logo': self.img.get(r['logo'], 'logo'), 'letter': plain(r['name'])[:1],
                                       'sum': t(first_sentence(r['summary'], 110)) if r['summary'] else None} for r in recs]
@@ -701,7 +742,7 @@ class Views:
 
     def news_list(self, items, updates=None):
         items = sorted(items, key=lambda n: n['date'], reverse=True)
-        first, rest = (items[0], items[1:]) if items else (None, [])
+        first, rest = items[:3], items[3:]                  # the three newest lead the page; no story is flagged by hand
         cats = {}
         for n in rest:
             cats[n['category']] = cats.get(n['category'], 0) + 1
@@ -711,9 +752,9 @@ class Views:
                          'external': False, 'format': None, 'format_slug': None, 'disc': None,
                          'facts': story_facts(n)}
         return {
-            'feature': first and row(first),
+            'top': [row(n) for n in first],
             'cats': [{'name': c, 'slug': slugify(c), 'n': n} for c, n in sorted(cats.items(), key=lambda x: -x[1])] if len({n['category'] for n in items}) > 1 else [],
-            'items': [row(n) for n in rest], 'count': len(rest), 'page': 18,
+            'items': [row(n) for n in rest], 'count': len(rest), 'page': 12,
             # Quick updates from the community: short items, most linking to someone else's page
             'updates': self.update_cards(updates or []),
             'update_filters': self.updates_filters(self.update_cards(updates or []), updates or []),
@@ -753,10 +794,9 @@ class Views:
         q = urllib.parse.quote
         acts = set(links.get('activities', []))
         more = [x for x in self.news_sorted if x['slug'] != n['slug'] and acts & set(x['related'].get('activities') or [])][:3]
-        if not more:
-            more = [x for x in self.news_sorted if x['slug'] != n['slug']][:3]
+        more += [x for x in self.news_sorted if x['slug'] != n['slug'] and x not in more][:3 - len(more)]   # topped up with the newest
         return {
-            'blocks': n['blocks'], 'date': date_parts(n['date']), 'minutes': max(1, round(words / 220)), 'stop': needs_stop(n['title']), 'standfirst': t(n['standfirst'] or n['excerpt']),
+            'blocks': n['blocks'], 'category': t(n['category']), 'date': date_parts(n['date']), 'minutes': max(1, round(words / 220)), 'stop': needs_stop(n['title']), 'standfirst': t(n['standfirst'] or n['excerpt']),
             'image': self.img.get(n['image'], 'photo'),
             'share': {'linkedin': f'https://www.linkedin.com/sharing/share-offsite/?url={q(page_url, safe="")}',
                       'bluesky': f'https://bsky.app/intent/compose?text={q(plain(n["title"]) + " " + page_url, safe="")}',
