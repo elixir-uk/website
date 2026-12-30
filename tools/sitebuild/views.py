@@ -9,14 +9,16 @@ import re
 import urllib.parse
 from zoneinfo import ZoneInfo
 
-from .common import BASEURL, DATA, KINDS, TODAY, UK, date_parts, date_span, event_time, first_sentence, load_json, needs_stop, plain, slugify, surname_key, t
+from .common import BASEURL, DATA, REPORT, KINDS, TODAY, UK, date_parts, date_span, event_time, first_sentence, load_json, needs_stop, plain, slugify, surname_key, t
 from .graph import LABELS, TAB_ORDER
 from .images import local_asset
 from .people import is_current
 
 HOME = load_json(DATA / 'home.json')
 LABELS_SVC = load_json(DATA / 'service-labels.json')
+# Where each member is: Baserow's City, Latitude and Longitude fields; this file only fills the gap until they are filled in.
 LOCATIONS = load_json(DATA / 'member-locations.json')
+loc_of = lambda r: r.get('location') or LOCATIONS.get(r['slug'])
 # Project tags readers don't need: Leading becomes its own group, and how ELIXIR splits its own projects
 # (Platform-led, Community-led, Strategic) is internal detail. Kept in Baserow, never shown.
 HIDDEN_PROJECT_TAGS = ('Leading', 'Platform-led', 'Community-led', 'Strategic')
@@ -268,8 +270,9 @@ class Views:
         merc = lambda lat: math.log(math.tan(math.pi / 4 + lat * math.pi / 360))
         cities = {}
         for m in self.d['members']:
-            loc = LOCATIONS.get(m['slug'])
+            loc = loc_of(m)
             if not loc:
+                REPORT.warn(f"members/{m['slug']}", 'no City, Latitude and Longitude in Baserow, so it is missing from the member maps')
                 continue
             c = cities.setdefault(loc['city'], {'city': loc['city'], 'x': round(A * loc['lon'] + B, 2), 'y': round(C * merc(loc['lat']) + D, 2), 'members': []})
             c['members'].append({'slug': m['slug'], 'name': t(m['name']), 'href': f"/members/{m['slug']}/", 'abs': f"{BASEURL}/members/{m['slug']}/"})
@@ -286,7 +289,7 @@ class Views:
                         'single_href': c['members'][0]['href'] if n == 1 else None,
                         'label': t(f"{plain(c['members'][0]['name'])}, {c['city']}" if n == 1 else f"{c['city']}: {n} members – {names}")})
         data = [{'city': c['city'], 'x': c['x'], 'y': c['y'], 'members': [{'name': plain(m['name']), 'slug': m['slug'], 'href': m['abs']} for m in c['members']]} for c in out]
-        return {'cities': out, 'city_of': {m: l['city'] for m, l in LOCATIONS.items()}, 'popup_data': data,
+        return {'cities': out, 'city_of': {m['slug']: loc_of(m)['city'] for m in self.d['members'] if loc_of(m)}, 'popup_data': data,
                 'outline': (DATA.parent / 'tools/geo/uk-outline.txt').read_text().strip()}
 
     def orbit(self):
@@ -502,7 +505,7 @@ class Views:
             n = acts[c['href'].split('/')[2]]
             c['meta'] = t(f"{n} {'person' if n == 1 else 'people'} from {plain(r['name'])}")
         act_cards.sort(key=lambda c: (-acts[c['href'].split('/')[2]], c['title']))
-        city = (LOCATIONS.get(r['slug']) or {}).get('city')
+        city = (loc_of(r) or {}).get('city')
         crew_view = lambda p: {**self.person(p)}
         return {
             'network': f"/network/#members/{r['slug']}",
@@ -586,7 +589,7 @@ class Views:
         out = {'count': len(recs), 'members': [], 'collaborations': [], 'areas': [], 'project_groups': []}
         if kind == 'members':
             out['members'] = [{'slug': r['slug'], 'href': href(r), 'name': t(r['name']), 'logo': self.img.get(r['logo'], 'logo'), 'letter': plain(r['name'])[:1],
-                               'meta': ' · '.join(x for x in [(LOCATIONS.get(r['slug']) or {}).get('city'), f"since {year(r['start'])}" if r['start'] else ''] if x)} for r in recs]
+                               'meta': ' · '.join(x for x in [(loc_of(r) or {}).get('city'), f"since {year(r['start'])}" if r['start'] else ''] if x)} for r in recs]
         if kind == 'collaborations':
             out['collaborations'] = [{'href': href(r), 'name': t(r['name']), 'logo': self.img.get(r['logo'], 'logo'), 'letter': plain(r['name'])[:1],
                                       'sum': t(first_sentence(r['summary'], 110)) if r['summary'] else None} for r in recs]

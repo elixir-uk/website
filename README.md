@@ -27,6 +27,7 @@ The templates contain no logic beyond "print this, repeat that". Anything that n
 | Long page text for those records (community, service, project and opportunity pages) | `_records/<kind>/<name>.md` – without a file, the page shows Baserow's description | GitHub |
 | People | read from Baserow at build time – shown when **Public** is ticked and **Consent status** is "Given"; published profiles are also kept in `_baserow/people/` | Baserow |
 | Coordination office grants (How we are funded page) | Baserow Projects rows with **Coordination office grant** ticked; they never appear as projects | Baserow |
+| Where members are (member maps, city on member cards) | Baserow Members fields **City**, **Latitude** and **Longitude** (decimal degrees); until all three are filled in, `_data/member-locations.json` is used, and a member in neither is left off the maps with a build warning | Baserow |
 | Past focus groups | Baserow Activities with **Activity status** "Past": listed at the foot of Communities, with a closed note on their page | Baserow |
 | Service labels, icons, display rules | `_data/*.json` | GitHub |
 | Explore the network (`/network/`) and the knowledge graph download (`/assets/elixir-uk-graph.jsonld`, JSON-LD with schema.org types) | worked out on every build from the link fields between members, communities, services and projects; thematic areas and collaborators are left out until their links are complete (`RINGS` in `tools/sitebuild/views.py`) | Baserow |
