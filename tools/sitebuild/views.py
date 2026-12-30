@@ -19,6 +19,9 @@ LABELS_SVC = load_json(DATA / 'service-labels.json')
 # Where each member is: Baserow's City, Latitude and Longitude fields; this file only fills the gap until they are filled in.
 LOCATIONS = load_json(DATA / 'member-locations.json')
 loc_of = lambda r: r.get('location') or LOCATIONS.get(r['slug'])
+# For "UK nations" on the home page: member cities outside England (everywhere else counts as England)
+NATION_OF_CITY = {'Belfast': 'Northern Ireland', 'Derry': 'Northern Ireland', 'Cardiff': 'Wales', 'Swansea': 'Wales', 'Aberystwyth': 'Wales', 'Bangor': 'Wales',
+                  'Edinburgh': 'Scotland', 'Glasgow': 'Scotland', 'Dundee': 'Scotland', 'Aberdeen': 'Scotland', 'St Andrews': 'Scotland', 'Stirling': 'Scotland', 'Inverness': 'Scotland'}
 # Project tags readers don't need: Leading becomes its own group, and how ELIXIR splits its own projects
 # (Platform-led, Community-led, Strategic) is internal detail. Kept in Baserow, never shown.
 HIDDEN_PROJECT_TAGS = ('Leading', 'Platform-led', 'Community-led', 'Strategic')
@@ -349,8 +352,14 @@ class Views:
         for n in self.news_sorted[:3]:
             news.append({'href': self.href('news', n['slug']), 'image': self.img.get(n['image'], 'photo'), 'meta': f"{t(n['category'])} · {date_parts(n['date'])['long']}",
                          'title': t(n['title']), 'sum': t(first_sentence(n['excerpt'], 180))})
+        amp = HOME.get('amplifier') or {}
+        if amp.get('clubChecked') and int(amp['clubChecked']) < TODAY.year - 1:
+            REPORT.warn('home', f"the Club reach figure ({amp.get('clubPeople')}) was last checked in {amp['clubChecked']}: update it in Main pages → Home")
         return {
             'intro': t(HOME['intro']), 'video': yt.group(1) if yt else None, 'stats': stats,
+            'ways': [{'who': w['who'], 'title': w['title'], 'text': t(w['text']), 'label': w['label'], 'href': w['href'], 'art': asset(w['illustration'])} for w in HOME.get('ways') or []],
+            'amplifier': {'title': t(amp.get('title') or ''), 'text': t(amp.get('text') or ''), 'club_people': amp.get('clubPeople') or None, 'club_label': amp.get('clubLabel') or ''},
+            'nations': len({NATION_OF_CITY.get(loc['city'], 'England') for loc in (loc_of(m) for m in self.d['members']) if loc}),
             'mission': [{'title': m['title'], 'text': m['text'], 'href': m['href'], 'art': asset(m['illustration']), 'highlight': bool(m.get('highlight')), 'draft': bool(m.get('draft'))} for m in HOME['mission']],
             'areas': areas,
             'leads': [{'href': f"/activities/{a['slug']}/", 'name': t(a['name']), 'icon': self.icon(a), 'kind': 'ELIXIR-UK Club' if 'Club' in a['tags'] else 'ELIXIR Community'} for a in leads],

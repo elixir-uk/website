@@ -28,168 +28,82 @@ slug: home
       </div>
     </div>
   </div>
-  <div class="container container--full hero__facts-wrap">
-    <dl class="hero__facts rings">
-      <div class="ring"><dt class="ring__l">member organisations</dt><dd class="ring__n">{{ s.members }}</dd></div>
-      <div class="ring"><dt class="ring__l">endorsed services</dt><dd class="ring__n">{{ s.services }}</dd></div>
-      <div class="ring"><dt class="ring__l">communities and groups</dt><dd class="ring__n">{{ s.communities }}</dd></div>
-      <div class="ring"><dt class="ring__l">projects</dt><dd class="ring__n">{{ s.projects }}</dd></div>
-    </dl>
-  </div>
 </section>
 
-<!-- 2. Mission -->
-<section class="section mission-wrap" aria-labelledby="mission-h">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <h2 class="section-title" id="mission-h">Our mission<span class="stop">.</span></h2>
-        <p>Four pillars hold the Node together.</p>
-      </div>
-    </div>
-    <div class="mission" data-edit-list="mission">
-      {%- for m in v.mission %}
-      <a class="mission__card{% if m.highlight %} is-highlight{% endif %}" href="{{ m.href }}" data-reveal="fade-up" style="--delay:{{ forloop.index0 | times: 70 }}ms">
-        <span class="mission__art"><img src="{{ m.art }}" alt="" loading="lazy" decoding="async"></span>
-        <span class="mission__body">
-          <span class="mission__title" data-edit="title">{{ m.title }}<span class="stop">.</span></span>
-          <span class="mission__text" data-edit="text">{{ m.text }}</span>
-          {%- if m.draft %}<span class="draft" data-edit-if="draft">Draft wording</span>{% endif %}
-        </span>
-      </a>
-      {%- endfor %}
-    </div>
-  </div>
-</section>
-
-<!-- 3. Evidence -->
-<section class="banner numbers" aria-labelledby="numbers-h">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <h2 class="section-title" id="numbers-h">The Node in numbers<span class="stop">.</span></h2>
-        <p class="numbers__sub">Counted from the records behind this site, updated on every build.</p>
-      </div>
-      <a class="more-link" href="/network/">Explore the network</a>
-    </div>
-    <div class="numbers__top">
-      <div class="numbers__map">{% include ukmap.html id="map-home" theme="dark" interactive=true filter=false highlight=nil label="Map of ELIXIR-UK member organisations across the UK" cls=nil %}<p class="numbers__hint">Select a dot to see the members in that city.</p></div>
-      <ul class="kpis rings">
-        <li><a class="ring" href="/members/"><strong class="ring__n">{{ s.members }}</strong><span class="ring__l">member organisations</span></a></li>
-        <li><a class="ring" href="/services/"><strong class="ring__n">{{ s.services }}</strong><span class="ring__l">endorsed services</span></a></li>
-        <li><a class="ring" href="/activities/"><strong class="ring__n">{{ s.communities }}</strong><span class="ring__l">communities and groups</span></a></li>
-        <li><a class="ring" href="/projects/"><strong class="ring__n">{{ s.projects }}</strong><span class="ring__l">projects</span></a></li>
-        <li><a class="ring" href="/events/"><strong class="ring__n">{{ s.events_total }}</strong><span class="ring__l">events since {{ s.events_since }}</span></a></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- 4. Thematic areas -->
-<section class="section" aria-labelledby="areas-h">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <h2 class="section-title" id="areas-h">Thematic areas<span class="stop">.</span></h2>
-        <p>Each area gathers the communities, services, projects and people working on it.</p>
-      </div>
-      <a class="more-link" href="/area/">All thematic areas</a>
-    </div>
-    <div class="areas">
-      {%- for a in v.areas %}
-      <a class="area" href="{{ a.href }}" data-reveal="fade-up" style="--delay:{{ forloop.index0 | times: 80 }}ms">
-        <span class="area__art">{% if a.art %}<img src="{{ a.art }}" alt="" loading="lazy" decoding="async">{% endif %}</span>
-        <span class="area__title">{{ a.name }}</span>
-        {%- if a.counts.size > 0 %}<span class="area__counts">{% for c in a.counts %}<span><b>{{ c.n }}</b> {{ c.label }}</span>{% endfor %}</span>{% endif %}
-      </a>
-      {%- endfor %}
-    </div>
-  </div>
-</section>
-
-<!-- 5. Where the UK leads -->
-<section class="section section--grey" aria-labelledby="leads-h">
-  <div class="container leads">
-    <div class="leads__intro">
-      <h2 class="section-title" id="leads-h">Where the UK leads<span class="stop">.</span></h2>
-      <p>ELIXIR-UK runs its own Clubs and co-leads {{ v.leads_abroad }} ELIXIR Communities and groups across Europe.</p>
-      <a class="more-link" href="/activities/">All communities</a>
-    </div>
-    <ul class="leads__grid">
-      {%- for l in v.leads %}
-      <li><a href="{{ l.href }}">{% include icon-disc.html icon=l.icon lazy=true %}<span class="leads__name">{{ l.name }}</span><span class="leads__kind">{{ l.kind }}</span></a></li>
-      {%- endfor %}
-    </ul>
-  </div>
-</section>
-
-<!-- 6. What's new -->
-<section class="section" aria-labelledby="news-h">
-  <div class="container">
-    <div class="section-head">
-      <h2 class="section-title" id="news-h">What’s new<span class="stop">.</span></h2>
-      <a class="more-link" href="/news-and-stories/">All news and stories</a>
-    </div>
-    <div class="news-tiles">
-      {%- for n in v.news %}
-      {%- if forloop.first %}
-      <a class="tile news-tile news-tile--photo" href="{{ n.href }}">
-        {%- if n.image %}{% include img.html img=n.image size="large" alt="" cls="ph-img" loading="lazy" %}{% endif %}
-        <span class="ph-slide"></span>
-        <span class="scrim">
-          <span class="news-tile__meta">{{ n.meta }}</span>
-          <span class="news-tile__title news-tile__title--big">{{ n.title }}</span>
-        </span>
-      </a>
-      {%- else %}
-      <a class="news-tile {% if forloop.index == 2 %}news-tile--navy{% else %}news-tile--blue{% endif %}" href="{{ n.href }}">
-        <span class="news-tile__meta">{{ n.meta }}</span>
-        <span class="news-tile__title">{{ n.title }}</span>
-        {%- if n.sum %}<span class="news-tile__sum">{{ n.sum }}</span>{% endif %}
-        <span class="news-tile__more">Read the story</span>
-      </a>
-      {%- endif %}
-      {%- endfor %}
-    </div>
-  </div>
-</section>
-
-<!-- 7. Coming up -->
-{%- if v.upcoming.size > 0 %}
-<section class="banner coming" aria-labelledby="coming-h">
-  <img class="coming__art" src="/assets/uploads/illustration-isometrics-mechanisms-like-extending-hand-join.svg" alt="" loading="lazy">
-  <div class="container coming__grid">
-    <div>
-      <h2 class="section-title" id="coming-h">Coming up<span class="stop">.</span></h2>
-      <p>Community Calls, workshops and the All Hands meeting.</p>
-      <a class="more-link" href="/events/">All events</a>
-    </div>
-    <ol class="coming__list">
-      {%- for e in v.upcoming %}
-      <li><a href="{{ e.href }}">
-        <span class="coming__date"><b{% if e.day contains "–" %} class="is-range"{% endif %}>{{ e.day }}</b><span>{{ e.month }}</span></span>
-        <span class="coming__body"><span class="coming__type">{{ e.type }}</span><span class="coming__title">{{ e.title }}</span></span>
-        <span class="coming__go" aria-hidden="true">→</span>
+<!-- 2. Three ways in -->
+<section class="section ways" aria-labelledby="ways-h">
+  <div class="container container--full">
+    <h2 class="section-title" id="ways-h">Three ways in<span class="stop">.</span></h2>
+    <ul class="ways__list" data-edit-list="ways">
+      {%- for w in v.ways %}
+      <li data-reveal="fade-up" style="--delay:{{ forloop.index0 | times: 90 }}ms"><a href="{{ w.href }}">
+        <span class="ways__art"><img src="{{ w.art }}" alt="" loading="lazy" decoding="async"></span>
+        <span class="ways__who" data-edit="who">{{ w.who }}</span>
+        <span class="ways__title" data-edit="title">{{ w.title }}</span>
+        <span class="ways__text" data-edit="text">{{ w.text }}</span>
+        <span class="more-link" data-edit="label">{{ w.label }}</span>
       </a></li>
       {%- endfor %}
-    </ol>
+    </ul>
   </div>
 </section>
-{%- endif %}
 
-<!-- 8. Services -->
-<section class="section services-band" aria-labelledby="svc-h">
-  <div class="container services-band__grid">
-    <div>
-      <h2 class="section-title" id="svc-h"><span class="services-band__num">{{ v.services_count }}</span> services, endorsed<span class="stop">.</span></h2>
-      <p>Selected by ELIXIR-UK for quality, use and sustainability, and free for the life sciences community.</p>
-      <a class="btn" href="/services/">Discover our services</a>
+<!-- 3. What the Node does, in numbers -->
+<section class="banner amp" aria-labelledby="amp-h">
+  <div class="container container--full amp__grid">
+    <div class="amp__copy">
+      <h2 class="amp__title" id="amp-h" data-edit="amplifier.title">{{ v.amplifier.title }}<span class="stop">.</span></h2>
+      <p data-edit="amplifier.text">{{ v.amplifier.text }}</p>
+      <dl class="amp__nums">
+        <div><dt>member organisations</dt><dd data-count="{{ s.members }}">{{ s.members }}</dd></div>
+        <div><dt>UK nations</dt><dd data-count="{{ v.nations }}">{{ v.nations }}</dd></div>
+        {%- if v.amplifier.club_people %}<div><dt>{{ v.amplifier.club_label }}</dt><dd>{{ v.amplifier.club_people }}</dd></div>{% endif %}
+        <div><dt>endorsed services</dt><dd data-count="{{ s.services }}">{{ s.services }}</dd></div>
+      </dl>
+      <a class="more-link" href="/about/">How the Node works</a>
     </div>
-    <ul class="services-band__logos" aria-label="Endorsed services">
-      {%- for x in v.services %}
-      <li><a href="{{ x.href }}" title="{{ x.name }}">{% include img.html img=x.logo size="small" alt=x.name cls=nil loading="lazy" %}</a></li>
+    <div class="amp__map">{% include ukmap.html id="map-home" theme="dark" interactive=true filter=false highlight=nil label="Map of ELIXIR-UK member organisations across the UK" cls=nil %}</div>
+  </div>
+</section>
+
+<!-- 4. Latest -->
+<section class="section latest" aria-labelledby="latest-h">
+  <div class="container container--full">
+    <div class="section-head">
+      <h2 class="section-title" id="latest-h">Latest<span class="stop">.</span></h2>
+      <a class="more-link" href="/news-and-stories/">All news and stories</a>
+    </div>
+    <div class="latest__grid">
+      {%- for n in v.news %}
+      {%- if forloop.first %}
+      <a class="latest__lead story-item" href="{{ n.href }}">
+        <span class="story-item__ph">{% if n.image %}{% include img.html img=n.image size="large" alt="" cls=nil loading="lazy" %}{% endif %}</span>
+        <span class="story-item__meta">{{ n.meta }}</span>
+        <span class="story-item__title">{{ n.title }}</span>
+      </a>
+      <div class="latest__side">
+      {%- else %}
+        <a class="story-item story-item--row" href="{{ n.href }}">
+          <span class="story-item__ph">{% if n.image %}{% include img.html img=n.image size="small" alt="" cls=nil loading="lazy" %}{% endif %}</span>
+          <span><span class="story-item__meta">{{ n.meta }}</span><span class="story-item__title">{{ n.title }}</span></span>
+        </a>
+      {%- endif %}
       {%- endfor %}
-    </ul>
+        <div class="latest__events">
+          <h3>Coming up</h3>
+          {%- if v.upcoming.size > 0 %}
+          <ol>
+            {%- for e in v.upcoming limit:2 %}
+            <li><a href="{{ e.href }}"><span class="latest__date"><b>{{ e.day }}</b> {{ e.month }}</span><span><span class="latest__type">{{ e.type }}</span>{{ e.title }}</span></a></li>
+            {%- endfor %}
+          </ol>
+          <a class="more-link" href="/events/">All events</a>
+          {%- else %}
+          <p>No events scheduled right now. <a href="/events/">See past events</a></p>
+          {%- endif %}
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 {%- if v.video %}

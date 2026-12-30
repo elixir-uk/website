@@ -28,3 +28,15 @@ if (orbit) {
   addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(turn); } }, { passive: true });
   still.addEventListener("change", turn);
 }
+
+// Numbers count up once when they come into view (the real figure is already in the page, so nothing is lost without this)
+if (!still.matches && "IntersectionObserver" in window) {
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    io.unobserve(e.target);
+    const b = e.target, n = +b.dataset.count, t0 = performance.now();
+    const step = (t) => { const k = Math.min(1, (t - t0) / 1400); b.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  }), { threshold: 0.6 });
+  document.querySelectorAll("[data-count]").forEach((b) => { if (b.getBoundingClientRect().top > innerHeight) { b.textContent = "0"; io.observe(b); } });
+}
