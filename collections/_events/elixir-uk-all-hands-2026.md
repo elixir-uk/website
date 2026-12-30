@@ -10,6 +10,8 @@ place:
   locality: "Liverpool"
   postcode: "L1 3BX"
   country: "UK"
+files:
+  programme: https://elixir-uk.github.io/all-hands/2026/
 taking_part:
   registration: "https://forms.clickup.com/20526645/f/kjdhn-18212/NOUS06KMEG2UEN443J"
   cost: 0
@@ -53,65 +55,11 @@ blocks:
     - ELIXIR Europe international partners and invited collaborators.
     - Early-career researchers interested in research data management, bioinformatics and open science.
 
-    ## Day 1
+    ## Programme
 
-    09:30 Registration opens with tea/coffee upon arrival
+    The programme, speakers, posters and travel details are on the [All Hands 2026 website](https://elixir-uk.github.io/all-hands/2026/).
 
-    10:00 Session one – Welcome and introduction
-
-    Our Heads of Node reflect on where ELIXIR-UK has come from and where it's heading, followed by our hosts, putting the spotlight on Liverpool.
-
-    Carole Goble*, The University of Manchester*
-
-    Neil Hall, *Earlham Institute*
-
-    11:15 Coffee break
-
-    11:45 Session two – ELIXIR-UK success and future
-
-    This session celebrates what the community has achieved and welcomes new voices into it. Expect flash talks from our newest member institutions, new Node Services, updates from our BioFAIR Pathfinder projects, a look at the BioFAIR Method Commons, and news/projects/developments from across our community.
-
-    13:00 Lunch
-
-    14:00 Session three – How to engage with industry
-
-    A practical, panel-led session on what it takes to build effective academia-industry partnerships from those building partnerships with industry: what industry looks for in academic collaborators, where the friction points tend to sit and where to start.
-
-    15:30 Coffee break & Group Photo
-
-    15:45 Session four – World Café – conversations with the community to shape ELIXIR-UK
-
-    An interactive format to connect and hear about different activities in ELIXIR-UK. Join small, rotating discussions to share experiences, surface challenges and spark new ideas.
-
-    17:00 Posters and early career spotlight
-
-    Posters from across the community, alongside dedicated time for early career researchers to share funding needs and ideas.
-
-    18:00 Social activity
-
-    19:00 Dinner at the venue
-
-    ## Day 2
-
-    08:30 Registration opens with tea/coffee
-
-    09:00 Session six – Sustaining our resources
-
-    A look at how ELIXIR-UK's endorsed services can evolve and thrive as the funding landscape shifts. Listen to short case studies of different funding models in practice, from industry partnership to spin-out to donation-based support, and a panel discussion drawing out what's transferable.
-
-    10:45 Coffee break
-
-    11:15 Session seven – AI and the future of bioinformatics
-
-    An interactive, world café-style session on skills, trust, data and responsible innovation. We'll dig into how bioinformatics expertise is valued as AI tools become more capable, what training and development needs to change to keep pace, and how funders are starting to position themselves on AI use in grant writing and research design.
-
-    12:45 Closing remarks
-
-    13:00 Lunch
-
-    14:00 SIAB annual meeting (co-located, invitation only)
-
-    ## Organising Committee
+    ## Organising committee
 
     - Eva Caamano Gutierrez, University of Liverpool
     - Robert Andrews, Cardiff
