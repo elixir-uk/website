@@ -1,7 +1,7 @@
 {%- comment -%} Footer: _data/footer.json and _data/site.json {%- endcomment -%}
 {%- assign _footer = site.data.footer -%}
 <footer class="site-footer">
-  <div class="container site-footer__main">
+  <div class="container container--full site-footer__main">
     <div class="site-footer__brand">
       <div data-reveal="fade-up-blur">
         <img class="site-footer__logo" src="/assets/images/elixir-uk-logo.svg" alt="ELIXIR United Kingdom" width="220" height="74">
@@ -32,7 +32,7 @@
     </div>
   </div>
   <div class="site-footer__bar">
-    <div class="container site-footer__bar-inner">
+    <div class="container container--full site-footer__bar-inner">
       <ul class="site-footer__social">
         {%- for _ft_s in site.data.site.social %}
         <li><a href="{{ _ft_s.href }}" rel="noopener noreferrer" aria-label="{{ _ft_s.label }}" target="_blank"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="{{ site.data.icons[_ft_s.label] }}" /></svg></a></li>
