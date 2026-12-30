@@ -61,4 +61,5 @@ page_class: pg-record
 
 <section class="container rec-related">
   {% include smart-tabs.html tabs=v.tabs bio=nil %}
+  {%- if v.network %}<p class="net-link"><a class="more-link" href="{{ v.network }}">See it in the network</a></p>{% endif %}
 </section>

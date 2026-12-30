@@ -16,7 +16,8 @@ taking_part:
 standfirst: We are excited to welcome you to the ELIXIR-UK 2024 Annual All Hands Meeting, bringing together representatives from our 28 member institutions.
 currency: GBP
 status: scheduled
-speakers: [117, 92, 99, 90, 58, 113, 116, 18, 76, 80, 118, 49]
+speakers: [117, 92, 99, 90, 58, 113, 116, 18, 76, 80, 118, 49, 30, 31, 41, 46, 55, 64, 83, 100, 105, 109, 110]
+show_speakers: false
 end: "2024-11-20 13:00"
 timezone: Europe/London
 image: /assets/uploads/banner-all-hands.webp
@@ -58,141 +59,98 @@ blocks:
       In 2024, we will continue to ensure that every voice is heard. Our theme of inclusivity reflects the importance of our members' diverse skills, perspectives, and knowledge. Whether you’ve recently joined the ELIXIR-UK community or have been deeply involved for years, this event meets your needs and enhances your experience within the network.
   - title: Day 1
     body: |-
-      > 09:30
-      {: .note}
+      09:30 Registration opens
 
-      Registration opens
-
-      > 10:00
-      {: .note}
-
-      **Session one**. **Welcome and introduction**
+      10:00 Session one – Welcome and introduction
 
       An Introduction from our hosts
 
       A year in review and a glimpse into the future with our Heads of Nodes
 
-      Robert Andrews, *Cardiff University*
-      Carole Goble*, The Univerity of Manchester*
-      Neil Hall, *Earlham Institute*
+      Speakers:
 
-      > 10:45
-      {: .note}
+      - Robert Andrews, Cardiff University
+      - Carole Goble, The University of Manchester
+      - Neil Hall, Earlham Institute
 
-      Coffee Break
+      10:45 Coffee break
 
-      > 11:15
-      {: .note}
-
-      **Session two**. **Celebrating successes and searching for new ones with ELIXIR-UK**
+      11:15 Session two – Celebrating successes and searching for new ones with ELIXIR-UK
 
       A series of lightning talks that highlight the successes achieved through ELIXIR-UK and explore the potential for future collaborations. Learn how our speakers became involved, the benefits they've gained, and the unique partnerships they've formed.
 
       We’ll also introduce the new areas of research that our latest members bring to the table, offering a chance to identify common interests and discover potential for new collaborations.
 
-      **Chair**: Neil Hall, *Earlham Institute*
-      Saskia Lawson-Tovey, *The University of Manchester*
-      Emma Karoune*, The Alan Turing Institute*
-      Wendi Bacon, *The Open University*
-      Yo Yehudi, *OLS*
-      Nicos Angelopoulos, *Pirbright Institute*
-      Simon Thompson & Ian Perry, *Swansea University*
-      Peter Harrison & Emily Jefferson, *HDR UK*
-      Jamie Harrison, University of Exeter
+      **Chair**: Neil Hall, Earlham Institute
 
-      > 13:00
-      {: .note}
+      Speakers:
 
-      Lunch
+      - Saskia Lawson-Tovey, The University of Manchester
+      - Emma Karoune, The Alan Turing Institute
+      - Wendi Bacon, The Open University
+      - Yo Yehudi, OLS
+      - Nicos Angelopoulos, Pirbright Institute
+      - Simon Thompson and Ian Perry, Swansea University
+      - Peter Harrison and Emily Jefferson, HDR UK
+      - Jamie Harrison, University of Exeter
 
-      > 14:30
-      {: .note}
+      13:00 Lunch
 
-      **Session three. Flash talks and panel discussion. DRIs and sister networks. How can ELIXIR-UK interact with them?**
+      14:30 Session three – Flash talks and panel discussion. DRIs and sister networks. How can ELIXIR-UK interact with them?
 
       How can ELIXIR-UK collaborate with key Digital Research Infrastructures (DRIs) and sister networks? This session will explore potential collaboration areas, focusing on intersections where shared expertise and goals can drive forward new partnerships.
 
       **Chair**: Susanna-Assunta Sansone, University of Oxford
-      Kenneth Ho & Todd Fallesen, *EuroBioimaging UK Node*
-      Lucia Marucci, *AIBIO-UK*
-      Tony Pridomore, *PhenomUK*
 
-      > 15:30
-      {: .note}
+      Speakers:
 
-      Coffee Break
+      - Kenneth Ho and Todd Fallesen, EuroBioimaging UK Node
+      - Lucia Marucci, AIBIO-UK
+      - Tony Pridmore, PhenomUK
 
-      > 16:00
-      {: .note}
+      15:30 Coffee break
 
-      **Session four. Open discussion on collaboration strategies and dedicated conversations with session three representatives.**
+      16:00 Session four – Open discussion on collaboration strategies and dedicated conversations with session three representatives.
 
       Allowing all to participate in round tables, this session will explore collaboration strategies and the unique challenges, limitations, and successes encountered when applying AI to the life sciences, digital twinning, bioimage data and plant phenomics.
 
       **Chairs:** Korneel Hens, *Oxford Brookes University* and Xenia Perez Sitja*, Earlham Institute*
 
-      > 17:45
-      {: .note}
+      17:45 Poster presentations
 
-      **Poster presentation**s
+      18:30 Rugby ground tour & Group photo
 
-      > 18:30
-      {: .note}
-
-      Rugby ground tour & Group photo
-
-      > 19:00
-      {: .note}
-
-      Dinner at the venue
+      19:00 Dinner at the venue
   - title: Day 2
     body: |-
-      > 09:00
-      {: .note}
+      09:00 Arrival tea/coffee & muffins
 
-      Arrival tea/coffee & muffins
+      09:30 Session five – An update and an open discussion on how ELIXIR-UK contributes to BioFAIR
 
-      > 09:30
-      {: .note}
+      **Chair**: Carole Goble, The University of Manchester
 
-      **Session five**:  **An update and an open discussion on how ELIXIR-UK contributes to BioFAIR**
+      **Speaker**: Gerry Reilly, BioFAIR
 
-      **Chair**: Carole Goble*, The Univerity of Manchester*
-      Speaker: Gerry Reilly, *BioFAIR*
+      10:40 Break
 
-      > 10:40
-      {: .note}
-
-      Break
-
-      > 11:00
-      {: .note}
-
-      **Session six**:  **World café: What opportunities inspire me? What new initiatives or changes should we consider?**
+      11:00 Session six – World café: What opportunities inspire me? What new initiatives or changes should we consider?
 
       Engage in World Café-style discussions, reflecting on what you’ve seen and explored throughout the event. The focus will be on identifying areas to get more involved and brainstorming new or different initiatives that could enhance collaboration and innovation.
 
       We will leave the floor open to any participant to start their own world-cafe table discussion.
 
-      **Chair**: Xenia Perez Sitja*, Earlham Institute*
+      **Chair**: Xènia Pérez Sitjà, Earlham Institute
 
-      > 12:30
-      {: .note}
+      12:30 Closing remarks from our Joint Heads of Node
 
-      **Closing remarks from our Joint Heads of Node**
+      Speakers:
 
-      Carole Goble*, The Univerity of Manchester*
-      Neil Hall, *Earlham Institute*
+      - Carole Goble, The University of Manchester
+      - Neil Hall, Earlham Institute
 
-      > 12:45
-      {: .note}
+      12:45 Lunch & Networking
 
-      Lunch & Networking
-
-      > 14:00
-      {: .note}
-
-      **Co-located – Scientific and Industry Advisory Board yearly meeting**
+      14:00 Co-located – Scientific and Industry Advisory Board yearly meeting
 
       For our SIAB and Management Committee only
 
@@ -201,7 +159,30 @@ blocks:
     body: |-
       ### Speakers
 
-      ### Organising Committee
+      - Prof Carole Goble, University of Manchester
+      - Prof Neil Hall, Earlham Institute
+      - Dr Wendi Bacon, HDR UK
+      - Dr Emma Karoune, Open Life Sciences (OLS) and The Alan Turing Institute
+      - Dr Yo Yehudi, Open Life Sciences (OLS)
+      - Prof Lucia Marucci, AIBIO-UK
+      - Prof Tony Pridmore, University of Nottingham and PhenomUK
+      - Gerry Reilly, BioFAIR
+      - Dr Nicos Angelopoulos, The Pirbright Institute
+      - Todd Fallesen, Euro-BioImaging UK Node
+      - Kenneth Ho, Euro-BioImaging UK Node
+      - Prof Simon Thompson, Swansea University
+      - Prof Susanna-Assunta Sansone, University of Oxford
+      - Prof Emily Jefferson, HDR UK
+      - Ian Perry, Swansea University
+
+      ### Organising committee
+
+      - Dr Robert Andrews, Cardiff University
+      - Xènia Pérez Sitjà, Earlham Institute
+      - Saskia Lawson-Tovey, University of Manchester
+      - Dr Korneel Hens, Oxford Brookes University
+      - Dr Valerie Wood, University of Cambridge
+      - Dr Richard Ostler, Rothamsted Research
   - title: Posters
     body: |-
       1. 3 years of ELIXIR-UK Fellowship

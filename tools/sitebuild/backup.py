@@ -41,7 +41,7 @@ def _in_baserow(src):
 
 def save(directory, people, tables, folder):
     """Write a fresh copy into folder. Run after the images have been downloaded."""
-    from .images import CACHE, OUT
+    from .images import CACHE, OUT, readable
     shutil.rmtree(folder, ignore_errors=True)
     missing = 0
     for kind, rows in {**directory, 'people': people, 'opportunities': tables['_opportunities']}.items():
@@ -52,7 +52,7 @@ def save(directory, people, tables, folder):
             if _in_baserow(src):
                 digest = hashlib.sha1(src.encode()).hexdigest()
                 svg = src.lower().split('?')[0].endswith('.svg')
-                got = OUT / f'{digest[:16]}.svg' if svg else CACHE / digest
+                got = OUT / f'{readable(src)}.svg' if svg else CACHE / digest
                 if not got.exists():        # shown straight from Baserow, so not downloaded by the build
                     try:
                         got.write_bytes(fetch(src))

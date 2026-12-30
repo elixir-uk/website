@@ -7,7 +7,11 @@ document.querySelectorAll(".ukmap").forEach((fig) => {
   const data = JSON.parse(tpl.innerHTML);
   const filtering = fig.hasAttribute("data-filter");
   let pinned = false;
+  let current = -1;
+  let timer = 0;
   const show = (i, pin = false) => {
+    clearTimeout(timer);
+    current = i;
     const d = data[i];
     const vb = svg.viewBox.baseVal;
     const box = svg.getBoundingClientRect();
@@ -20,17 +24,30 @@ document.querySelectorAll(".ukmap").forEach((fig) => {
     pop.classList.toggle("is-left", x > fb.width * 0.55);
     pop.hidden = false;
     pinned = pin;
+    pop.classList.toggle("is-pinned", pin);
   };
   const hide = () => {
-    if (!pinned) pop.hidden = true;
+    if (!pinned) {
+      pop.hidden = true;
+      current = -1;
+    }
+  };
+  // Close shortly after the pointer leaves, unless it has reached another dot in the meantime. A pinned popup (after a click) stays until Escape or a click elsewhere.
+  const hideSoon = (i) => {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      if (current === i) hide();
+    }, 180);
   };
   fig.querySelectorAll(".ukmap__dot").forEach((a) => {
     const i = Number(a.dataset.i);
     const multi = data[i].members.length > 1;
-    a.addEventListener("mouseenter", () => show(i));
-    a.addEventListener("mouseleave", () => setTimeout(() => {
-      if (!pop.matches(":hover") && !a.matches(":hover")) hide();
-    }, 400));
+    a.addEventListener("pointerenter", (e) => {
+      if (e.pointerType === "mouse" && !pinned) show(i);
+    });
+    a.addEventListener("pointerleave", (e) => {
+      if (e.pointerType === "mouse") hideSoon(i);
+    });
     a.addEventListener("focus", () => show(i));
     a.addEventListener("blur", () => setTimeout(() => {
       if (!pop.contains(document.activeElement)) {
@@ -51,7 +68,6 @@ document.querySelectorAll(".ukmap").forEach((fig) => {
       }
     });
   });
-  pop.addEventListener("mouseleave", () => setTimeout(hide, 300));
   fig.addEventListener("ukmap:clear", () => {
     fig.querySelectorAll(".ukmap__dot").forEach((d) => d.classList.remove("is-picked"));
     pinned = false;

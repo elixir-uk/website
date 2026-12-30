@@ -23,6 +23,7 @@ dist/
 .astro/
 __pycache__/
 assets/cms-index.json
+assets/elixir-uk-graph.jsonld
 
 # RSS feeds for the newsletter – written by tools/prepare.py
 feeds/

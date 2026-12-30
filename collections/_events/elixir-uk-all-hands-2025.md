@@ -15,7 +15,8 @@ taking_part:
   cost: 0
 currency: GBP
 status: scheduled
-speakers: [92, 117, 116, 22, 21, 75, 34, 93, 18, 33]
+speakers: [92, 117, 116, 22, 21, 75, 34, 93, 18, 33, 49, 68, 76, 83, 95, 107, 221]
+show_speakers: false
 end: "2025-10-24 14:00"
 timezone: Europe/London
 image: /assets/uploads/photo-2024-all-hands-uk-18.jpg
@@ -28,6 +29,8 @@ related:
   - university-of-manchester
   news:
   - community-insights-on-ai-all-hands-2025
+sponsors:
+- { name: Basecamp Research, logo: /assets/uploads/logo-base-camp-research.svg, link: "https://basecamp-research.com/" }
 blocks:
 - type: tabs
   items:
@@ -48,20 +51,29 @@ blocks:
 
       This year’s programme is still under preparation, and you can help shape it. Expect a mix of flash talks, interactive panels, world cafés and community-led sessions. Some themes we’re excited to explore include:
 
-      **Community and collaboration**Building and sustaining emerging communities and needs
-      Identifying gaps and supporting new roles in the life sciences
-      Flash talks from new members and services
-      Celebrating wins and uncovering what comes next
+      **Community and collaboration**
 
-      **Funding and policy**A spotlight on ELIXIR-UK’s new flexible funding callsThe future of UKRI data policy and funding avenues (with invited input from BBSRC)
-      BioFAiR new horizons and how the ELIXIR-UK community fits in
-      Mentoring opportunities for early-career researchers
+      - Building and sustaining emerging communities and needs
+      - Identifying gaps and supporting new roles in the life sciences
+      - Flash talks from new members and services
+      - Celebrating wins and uncovering what comes next
 
-      **Open contributions**Poster presentations across science, policy, and infrastructure
-      Lightning talks on new services and lessons
-      Calls for collaboration or support
+      **Funding and policy**
 
-      **Host spotlight: Exeter**We’ll hear from the Exeter team about their work, such as data ethics and the role of Research Software Engineers in infrastructure and research environments.
+      - A spotlight on ELIXIR-UK’s new flexible funding calls
+      - The future of UKRI data policy and funding avenues (with invited input from BBSRC)
+      - BioFAiR new horizons and how the ELIXIR-UK community fits in
+      - Mentoring opportunities for early-career researchers
+
+      **Open contributions**
+
+      - Poster presentations across science, policy, and infrastructure
+      - Lightning talks on new services and lessons
+      - Calls for collaboration or support
+
+      **Host spotlight: Exeter**
+
+      We’ll hear from the Exeter team about their work, such as data ethics and the role of Research Software Engineers in infrastructure and research environments.
 
       ### Contribute to the programme
 
@@ -90,15 +102,9 @@ blocks:
     body: |-
       Preliminary agenda subject to changes
 
-      > 09:30
-      {: .note}
+      09:30 Registration opens with tea/coffee & snacks
 
-      Registration opens with tea/coffee & snacks
-
-      > 10:00
-      {: .note}
-
-      **Session one**. **Welcome and introduction**
+      10:00 Session one – Welcome and introduction
 
       Our Heads of Node reflect on where ELIXIR-UK has come from and where it’s heading, followed by our hosts, who will put research and innovation in Exeter in the spotlight.
 
@@ -106,22 +112,19 @@ blocks:
       - An Introduction from our hosts
       - The Ethical Data Initiative: Putting values at the heart of data
       - Showcasing the work of the Data Analytics team at Exeter
-      Carole Goble*, The University of Manchester*
-      Neil Hall, *Earlham Institute*
-      David Studholme*, University of Exeter*
-      Kate Bailey, *University of Exeter*
-      Craig Willis*, University of Exeter*
-      Katie Finch*, University of Exeter*
 
-      > 11:15
-      {: .note}
+      Speakers:
 
-      Coffee Break
+      - Carole Goble, The University of Manchester
+      - Neil Hall, Earlham Institute
+      - David Studholme, University of Exeter
+      - Kate Bailey, University of Exeter
+      - Craig Willis, University of Exeter
+      - Katie Finch, University of Exeter
 
-      > 11:45
-      {: .note}
+      11:15 Coffee break
 
-      **Session two**. ****ELIXIR-UK success and Future****
+      11:45 Session two – ELIXIR-UK success and future
 
       This session celebrates achievements and welcomes new voices. From hackathon success stories and new members to services and community initiatives, speakers will share what ELIXIR-UK has achieved and what lies ahead.
 
@@ -129,41 +132,35 @@ blocks:
       - Joint ELIXIR-UK HDR UK Hackathon – A success story of the type of activities we expect to fund
       - New member: Queen Mary
       - New member: Warwick
-      Xenia Perez Sitja , Earlham Institute
-      Tim Beck, University of Nottingham TBC
-      Sandra Ng, Queen Mary University London
-      Richard Stark, University *of Warwick*
-      Peter Harrison, *HDR UK*
-      Eva Caamano, *University of Liverpool* TBC
-      Marisa Loach,  *The Open University* TBC
 
-      > 13:00
-      {: .note}
+      Speakers:
 
-      Lunch
+      - Xènia Pérez Sitjà, Earlham Institute
+      - Tim Beck, University of Nottingham
+      - Sandra Ng, Queen Mary University of London
+      - Richard Stark, University of Warwick
+      - Peter Harrison, HDR UK
+      - Eva Caamaño Gutiérrez, University of Liverpool
+      - Marisa Loach, The Open University
 
-      > 14:00
-      {: .note}
+      13:00 Lunch
 
-      **Session three. Funding futures: policy, priorities and opportunities**
+      14:00 Session three – Funding futures: policy, priorities and opportunities
 
       A practical look at the changing funding environment. Hear from BBSRC, MRC and NERC's future funding focus, learn how BioFAIR is opening opportunities, and join a roundtable discussion using live Mentimeter input.
 
-      **Chair**: Robert Andrews, *Cardiff University*
-      Richard Brown, *BBSRC*
-      Sam Rowley *MRC*
-      TBC, *NERC* 
-      Nishadi De Silva, *BioFAIR*
+      **Chair**: Robert Andrews, Cardiff University
 
-      > 15:30
-      {: .note}
+      Speakers:
 
-      Coffee Break & Group Photo
+      - Richard Brown, BBSRC
+      - Sam Rowley, MRC
+      - NERC
+      - Nishadi De Silva, BioFAIR
 
-      > 15:45
-      {: .note}
+      15:30 Coffee break & Group Photo
 
-      **Session four. **World Café – conversations with the community to shape ELIXIR-UK****
+      15:45 Session four – World Café – conversations with the community to shape ELIXIR-UK
 
       An interactive space to connect across topics and groups. Join small rotating discussions to share experiences, surface challenges and spark new ideas.
 
@@ -176,61 +173,32 @@ blocks:
       - EOSC and international alignment
       - The future of AI in research and ELIXIR-UK's strategy
 
-      > 17:00
-      {: .note}
-
-      **Poster presentation with an ECR focus**
+      17:00 Poster presentation with an ECR focus
 
       Posters from across the community, alongside dedicated time for Early Career Researchers to share funding needs and ideas. Informal discussion continues as the bar opens.
 
-      > 18:00
-      {: .note}
+      18:00 Break
 
-      Break
-
-      > 19:00
-      {: .note}
-
-      Dinner at the venue
+      19:00 Dinner at the venue
   - title: Day 2
     body: |-
       Preliminary agenda subject to changes
 
-      > 09:00
-      {: .note}
+      09:00 Arrival tea/coffee & snacks
 
-      Arrival tea/coffee & snacks
+      09:30 Session six – Live conversation – AI in practice: reality, assumptions and reflections
 
-      > 09:30
-      {: .note}
-
-      **Session six**:  **Live conversation – AI in practice: reality, assumptions and reflections**
       An interactive, conversational session designed to make AI approachable and relevant. We’ll explore how AI is being understood, applied, and questioned in the life sciences, while also connecting to broader societal conversations. The session combines rapid audience interaction with candid panel reflections to spark honest debate and practical takeaways.
 
-      > 10:45
-      {: .note}
+      10:45 Break
 
-      Break
+      11:15 Session seven – Responsible AI (TBD)
 
-      > 11:15
-      {: .note}
+      12:45 Closing remarks from our Joint Heads of Node
 
-      **Session seven**:  **Responsible AI (TBD)**
+      13:00 Lunch
 
-      > 12:45
-      {: .note}
-
-      **Closing remarks from our Joint Heads of Node**
-
-      > 13:00
-      {: .note}
-
-      Lunch
-
-      > 14:00
-      {: .note}
-
-      **Co-located – Scientific and Industry Advisory Board yearly meeting**
+      14:00 Co-located – Scientific and Industry Advisory Board yearly meeting
 
       For our SIAB and Management Committee only
 
@@ -239,7 +207,23 @@ blocks:
     body: |-
       ### Speakers from ELIXIR-UK
 
-      ### Organising Committee
-  - title: Sponsors
-    body: '[![](/assets/uploads/logo-base-camp-research.svg)](https://basecamp-research.com/ "HDR UK")Basecamp Reseaerch'
+      - Prof Carole Goble, University of Manchester
+      - Prof Neil Hall, Earlham Institute
+      - Dr David Studholme, University of Exeter
+      - Dr Craig Willis, University of Exeter
+      - Dr Tim Beck, University of Nottingham
+      - Sandra Ng, Queen Mary University of London
+      - Dr Eva Caamaño Gutiérrez, University of Liverpool
+
+      ### Organising committee
+
+      - Dr David Studholme, University of Exeter
+      - Xènia Pérez Sitjà, Earlham Institute
+      - Dr Robert Andrews, Cardiff University
+      - Dr Wendi Bacon, HDR UK
+      - Dr Craig Willis, University of Exeter
+      - Dr Munazah Andrabi, University of Manchester
+      - Dr Felix Shaw, Earlham Institute
+      - Jamie Harrison, University of Exeter
+      - Dr Eva Caamaño Gutiérrez, University of Liverpool
 ---

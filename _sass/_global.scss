@@ -95,6 +95,8 @@ h2 .stop, h3 .stop { display: none; }
 .more-link { font-weight: 700; font-size: var(--fs-sm); white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; }
 .more-link::after { content: '→'; transition: transform 0.2s var(--ease); }
 .more-link:hover::after { transform: translateX(4px); }
+/* A quiet link from a record page to the same record on Explore the network */
+.net-link { margin: var(--s6) 0 0; }
 
 /* Buttons – 44px minimum target */
 .btn {
@@ -222,8 +224,8 @@ a.card:hover { color: var(--text); transform: translateY(-3px); box-shadow: var(
 .draft { background: #fff3cd; color: #7a5a00; font-size: var(--fs-xs); font-weight: 700; padding: 1px 6px; border-radius: 3px; }
 [hidden] { display: none !important; }
 /* Links on grey panels use the darker blue to keep 4.5:1 */
-.section--grey a:not(.btn):not(.card):not(.tag):not(.pill), .services-band a.more-link { color: var(--blue-dark); }
-.section--grey a:not(.btn):not(.card):not(.tag):not(.pill):hover { color: var(--orange-text); }
+.section--grey a:not(.btn):not(.card):not(.pcard):not(.tag):not(.pill), .services-band a.more-link { color: var(--blue-dark); }
+.section--grey a:not(.btn):not(.card):not(.pcard):not(.tag):not(.pill):hover { color: var(--orange-text); }
 
 /* Accordions (native <details>) – grey panels */
 .acc-group { display: grid; gap: var(--s2); margin-block: var(--s5); }
@@ -242,9 +244,16 @@ a.card:hover { color: var(--text); transform: translateY(-3px); box-shadow: var(
 
 /* Tabs */
 .tabs { margin-block: var(--s6); }
-.tabs__nav { display: flex; flex-wrap: wrap; gap: var(--s2); margin-bottom: var(--s5); }
-.tabs__nav button { font: inherit; font-size: var(--fs-sm); font-weight: 700; min-height: 44px; padding: 0 var(--s4); border: 1px solid var(--border); border-radius: 999px; background: var(--white); color: var(--navy); cursor: pointer; }
-.tabs__nav button[aria-selected='true'] { background: var(--navy); border-color: var(--navy); color: var(--white); }
+// One tab style for the site (content tabs and the related tabs): bold labels on a thin navy line,
+// the open tab marked by a short orange leaf-shaped bar. On narrow screens the row scrolls sideways.
+:is(.tabs__nav, .smart-tabs-nav) { display: flex; gap: 28px; margin: 0 -4px var(--s5); padding: 4px 4px 0; overflow-x: auto; scrollbar-width: none; background: linear-gradient(var(--navy), var(--navy)) 4px 100% / calc(100% - 8px) 1px no-repeat; }
+:is(.tabs__nav, .smart-tabs-nav)::-webkit-scrollbar { display: none; }
+:is(.tabs__nav, .smart-tabs-nav) button { position: relative; flex: none; min-height: 48px; padding: 0; border: 0; background: none; font: inherit; font-size: var(--fs-base); font-weight: 900; white-space: nowrap; color: var(--muted); cursor: pointer; transition: color 0.2s var(--ease); }
+:is(.tabs__nav, .smart-tabs-nav) button:hover, .tabs__nav button[aria-selected='true'], .smart-tab-btn.active { color: var(--navy); }
+:is(.tabs__nav, .smart-tabs-nav) button::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 5px; border-radius: 5px 1px 5px 1px; background: var(--orange); transform: scaleX(0); transform-origin: left; transition: transform 0.25s var(--ease); }
+.tabs__nav button[aria-selected='true']::after, .smart-tab-btn.active::after { transform: scaleX(1); }
+:is(.tabs__nav, .smart-tabs-nav) button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { :is(.tabs__nav, .smart-tabs-nav) button::after { transition: none; } }
 .tabs__print { display: none; }
 @media print { .tabs [role='tabpanel'] { display: block !important; } .tabs__print { display: block; } .tabs__nav { display: none; } }
 
@@ -306,3 +315,17 @@ a.card:hover { color: var(--text); transform: translateY(-3px); box-shadow: var(
 /* Markdown in the CMS: [Label](link){: .btn} is a button; a quote marked {: .note} is a note panel */
 .prose a.btn { text-decoration: none; margin: var(--s2) var(--s2) var(--s2) 0; }
 .prose blockquote.note { font-size: var(--fs-base); color: var(--text); border: 1px solid var(--orange-pale); padding: var(--s5) var(--s5) var(--s5) 64px; }
+
+/* Page transitions (browsers that support cross-document view transitions; others just load the page).
+   Pages cross-fade, the new one rising slightly. The photo of a story or event card that was clicked grows into the
+   photo at the top of the page it opens (assets/js/base.js names it vt-photo on click). Off for reduced motion. */
+@view-transition { navigation: auto; }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+.site-header { view-transition-name: site-header; }
+.a-lead img, .ev-hero__img { view-transition-name: vt-photo; }
+::view-transition-old(root) { animation: vt-out 0.25s var(--ease) both; }
+::view-transition-new(root) { animation: vt-in 0.45s var(--ease) both; }
+::view-transition-group(vt-photo) { animation-duration: 0.55s; animation-timing-function: var(--ease); }
+::view-transition-group(site-header) { animation-duration: 0.3s; }
+@keyframes vt-out { to { opacity: 0; } }
+@keyframes vt-in { from { opacity: 0; transform: translateY(12px); } }

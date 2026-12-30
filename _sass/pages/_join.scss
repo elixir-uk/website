@@ -1,12 +1,18 @@
 // Page: Join in – applies only on this page
 :where(.pg-join) {
   .jn-lead { max-width: 44rem; margin: var(--s3) 0 var(--s6); font-size: var(--fs-lead); line-height: 1.55; }
-  .jn-path { list-style: none; margin: 0; padding: 0; counter-reset: step; }
+  /* The steps as the logo's chain of circles: each one a little larger than the last, all on one axis joined by a thin line */
+  .jn-path { --axis: 30px; list-style: none; margin: 0; padding: 0; counter-reset: step; }
+  .jn-path > li { --d: 60px; }
+  .jn-path > li:nth-child(1) { --d: 36px; }
+  .jn-path > li:nth-child(2) { --d: 42px; }
+  .jn-path > li:nth-child(3) { --d: 48px; }
+  .jn-path > li:nth-child(4) { --d: 54px; }
   .jn-path > li { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s4) var(--s7); align-items: start;
-                  padding: var(--s5) 0 var(--s6) calc(48px + var(--s5)); border-top: 1px solid var(--border); counter-increment: step; scroll-margin-top: 100px; }
-  .jn-path > li::before { content: counter(step); position: absolute; left: 0; top: var(--s5); display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%;
-                          background: var(--navy); color: var(--white); font-weight: 900; font-size: 1.2rem; }
-  .jn-path > li::after { content: ""; position: absolute; left: 23px; top: calc(var(--s5) + 52px); bottom: 0; width: 2px; background: var(--navy-pale); }
+                  padding: var(--s5) 0 var(--s6) calc(var(--axis) * 2 + var(--s5)); border-top: 1px solid var(--border); counter-increment: step; scroll-margin-top: 100px; }
+  .jn-path > li::before { content: counter(step); position: absolute; z-index: 1; left: calc(var(--axis) - var(--d) / 2); top: var(--s5); display: grid; place-items: center; width: var(--d); height: var(--d); border-radius: 50%;
+                          background: var(--orange); color: var(--on-orange); font-weight: 900; font-size: calc(var(--d) * 0.4); box-shadow: 0 0 0 6px var(--page-bg); }
+  .jn-path > li::after { content: ""; position: absolute; left: calc(var(--axis) - 1px); top: var(--s5); bottom: calc(-1 * var(--s5)); width: 2px; background: var(--orange-pale); }
   .jn-path > li:last-child::after { display: none; }
   .jn-path h3 { margin: 6px 0 var(--s2); font-size: 1.35rem; }
   .jn-path p { margin: 0; max-width: 44rem; }
@@ -44,9 +50,9 @@
   .jn-share span { font-size: var(--fs-sm); color: var(--muted); }
   .jn-help { margin: var(--s7) 0 0; }
   @media (max-width: 800px) {
-    .jn-path > li { grid-template-columns: 1fr; padding-left: calc(40px + var(--s4)); }
-    .jn-path > li::before { width: 40px; height: 40px; }
-    .jn-path > li::after { left: 19px; }
+    .jn-path { --axis: 24px; }
+    .jn-path > li { grid-template-columns: 1fr; padding-left: calc(var(--axis) * 2 + var(--s4)); --d: calc(var(--axis) * 2); }
+    .jn-path > li:nth-child(1) { --d: 30px; } .jn-path > li:nth-child(2) { --d: 34px; } .jn-path > li:nth-child(3) { --d: 40px; } .jn-path > li:nth-child(4) { --d: 44px; }
     .jn-org__grid { grid-template-columns: 1fr; }
   }
 }

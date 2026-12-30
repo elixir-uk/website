@@ -15,6 +15,7 @@ files:
 currency: "GBP"
 status: scheduled
 speakers: [18]
+show_speakers: false
 end: "2023-11-08 17:00"
 timezone: Europe/London
 image: "/assets/uploads/all-hands-2023-group.webp"

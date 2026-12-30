@@ -11,6 +11,62 @@ import yaml
 
 from .common import KINDS, REPORT, ROOT, to_date
 
+
+# Agendas. In any text, a line that starts with a time begins a slot: "10:00 Title" or "10:00 – 11:30 Title".
+# Everything under it, up to the next time or heading, belongs to that slot. A slot with nothing under it
+# that names a break (lunch, coffee, registration…) is a short muted line. "Chair:" and "Speakers:" lines are picked out.
+# Needs two or more time lines in a row of text, so an ordinary sentence starting with a time is left alone.
+TIME_LINE = re.compile(r'^(\d{1,2})[:.](\d{2})(?:\s*[–-]\s*(\d{1,2})[:.](\d{2}))?\s+(\S.*)$')
+BREAK = re.compile(r'\b(lunch|coffee|tea|break|breakfast|dinner|registration|arrival|end of (the )?day|close)\b', re.I)
+WHO_LINE = re.compile(r'^(Chairs?|Speakers?|Panel(?:lists)?|Hosts?|Moderators?)\s*:\s*(.*)$', re.I)
+
+
+def agenda(text):
+    lines = text.split('\n')
+    if sum(1 for l in lines if TIME_LINE.match(l.strip())) < 2:
+        return text
+    parts, slot = [], None          # parts: ('text', line) or ('slot', groups, detail lines)
+    for line in lines:
+        m = TIME_LINE.match(line.strip())
+        w = WHO_LINE.match(line.strip().replace('**', ''))
+        if m:
+            slot = ['slot', m.groups(), []]
+            parts.append(slot)
+        elif slot is not None and line.lstrip().startswith('#'):
+            slot = None
+            parts.append(('text', line))
+        elif slot is not None and w:
+            label, rest = w.group(1).capitalize(), w.group(2).strip()
+            slot[2] += ['', f'**{label}**' + (f' {rest}' if rest else ''), '{: .agenda__who}', '']
+        elif slot is not None:
+            # a list straight under a line of text needs a blank line before it to be read as a list
+            if re.match(r'\s*([-*]|\d+\.)\s', line) and slot[2] and slot[2][-1].strip() and not re.match(r'\s*([-*]|\d+\.)\s', slot[2][-1]):
+                slot[2].append('')
+            slot[2].append(line)
+        else:
+            parts.append(('text', line))
+    out, open_list = [], False
+    for k, part in enumerate(parts):
+        if part[0] == 'text':
+            if open_list and part[1].strip():
+                out += ['</div>', '']
+                open_list = False
+            out.append(part[1])
+            continue
+        h, m, eh, em, title = part[1]
+        details = '\n'.join(part[2]).strip('\n')
+        if not open_list:
+            out += ['', '<div class="agenda" markdown="1">']
+            open_list = True
+        end = f'<span>to {int(eh):02d}:{em}</span>' if eh else ''
+        out += ['', f'<div class="agenda__slot{"" if details or not BREAK.search(title) else " is-break"}" markdown="1">',
+                f'<p class="agenda__time">{int(h):02d}:{m}{end}</p>',
+                '<div class="agenda__body" markdown="1">', '', title.strip(), '{: .agenda__title}', '',
+                details, '', '</div>', '</div>', '']
+    if open_list:
+        out += ['</div>', '']
+    return '\n'.join(out)
+
 FRONT = re.compile(r'^---\n(.*?)\n---\n?(.*)$', re.S)
 LINK_KINDS = set(KINDS) | {'news', 'events', 'people'}
 TIME = re.compile(r'^([01]\d|2[0-3]):[0-5]\d$')
@@ -171,7 +227,7 @@ class Check:
         for i, b in enumerate(v, 1):
             kind = (b or {}).get('type')
             if kind == 'text':
-                out.append({'type': 'text', 'body': str(b.get('body') or ''), 'items': []})
+                out.append({'type': 'text', 'body': agenda(str(b.get('body') or '')), 'items': []})
             elif kind in ('accordion', 'tabs'):
                 items = b.get('items') or []
                 if not items:
@@ -180,11 +236,31 @@ class Check:
                 for j, it in enumerate(items, 1):
                     if not (it or {}).get('title'):
                         REPORT.error(self.where, f'block {i} ({kind}), item {j} has no title')
-                    clean.append({'title': str((it or {}).get('title') or ''), 'body': str((it or {}).get('body') or '')})
+                    clean.append({'title': str((it or {}).get('title') or ''), 'body': agenda(str((it or {}).get('body') or ''))})
                 out.append({'type': kind, 'body': '', 'items': clean})
             else:
                 REPORT.error(self.where, f'block {i} has an unknown type "{kind}" (use text, accordion or tabs)')
         return out
+
+    def sponsors(self):
+        """sponsors: an optional list of logos – name, logo and link, with an optional tier.
+        Logos in a row with the same tier are shown together, in the order written."""
+        v = self.data.get('sponsors') or []
+        if not isinstance(v, list):
+            REPORT.error(self.where, '"sponsors" should be a list')
+            return []
+        groups = []
+        for i, s in enumerate(v, 1):
+            s = s or {}
+            name, logo = str(s.get('name') or '').strip(), str(s.get('logo') or '').strip()
+            if not name or not logo:
+                REPORT.error(self.where, f'sponsor {i} needs a name and a logo')
+                continue
+            tier = str(s.get('tier') or '').strip()
+            if not groups or groups[-1]['tier'] != tier:
+                groups.append({'tier': tier, 'logos': []})
+            groups[-1]['logos'].append({'name': name, 'logo': logo, 'link': str(s.get('link') or '').strip()})
+        return groups
 
     def display(self):
         v = self.data.get('display') or {}
@@ -259,6 +335,8 @@ def load_events():
             'recording': files.text('recording') or None, 'slides': files.text('slides') or None,
             'image': c.text('image') or None,
             'speakers': [int(x) for x in (data.get('speakers') or []) if str(x).isdigit()],  # Baserow rows
+            'show_speakers': data.get('show_speakers') is not False,   # untick to list speakers only on their profiles
+            'sponsors': c.sponsors(),
             'related': related, 'about': c.about(), 'display': c.display(),
             'blocks': c.blocks(),
         })

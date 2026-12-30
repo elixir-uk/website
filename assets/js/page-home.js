@@ -15,3 +15,16 @@ dlg?.addEventListener("click", (e) => {
   if (e.target === dlg) close();
 });
 dlg?.addEventListener("cancel", () => setTimeout(close));
+
+// Hero orbit: turn the rings with the scroll (_heroorbit.scss). Nothing moves for people who ask for reduced motion.
+const orbit = document.querySelector("[data-orbit]");
+const still = matchMedia("(prefers-reduced-motion: reduce)");
+if (orbit) {
+  let queued = false;
+  const turn = () => {
+    queued = false;
+    orbit.style.setProperty("--sr", still.matches ? 0 : (scrollY * 0.06).toFixed(2));
+  };
+  addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(turn); } }, { passive: true });
+  still.addEventListener("change", turn);
+}

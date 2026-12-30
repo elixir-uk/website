@@ -1,0 +1,19 @@
+{%- comment -%}
+  Sponsor logos on an event, from the event's 'sponsors' field. groups: [{tier, logos: [{name, logo, link}]}] from tools/sitebuild/content.py.
+  The tier, when given, sits in a column on the left, like the time in an agenda.
+{%- endcomment -%}
+{%- if include.groups.size > 0 %}
+<h2 class="sponsors__title">Sponsors</h2>
+<div class="sponsors">
+  {%- for _sp in include.groups %}
+  <div class="sponsors__tier{% if _sp.tier == "" %} is-untiered{% endif %}">
+    {%- if _sp.tier != "" %}<p class="sponsors__label">{{ _sp.tier }}</p>{% endif %}
+    <ul class="sponsors__logos">
+      {%- for _sl in _sp.logos %}
+      <li>{% if _sl.link != "" %}<a class="sponsors__logo" href="{{ _sl.link }}" rel="noopener">{% else %}<span class="sponsors__logo">{% endif %}<img src="{{ _sl.logo }}" alt="" loading="lazy" decoding="async"><span>{{ _sl.name }}</span>{% if _sl.link != "" %}</a>{% else %}</span>{% endif %}</li>
+      {%- endfor %}
+    </ul>
+  </div>
+  {%- endfor %}
+</div>
+{%- endif %}

@@ -6,3 +6,4 @@ lxml>=5
 pagefind[bin]>=1.3
 certifi>=2024.2
 markdown>=3.5
+svgelements>=1.9          # measures SVG logos so their empty margins can be trimmed (tools/sitebuild/images.py)

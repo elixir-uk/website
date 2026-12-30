@@ -38,12 +38,10 @@
   .hub__list { padding-left: 1.2em; }
   .hub__list li { margin-bottom: var(--s2); }
   .hub__list li::marker { color: var(--orange); }
-  .figs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s6) var(--s5); }
+  /* Figures in rings (components/_rings.scss), the label under each ring as these labels are long */
+  .figs { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s6) var(--s5); }
+  .figs .ring { width: min(100%, 168px); }
   @media (max-width: 1000px) { .figs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  .figs a { display: flex; flex-direction: column; gap: var(--s2); padding-top: var(--s4); border-top: 3px solid var(--orange); color: var(--text); }
-  .figs b { font-size: clamp(2.6rem, 1.8rem + 3vw, 4.2rem); font-weight: 900; line-height: 1; letter-spacing: -0.03em; color: var(--navy); }
-  .figs a:hover b { color: var(--orange-text); }
-  .figs span { font-size: var(--fs-sm); line-height: 1.4; }
   .gov { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: var(--s5); }
   .gov__group { padding: var(--s5); border-radius: var(--radius-lg); background: var(--white); }
   .gov__group h3 { font-size: 1.1rem; margin: 0 0 var(--s3); }

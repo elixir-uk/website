@@ -29,11 +29,11 @@ slug: home
     </div>
   </div>
   <div class="container hero__facts-wrap">
-    <dl class="hero__facts">
-      <div><dt>Member organisations</dt><dd>{{ s.members }}</dd></div>
-      <div><dt>Endorsed services</dt><dd>{{ s.services }}</dd></div>
-      <div><dt>Communities and groups</dt><dd>{{ s.communities }}</dd></div>
-      <div><dt>Projects</dt><dd>{{ s.projects }}</dd></div>
+    <dl class="hero__facts rings">
+      <div class="ring"><dt class="ring__l">member organisations</dt><dd class="ring__n">{{ s.members }}</dd></div>
+      <div class="ring"><dt class="ring__l">endorsed services</dt><dd class="ring__n">{{ s.services }}</dd></div>
+      <div class="ring"><dt class="ring__l">communities and groups</dt><dd class="ring__n">{{ s.communities }}</dd></div>
+      <div class="ring"><dt class="ring__l">projects</dt><dd class="ring__n">{{ s.projects }}</dd></div>
     </dl>
   </div>
 </section>
@@ -70,15 +70,16 @@ slug: home
         <h2 class="section-title" id="numbers-h">The Node in numbers<span class="stop">.</span></h2>
         <p class="numbers__sub">Counted from the records behind this site, updated on every build.</p>
       </div>
+      <a class="more-link" href="/network/">Explore the network</a>
     </div>
     <div class="numbers__top">
       <div class="numbers__map">{% include ukmap.html id="map-home" theme="dark" interactive=true filter=false highlight=nil label="Map of ELIXIR-UK member organisations across the UK" cls=nil %}<p class="numbers__hint">Select a dot to see the members in that city.</p></div>
-      <ul class="kpis">
-        <li><a href="/members/"><strong>{{ s.members }}</strong><span>member organisations</span></a></li>
-        <li><a href="/services/"><strong>{{ s.services }}</strong><span>endorsed services</span></a></li>
-        <li><a href="/activities/"><strong>{{ s.communities }}</strong><span>communities and groups, {{ s.leading }} UK-led</span></a></li>
-        <li><a href="/projects/"><strong>{{ s.projects }}</strong><span>projects</span></a></li>
-        <li><a href="/events/"><strong>{{ s.events_total }}</strong><span>events since {{ s.events_since }}</span></a></li>
+      <ul class="kpis rings">
+        <li><a class="ring" href="/members/"><strong class="ring__n">{{ s.members }}</strong><span class="ring__l">member organisations</span></a></li>
+        <li><a class="ring" href="/services/"><strong class="ring__n">{{ s.services }}</strong><span class="ring__l">endorsed services</span></a></li>
+        <li><a class="ring" href="/activities/"><strong class="ring__n">{{ s.communities }}</strong><span class="ring__l">communities and groups</span></a></li>
+        <li><a class="ring" href="/projects/"><strong class="ring__n">{{ s.projects }}</strong><span class="ring__l">projects</span></a></li>
+        <li><a class="ring" href="/events/"><strong class="ring__n">{{ s.events_total }}</strong><span class="ring__l">events since {{ s.events_since }}</span></a></li>
       </ul>
     </div>
   </div>

@@ -17,9 +17,18 @@ taking_part:
   cost: 0
 currency: GBP
 status: scheduled
-speakers: [18, 76, 30, 17]
+speakers: [18, 76, 30, 17, 33, 64, 82, 83, 107, 112, 275]
+show_speakers: false
 timezone: Europe/London
 image: /assets/uploads/banner-liverpool-front.webp
+sponsors:
+- { tier: Platinum, name: HDR UK, logo: /assets/uploads/member-logo-hdr-uk.svg, link: "https://www.hdruk.ac.uk/" }
+- { tier: Gold, name: AstraZeneca UK, logo: /assets/uploads/azn_200x200.svg, link: "https://www.astrazeneca.co.uk/" }
+- { tier: Gold, name: BioFAIR, logo: /assets/uploads/logo-biofair_3.svg, link: "https://biofair.uk/" }
+- { tier: Gold, name: UCB, logo: /assets/uploads/ucb_logo_200x200.svg, link: "https://www.ucb.com/" }
+- { tier: Silver, name: ELIXIR-UK, logo: /assets/uploads/logo-sqaure_4.svg, link: / }
+- { tier: Silver, name: AIBIO-UK, logo: /assets/uploads/logo-aibiouk.svg, link: "https://aibio.ac.uk/" }
+- { tier: Bronze, name: Astex Pharmaceuticals, logo: /assets/uploads/logo-astex-pharmaceuticals_4.svg, link: "https://astx.com/" }
 blocks:
 - type: tabs
   items:
@@ -42,8 +51,8 @@ blocks:
 
       ### Track chairs
 
-      ![](https://elixiruknode.org/wp-content/uploads/2024/01/profile-carole-goble.webp)ProfCarole GobleThe University of Manchester
-      ELIXIR-UK![](/assets/uploads/profile-janet-thornton.jpg)DameJanet ThorntonEMBL-EBI
+      - **Prof Carole Goble**, The University of Manchester and ELIXIR-UK
+      - **Dame Janet Thornton**, EMBL-EBI
 
       ### Important information
 
@@ -73,204 +82,126 @@ blocks:
       For more information about the conference, please visit the [ISMB/ECCB 2025 site](https://www.iscb.org/ismbeccb2025/home).
   - title: Agenda
     body: |-
-      > 09:00
-      {: .note}
+      09:00 Conference Plenary Keynote at the ISMB/ECCB 2025
 
-      ****Conference Plenary Keynote**** at the ISMB/ECCB 2025
-
-      > 10:45
-      {: .note}
-
-      Conference break and conference poster session
+      10:45 Conference break and conference poster session
 
       #### Bioinformatics in the UK track starts
 
-      **Session 1**. ****Biodiversity and agritech and the UK****
+      #### Session 1 – Biodiversity and agritech and the UK
 
       Chair: **Neil Hall**, Director, *Earlham Institute*, and Joint Head of Node, *ELIXIR-UK*
 
-      > 11:20
-      {: .note}
+      11:20 KEYNOTE. Molecular digitisation and biodiversity bioinformatics
 
-      KEYNOTE. Molecular digitisation and biodiversity bioinformatics
+      **Paul Kersey** – Director of Research, *Royal Botanical Gardens Kew*
 
-      **Paul Kersey**
-      Director of Research, *Royal Botanical Gardens Kew*
+      12:00 AI‑enhanced knowledge mining with KnetMiner: A bioinformatics platform for crop gene discovery
 
-      > 12:00
-      {: .note}
+      **Arne De Klerk,** Marco Brandizi, Sam Holegar, Alex Warr, Sardor Asatillaev and Keywan Hassani-Pak – ***Rothamsted Research***
 
-      AI‑enhanced knowledge mining with KnetMiner: A bioinformatics platform for crop gene discovery
+      12:20 Lichen Cell Atlas: Tools for exploring photosymbiotic associations
 
-      **Arne De Klerk,** Marco Brandizi, Sam Holegar, Alex Warr, Sardor Asatillaev and Keywan Hassani-Pak
-      ***Rothamsted Research***
+      **Ellen Cameron,** Gulnara Tagirdzhanova, Nicholas Talbot, Robert Finn, Mark Blaxter and Irene Papatheodorou – ***Earlham Institute,** The Sainsbury Laboratory, EMBL-EBI, Wellcome Sanger*
 
-      > 12:20
-      {: .note}
+      12:40 How can emerging AI technologies benefit multi-omic analysis for crop and soil sustainability
 
-      Lichen Cell Atlas: Tools for exploring photosymbiotic associations
+      **Laura-Jayne Gardiner**, Senior Research Scientist: AI and informatics for life sciences – *IBM*
 
-      **Ellen Cameron,** Gulnara Tagirdzhanova, Nicholas Talbot, Robert Finn, Mark Blaxter and Irene Papatheodorou
-      ***Earlham Institute,** The Sainsbury Laboratory, EMBL-EBI, Wellcome Sanger*
+      13:00 Lunch
 
-      > 12:40
-      {: .note}
-
-      How can emerging AI technologies benefit multi-omic analysis for crop and soil sustainability
-
-      **Laura-Jayne Gardiner**, Senior Research Scientist: AI and informatics for life sciences
-      *IBM*
-
-      > 13:00
-      {: .note}
-
-      Lunch
-
-      **Session 2.** ******Health and the UK******
+      #### Session 2 – Health and the UK
 
       Chair: **Peter Harrison**, Deputy CTO, *Health Data Research UK (HDR UK)*
 
-      > 14:00
-      {: .note}
+      14:00 Civic data-driven innovation for global health and AI for all
 
-      Civic data-driven innovation for global health and AI for all
+      **Iain Buchan** – W.H. Duncan Chair in Public Health Systems, Associate Pro Vice Chancellor for Innovation, *Civic Health Innovation Labs (CHIL)*, Director, Public Health, Policy & Systems, *The University of Liverpool*
 
-      **Iain Buchan**
-      W.H. Duncan Chair in Public Health Systems, Associate Pro Vice Chancellor for Innovation, *Civic Health Innovation Labs (CHIL)*, Director, Public Health, Policy & Systems, *The University of Liverpool*
+      14:20 KEYNOTE. Health data organisation and landscape across the UK.
 
-      > 14:20
-      {: .note}
-
-      KEYNOTE. Health data organisation and landscape across the UK.
-
-      **Emily Jefferson**
-      CTO, *Health Data Research UK (HDR UK)*
+      **Emily Jefferson** – CTO, *Health Data Research UK (HDR UK)*
 
       The COALESCE study
 
-      **Angela Wood**
-      Professor of Health Data Science, Department of Public Health and Primary Care, *University of Cambridge*
+      **Angela Wood** – Professor of Health Data Science, Department of Public Health and Primary Care, *University of Cambridge*
 
-      > 15:00
-      {: .note}
+      15:00 TRE-FX platform for federated analytics of sensitive data in Trusted Research Environments
 
-      TRE-FX platform for federated analytics of sensitive data in Trusted Research Environments
+      **Tim Beck,** Justin Biddle, Jonathan Couldridge, Grazziela Figueredo, Alexander Hambley, Alexandra Lee, Hazel Lockhart-Jones, Douglas Lowe, Chris Orton, Vasiliki Panagi, Andy Rae, Stian Soiland-Reyes, Simon Thompson, Carole Goble and Philip Quinlan – ***University of Nottingham**, University of Manchester, Swansea University*
 
-      **Tim Beck,** Justin Biddle, Jonathan Couldridge, Grazziela Figueredo, Alexander Hambley, Alexandra Lee, Hazel Lockhart-Jones, Douglas Lowe, Chris Orton, Vasiliki Panagi, Andy Rae, Stian Soiland-Reyes, Simon Thompson, Carole Goble and Philip Quinlan
-      ***University of Nottingham**, University of Manchester, Swansea University*
+      15:20 SurvivEHR: A primary care foundation prediction model for multiple long-term conditions
 
-      > 15:20
-      {: .note}
+      **Charles Gadd,** Francesca Crowe, Krishnarajah Nirantharakumar and Christopher Yau – ***University of Oxford**, University of Birmingham, King's College London*
 
-      SurvivEHR: A primary care foundation prediction model for multiple long-term conditions
+      15:40 Pathogen Analysis System (PAS): A scalable genomic data processing framework integrated with the European Nucleotide Archive
 
-      **Charles Gadd,** Francesca Crowe, Krishnarajah Nirantharakumar and Christopher Yau
-      ***University of Oxford**, University of Birmingham, King's College London*
+      Eugene Ivanov, Senthilnathan Vijayaraja, Tony Burdett and **David Yuan** – ***EMBL-EBI**, Earlham Institute*
 
-      > 15:40
-      {: .note}
+      15:50 AI in Histopathology Explorer for comprehensive analysis of the evolving AI landscape in histopathology
 
-      Pathogen Analysis System (PAS): A scalable genomic data processing framework integrated with the European Nucleotide Archive
+      Yingrui Ma, Shivprasad Jamdade, Lakshmi Konduri and **Heba Sailem** – ***King's College London***
 
-      Eugene Ivanov, Senthilnathan Vijayaraja, Tony Burdett and **David Yuan**
-      ***EMBL-EBI**, Earlham Institute*
+      16:00 Conference break and conference poster session
 
-      > 15:50
-      {: .note}
-
-      AI in Histopathology Explorer for comprehensive analysis of the evolving AI landscape in histopathology
-
-      Yingrui Ma, Shivprasad Jamdade, Lakshmi Konduri and **Heba Sailem**
-      ***King's College London***
-
-      > 16:00
-      {: .note}
-
-      Conference break and conference poster session
-
-      **Session 3.** ********Trends in AI: A UK perspective********
+      #### Session 3 – Trends in AI: A UK perspective
 
       Chairs: **Lucia Marucci**, *University of Bristol*, UK, **Eva Caamano Gutierrez**, *University of Liverpool* and **Urmi Trivedi,** *University of Edinburgh*
 
-      > 16:40
-      {: .note}
+      16:40 Generative machine learning to model cellular perturbations
 
-      Generative machine learning to model cellular perturbations
+      **Mo Lotfollahi** – *Wellcome Sanger Institute*
 
-      **Mo Lotfollahi**
-      *Wellcome Sanger Institute*
+      17:00 Building the world’s largest, ethically-sourced database of biological information to pioneer a new class of foundational AI models
 
-      > 17:00
-      {: .note}
+      **Carla Greco** and William Chow – *Basecamp Research*
 
-      Building the world’s largest, ethically-sourced database of biological information to pioneer a new class of foundational AI models
+      17:10 Multimodal generative machine learning for non-clinical safety evaluations in drug discovery and development
 
-      **Carla Greco** and William Chow
-      *Basecamp Research*
+      **Arijit Patra** – *UCB*
 
-      > 17:10
-      {: .note}
+      17:20 CUPiD: a machine learning approach for determining tissue-of-origin in cancers of unknown primary from cell-free DNA methylation profiles
 
-      Multimodal generative machine learning for non-clinical safety evaluations in drug discovery and development
+      Alicia-Marie Conway, Simon P. Pearce, Alexandra Clipson, **Steven Hill**, Holly Cassell, Vsevolod J. Makeev, Caroline Dive, Natalie Cook and Dominic G. Rothwell – *Cancer Research UK National Biomarker Centre, Christie NHS Foundation Trust and The University of Manchester*
 
-      **Arijit Patra**
-      *UCB*
+      17:30 Introduction to AIBIO UK
 
-      > 17:20
-      {: .note}
+      **Charlie Harrison** – *Aberystwyth University, UK*
 
-      CUPiD: a machine learning approach for determining tissue-of-origin in cancers of unknown primary from cell-free DNA methylation profiles
+      17:35 PANEL DISCUSSION: Careers and trajectories
 
-      Alicia-Marie Conway, Simon P. Pearce, Alexandra Clipson, **Steven Hill**, Holly Cassell, Vsevolod J. Makeev, Caroline Dive, Natalie Cook and Dominic G. Rothwell
-      *Cancer Research UK National Biomarker Centre, Christie NHS Foundation Trust and The University of Manchester*
+      - **Mo Lotfollahi**, *Wellcome Sanger Institute*
+      - **Gabriella Rustici**, *AstraZeneca*
+      - **Harpreet Saini**, *Astex Pharmaceuticals*
 
-      > 17:30
-      {: .note}
+      18:00 Poster session and networking event
 
-      Introduction to AIBIO UK
-
-      ****Charlie Harrison****
-      *Aberystwyth University, UK*
-
-      > 17:35
-      {: .note}
-
-      PANEL DISCUSSION: Careers and trajectories
-
-      **Mo Lotfollahi**, *Wellcome Sanger Institute*
-      **Gabriella Rustici**, *AstraZeneca*
-      **Harpreet Saini**, *Astex Pharmaceuticals*
-
-      > 18:00
-      {: .note}
-
-      Poster session and networking event
-
-      > 20:00
-      {: .note}
-
-      End of day
+      20:00 End of day
   - title: Speakers
     body: |-
-      ![](https://elixiruknode.org/wp-content/uploads/2024/02/profile-emily-jefferson.webp)Emily JeffersonChief Technology Officer, HDR UK![](/assets/uploads/profile-angela-wood.jpg)Angela WoodProfessor of Health Data Science, University of Cambridge and Associate Director of the BHF Data Science Centre![](https://elixiruknode.org/wp-content/uploads/2024/01/profile-paul-kersey.webp)Paul KerseyDeputy Director of Science – Research, Royal Botanic Gardens Kew![](/assets/uploads/profile-arne-de-klerk.jpg)**Arne De Klerk**Bioinformatics Engineer and the Product Owner at KnetMiner, Rothamsted Research![](/assets/uploads/profile-ellen-cameron.jpg)**Ellen Cameron**Postdoctoral Research Scientist, Earlham Institute![](/assets/uploads/profile-laura-gardiner.webp)**Laura-Jayne Gardiner**Senior Research Scientist: AI and informatics for life sciences, IBM![](/assets/uploads/profile-ian-buchan.webp)****Iain Buchan****W.H. Duncan Chair in Public Health Systems, Associate Pro Vice Chancellor for Innovation, University of Liverpool![](/assets/uploads/profile-peter-harrison.png)Peter HarrisonDeputy CTO, Health Data Research UK (HDR UK)
-      ![](https://elixiruknode.org/wp-content/uploads/2024/01/profile-tim-beck.webp)******Tim Beck******Associate Professor in Federated Systems and Bioinformatics, University of Nottingham![](/assets/uploads/profile-charles-gadd.jpeg)******Charles Gadd******Senior Postdoctoral Research Assistant, University of Oxford![](/assets/uploads/profile-david-yuan.jpeg)David YuanGenomics Software Development Project Lead, Data Coordination Centre and Cloud Computing Manager, EMBL-EBI![](/assets/uploads/profile-heba-sailem.jpeg)********Heba Sailem********Associate Professor in Federated Systems and Bioinformatics, University of Nottingham![](/assets/uploads/profile-mo-lotfollahi.jpg)********Mo Lotfollahi********Group Leader, Artificial Intelligence for Cell Engineering Lab, Wellcome Sanger Institute![](/assets/uploads/profile-carla-greco.jpeg)Carla GrecoSenior Bioinformatician, Basecamp Research![](/assets/uploads/profile-arijit-patra.jpg)**********Arijit Patra**********Senior Principal Scientist, UCB![](/assets/uploads/profile-steven-hill.jpeg)**********Steven Hill**********Lead Bioinformatician & Deputy Team Lead of the Bioinformatics & Biostatistics Team, Cancer Research UK National Biomarker Centre![](/assets/uploads/profile-charlie-harrison.jpeg)**Charlie Harrison**Research Software Engineer - Artificial Intelligence in the Biosciences, Aberystwyth University![](/assets/uploads/profile-gabriella-rustici.jpeg)**********Gabriella Rustici**********Head of R&D Data Science Skills and Partnerships, AstraZeneca![](/assets/uploads/profile-harpreet-saini.jpeg)**********Harpreet Saini**********Senior Director, Bioinformatics, Astex Pharmaceuticals![](/assets/uploads/profile-lucia-marucci.webp)**Lucia Marucci**Professor of Systems and Engineering Biology, University of Bristol![A picture of Eva Caamaño Gutierrez, ELIXIR-UK member at University of Liverpool](https://elixiruknode.org/wp-content/uploads/2024/03/profile-eva-caamano-gutierrez.jpeg)**********Eva Caamano Gutierrez**********Director of the Computational Biology Facility, University of Liverpool![](https://elixiruknode.org/wp-content/uploads/2024/01/profile-neil-hall.webp)**Neil Hall**Director, Earlham Institute, and Joint Head of Node, ELIXIR-UK![A profile picture of Urmi Trivedi, member of ELIXIR-UK](https://elixiruknode.org/wp-content/uploads/2024/04/profile-urmi-trivedi.webp)**Urmi Trivedi**Bioinformatics Team Lead, University of Edinburgh
-  - title: Sponsors
-    body: |-
-      ## Platinum sponsors
-
-      [![](/assets/uploads/member-logo-hdr-uk.svg)](https://www.hdruk.ac.uk/ "HDR UK")HDR UK
-
-      ## Gold sponsors
-
-      [![](/assets/uploads/azn_200x200.svg)](https://www.astrazeneca.co.uk/ "AstraZeneca UK")AstraZeneca UK[![](/assets/uploads/logo-biofair_3.svg)](https://biofair.uk/ "BioFAIR")BioFAIR[![](/assets/uploads/ucb_logo_200x200.svg)](https://www.ucb.com/ "UCB")UCB
-
-      ## Silver sponsors
-
-      [![](/assets/uploads/logo-sqaure_4.svg)](/ "ELIXIR-UK")ELIXIR-UK[![](/assets/uploads/logo-aibiouk.svg)](https://aibio.ac.uk/ "AIBIO-UK")AIBIO-UK
-
-      ## Bronze sponsors
-
-      [![](/assets/uploads/logo-astex-pharmaceuticals_4.svg)](https://astx.com/ "Astex Pharmaceuticals")Astex Pharmaceuticals
+      - **Emily Jefferson**, Chief Technology Officer, HDR UK
+      - **Angela Wood**, Professor of Health Data Science, University of Cambridge and Associate Director of the BHF Data Science Centre
+      - **Paul Kersey**, Deputy Director of Science – Research, Royal Botanic Gardens Kew
+      - **Arne De Klerk**, Bioinformatics Engineer and the Product Owner at KnetMiner, Rothamsted Research
+      - **Ellen Cameron**, Postdoctoral Research Scientist, Earlham Institute
+      - **Laura-Jayne Gardiner**, Senior Research Scientist: AI and informatics for life sciences, IBM
+      - **Iain Buchan**, W.H. Duncan Chair in Public Health Systems, Associate Pro Vice Chancellor for Innovation, University of Liverpool
+      - **Peter Harrison**, Deputy CTO, Health Data Research UK (HDR UK)
+      - **Tim Beck**, Associate Professor in Federated Systems and Bioinformatics, University of Nottingham
+      - **Charles Gadd**, Senior Postdoctoral Research Assistant, University of Oxford
+      - **David Yuan**, Genomics Software Development Project Lead, Data Coordination Centre and Cloud Computing Manager, EMBL-EBI
+      - **Heba Sailem**, King's College London
+      - **Mo Lotfollahi**, Group Leader, Artificial Intelligence for Cell Engineering Lab, Wellcome Sanger Institute
+      - **Carla Greco**, Senior Bioinformatician, Basecamp Research
+      - **Arijit Patra**, Senior Principal Scientist, UCB
+      - **Steven Hill**, Lead Bioinformatician and Deputy Team Lead of the Bioinformatics and Biostatistics Team, Cancer Research UK National Biomarker Centre
+      - **Charlie Harrison**, Research Software Engineer – Artificial Intelligence in the Biosciences, Aberystwyth University
+      - **Gabriella Rustici**, Head of R&D Data Science Skills and Partnerships, AstraZeneca
+      - **Harpreet Saini**, Senior Director, Bioinformatics, Astex Pharmaceuticals
+      - **Lucia Marucci**, Professor of Systems and Engineering Biology, University of Bristol
+      - **Eva Caamaño Gutierrez**, Director of the Computational Biology Facility, University of Liverpool
+      - **Neil Hall**, Director, Earlham Institute, and Joint Head of Node, ELIXIR-UK
+      - **Urmi Trivedi**, Bioinformatics Team Lead, University of Edinburgh
   - title: Posters
     body: |-
       1. Eva Wan, Tony Burdett and Ed Clark. **BioFAIR pathfinders: Driving adoption of FAIR solutions in UK life sciences**
