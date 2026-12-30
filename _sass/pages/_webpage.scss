@@ -9,7 +9,7 @@
   .page-text h2 { scroll-margin-top: 100px; }
   .page-text .stat { display: block; font-size: clamp(2.5rem, 2rem + 2vw, 3.5rem); font-weight: 900; line-height: 1; color: var(--navy); letter-spacing: -0.03em; }
   @media (max-width: 900px) {
-    .page--toc { grid-template-columns: 1fr; }
+    .page--toc { grid-template-columns: minmax(0, 1fr); }
     .toc { position: static; }
   }
 }

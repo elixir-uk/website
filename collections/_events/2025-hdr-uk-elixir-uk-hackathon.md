@@ -35,7 +35,9 @@ blocks:
 
       ### **What to expect**
 
-      **Scope**Engage in action-packed sessions where your ideas can come to life, or be part of a team that makes it possible. Projects should align with [HDR UK](https://www.hdruk.ac.uk/about-us/our-strategy/) and/or [ELIXIR-UK](/what-we-do/)'s missions and technical priorities.
+      **Scope**
+
+      Engage in action-packed sessions where your ideas can come to life, or be part of a team that makes it possible. Projects should align with [HDR UK](https://www.hdruk.ac.uk/about-us/our-strategy/) and/or [ELIXIR-UK](/what-we-do/)'s missions and technical priorities.
 
       **Goals**
 

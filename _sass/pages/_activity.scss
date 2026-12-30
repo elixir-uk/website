@@ -64,7 +64,7 @@
   .c-join p { margin: var(--s3) 0 0; color: var(--on-dark); }
   .c-join__btn { font-size: 1.05rem; min-height: 56px; padding: 0 2em; }
   @media (max-width: 900px) {
-    .c-hero__grid, .c-body, .c-join { grid-template-columns: 1fr; }
+    .c-hero__grid, .c-body, .c-join { grid-template-columns: minmax(0, 1fr); }
     .c-hero__icon { justify-self: start; order: -1; }
     .c-hero__icon .avatar { width: 120px !important; }
     .c-side { position: static; }
