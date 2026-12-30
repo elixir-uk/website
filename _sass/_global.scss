@@ -80,6 +80,8 @@ img { max-width: 100%; height: auto; display: block; }
 :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 2px; }
 
 .container { width: min(100% - 2 * var(--gutter), var(--container)); margin-inline: auto; }
+/* Header, footer and the home hero run the full width of the screen, with the side margin */
+.container--full { width: calc(100% - 2 * var(--gutter)); }
 /* Large monitors: the whole site scales up, keeping its proportions (laptops and phones are unchanged) */
 @media (min-width: 1600px) { html { zoom: 1.125; } }
 @media (min-width: 2200px) { html { zoom: 1.3; } }
