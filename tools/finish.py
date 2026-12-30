@@ -34,6 +34,7 @@ VERSION = os.environ.get('GITHUB_RUN_ID') or str(int(__import__('time').time()))
 
 
 OLD_FILE = re.compile(r'https?://(?:www\.)?elixiruknode\.org/wp-content/uploads/[^"\'\s)]*?/([^/"\'\s)?#]+)(?=["\'\s)?#])')
+EMPTY_THEAD = re.compile(r'<thead>\s*<tr>(?:\s*<th>(?:\s|&nbsp;|\xa0)*</th>)*\s*</tr>\s*</thead>')
 LOCAL_COPIES = {p.name for p in (ROOT / 'assets/uploads').iterdir()} if (ROOT / 'assets/uploads').exists() else set()
 
 
@@ -44,6 +45,9 @@ def finish_page(html, stats):
     html = re.sub(r'((?:href|src)="/assets/(?:css|js)/[^"?]+)"', rf'\1?v={VERSION}"', html)
     if BASEURL:
         html = ATTR.sub(lambda m: m.group(0) if m.group(2).startswith(BASEURL + '/') else f'{m.group(1)}="{BASEURL}{m.group(2)}"', html)
+    # Tables in page text scroll sideways inside a frame on narrow screens; a header row with nothing in it is dropped
+    html = EMPTY_THEAD.sub('', html)
+    html = re.sub(r'(?<!<figure class="table-wrap">)<table>(.*?)</table>', r'<div class="table-wrap" role="region" aria-label="Table" tabindex="0"><table>\1</table></div>', html, flags=re.S)
     html = H2.sub(lambda m: f'<h2{m.group(1)} id="{slugify(plain(m.group(2)))}">{m.group(2)}</h2>' if plain(m.group(2)) else m.group(0), html)
     for code, key in [('member_counter', 'members'), ('people_counter', 'people'), ('service_counter', 'services'), ('project_counter', 'projects')]:
         html = html.replace(f'[{code}]', f'<span class="stat">{stats[key]}</span>')

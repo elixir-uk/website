@@ -290,7 +290,12 @@ a.card:hover { color: var(--text); transform: translateY(-3px); box-shadow: var(
 .prose tbody tr:last-child td { border-bottom: 0; }
 .prose tbody tr:nth-child(even) td { background: var(--grey-light); }
 .prose tbody td:first-child { color: var(--navy); }
-.prose figure.table-wrap { margin: var(--s5) 0; overflow-x: auto; }
+/* finish.py wraps each table in .table-wrap: the frame stays put and the table scrolls inside it on narrow screens */
+.prose .table-wrap, .page-text .table-wrap { margin: var(--s5) 0; overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-lg); }
+.prose .table-wrap:focus-visible, .page-text .table-wrap:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+.prose .table-wrap table, .page-text .table-wrap table { margin: 0; border: 0; border-radius: 0; overflow: visible; }
+.prose .table-wrap :is(th, td), .page-text .table-wrap :is(th, td) { min-width: 7rem; }
+.prose .table-wrap :is(th, td):first-child, .page-text .table-wrap :is(th, td):first-child { min-width: 5.5rem; }
 
 /* Page text: a row of buttons, columns, boxes that link as a whole, embedded videos */
 .prose .buttons { display: flex; flex-wrap: wrap; gap: var(--s3); margin: var(--s5) 0; }
