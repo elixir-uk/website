@@ -7,11 +7,10 @@
   .opp__facts { display: flex; flex-direction: column; gap: 2px; padding-top: var(--s3); border-top: 1px solid var(--border); font-size: var(--fs-xs); }
   .opp__facts b { display: inline-block; min-width: 4.5rem; color: var(--navy); }
   .opps-none { max-width: 44rem; }
-  .opps-past summary { display: flex; align-items: baseline; gap: var(--s3); cursor: pointer; list-style: none; margin-bottom: var(--s6); }
-  .opps-past summary::-webkit-details-marker { display: none; }
-  .opps-past summary::before { content: "+"; font-weight: 700; color: var(--orange-text); font-size: 1.5rem; }
-  .opps-past[open] summary::before { content: "–"; }
-  .opps-past summary span { color: #5b6770; }
+  .opps-pastlink { margin: var(--s6) 0 0; }
+  .opps-note { margin: 0 0 var(--s5); }
+  .opps-count { margin: 0 0 var(--s4); font-size: var(--fs-sm); color: var(--muted); }
+  .opps > li[hidden] { display: none; }
 }
 :where(.pg-opportunity) {
   // Head on a light band: status, title, excerpt, then the facts in one row with Apply at the end

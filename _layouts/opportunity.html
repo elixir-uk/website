@@ -25,7 +25,7 @@ page_class: pg-opportunity
     </div>
     {%- endif %}
     {%- if v.closed_text %}
-    <p class="opp-closed">{{ v.closed_text }}{% if v.recurs %} It runs {{ v.recurs }}: <a href="{{ site.data.forms.subscribe }}" rel="noopener">subscribe to the weekly brief</a> to hear when it reopens.{% endif %}</p>
+    <p class="opp-closed">{{ v.closed_text }} <a href="/opportunities/">See open opportunities</a></p>
     {%- endif %}
   </div>
 </section>

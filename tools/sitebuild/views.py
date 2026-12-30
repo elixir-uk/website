@@ -1028,11 +1028,8 @@ class Views:
         open_ = sorted([o for o in opps if o['open']], key=lambda o: o['deadline'])
         past = sorted([o for o in opps if not o['open']], key=lambda o: o['deadline'].date() if o['deadline'] else TODAY.replace(year=1900), reverse=True)
         return {'count': len(open_), 'open': [self.opportunity_card(o) for o in open_],
-                'past': [self.opportunity_card(o) for o in past], 'description': None, 'jsonld': None}
-
-    # How often a call runs, from Baserow's free-text Frequency, for the "reopens" note on closed calls
-    RECURS = {'annual': 'every year', 'yearly': 'every year', 'bi-annual': 'twice a year', 'biannual': 'twice a year',
-              'twice a year': 'twice a year', 'quarterly': 'four times a year', 'monthly': 'every month'}
+                'past': [self.opportunity_card(o) for o in past],
+                'past_types': sorted({t(o['type']) for o in past if o['type']}), 'description': None, 'jsonld': None}
 
     def opportunity(self, o, opps):
         # Built around the reader's questions: is it open, how long is left, is it for me, how much, how to apply.
@@ -1060,7 +1057,6 @@ class Views:
                 toc.append({'id': found.group(1) if found else slugify(text), 'text': t(text)})
             return m.group(0)
         body = re.sub(r'<details class="acc"([^>]*)><summary>(.*?)</summary>|<h2([^>]*)>(.*?)</h2>', mark, body, flags=re.S)
-        recurs = self.RECURS.get((o['frequency'] or '').strip().lower())
         others = sorted([x for x in opps if x['open'] and x['slug'] != o['slug']], key=lambda x: x['deadline'])[:3]
         # The excerpt shows under the title only when the text doesn't already open with it
         lead = t(o['excerpt']) or None
@@ -1070,7 +1066,6 @@ class Views:
             'title': t(o['title']), 'stop': needs_stop(o['title']),
             'open': o['open'], 'status': status,
             'closed_text': None if o['open'] else ('This call closed on ' + date_parts(d.date())['long'] + '.' if d else 'This call has closed.'),
-            'recurs': recurs,
             'lead_text': lead, 'facts': facts,
             'apply': o['apply'] if o['open'] and o['apply'] else None,
             'body': body or None, 'toc': toc if len(toc) >= 3 else [],
