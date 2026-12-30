@@ -1,0 +1,36 @@
+// Pages with a side column – stories, events, communities, directory records and opportunities.
+// On wide screens the content and the side column sit together as one centred pair, and every section of the page
+// (banner, lead photo, related band, later sections) shares the pair's edges. In the banner, the last column (the
+// event date card, the community icon, a record's logo) sits above the side column. Narrower screens keep each
+// page's own layout. Loaded last, so it wins over the page styles.
+// Set on body, where the page-type class sits, so each page's own side width counts in --pair
+body {
+  --pair-main: 880px;
+  --pair-side: 340px;
+  --pair-gap: clamp(40px, 4vw, 72px);
+  --pair: calc(var(--pair-main) + var(--pair-gap) + var(--pair-side));
+}
+.pg-event { --pair-side: 380px; }
+.pg-opportunity { --pair-side: 260px; }
+
+@media (min-width: 1101px) {
+  :is(.pg-story, .pg-event, .pg-activity, .pg-record, .pg-opportunity) .site-main .container:not(.container--full) { max-width: var(--pair); }
+  :is(.pg-story, .pg-event, .pg-activity, .pg-record, .pg-opportunity) .site-main .container .container { max-width: none; }
+
+  :is(.a-body, .ev-body, .c-body, .rec-body, .opp-body.has-side, .ev-hero__grid, .c-hero__grid, .rec-hero__grid) {
+    display: flex; gap: var(--pair-gap); justify-content: center;
+  }
+  :is(.a-body, .ev-body, .c-body, .rec-body, .opp-body.has-side) { align-items: flex-start; }
+  :is(.ev-hero__grid, .c-hero__grid, .rec-hero__grid) { align-items: center; }
+  :is(.a-body, .ev-body, .c-body, .rec-body, .opp-body.has-side, .ev-hero__grid, .c-hero__grid, .rec-hero__grid) > :first-child { flex: 0 1 var(--pair-main); min-width: 0; }
+  :is(.a-body, .ev-body, .c-body, .rec-body, .opp-body.has-side, .ev-hero__grid, .c-hero__grid, .rec-hero__grid) > :last-child:not(:first-child) { flex: 0 0 var(--pair-side); }
+  .opp-body.has-side > .prose { max-width: none; }   // text keeps its line length through the .prose rule in _global
+  // The community icon and a record's logo sit centred over the side column
+  :is(.c-hero__grid, .rec-hero__grid) > :last-child:not(:first-child) { display: flex; justify-content: center; }
+}
+
+// Related records under the content: a light band across the screen, so they read as their own section
+:is(.a-related, .ev-related, .c-related, .rec-related) {
+  margin-block: 0; padding-block: var(--s7);
+  background: var(--grey-light); box-shadow: 0 0 0 100vmax var(--grey-light); clip-path: inset(0 -100vmax);
+}

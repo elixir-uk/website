@@ -36,8 +36,8 @@
   /* Space – 4px base */
   --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 64px; --s9: 96px;
   --section-pad: clamp(40px, 5vw, 64px);
-  --container: 1240px;
-  --gutter: clamp(20px, 4vw, 48px);
+  --container: 100%;     /* pages run the full width of the screen, inside the side margin */
+  --gutter: clamp(20px, 5vw, 96px);
 
   --radius: 4px;
   --radius-lg: 12px;
@@ -81,7 +81,7 @@ img { max-width: 100%; height: auto; display: block; }
 :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 2px; }
 
 .container { width: min(100% - 2 * var(--gutter), var(--container)); margin-inline: auto; }
-/* Header, footer and the home hero run the full width of the screen, with the side margin */
+/* Header, footer and the home hero always run the full width of the screen, with the side margin */
 .container--full { width: calc(100% - 2 * var(--gutter)); }
 /* Large monitors: the whole site scales up, keeping its proportions (laptops and phones are unchanged) */
 @media (min-width: 1600px) { html { zoom: 1.125; } }
@@ -152,6 +152,8 @@ a.pill--light:hover { background: var(--navy); color: var(--white); }
 .prose { max-width: 68ch; font-size: var(--fs-base); }
 // Next to a side column, text fills its column so there is no gap before the side column
 .a-body .prose, .ev-body .prose, .c-body .prose, .rec-body .prose, .svc .prose, .page--toc .prose { max-width: none; }
+/* On wide pages, text keeps a comfortable line length while photos, charts, tables and tabs use the full width */
+.prose > :is(p, ul, ol, h2, h3, h4, h5, blockquote, dl, .note, .buttons) { max-width: 72ch; }
 .prose a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .prose img { border-radius: 8px; margin-block: var(--s5); max-height: 560px; width: auto; margin-inline: auto; }
 .prose figure { margin: var(--s5) 0; }
