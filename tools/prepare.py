@@ -122,7 +122,7 @@ def main():
     out['pages']['join_in'] = v.join_in(opps)
     out['opportunities'] = {}
     for o in opps:
-        out['opportunities'][o['slug']] = v.opportunity(o)
+        out['opportunities'][o['slug']] = v.opportunity(o, opps)
         stub('opportunities', o['slug'], 'opportunity', o['title'])
     out['news'] = {n['slug']: v.story(n) for n in news}
     out['events'] = {e['slug']: v.event(e) for e in events}
