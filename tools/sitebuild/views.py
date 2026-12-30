@@ -320,7 +320,7 @@ class Views:
             columns, cta = (mega or {}).get('columns') or [], (mega or {}).get('cta') or {}
             hrefs = [item['href']] + ([l['href'] for c in columns for l in c.get('links') or []])
             items.append({**item, 'i': i, 'cta': bool(item.get('cta')), 'mega': mega and {
-                'intro': mega.get('intro') or '', 'cta': cta if cta.get('href') else item, 'feature': mega.get('feature') or None, 'has_columns': len(columns) > 0,
+                'intro': mega.get('intro') or '', 'art': mega.get('art') or None, 'cta': cta if cta.get('href') else item, 'feature': mega.get('feature') or None, 'has_columns': len(columns) > 0,
                 'columns': [{'heading': c['heading'], 'links': [{'label': l['label'], 'href': l['href'], 'desc': l.get('desc') or None} for l in c.get('links') or []]} for c in columns],
             }, 'section_hrefs': [h for h in hrefs if h != '/']})
         return {

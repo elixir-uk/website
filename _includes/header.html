@@ -28,7 +28,8 @@
             </button>
             <div class="mega" id="mega-{{ _hd_item.i }}" data-mega>
               <div class="container container--full mega__grid">
-                <div class="mega__intro">
+                <div class="mega__intro{% if _hd_item.mega.art %} has-art{% endif %}">
+                  {%- if _hd_item.mega.art %}<img class="mega__art" src="{{ _hd_item.mega.art }}" alt="" loading="lazy" decoding="async">{% endif %}
                   <p class="mega__title">{{ _hd_item.label }}<span class="stop">.</span></p>
                   <p>{{ _hd_item.mega.intro }}</p>
                   <a class="more-link" href="{{ _hd_item.mega.cta.href }}">{{ _hd_item.mega.cta.label }}</a>
