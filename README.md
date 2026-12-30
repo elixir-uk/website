@@ -56,7 +56,7 @@ The brand's round shapes sit inside a strict grid: the organic side and the data
 - **Past events** are compact cards with the date in a circle.
 - **The logo's chain of growing circles** marks the Join in steps and the reading progress on stories.
 - **The network** is laid out in rings by kind; the Louvain method finds groups of closely linked records, and each group takes a slice of the circle. The groups are a pattern in the links, so they are not named.
-- **Motion** – page transitions, cards rising into view, the hero orbit turning with the scroll – is switched off for anyone whose device asks for reduced motion.
+- **Motion** – cards rising into view, the hero orbit turning with the scroll – is switched off for anyone whose device asks for reduced motion.
 
 ## Editing in the CMS, with review
 
