@@ -1,38 +1,40 @@
 ---
 layout: base
 page_class: pg-opportunity
-# One opportunity (call, bursary, award) from Baserow, laid out like the old WordPress page: a side panel
-# with the picture, a large deadline and the key facts, then the title and full text. Closed calls stay
-# online with a note.
+# One opportunity (call, bursary, award) from Baserow, laid out like an event page: a navy band with
+# the title, and a card with the deadline, key facts and Apply button; then the full text with the
+# illustration beside it. Closed calls stay online with a note.
 ---
 {%- assign v = site.data.gen.opportunities[page.slug] -%}
-<div class="opp-page">
-  <aside class="opp-side" aria-label="At a glance">
-    <div class="opp-side__inner">
-      {%- if v.art %}<img class="opp-side__art" src="{{ v.art.large.src }}" alt="">{% endif %}
-      {%- if v.deadline %}
-      <div class="opp-side__block">
-        <p class="opp-side__label">Deadline</p>
-        <p class="opp-deadline"><span class="opp-deadline__day">{{ v.deadline.day }}</span><span class="opp-deadline__month">{{ v.deadline.month }}</span><span class="opp-deadline__time">{{ v.deadline.time }}</span></p>
-        {%- if v.closed_text %}<p class="opp-closed">{{ v.closed_text }} <a href="/opportunities/">See open opportunities</a></p>{% endif %}
-      </div>
-      {%- elsif v.closed_text %}
-      <p class="opp-closed">{{ v.closed_text }} <a href="/opportunities/">See open opportunities</a></p>
-      {%- endif %}
-      {%- if v.tags.size > 0 %}<ul class="opp-tags">{% for _t in v.tags %}<li>{{ _t }}</li>{% endfor %}</ul>{% endif %}
-      {%- if v.funder %}
-      <div class="opp-side__block">
-        <p class="opp-side__label">Offered by</p>
-        <p class="opp-side__value">{{ v.funder }}</p>
-      </div>
-      {%- endif %}
-      {%- if v.apply %}<a class="btn opp-side__apply" href="{{ v.apply }}" rel="noopener">Apply</a>{% endif %}
+<section class="banner opp-hero">
+  <div class="container opp-hero__grid">
+    <div>
+      {% include crumbs.html section="Opportunities" href="/opportunities/" current=v.title dark=true %}
+      {%- if v.type %}<p class="opp-hero__tags"><span class="pill">{{ v.type }}</span></p>{% endif %}
+      <h1 class="display opp-hero__title">{{ v.title }}{% if v.stop %}<span class="stop">.</span>{% endif %}</h1>
+      {%- if v.lead_text %}<p class="opp-hero__lead">{{ v.lead_text }}</p>{% endif %}
     </div>
-  </aside>
-  <div class="opp-main">
-    {% include crumbs.html section="Opportunities" href="/opportunities/" current=v.title dark=false %}
-    <h1 class="opp-main__title">{{ v.title }}{% if v.stop %}<span class="stop">.</span>{% endif %}</h1>
-    {%- if v.lead_text %}<p class="opp-main__lead">{{ v.lead_text }}</p>{% endif %}
-    {%- if v.body %}<div class="prose" data-content>{{ v.body }}</div>{% endif %}
+    <div class="opp-aside">
+      <div class="opp-card">
+        {%- if v.deadline %}
+        <div class="opp-card__date"><strong>{{ v.deadline.day }}</strong><span>{{ v.deadline.month }}</span></div>
+        <div class="opp-card__when">
+          <p class="opp-card__label">Deadline</p>
+          <p class="opp-card__day">{{ v.deadline.date }}</p>
+          <p>{{ v.deadline.time }}</p>
+        </div>
+        {%- endif %}
+        {%- if v.facts.size > 0 %}
+        <dl class="opp-card__facts">{% for f in v.facts %}<div><dt>{{ f.k }}</dt><dd>{{ f.v }}</dd></div>{% endfor %}</dl>
+        {%- endif %}
+        {%- if v.apply %}<div class="opp-card__actions"><a class="btn" href="{{ v.apply }}" rel="noopener">Apply</a></div>{% endif %}
+      </div>
+      {%- if v.closed %}<p class="opp-closed">This call has closed · <a href="/opportunities/">See open opportunities</a></p>{% endif %}
+    </div>
   </div>
-</div>
+</section>
+
+<section class="container opp-body{% if v.art %} has-art{% endif %}">
+  {%- if v.body %}<div class="prose" data-content>{{ v.body }}</div>{% endif %}
+  {%- if v.art %}<aside class="opp-art"><img src="{{ v.art.large.src }}" alt=""></aside>{% endif %}
+</section>

@@ -1031,10 +1031,13 @@ class Views:
                 'past': [self.opportunity_card(o) for o in past], 'description': None, 'jsonld': None}
 
     def opportunity(self, o):
-        # Laid out like the old WordPress page: a side panel led by a large deadline, then the text
+        # Laid out like an event page: navy band with the title, and a card with the deadline and key facts
         d = o['deadline']
-        deadline = {'day': str(d.day), 'month': f'{d:%B %Y}', 'time': f'at {d:%H:%M} {d:%Z}'} if d else None
-        tags = [t(v) for v in (o['type'], o['frequency'], o['amount'], o['duration']) if v]
+        deadline = {'day': str(d.day), 'month': f'{d:%b}', 'date': date_parts(d.date())['full'],
+                    'time': f'{d:%H:%M} {d:%Z}'} if d else None
+        facts = [{'k': k, 'v': t(v)} for k, v in [
+            ('Type', o['type']), ('Offered by', o['funder']), ('Funding', o['amount']),
+            ('Duration', o['duration']), ('Frequency', o['frequency'])] if v]
         # The excerpt shows under the title only when the text doesn't already open with it
         lead = t(o['excerpt']) or None
         if lead and plain(o['body']).startswith(plain(o['excerpt'])[:80]):
@@ -1045,9 +1048,8 @@ class Views:
             'lead_text': lead,
             'apply': o['apply'] if o['open'] and o['apply'] else None,
             'art': self.opp_image(o),
-            'deadline': deadline,
-            'closed_text': None if o['open'] else 'This call has closed.',
-            'tags': tags, 'funder': t(o['funder']) or None,
+            'deadline': deadline, 'facts': facts,
+            'closed': not o['open'],
             'body': o['body'] or None,
             'description': plain(o['excerpt']) or None,
             'jsonld': None,
