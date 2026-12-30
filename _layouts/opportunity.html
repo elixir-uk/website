@@ -30,7 +30,7 @@ page_class: pg-opportunity
     </div>
   </aside>
   <div class="opp-main">
-    {% include crumbs.html section="Opportunities" href="/opportunities/" current=v.title %}
+    {% include crumbs.html section="Opportunities" href="/opportunities/" current=v.title dark=false %}
     <h1 class="opp-main__title">{{ v.title }}{% if v.stop %}<span class="stop">.</span>{% endif %}</h1>
     {%- if v.lead_text %}<p class="opp-main__lead">{{ v.lead_text }}</p>{% endif %}
     {%- if v.body %}<div class="prose" data-content>{{ v.body }}</div>{% endif %}
