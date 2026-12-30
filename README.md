@@ -76,6 +76,10 @@ video or a publication with a DOI (with a button to copy the citation). By hand:
   is shown as a short break line, and a `####` heading starts a new group.
 - sponsors on an event: **Sponsors** in the editor (`sponsors:` in the file) – name, logo, link and an optional tier. Sponsors with
   the same tier, one after another, are grouped under it; without tiers the logos form one grid at the end of the page.
+- an All Hands with its own microsite ([elixir-uk/all-hands](https://github.com/elixir-uk/all-hands)): put the year's address,
+  e.g. `https://elixir-uk.github.io/all-hands/2026/`, in **Programme link**. The page shows a Programme button, and the build
+  reads that year's data file and links everyone who speaks or chairs a session to the event, if they have a profile here.
+  Keep the programme on the microsite only; the event page keeps the summary, FAQs and sponsors.
 
 People are tagged with a picker that shows names but stores numbers, so a story follows the person even if their name or address changes.
 The picker's lists come from `/assets/cms-index.json`, which the build publishes (published profiles only).

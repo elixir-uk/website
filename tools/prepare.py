@@ -22,6 +22,7 @@ from sitebuild import backup, baserow
 from sitebuild.content import check_directory, load_events, load_news, load_webpages
 from sitebuild.graph import Graph
 from sitebuild.images import Images
+from sitebuild import microsite
 from sitebuild.people import from_sample
 from sitebuild.views import Views
 
@@ -60,6 +61,7 @@ def main():
     if REPORT.errors:
         return finish()
 
+    microsite.add_speakers(events, people)   # All Hands speakers, read from the microsite
     graph = Graph(directory, news, events, people)
     images = Images()
     v = Views(directory, news, events, people, pages, graph, images)
