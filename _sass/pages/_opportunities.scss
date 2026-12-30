@@ -14,8 +14,33 @@
   .opps-past summary span { color: #5b6770; }
 }
 :where(.pg-opportunity) {
-  .opp-closed { margin: 0 0 var(--s6); padding: var(--s3) var(--s5); font-size: var(--fs-sm); }
-  .glance .btn { margin-top: var(--s5); }
+  // Side panel on the left, full height and pale, as on the old WordPress page; the text on the right
+  .opp-page { display: grid; grid-template-columns: minmax(260px, 340px) minmax(0, 1fr); min-height: 70vh; }
+  .opp-side { background: var(--navy-pale); }
+    .opp-side__inner { position: sticky; top: 90px; padding: var(--s7) var(--s6); }
+    .opp-side__art { display: block; width: 100%; max-height: 200px; object-fit: contain; margin: 0 auto var(--s6); }
+    .opp-side__block { padding-top: var(--s4); margin-top: var(--s4); border-top: 1px solid var(--border); }
+    .opp-side__label { margin: 0 0 var(--s2); font-size: var(--fs-xs); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+    .opp-side__value { margin: 0; color: var(--navy); }
+    .opp-side__apply { margin-top: var(--s5); }
+  .opp-deadline { display: flex; flex-direction: column; margin: 0; color: var(--navy); line-height: 1.2; }
+    .opp-deadline__day { font-size: clamp(3rem, 2rem + 3vw, 4.5rem); font-weight: 400; line-height: 1; }
+    .opp-deadline__month { font-size: 1.2rem; }
+    .opp-deadline__time { font-size: var(--fs-sm); }
+  .opp-closed { margin: var(--s3) 0 0; padding: var(--s2) var(--s4); border-radius: var(--radius); background: #fbe4e4; color: #a12c2c; font-size: var(--fs-sm); font-weight: 700; }
+    .opp-closed a { color: inherit; }
+  .opp-tags { list-style: none; display: flex; flex-wrap: wrap; gap: var(--s2); margin: var(--s4) 0 0; padding: 0; }
+    .opp-tags li { padding: 3px 10px; border-radius: var(--radius); background: var(--orange-pale); color: var(--navy); font-size: var(--fs-xs); }
+  .opp-main { padding: var(--s6) clamp(24px, 4vw, 64px) var(--s9); max-width: 60rem; }
+    .opp-main__title { font-size: clamp(2rem, 1.5rem + 1.8vw, 3rem); margin: var(--s4) 0 0; max-width: none; }
+    .opp-main__lead { margin: var(--s4) 0 0; font-size: var(--fs-lead); line-height: 1.55; }
+    .opp-main .prose { margin-top: var(--s5); max-width: none; }
+  @media (max-width: 900px) {
+    .opp-page { grid-template-columns: minmax(0, 1fr); }
+    .opp-side__inner { position: static; padding: var(--s5); }
+    .opp-side__art { max-height: 140px; }
+    .opp-main { padding-bottom: var(--s6); }
+  }
 }
 
 // Illustration on the card, as on the old site; and the band asking for opportunities
