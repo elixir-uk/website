@@ -30,14 +30,7 @@ page_class: pg-opportunity
     </div>
   </aside>
   <div class="opp-main">
-    <nav class="crumbs" aria-label="Breadcrumb">
-      <ol>
-        <li><a href="/">Home</a></li>
-        <li><a href="/opportunities/">Opportunities</a></li>
-        {%- if v.type %}<li><span>{{ v.type }}</span></li>{% endif %}
-        <li><span aria-current="page">{{ v.title }}</span></li>
-      </ol>
-    </nav>
+    {% include crumbs.html section="Opportunities" href="/opportunities/" current=v.title %}
     <h1 class="opp-main__title">{{ v.title }}{% if v.stop %}<span class="stop">.</span>{% endif %}</h1>
     {%- if v.lead_text %}<p class="opp-main__lead">{{ v.lead_text }}</p>{% endif %}
     {%- if v.body %}<div class="prose" data-content>{{ v.body }}</div>{% endif %}
