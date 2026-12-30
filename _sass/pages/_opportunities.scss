@@ -17,7 +17,7 @@
   // Head on a light band: status, title, excerpt, then the facts in one row with Apply at the end
   .opp-head { background: var(--grey-light); padding-block: var(--s6) var(--s7); }
     .opp-head .crumbs { margin-bottom: var(--s5); }
-    .opp-head__title { font-size: clamp(2rem, 1.5rem + 1.8vw, 3rem); max-width: 30ch; margin: var(--s3) 0 0; }
+    .opp-head__title { font-size: clamp(2rem, 1.5rem + 1.8vw, 3rem); max-width: 44ch; margin: var(--s3) 0 0; }
     .opp-head__lead { margin: var(--s4) 0 0; max-width: 46rem; font-size: var(--fs-lead); line-height: 1.55; }
   .opp-status { margin: 0; font-size: var(--fs-sm); font-weight: 700; }
     .opp-status span { display: inline-block; padding: 2px 10px; border-radius: 999px; }
