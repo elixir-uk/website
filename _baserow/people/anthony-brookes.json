@@ -31,6 +31,9 @@
       "elixir-beacon-implementation-study-disseminating-the-beacon-and-elixir-beacon-network-ebn",
       "beacon-and-beyond",
       "epnd"
+    ],
+    "services": [
+      "cafe-variome"
     ]
   },
   "role": "",

@@ -69,7 +69,6 @@
       "fair-in-action-bridge"
     ],
     "services": [
-      "tess",
       "rdmkit"
     ]
   },

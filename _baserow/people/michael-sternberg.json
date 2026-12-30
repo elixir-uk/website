@@ -26,6 +26,7 @@
       "ismb-eccb-elixir-uk"
     ],
     "services": [
+      "phyre2",
       "missense3d"
     ]
   },

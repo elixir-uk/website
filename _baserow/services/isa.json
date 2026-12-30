@@ -22,6 +22,9 @@
     "members": [
       "university-oxford"
     ],
+    "people": [
+      "susanna-assunta-sansone"
+    ],
     "projects": [
       "integrating-the-toxicology-community-into-elixir",
       "increasing-plant-data-findability"

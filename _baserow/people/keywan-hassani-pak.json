@@ -21,7 +21,8 @@
       "e-pan-enhancing-pan-genome-analysis-in-plants"
     ],
     "services": [
-      "knetminer"
+      "knetminer",
+      "phi-base"
     ]
   },
   "role": "",

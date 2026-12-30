@@ -60,6 +60,7 @@
     ],
     "services": [
       "fairsharing",
+      "isa",
       "fair-cookbook"
     ]
   },
