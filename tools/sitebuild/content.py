@@ -242,6 +242,26 @@ class Check:
                 REPORT.error(self.where, f'block {i} has an unknown type "{kind}" (use text, accordion or tabs)')
         return out
 
+    def sponsors(self):
+        """sponsors: an optional list of logos – name, logo and link, with an optional tier.
+        Logos in a row with the same tier are shown together, in the order written."""
+        v = self.data.get('sponsors') or []
+        if not isinstance(v, list):
+            REPORT.error(self.where, '"sponsors" should be a list')
+            return []
+        groups = []
+        for i, s in enumerate(v, 1):
+            s = s or {}
+            name, logo = str(s.get('name') or '').strip(), str(s.get('logo') or '').strip()
+            if not name or not logo:
+                REPORT.error(self.where, f'sponsor {i} needs a name and a logo')
+                continue
+            tier = str(s.get('tier') or '').strip()
+            if not groups or groups[-1]['tier'] != tier:
+                groups.append({'tier': tier, 'logos': []})
+            groups[-1]['logos'].append({'name': name, 'logo': logo, 'link': str(s.get('link') or '').strip()})
+        return groups
+
     def display(self):
         v = self.data.get('display') or {}
         return {'hide': list(v.get('hide') or []), 'show': list(v.get('show') or [])}
@@ -316,6 +336,7 @@ def load_events():
             'image': c.text('image') or None,
             'speakers': [int(x) for x in (data.get('speakers') or []) if str(x).isdigit()],  # Baserow rows
             'show_speakers': data.get('show_speakers') is not False,   # untick to list speakers only on their profiles
+            'sponsors': c.sponsors(),
             'related': related, 'about': c.about(), 'display': c.display(),
             'blocks': c.blocks(),
         })

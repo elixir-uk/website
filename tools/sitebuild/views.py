@@ -960,7 +960,7 @@ class Views:
                     'addressLocality': e['locality'] or None, 'postalCode': e['postcode'] or None, 'addressCountry': e['country'] or 'GB'}}
         also = [x for x in self.upcoming if x['slug'] != e['slug']][:3]
         return {
-            'blocks': e['blocks'], 'past': past, 'cancelled': cancelled, 'stop': needs_stop(e['title']), 'image': self.img.get(e['image'], 'photo'),
+            'blocks': e['blocks'], 'sponsors': e['sponsors'], 'past': past, 'cancelled': cancelled, 'stop': needs_stop(e['title']), 'image': self.img.get(e['image'], 'photo'),
             'type': t(e['type']), 'type_slug': slugify(e['type']), 'format_label': formats[e['format']], 'online': e['format'] == 'online', 'hybrid': e['format'] == 'hybrid',
             'month': date_span(e['start'], e['end'])['month'], 'day': date_span(e['start'], e['end'])['day'], 'when': when, 'when_card': when if multi else date_parts(e['start'])['full'],
             'time': time, 'where': t(where) if where else None, 'cost': cost,

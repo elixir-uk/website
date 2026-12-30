@@ -21,6 +21,14 @@ speakers: [18, 76, 30, 17, 33, 64, 82, 83, 107, 112, 275]
 show_speakers: false
 timezone: Europe/London
 image: /assets/uploads/banner-liverpool-front.webp
+sponsors:
+- { tier: Platinum, name: HDR UK, logo: /assets/uploads/member-logo-hdr-uk.svg, link: "https://www.hdruk.ac.uk/" }
+- { tier: Gold, name: AstraZeneca UK, logo: /assets/uploads/azn_200x200.svg, link: "https://www.astrazeneca.co.uk/" }
+- { tier: Gold, name: BioFAIR, logo: /assets/uploads/logo-biofair_3.svg, link: "https://biofair.uk/" }
+- { tier: Gold, name: UCB, logo: /assets/uploads/ucb_logo_200x200.svg, link: "https://www.ucb.com/" }
+- { tier: Silver, name: ELIXIR-UK, logo: /assets/uploads/logo-sqaure_4.svg, link: / }
+- { tier: Silver, name: AIBIO-UK, logo: /assets/uploads/logo-aibiouk.svg, link: "https://aibio.ac.uk/" }
+- { tier: Bronze, name: Astex Pharmaceuticals, logo: /assets/uploads/logo-astex-pharmaceuticals_4.svg, link: "https://astx.com/" }
 blocks:
 - type: tabs
   items:
@@ -194,23 +202,6 @@ blocks:
       - **Eva Caamaño Gutierrez**, Director of the Computational Biology Facility, University of Liverpool
       - **Neil Hall**, Director, Earlham Institute, and Joint Head of Node, ELIXIR-UK
       - **Urmi Trivedi**, Bioinformatics Team Lead, University of Edinburgh
-  - title: Sponsors
-    body: |-
-      ## Platinum sponsors
-
-      [![](/assets/uploads/member-logo-hdr-uk.svg)](https://www.hdruk.ac.uk/ "HDR UK")HDR UK
-
-      ## Gold sponsors
-
-      [![](/assets/uploads/azn_200x200.svg)](https://www.astrazeneca.co.uk/ "AstraZeneca UK")AstraZeneca UK[![](/assets/uploads/logo-biofair_3.svg)](https://biofair.uk/ "BioFAIR")BioFAIR[![](/assets/uploads/ucb_logo_200x200.svg)](https://www.ucb.com/ "UCB")UCB
-
-      ## Silver sponsors
-
-      [![](/assets/uploads/logo-sqaure_4.svg)](/ "ELIXIR-UK")ELIXIR-UK[![](/assets/uploads/logo-aibiouk.svg)](https://aibio.ac.uk/ "AIBIO-UK")AIBIO-UK
-
-      ## Bronze sponsors
-
-      [![](/assets/uploads/logo-astex-pharmaceuticals_4.svg)](https://astx.com/ "Astex Pharmaceuticals")Astex Pharmaceuticals
   - title: Posters
     body: |-
       1. Eva Wan, Tony Burdett and Ed Clark. **BioFAIR pathfinders: Driving adoption of FAIR solutions in UK life sciences**
