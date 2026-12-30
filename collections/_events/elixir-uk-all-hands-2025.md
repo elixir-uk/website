@@ -29,6 +29,8 @@ related:
   - university-of-manchester
   news:
   - community-insights-on-ai-all-hands-2025
+sponsors:
+- { name: Basecamp Research, logo: /assets/uploads/logo-base-camp-research.svg, link: "https://basecamp-research.com/" }
 blocks:
 - type: tabs
   items:
@@ -224,6 +226,4 @@ blocks:
       - Dr Felix Shaw, Earlham Institute
       - Jamie Harrison, University of Exeter
       - Dr Eva Caamaño Gutiérrez, University of Liverpool
-  - title: Sponsors
-    body: '[![](/assets/uploads/logo-base-camp-research.svg)](https://basecamp-research.com/ "Basecamp Research")Basecamp Research'
 ---
