@@ -20,6 +20,7 @@ role:
     icon: /assets/uploads/icon-focus-group-comms.svg
 different:
   title: What makes us different
+  headline: Not just a network you belong to, but a community you can actively shape.
   text: >-
     ELIXIR-UK is not just a network you belong to, but a community you can actively shape. We ensure equitable access
     to meetings, collaborations, projects and leadership roles – so that contributions come from every level, not only
@@ -65,3 +66,77 @@ consortium:
     and knowledge to the consortium. Being a member of ELIXIR-UK grants organisations access to the benefits of the entire
     consortium. This approach ensures that UK teams both benefit from and help shape international collaboration, innovation
     and standards-enhancing life science research across all participating countries.
+
+# The scroll story under the opening: five steps, each with a picture that changes as the reader scrolls
+# (photos of people → the member map → communities and projects → ELIXIR across Europe → what flows back).
+# The figures in steps 2 and 3 are counted from the records.
+heroPhotos:
+- /assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-19-2-1.webp
+- /assets/uploads/2025-elixir-uk-all-hands-15.webp
+- /assets/uploads/photo-2024-all-hands-uk-15.jpg
+- /assets/uploads/photo-2024-all-hands-uk-21.jpg
+story:
+  kicker: How the Node works
+  people:
+    title: It starts with people
+    text: >-
+      Our infrastructure is not simply a platform, whether digital or physical. It is the collective expertise of the
+      people at our member organisations: data stewards, trainers, developers and researchers.
+  members:
+    title: research-performing organisations across the UK
+    text: >-
+      A distributed Node, with no centre: every member is connected to others across the UK. ELIXIR-UK doesn’t own or
+      run services – it supports and connects the people who deliver them.
+  funnel:
+    title: Through communities and projects, into services and knowledge
+    text: >-
+      We funnel expertise through communities and projects, and it comes out as services and knowledge shared across
+      the connections we build. No one works in isolation, and the UK bioscience community speaks with one voice on
+      policy and funding.
+    labels: [Members, Communities and projects, Services and knowledge]
+  europe:
+    title: Part of ELIXIR across Europe
+    text: >-
+      **The ELIXIR Hub**, at the Wellcome Genome Campus, sets strategy and coordinates activities across Europe.
+      **National Nodes**, like ELIXIR-UK, are the spokes, bringing together local expertise, resources and priorities.
+  back:
+    title: What flows back
+    text: >-
+      Being a member of ELIXIR-UK gives organisations access to the benefits of the entire consortium. UK teams both
+      benefit from and help shape international collaboration, innovation and standards.
+    link: { label: Become a member, href: /about/new-members/ }
+  photos:
+  - /assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-35.webp
+  - /assets/uploads/photo-2024-all-hands-uk-13.jpg
+  - /assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-13-2.webp
+  - /assets/uploads/2025-elixir-uk-all-hands-02.webp
+  - /assets/uploads/2025-elixir-uk-all-hands-16.webp
+  - /assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-23.webp
+  - /assets/uploads/photo-2024-all-hands-uk-08.jpg
+visionPhotos:
+- /assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-19-2-1.webp
+- /assets/uploads/photo-2024-all-hands-uk-15.jpg
+- /assets/uploads/2025-elixir-uk-all-hands-15.webp
+- /assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-23.webp
+- /assets/uploads/photo-2024-all-hands-uk-20.jpg
+- /assets/uploads/2025-elixir-uk-all-hands-16.webp
+- /assets/uploads/photo-2024-all-hands-uk-16.jpg
+- /assets/uploads/2025-02-12-hdr-elixir-uk-hackathon-39.webp
+- /assets/uploads/2025_photo-biohackathon-uk-group.webp
+# Governance organigram: who funds, who leads, who informs whom
+governance:
+  title: Who leads the Node
+  funder: { name: BBSRC, text: funds the Node and selects the Heads of Node }
+  steering: One representative from each member organisation. Votes on new members and completes the annual Census.
+  leadership: Node leadership
+  office: Hosted by the Earlham Institute, the lead institute.
+  siab: Independent international perspectives that inform the Node leadership. Meets once a year.
+  management: >-
+    Meets monthly to run the Node’s work: the Heads of Node, the Coordination office, the Club leads, the AI Champion
+    and further senior members.
+  sdg: Runs the annual service call and selects the services ELIXIR-UK endorses.
+  clubs: >-
+    Four UK-based Clubs, open to anyone: Research Data Management, Training, Human Data and Tech, and BioinfoCoreLeaders.
+  clubsLink: Club leads sit on the Management Committee
+  europe: >-
+    Europe-wide groups. UK members lead work in three Platforms, seven Communities and a Focus Group.

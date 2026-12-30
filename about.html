@@ -4,118 +4,119 @@ page_class: pg-about
 title: Who we are
 description: ELIXIR-UK is the United Kingdom’s national Node of ELIXIR.
 permalink: /about/
-# The words are in _data/about.yml (in the editor: Main pages › Who we are). Figures, people and the diagram
-# come from _data/gen/pages.json (about).
+# The words and photos are in _data/about.yml (in the editor: Main pages › Who we are). Figures, people, the member
+# map and the European diagram come from _data/gen/pages.json (about). The scroll story is animated by page-about.js.
 ---
 {%- assign v = site.data.gen.pages.about -%}
 {%- assign s = v.stats -%}
 {%- assign d = v.diagram -%}
+{%- assign o = v.org -%}
 {%- assign _ab = site.data.about -%}
-{% include page-header.html title=_ab.title intro=_ab.intro section=nil href=nil art="/assets/uploads/illustration-isometrics-mechanisms-like-extending-hand-join.svg" count=nil count_label=nil size="lg" %}
-
-<section class="section">
-  <div class="container">
-    <div class="split">
-      <div><h2 class="section-title" data-edit="role.title">{{ _ab.role.title }}<span class="stop">.</span></h2><p class="lead" data-edit="role.text">{{ _ab.role.text }}</p></div>
-      <ul class="three" data-edit-list="role.cards">
-        {%- for c in _ab.role.cards %}
-        <li class="card"><span class="icon-disc"><img src="{{ c.icon }}" alt=""></span><b data-edit="title">{{ c.title }}</b><span data-edit="text">{{ c.text }}</span></li>
-        {%- endfor %}
-      </ul>
+{%- assign _st = _ab.story -%}
+{%- assign _gv = _ab.governance -%}
+<!-- Opening: the title, and photos that drift at different speeds -->
+<section class="ab-hero">
+  <div class="container ab-hero__in">
+    {% include crumbs.html section=nil href=nil current=_ab.title dark=false %}
+    <h1 data-edit="title">{{ _ab.title | replace: " are", "<br>are" }}<span>.</span></h1>
+    <p data-edit="intro">{{ _ab.intro }}</p>
+    <div class="ab-hero__ph" aria-hidden="true">
+      {%- assign _hp = _ab.heroPhotos -%}
+      {%- if _hp[0] %}<figure class="px" style="right:0;top:0;width:44%;aspect-ratio:4/3" data-speed="0.10"><img src="{{ _hp[0] }}" alt=""></figure>{% endif %}
+      {%- if _hp[1] %}<figure class="px" style="right:50%;top:6%;width:24%;aspect-ratio:3/4" data-speed="-0.08"><img src="{{ _hp[1] }}" alt=""></figure>{% endif %}
+      {%- if _hp[2] %}<figure class="px" style="right:8%;top:50%;width:34%;aspect-ratio:1" data-speed="0.18"><img src="{{ _hp[2] }}" alt=""></figure>{% endif %}
+      {%- if _hp[3] %}<figure class="px" style="right:52%;top:58%;width:23%;aspect-ratio:4/3" data-speed="-0.14"><img src="{{ _hp[3] }}" alt=""></figure>{% endif %}
     </div>
   </div>
 </section>
 
-<section class="section section--grey">
-  <div class="container split">
-    <div>
-      <h2 class="section-title" data-edit="different.title">{{ _ab.different.title }}<span class="stop">.</span></h2>
-      <p data-edit="different.text">{{ _ab.different.text }}</p>
+<!-- How the Node works: a picture that stays in place while five steps of text pass beside it -->
+<section class="fn" data-s="0" data-story>
+  <ol class="fn__rail" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li></ol>
+  <div class="container fn__grid">
+    <div class="fn__stage" aria-hidden="true">
+      <div class="fn__layer fn__l0">
+        {%- assign _pos = "left:8%;top:6%;width:30%|left:42%;top:2%;width:22%|left:70%;top:10%;width:26%|left:4%;top:46%;width:24%|left:34%;top:34%;width:32%|left:70%;top:48%;width:24%|left:40%;top:74%;width:22%" | split: "|" -%}
+        {%- for _ph in _st.photos limit: 7 %}<figure class="fn-ph" style="{{ _pos[forloop.index0] }};--i:{{ forloop.index0 }}"><img src="{{ _ph }}" alt="" loading="lazy"></figure>{% endfor %}
+      </div>
+      <div class="fn__layer fn__l1">{% include ukmap.html id="map-about" theme="light" interactive=false filter=false highlight=nil label="ELIXIR-UK member organisations across the UK" cls="fn-uk" %}</div>
+      <div class="fn__layer fn__l2"><svg class="fn-mx"></svg>{% for _l in _st.funnel.labels %}<span class="fn-zl">{{ _l }}</span>{% endfor %}</div>
+      <div class="fn__layer fn__l3">
+        <svg viewBox="0 0 300 300">
+          {%- for n in d.nodes %}<line x1="{{ d.hub.x }}" y1="{{ d.hub.y }}" x2="{{ n.x }}" y2="{{ n.y }}" class="d-coord" />{% endfor %}
+          {%- for l in d.mesh %}<line x1="{{ l.x1 }}" y1="{{ l.y1 }}" x2="{{ l.x2 }}" y2="{{ l.y2 }}" class="d-mesh" />{% endfor %}
+          {%- for m in d.uk_members %}<line x1="{{ d.uk.x }}" y1="{{ d.uk.y }}" x2="{{ m.x }}" y2="{{ m.y }}" class="d-uk-link" />{% endfor %}
+          {%- for m in d.uk_members %}<circle cx="{{ m.x }}" cy="{{ m.y }}" r="3.2" class="d-uk-member" />{% endfor %}
+          {%- for n in d.nodes %}<circle cx="{{ n.x }}" cy="{{ n.y }}" r="{{ n.r }}" class="d-node{% if n.uk %} uk{% endif %}" />{% endfor %}
+          <circle cx="{{ d.hub.x }}" cy="{{ d.hub.y }}" r="15" class="d-hub" />
+          <text x="{{ d.hub.x }}" y="{{ d.hub.y | plus: 30 }}" class="d-label">ELIXIR Hub</text>
+          <text x="{{ d.uk.x }}" y="{{ d.uk.label_y }}" class="d-label d-label--uk">ELIXIR-UK</text>
+        </svg>
+      </div>
+      <div class="fn-dots"></div>
     </div>
-    <ol class="diff" data-edit-list="different.points">
-      {%- for c in _ab.different.points %}
-      <li><span class="diff__n">{{ forloop.index }}</span><span><b data-edit="title">{{ c.title }}</b><span data-edit="text">{{ c.text }}</span></span></li>
-      {%- endfor %}
-    </ol>
-  </div>
-</section>
-
-<section class="banner vision">
-  <div class="container">
-    <p class="vision__label" data-edit="vision.title">{{ _ab.vision.title }}</p>
-    <p class="vision__text" data-edit="vision.text">{{ _ab.vision.text }}<span class="stop">.</span></p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container split">
-    <h2 class="section-title" data-edit="infrastructure.title">{{ _ab.infrastructure.title }}<span class="stop">.</span></h2>
-    <div class="prose" data-edit-md="infrastructure.body">{{ _ab.infrastructure.body | markdownify }}</div>
-  </div>
-</section>
-
-<section class="section section--grey">
-  <div class="container hub">
-    <figure class="hub__fig" aria-label="ELIXIR as a distributed network: national Nodes linked to each other, the Hub coordinating, and ELIXIR-UK linking its member organisations">
-      <svg viewBox="0 0 300 300" role="img" aria-hidden="true">
-        {%- for n in d.nodes %}<line x1="{{ d.hub.x }}" y1="{{ d.hub.y }}" x2="{{ n.x }}" y2="{{ n.y }}" class="d-coord" />{% endfor %}
-        {%- for l in d.mesh %}<line x1="{{ l.x1 }}" y1="{{ l.y1 }}" x2="{{ l.x2 }}" y2="{{ l.y2 }}" class="d-mesh" />{% endfor %}
-        {%- for m in d.uk_members %}<line x1="{{ d.uk.x }}" y1="{{ d.uk.y }}" x2="{{ m.x }}" y2="{{ m.y }}" class="d-uk-link" />{% endfor %}
-        {%- for m in d.uk_members %}<circle cx="{{ m.x }}" cy="{{ m.y }}" r="3.2" class="d-uk-member" />{% endfor %}
-        {%- for n in d.nodes %}<circle cx="{{ n.x }}" cy="{{ n.y }}" r="{{ n.r }}" class="d-node{% if n.uk %} uk{% endif %}" />{% endfor %}
-        <circle cx="{{ d.hub.x }}" cy="{{ d.hub.y }}" r="15" class="d-hub" />
-        <text x="{{ d.hub.x }}" y="{{ d.hub.y | plus: 30 }}" class="d-label">ELIXIR Hub</text>
-        <text x="{{ d.uk.x }}" y="{{ d.uk.label_y }}" class="d-label d-label--uk">ELIXIR-UK</text>
-      </svg>
-      <ul class="d-key">
-        <li><span class="k-node"></span>National Nodes, working directly with each other</li>
-        <li><span class="k-hub"></span>The Hub, coordinating across Europe</li>
-        <li><span class="k-uk"></span>ELIXIR-UK and its member organisations</li>
-      </ul>
-    </figure>
-    <div>
-      <h2 class="section-title" data-edit="consortium.title">{{ _ab.consortium.title }}<span class="stop">.</span></h2>
-      <p data-edit="consortium.text">{{ _ab.consortium.text }}</p>
-      <ul class="hub__list" data-edit-list="consortium.points">{% for c in _ab.consortium.points %}<li data-edit-inline=".">{{ c | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endfor %}</ul>
-      <p data-edit="consortium.closing">{{ _ab.consortium.closing }}</p>
+    <div class="fn__steps">
+      <div class="fn__step" data-s="0"><div class="fn__card"><span class="ab-kicker" data-edit="story.kicker">{{ _st.kicker }}</span><h2 data-edit="story.people.title">{{ _st.people.title }}<span class="stop">.</span></h2><p data-edit="story.people.text">{{ _st.people.text }}</p></div></div>
+      <div class="fn__step" data-s="1"><div class="fn__card"><span class="fn__big" data-n="{{ s.members }}">{{ s.members }}</span><h2 data-edit="story.members.title">{{ _st.members.title }}<span class="stop">.</span></h2><p data-edit="story.members.text">{{ _st.members.text }}</p></div></div>
+      <div class="fn__step" data-s="2"><div class="fn__card"><h2 data-edit="story.funnel.title">{{ _st.funnel.title }}<span class="stop">.</span></h2><p data-edit="story.funnel.text">{{ _st.funnel.text }}</p>
+        <ul class="fn__nums"><li><a href="/activities/"><b data-n="{{ s.communities }}">{{ s.communities }}</b><span>communities and groups</span></a></li><li><a href="/projects/"><b data-n="{{ s.projects }}">{{ s.projects }}</b><span>projects</span></a></li><li><a href="/services/"><b data-n="{{ s.services }}">{{ s.services }}</b><span>endorsed services</span></a></li></ul></div></div>
+      <div class="fn__step" data-s="3"><div class="fn__card"><h2 data-edit="story.europe.title">{{ _st.europe.title }}<span class="stop">.</span></h2><div data-edit-md="story.europe.text">{{ _st.europe.text | markdownify }}</div></div></div>
+      <div class="fn__step" data-s="4"><div class="fn__card"><h2 data-edit="story.back.title">{{ _st.back.title }}<span class="stop">.</span></h2><p data-edit="story.back.text">{{ _st.back.text }}</p><p><a class="more-link" href="{{ _st.back.link.href }}">{{ _st.back.link.label }}</a></p></div></div>
     </div>
   </div>
 </section>
 
-<section class="section">
-  <div class="container">
-    <ul class="figs rings rings--light">
-      <li><a class="ringfig" href="/members/"><span class="ring"><b class="ring__n">{{ s.members }}</b></span><span class="ringfig__l">UK research-performing organisations</span></a></li>
-      <li><a class="ringfig" href="/services/"><span class="ring"><b class="ring__n">{{ s.services }}</b></span><span class="ringfig__l">Endorsed open-access services for the life sciences community</span></a></li>
-      <li><a class="ringfig" href="/projects/"><span class="ring"><b class="ring__n">{{ s.projects }}</b></span><span class="ringfig__l">Projects we are participating in or have completed</span></a></li>
-      <li><a class="ringfig" href="/activities/"><span class="ring"><b class="ring__n">{{ s.communities }}</b></span><span class="ringfig__l">Communities and groups we run or take part in</span></a></li>
-    </ul>
-  </div>
+<!-- Our role, and what makes us different -->
+<div class="container fn-after">
+  <section class="ab-intro2">
+    <div><span class="ab-kicker" data-edit="role.title">{{ _ab.role.title }}</span><h2 data-edit="role.text">{{ _ab.role.text }}</h2></div>
+    <ul class="ab-three" data-edit-list="role.cards">{% for c in _ab.role.cards %}<li><img src="{{ c.icon }}" alt=""><b data-edit="title">{{ c.title }}</b><span data-edit="text">{{ c.text }}</span></li>{% endfor %}</ul>
+  </section>
+  <section class="ab-intro2">
+    <div><span class="ab-kicker" data-edit="different.title">{{ _ab.different.title }}</span><h2 data-edit="different.headline">{{ _ab.different.headline }}</h2></div>
+    <ul class="ab-three" data-edit-list="different.points">{% for c in _ab.different.points %}<li><b data-edit="title">{{ c.title }}</b><span data-edit="text">{{ c.text }}</span></li>{% endfor %}</ul>
+  </section>
+</div>
+
+<!-- Vision, over a strip of photos that slides sideways as the page scrolls -->
+<section class="ab-vision">
+  <div class="container"><span class="ab-kicker" data-edit="vision.title">{{ _ab.vision.title }}</span><blockquote data-edit="vision.text">{{ _ab.vision.text }}<span>.</span></blockquote></div>
+  <div class="ab-strip" data-strip aria-hidden="true">{% for _ph in _ab.visionPhotos %}<figure><img src="{{ _ph }}" alt="" loading="lazy"></figure>{% endfor %}</div>
 </section>
 
-{%- if v.gov.size > 0 %}
-<section class="section section--grey">
+<!-- Governance organigram -->
+<section class="ab-gov">
   <div class="container">
-    <div class="section-head">
-      <h2 class="section-title">Who leads the Node<span class="stop">.</span></h2>
+    <div class="ab-gov__head">
+      <div><span class="ab-kicker">Governance</span><h2 data-edit="governance.title">{{ _gv.title }}<span class="stop">.</span></h2></div>
       <a class="more-link" href="/people/">See all our people</a>
     </div>
-    <div class="gov">
-      {%- for g in v.gov %}
-      <section class="gov__group">
-        <h3>{{ g.name }}</h3>
-        <ul>{% for p in g.people %}<li>{% include person-line.html p=p size=48 ring="var(--white)" badge=nil %}</li>{% endfor %}</ul>
-      </section>
-      {%- endfor %}
-      <a class="gov__group gov__sc" href="/members/">
-        <h3>Steering Committee</h3>
-        <p>One representative from each member organisation. Find each organisation’s representative on its member page.</p>
-        <span class="more-link">Our members</span>
-      </a>
+    <div class="og">
+      <div class="og__fund"><span>{{ _gv.funder.name }}</span>{{ _gv.funder.text }}</div>
+      <div class="og__mid">
+        <div class="oc__b oc__sc"><h3>Steering Committee</h3><p data-edit="governance.steering">{{ _gv.steering }}</p>{% include org-faces.html people=o.steering %}</div>
+        <div class="og__arrow"><span>informs</span></div>
+        <div class="oc__b oc__lead">
+          <h3>{{ _gv.leadership }}</h3>
+          <div class="oc__heads">{% for p in o.heads %}<a href="{{ p.href }}">{% include avatar.html img=p.photo initials=p.initials alt="" size=84 logo=false ring="var(--navy)" full=true eager=false %}<span><b>{{ p.name }}</b><small>{{ p.institution }}</small></span></a>{% endfor %}</div>
+          <div class="oc__co"><h4>Coordination office</h4><p data-edit="governance.office">{{ _gv.office }}</p>{% include org-faces.html people=o.office %}</div>
+        </div>
+        <div class="og__arrow og__arrow--rev"><span>informs</span></div>
+        <div class="oc__b oc__siab"><h3>Scientific and Industry Advisory Board</h3><p data-edit="governance.siab">{{ _gv.siab }}</p>{% include org-faces.html people=o.siab %}</div>
+      </div>
+      <div class="og__down"></div>
+      <div class="og__two">
+        <div class="oc__b"><h3>Management Committee</h3><p data-edit="governance.management">{{ _gv.management }}</p>{% include org-faces.html people=o.management %}</div>
+        <div class="oc__b"><h3>Scientific Development Group</h3><p data-edit="governance.sdg">{{ _gv.sdg }}</p>{% include org-faces.html people=o.sdg %}<a class="more-link" href="/services/">Our endorsed services</a></div>
+      </div>
+      <div class="og__up"><span data-edit="governance.clubsLink">{{ _gv.clubsLink }}</span></div>
+      <div class="og__two og__two--base">
+        <a class="oc__b og__grp" href="/activities/"><h3>ELIXIR-UK Clubs</h3><p data-edit="governance.clubs">{{ _gv.clubs }}</p><span class="more-link">Our Clubs</span></a>
+        <a class="oc__b og__grp" href="/activities/"><h3>ELIXIR Communities, Focus Groups and Platforms</h3><p data-edit="governance.europe">{{ _gv.europe }}</p><span class="more-link">Communities of practice</span></a>
+      </div>
     </div>
   </div>
 </section>
-{%- endif %}
 
 <section class="section" id="funding" aria-labelledby="h-funding">
   <div class="container funding-teaser">
@@ -124,3 +125,4 @@ permalink: /about/
     <a class="more-link" href="/about/funding/">Read how we are funded</a>
   </div>
 </section>
+<script type="module" src="/assets/js/page-about.js"></script>

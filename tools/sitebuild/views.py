@@ -402,8 +402,14 @@ class Views:
                 mesh.add((min(i, j), max(i, j)))
         r2 = lambda v: round(v, 2)
         members = [{'x': r2(uk['x'] + (26 + (i % 2) * 6) * math.cos(i / 10 * math.pi * 2)), 'y': r2(uk['y'] + (26 + (i % 2) * 6) * math.sin(i / 10 * math.pi * 2))} for i in range(10)]
+        steering = sorted([p for p in self.current if 'Steering Committee' in p['governance']], key=lambda p: (plain(p['institution'] or '').lower(), surname_key(p['name'])))
+        groups = {g['name']: g['people'] for g in gov}
         return {
             'stats': stats, 'gov': gov,
+            # Organigram: each body's people, the Steering Committee being one representative per member organisation
+            'org': {'steering': [self.person(p) for p in steering], 'heads': groups.get('Heads of Node', []),
+                    'office': groups.get('Coordination office', []), 'management': groups.get('Management Committee', []),
+                    'sdg': groups.get('Scientific Development Group', []), 'siab': groups.get('Scientific and Industry Advisory Board', [])},
             'diagram': {
                 'hub': {'x': 150, 'y': 150},
                 'nodes': [{'x': r2(n['x']), 'y': r2(n['y']), 'r': 11 if n['uk'] else 7, 'uk': n['uk']} for n in nodes],
