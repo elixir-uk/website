@@ -17,7 +17,7 @@ taking_part:
   cost: 0
 currency: GBP
 status: scheduled
-speakers: [18, 76, 30, 17, 33, 64, 82, 83, 107, 112]
+speakers: [18, 76, 30, 17, 33, 64, 82, 83, 107, 112, 275]
 show_speakers: false
 timezone: Europe/London
 image: /assets/uploads/banner-liverpool-front.webp
