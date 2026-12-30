@@ -26,8 +26,6 @@ related:
   - university-of-liverpool
 blocks:
 - type: text
-  body: AboutProgrammeOrganising CommitteeFAQs
-- type: text
   body: |-
     ## About the ELIXIR-UK All Hands meeting
 
