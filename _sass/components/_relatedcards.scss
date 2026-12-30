@@ -17,7 +17,7 @@
   /* The date in a circle, like the date disc on upcoming events' photo cards; its ring turns orange on hover */
   .rc__date { flex: none; align-self: flex-start; display: flex; flex-direction: column; align-items: center; justify-content: center; width: 72px; height: 72px; white-space: nowrap; border-radius: 50%; background: var(--white); box-shadow: 0 0 0 1px var(--orange-pale), 0 6px 16px rgb(2 52 82 / 0.1); line-height: 1.1; color: var(--navy); transition: box-shadow 0.4s var(--ease); }
   .rc__date span { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
-  .rc__date span:first-child { color: var(--orange-text); font-weight: 700; }
+  .rc__date b + span { color: var(--orange-text); font-weight: 700; }
   .rc__date b { font-size: 1.5rem; font-weight: 900; }
   .rc__date b.is-range { font-size: 0.95rem; padding: 3px 0; }
   a.rc__card:is(:hover, :focus-visible) .rc__date { box-shadow: 0 0 0 2px var(--orange), 0 6px 16px rgb(2 52 82 / 0.1); }
