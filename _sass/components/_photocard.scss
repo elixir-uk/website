@@ -45,3 +45,23 @@
   .pcard--ext .pcard__disc { box-shadow: 0 0 0 1px #cbd6de; border: 1px dashed #cbd6de; }
 
   @media (prefers-reduced-motion: reduce) { .pcard, .pcard::after, .pcard__body, .pcard__disc, .pcard__title { transition: none; } }
+
+// Stories: the plain story item of News & stories – no box or overlay, full-colour photo, date and type above a light title
+.pcard--story { padding: 0; border-radius: 0; }
+  .pcard--story::after { display: none; }
+  a.pcard--story:is(:hover, :focus-visible) { background: none; }
+  .pcard--story .pcard__media { aspect-ratio: 16 / 10; border-radius: 24px 8px; overflow: hidden; background: var(--grey-light); }
+  .pcard--story .ph-slide { display: none; }
+  .pcard--story .ph-img { filter: none; transform: none; transition: transform 0.6s var(--ease); }
+  a.pcard--story:is(:hover, :focus-visible) .ph-img { transform: scale(1.04); }
+  .pcard--story .pcard__body { padding: 16px 0 0; }
+  a.pcard--story:hover .pcard__body, a.pcard--story:focus-visible .pcard__body { transform: none; }
+  .pcard--story .pcard__title { font-size: 1.35rem; font-weight: 300; line-height: 1.25; }
+  .pcard--story .pcard__sum { display: none; }
+  // The facts become one line above the title: date and type (reading time left out)
+  .pcard--story .pcard__facts { order: -1; display: flex; gap: 0 18px; margin: 0 0 6px; padding: 0; border: 0; }
+  .pcard--story .pcard__facts div { padding: 0; border: 0 !important; }
+  .pcard--story .pcard__facts div:nth-child(3) { display: none; }
+  .pcard--story .pcard__facts dt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .pcard--story .pcard__facts dd { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+  .pcard--story .pcard__facts div:nth-child(2) dd { color: var(--orange-text); }

@@ -1,7 +1,7 @@
 // NewsList
 const grid = document.querySelector(".ngrid");
 const more = document.querySelector("[data-more]");
-const chips = document.querySelectorAll("[data-cat]");
+const chips = document.querySelectorAll(".nw-tabs [data-cat]");   // the type tabs (the stories carry data-cat too)
 if (grid && more) {
   const page = Number(grid.dataset.page);
   const all = [...grid.querySelectorAll("li")];

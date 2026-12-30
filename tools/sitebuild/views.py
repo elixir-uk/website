@@ -736,7 +736,7 @@ class Views:
 
     def news_list(self, items, updates=None):
         items = sorted(items, key=lambda n: n['date'], reverse=True)
-        first, rest = (items[0], items[1:]) if items else (None, [])
+        first, rest = items[:3], items[3:]                  # the three newest lead the page; no story is flagged by hand
         cats = {}
         for n in rest:
             cats[n['category']] = cats.get(n['category'], 0) + 1
@@ -746,9 +746,9 @@ class Views:
                          'external': False, 'format': None, 'format_slug': None, 'disc': None,
                          'facts': story_facts(n)}
         return {
-            'feature': first and row(first),
+            'top': [row(n) for n in first],
             'cats': [{'name': c, 'slug': slugify(c), 'n': n} for c, n in sorted(cats.items(), key=lambda x: -x[1])] if len({n['category'] for n in items}) > 1 else [],
-            'items': [row(n) for n in rest], 'count': len(rest), 'page': 18,
+            'items': [row(n) for n in rest], 'count': len(rest), 'page': 12,
             # Quick updates from the community: short items, most linking to someone else's page
             'updates': self.update_cards(updates or []),
             'update_filters': self.updates_filters(self.update_cards(updates or []), updates or []),
@@ -788,8 +788,7 @@ class Views:
         q = urllib.parse.quote
         acts = set(links.get('activities', []))
         more = [x for x in self.news_sorted if x['slug'] != n['slug'] and acts & set(x['related'].get('activities') or [])][:3]
-        if not more:
-            more = [x for x in self.news_sorted if x['slug'] != n['slug']][:3]
+        more += [x for x in self.news_sorted if x['slug'] != n['slug'] and x not in more][:3 - len(more)]   # topped up with the newest
         return {
             'blocks': n['blocks'], 'category': t(n['category']), 'date': date_parts(n['date']), 'minutes': max(1, round(words / 220)), 'stop': needs_stop(n['title']), 'standfirst': t(n['standfirst'] or n['excerpt']),
             'image': self.img.get(n['image'], 'photo'),

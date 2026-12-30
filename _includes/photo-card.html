@@ -1,11 +1,12 @@
 {%- comment -%}
-  Photo card for stories and events: photo under the sliding blue overlay, then title, summary and a row of facts.
-  Events add a round date disc over the photo and say on the photo whether they are online, hybrid or in person.
+  Photo card for stories and events. Events: photo under the sliding blue overlay, a round date disc, online / hybrid /
+  in person on the photo, then title, summary and a row of facts. Stories (no disc) use the plain story item: full-colour
+  photo, date and type above a light title, no box (pcard--story, as on News & stories).
   c: a card from views.py (news_list rows, event_card, ext_card). Every key is always present.
 {%- endcomment -%}
 {%- assign _pc = include.c -%}
 {%- if _pc.href %}{% assign _pc_tag = "a" %}{% else %}{% assign _pc_tag = "div" %}{% endif -%}
-<{{ _pc_tag }} class="pcard{% if _pc.external %} pcard--ext{% endif %}"{% if _pc.href %} href="{{ _pc.href }}"{% if _pc.external %} rel="noopener"{% endif %}{% endif %}>
+<{{ _pc_tag }} class="pcard{% if _pc.external %} pcard--ext{% endif %}{% unless _pc.disc %} pcard--story{% endunless %}"{% if _pc.href %} href="{{ _pc.href }}"{% if _pc.external %} rel="noopener"{% endif %}{% endif %}>
   <span class="pcard__top">
     <span class="pcard__media tile">{% if _pc.image %}{% include img.html img=_pc.image size="small" alt="" cls="ph-img" loading="lazy" %}{% else %}<span class="pcard__ph" aria-hidden="true"></span>{% endif %}<span class="ph-slide"></span></span>
     {%- if _pc.format %}
