@@ -17,6 +17,7 @@
   ],
   "joinLink": "",
   "leads": [],
+  "location": null,
   "logo": "",
   "name": "FAIR annotation workflows for PDBe-KB via community-driven nextflow development and training",
   "programme": "ELIXIR Scientific Programme 2024-2028",

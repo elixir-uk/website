@@ -17,6 +17,7 @@
   ],
   "joinLink": "",
   "leads": [],
+  "location": null,
   "logo": "",
   "name": "Deploying reproducible containers and workflows across cloud environments",
   "programme": "ELIXIR Scientific Programme 2019-2023",
