@@ -1,0 +1,26 @@
+---
+layout: base
+page_class: pg-opportunities
+title: Past opportunities
+description: Calls, bursaries and awards that are no longer open, from ELIXIR-UK, ELIXIR Europe and our collaborators.
+# Calls whose deadline has passed, most recent first, with a search box and a filter by type – as on the
+# WordPress page at the same address. Everything comes from Baserow's Opportunities table.
+---
+{%- assign v = site.data.gen.pages.opportunities -%}
+{% include page-header.html title="Past opportunities" intro="Calls, bursaries and awards from ELIXIR-UK, ELIXIR Europe and our collaborators that are no longer open. We keep them here to show the kinds of calls we share and to help you anticipate recurring or similar ones." section=nil href=nil art=nil count=nil count_label=nil size="md" %}
+
+<section class="section">
+  <div class="container">
+    <p class="opps-note">Looking for something you can apply to now? <a href="/opportunities/">See open opportunities</a></p>
+    <form class="pfilter" role="search" data-past-filter>
+      <label class="pfilter__field pfilter__field--search"><span>Search</span><input type="search" name="q" placeholder="Title, funder or topic" autocomplete="off"></label>
+      <label class="pfilter__field"><span>Type</span><select name="type"><option value="">All types</option>{% for _ty in v.past_types %}<option>{{ _ty }}</option>{% endfor %}</select></label>
+    </form>
+    <p class="opps-count" aria-live="polite"><span data-past-count>{{ v.past.size }}</span> opportunities</p>
+    <ul class="opps" data-past-list>
+      {%- for o in v.past %}{% include opportunity-card.html o=o %}{% endfor %}
+    </ul>
+    <p class="opps-none" data-past-none hidden>Nothing matches. Try another word or type.</p>
+  </div>
+</section>
+<script type="module" src="/assets/js/page-opportunities-past.js"></script>

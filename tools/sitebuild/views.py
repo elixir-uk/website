@@ -1028,27 +1028,49 @@ class Views:
         open_ = sorted([o for o in opps if o['open']], key=lambda o: o['deadline'])
         past = sorted([o for o in opps if not o['open']], key=lambda o: o['deadline'].date() if o['deadline'] else TODAY.replace(year=1900), reverse=True)
         return {'count': len(open_), 'open': [self.opportunity_card(o) for o in open_],
-                'past': [self.opportunity_card(o) for o in past], 'description': None, 'jsonld': None}
+                'past': [self.opportunity_card(o) for o in past],
+                'past_types': sorted({t(o['type']) for o in past if o['type']}), 'description': None, 'jsonld': None}
 
-    def opportunity(self, o):
-        # Laid out like the old WordPress page: a side panel led by a large deadline, then the text
-        d = o['deadline']
-        deadline = {'day': str(d.day), 'month': f'{d:%B %Y}', 'time': f'at {d:%H:%M} {d:%Z}'} if d else None
-        tags = [t(v) for v in (o['type'], o['frequency'], o['amount'], o['duration']) if v]
+    def opportunity(self, o, opps):
+        # Built around the reader's questions: is it open, how long is left, is it for me, how much, how to apply.
+        # Facts in a row under the title; the text below with "On this page" and Apply beside it.
+        d = o['deadline'].astimezone(UK) if o['deadline'] else None   # UK time, so the zone reads BST or GMT
+        if o['open']:
+            left = (d.date() - TODAY).days
+            status = 'Closes today' if left <= 0 else 'Closes tomorrow' if left == 1 else f'Closes in {left} days'
+        else:
+            status = None
+        facts = [{'k': k, 'v': t(v), 'sub': sub} for k, v, sub in [
+            ('Deadline', date_parts(d.date())['long'] if d else None, f'{d:%H:%M} {d:%Z}' if d else None),
+            ('Funding', o['amount'], o['duration']), ('Type', o['type'], None), ('Offered by', o['funder'], None)] if v]
+        # Contents: the closed sections (Scope, Eligibility…) and the headings, in the order they appear.
+        # Sections get an id here; headings get theirs from tools/finish.py, or keep the one they have.
+        body, toc = o['body'] or '', []
+        def mark(m):
+            if m.group(2) is not None:      # a closed section: <details class="acc"><summary>Scope</summary>
+                text = plain(m.group(2))
+                toc.append({'id': slugify(text), 'text': t(text)})
+                return f'<details class="acc" id="{slugify(text)}"{m.group(1)}><summary>{m.group(2)}</summary>'
+            text = plain(m.group(4))          # a heading: <h2 id="…">How to apply</h2>
+            if text:
+                found = re.search(r'\sid="([^"]+)"', m.group(3))
+                toc.append({'id': found.group(1) if found else slugify(text), 'text': t(text)})
+            return m.group(0)
+        body = re.sub(r'<details class="acc"([^>]*)><summary>(.*?)</summary>|<h2([^>]*)>(.*?)</h2>', mark, body, flags=re.S)
+        others = sorted([x for x in opps if x['open'] and x['slug'] != o['slug']], key=lambda x: x['deadline'])[:3]
         # The excerpt shows under the title only when the text doesn't already open with it
         lead = t(o['excerpt']) or None
-        if lead and plain(o['body']).startswith(plain(o['excerpt'])[:80]):
+        if lead and plain(body).startswith(plain(o['excerpt'])[:80]):
             lead = None
         return {
             'title': t(o['title']), 'stop': needs_stop(o['title']),
-            'type': t(o['type']) or None,
-            'lead_text': lead,
+            'open': o['open'], 'status': status,
+            'closed_text': None if o['open'] else ('This call closed on ' + date_parts(d.date())['long'] + '.' if d else 'This call has closed.'),
+            'lead_text': lead, 'facts': facts,
             'apply': o['apply'] if o['open'] and o['apply'] else None,
-            'art': self.opp_image(o),
-            'deadline': deadline,
-            'closed_text': None if o['open'] else 'This call has closed.',
-            'tags': tags, 'funder': t(o['funder']) or None,
-            'body': o['body'] or None,
+            'body': body or None, 'toc': toc if len(toc) >= 3 else [],
+            'others': [{'href': f"/opportunity/{x['slug']}/", 'title': t(x['title']), 'type': t(x['type']) or None,
+                        'deadline': date_parts(x['deadline'].date())['long']} for x in others],
             'description': plain(o['excerpt']) or None,
             'jsonld': None,
         }
