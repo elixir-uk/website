@@ -32,9 +32,9 @@
   .opp-tags { list-style: none; display: flex; flex-wrap: wrap; gap: var(--s2); margin: var(--s4) 0 0; padding: 0; }
     .opp-tags li { padding: 3px 10px; border-radius: var(--radius); background: var(--orange-pale); color: var(--navy); font-size: var(--fs-xs); }
   .opp-main { padding: var(--s6) clamp(24px, 4vw, 64px) var(--s9); max-width: 60rem; }
-    .opp-main__title { font-size: clamp(2rem, 1.5rem + 1.8vw, 3rem); margin: var(--s4) 0 0; }
+    .opp-main__title { font-size: clamp(2rem, 1.5rem + 1.8vw, 3rem); margin: var(--s4) 0 0; max-width: none; }
     .opp-main__lead { margin: var(--s4) 0 0; font-size: var(--fs-lead); line-height: 1.55; }
-    .opp-main .prose { margin-top: var(--s5); }
+    .opp-main .prose { margin-top: var(--s5); max-width: none; }
   @media (max-width: 900px) {
     .opp-page { grid-template-columns: minmax(0, 1fr); }
     .opp-side__inner { position: static; padding: var(--s5); }
