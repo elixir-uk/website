@@ -91,4 +91,33 @@
     <p class="filters__empty" hidden>Nothing matches this filter. <button type="button" class="linkish" data-filter="">Show all</button></p>
   </div>
 </section>
+{%- if include.kind == "members" and _dl.timeline %}
+{%- assign _dl_tl = _dl.timeline %}
+<section class="tl" aria-labelledby="tl-h" data-timeline>
+  <div class="container">
+    <h2 class="section-title" id="tl-h">Growing since {{ _dl_tl.first }}<span class="stop">.</span></h2>
+    <p class="tl__sub">Every member organisation by the year it joined: {{ _dl_tl.total }} today, from {{ _dl_tl.first_total }} in {{ _dl_tl.first }}.</p>
+    <div class="tl__chart">
+      <svg class="tl__line" aria-hidden="true" focusable="false"><path /></svg>
+      <ol class="tl__cols" style="grid-template-columns:{% for _dl_y in _dl_tl.years %}minmax(0,{% if _dl_y.wide %}3{% else %}1{% endif %}fr) {% endfor %}">
+        {%- for _dl_y in _dl_tl.years %}
+        <li class="tl__col{% if forloop.last %} is-now{% endif %}" style="--h:{{ _dl_y.height }}; --k:{{ forloop.index0 }}" data-total="{{ _dl_y.total }}">
+          <span class="tl__n">{{ _dl_y.total }}<span class="visually-hidden"> members</span></span>
+          <span class="tl__y">{{ _dl_y.year }}</span>
+          <span class="tl__add">{% if _dl_y.added > 0 %}+{{ _dl_y.added }} joined{% else %}–{% endif %}</span>
+          {%- if _dl_y.added > 0 %}
+          <ul class="tl__logos">
+            {%- for _dl_m in _dl_y.joined %}
+            <li><a href="{{ _dl_m.href }}" title="{{ _dl_m.name }}" style="--j:{{ forloop.index0 }}">{% if _dl_m.logo %}{% include img.html img=_dl_m.logo size="small" alt=_dl_m.name cls=nil loading="lazy" %}{% else %}<b aria-hidden="true">{{ _dl_m.letter }}</b><span class="visually-hidden">{{ _dl_m.name }}</span>{% endif %}</a></li>
+            {%- endfor %}
+          </ul>
+          {%- endif %}
+        </li>
+        {%- endfor %}
+      </ol>
+    </div>
+  </div>
+</section>
+<script type="module" src="/assets/js/members-timeline.js"></script>
+{%- endif %}
 <script type="module" src="/assets/js/directorylist.js"></script>

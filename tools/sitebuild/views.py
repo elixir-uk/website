@@ -582,14 +582,37 @@ class Views:
                        'description': plain(r['excerpt'] or r['summary']) or None},
         }
 
+    def members_timeline(self, recs):
+        """Members page: every member by the year it joined, from "Year membership started". One column per year up to now,
+        the running total for the step line, and the logos of that year's new members."""
+        dated = [r for r in recs if r['start']]
+        for r in recs:
+            if not r['start']:
+                REPORT.warn(f"members/{r['slug']}", 'no "Year membership started" in Baserow, so it is missing from the membership timeline')
+        if not dated:
+            return None
+        first, last = min(r['start'].year for r in dated), max(TODAY.year, max(r['start'].year for r in dated))
+        total, years = 0, []
+        for y in range(first, last + 1):
+            joined = sorted((r for r in dated if r['start'].year == y), key=lambda r: plain(r['name']).lower())
+            total += len(joined)
+            years.append({'year': y, 'added': len(joined), 'total': total,
+                          'joined': [{'href': self.href('members', r['slug']), 'name': plain(r['name']), 'logo': self.img.get(r['logo'], 'logo'),
+                                      'letter': plain(r['name'])[:1]} for r in joined]})
+        for c in years:
+            c['height'] = round(c['total'] / total * 0.82, 3)     # share of the chart's height; the top stays clear for the number
+            c['wide'] = c['added'] > 6                            # a year with many members (the founding year) gets a wider column
+        return {'first': first, 'first_total': years[0]['total'], 'total': total, 'years': years}
+
     def directory_list(self, kind):
         recs = sorted(self.d[kind], key=lambda r: plain(r['name']).lower())
         href = lambda r: self.href(kind, r['slug'])
         sum_ = lambda r, n: t(r['excerpt'] or first_sentence(r['summary'], n)) or None
-        out = {'count': len(recs), 'members': [], 'collaborations': [], 'areas': [], 'project_groups': []}
+        out = {'count': len(recs), 'members': [], 'timeline': None, 'collaborations': [], 'areas': [], 'project_groups': []}
         if kind == 'members':
             out['members'] = [{'slug': r['slug'], 'href': href(r), 'name': t(r['name']), 'logo': self.img.get(r['logo'], 'logo'), 'letter': plain(r['name'])[:1],
                                'meta': ' · '.join(x for x in [(loc_of(r) or {}).get('city'), f"since {year(r['start'])}" if r['start'] else ''] if x)} for r in recs]
+            out['timeline'] = self.members_timeline(recs)
         if kind == 'collaborations':
             out['collaborations'] = [{'href': href(r), 'name': t(r['name']), 'logo': self.img.get(r['logo'], 'logo'), 'letter': plain(r['name'])[:1],
                                       'sum': t(first_sentence(r['summary'], 110)) if r['summary'] else None} for r in recs]
