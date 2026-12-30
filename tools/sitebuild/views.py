@@ -791,7 +791,7 @@ class Views:
         if not more:
             more = [x for x in self.news_sorted if x['slug'] != n['slug']][:3]
         return {
-            'blocks': n['blocks'], 'date': date_parts(n['date']), 'minutes': max(1, round(words / 220)), 'stop': needs_stop(n['title']), 'standfirst': t(n['standfirst'] or n['excerpt']),
+            'blocks': n['blocks'], 'category': t(n['category']), 'date': date_parts(n['date']), 'minutes': max(1, round(words / 220)), 'stop': needs_stop(n['title']), 'standfirst': t(n['standfirst'] or n['excerpt']),
             'image': self.img.get(n['image'], 'photo'),
             'share': {'linkedin': f'https://www.linkedin.com/sharing/share-offsite/?url={q(page_url, safe="")}',
                       'bluesky': f'https://bsky.app/intent/compose?text={q(plain(n["title"]) + " " + page_url, safe="")}',

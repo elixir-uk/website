@@ -1,4 +1,4 @@
-// Pages with a side column – stories, events, communities, directory records and opportunities.
+// Pages with a side column – events, communities, directory records and opportunities (stories have their own two columns).
 // On wide screens the content and the side column sit together as one centred pair, and every section of the page
 // (banner, lead photo, related band, later sections) shares the pair's edges. In the banner, the last column (the
 // event date card, the community icon, a record's logo) sits above the side column. Narrower screens keep each
@@ -14,16 +14,16 @@ body {
 .pg-opportunity { --pair-side: 260px; }
 
 @media (min-width: 1101px) {
-  :is(.pg-story, .pg-event, .pg-activity, .pg-record, .pg-opportunity) .site-main .container:not(.container--full) { max-width: var(--pair); }
-  :is(.pg-story, .pg-event, .pg-activity, .pg-record, .pg-opportunity) .site-main .container .container { max-width: none; }
+  :is(.pg-event, .pg-activity, .pg-record, .pg-opportunity) .site-main .container:not(.container--full) { max-width: var(--pair); }
+  :is(.pg-event, .pg-activity, .pg-record, .pg-opportunity) .site-main .container .container { max-width: none; }
 
-  :is(.a-body, .ev-body, .c-body, .rec-body, .opp-body.has-side, .ev-hero__grid, .c-hero__grid, .rec-hero__grid) {
+  :is(.ev-body, .c-body, .rec-body, .opp-body.has-side, .ev-hero__grid, .c-hero__grid, .rec-hero__grid) {
     display: flex; gap: var(--pair-gap); justify-content: center;
   }
-  :is(.a-body, .ev-body, .c-body, .rec-body, .opp-body.has-side) { align-items: flex-start; }
+  :is(.ev-body, .c-body, .rec-body, .opp-body.has-side) { align-items: flex-start; }
   :is(.ev-hero__grid, .c-hero__grid, .rec-hero__grid) { align-items: center; }
-  :is(.a-body, .ev-body, .c-body, .rec-body, .opp-body.has-side, .ev-hero__grid, .c-hero__grid, .rec-hero__grid) > :first-child { flex: 0 1 var(--pair-main); min-width: 0; }
-  :is(.a-body, .ev-body, .c-body, .rec-body, .opp-body.has-side, .ev-hero__grid, .c-hero__grid, .rec-hero__grid) > :last-child:not(:first-child) { flex: 0 0 var(--pair-side); }
+  :is(.ev-body, .c-body, .rec-body, .opp-body.has-side, .ev-hero__grid, .c-hero__grid, .rec-hero__grid) > :first-child { flex: 0 1 var(--pair-main); min-width: 0; }
+  :is(.ev-body, .c-body, .rec-body, .opp-body.has-side, .ev-hero__grid, .c-hero__grid, .rec-hero__grid) > :last-child:not(:first-child) { flex: 0 0 var(--pair-side); }
   .opp-body.has-side > .prose { max-width: none; }   // text keeps its line length through the .prose rule in _global
   // The community icon and a record's logo sit centred over the side column
   :is(.c-hero__grid, .rec-hero__grid) > :last-child:not(:first-child) { display: flex; justify-content: center; }
