@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "Runs FAIRsharing and the ISA tools, and contributes to TeSS, COPO, RDMkit and the FAIR Cookbook.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -93,7 +93,7 @@
   "slug": "university-oxford",
   "start": "2017-01-02",
   "status": "",
-  "summary": "",
+  "summary": "Runs FAIRsharing and the ISA tools, and contributes to TeSS, COPO, RDMkit and the FAIR Cookbook.",
   "tags": [],
   "website": "https://www.ox.ac.uk/"
 }

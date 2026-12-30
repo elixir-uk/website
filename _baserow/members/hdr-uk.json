@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "The UK's national institute for health data science, which runs the Health Data Research Gateway.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -60,7 +60,7 @@
   "slug": "hdr-uk",
   "start": "2023-01-02",
   "status": "",
-  "summary": "",
+  "summary": "The UK's national institute for health data science, which runs the Health Data Research Gateway.",
   "tags": [],
   "website": "https://www.hdruk.ac.uk/"
 }

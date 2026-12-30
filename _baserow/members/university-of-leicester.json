@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "Runs Café Variome and GWAS Central, and works with the University of Manchester on Variant Validator.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -52,7 +52,7 @@
   "slug": "university-of-leicester",
   "start": "2019-01-01",
   "status": "",
-  "summary": "",
+  "summary": "Runs Café Variome and GWAS Central, and works with the University of Manchester on Variant Validator.",
   "tags": [],
   "website": "https://le.ac.uk/"
 }

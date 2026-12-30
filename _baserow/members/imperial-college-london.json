@@ -9,7 +9,7 @@
     "show": []
   },
   "end": null,
-  "excerpt": "",
+  "excerpt": "Runs Missense3D and Phyre2, two tools for working with protein structures, and contributes to the FAIR Cookbook.",
   "funder": "",
   "funder_page": "",
   "funders": [],
@@ -44,7 +44,7 @@
   "slug": "imperial-college-london",
   "start": "2017-01-02",
   "status": "",
-  "summary": "",
+  "summary": "Runs Missense3D and Phyre2, two tools for working with protein structures, and contributes to the FAIR Cookbook.",
   "tags": [],
   "website": "https://www.imperial.ac.uk/"
 }
