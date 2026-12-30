@@ -28,8 +28,9 @@ def _session_ids(days, known):
 
     def walk(x):
         if isinstance(x, dict):
-            if x.get('id') in known and x['id'] not in found:
-                found.append(x['id'])
+            for i in [x.get('id')] + list(x.get('ids') or []):   # one speaker, or a talk shared by several
+                if i in known and i not in found:
+                    found.append(i)
             for v in x.values():
                 walk(v)
         elif isinstance(x, list):
