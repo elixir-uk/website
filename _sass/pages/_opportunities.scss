@@ -42,8 +42,6 @@
     .opp-main { padding-bottom: var(--s6); }
   }
 }
-  .glance .btn { margin-top: var(--s5); }
-}
 
 // Illustration on the card, as on the old site; and the band asking for opportunities
 .opp__art { display: flex; align-items: center; justify-content: center; height: 140px; margin: calc(-1 * var(--s5)) calc(-1 * var(--s5)) var(--s4); padding: var(--s4); border-radius: var(--radius-lg) var(--radius-lg) 0 0; background: var(--navy-pale); }
