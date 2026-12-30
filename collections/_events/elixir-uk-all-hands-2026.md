@@ -35,19 +35,17 @@ blocks:
 
     Previous meetings have taken place in [Exeter (2025)](/event/elixir-uk-all-hands-2025/) and have featured sessions on FAIR data, open science policy, flexible funding calls, AI in the life sciences, and community-led world cafés.
 
-    ### What to expect
+    ### What the meeting covered
 
-    While the full programme is still in development, past All Hands meetings have included:
+    Day one looked back at the Node's year, welcomed new members and services, and asked how academic infrastructure works with industry. Day two turned to sustaining our endorsed services as funding changes, and to what makes bioscience data ready for AI.
 
-    - **Keynote and community sessions** from ELIXIR-UK leadership, host institutions and member organisations
-    - **Funding and policy updates**, including BBSRC, MRC and BioFAIR updates
-    - **Flash talks and poster presentations** from members and early-career researchers
-    - **World café discussions** to shape ELIXIR-UK priorities on topics like FAIR data, AI strategy, sensitive human data and training
-    - **Networking and social programme,** including dinner on the night of the first day.
+    - **Talks and flash talks** from the Heads of Node, our Liverpool hosts, new members and new Node services
+    - **Two panels**, on working with industry and on sustaining our resources
+    - **A World Café** with eight rotating conversations to shape ELIXIR-UK's priorities
+    - **Posters and an early career spotlight**, followed by dinner on the first evening
+    - **Hands-on strands on AI-ready data**, feeding a co-located afternoon workshop that drafted a position statement
 
-    We especially welcome contributions from early-career researchers and those new to the ELIXIR-UK community (including prospective members).
-
-    ### Who should attend
+    ### Who it was for
 
     - Staff and researchers at ELIXIR-UK member organisations
     - Bioinformaticians, data stewards and research software engineers in member organisations (including prospective ones) or collaborators.
