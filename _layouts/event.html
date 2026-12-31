@@ -85,14 +85,14 @@ page_class: pg-event
 <section class="container ev-related">{% include smart-tabs.html tabs=v.tabs bio=nil %}</section>
 
 {%- if v.also.size > 0 %}
-<section class="ev-more">
+<section class="more-band">
   <div class="container">
     <h2 class="section-title">Also coming up<span class="stop">.</span></h2>
-    <div class="ev-more__grid">
+    <ul class="more-band__list">
       {%- for x in v.also %}
-      <a class="ev-more__item lift" href="{{ x.href }}"><span class="ev-more__date">{{ x.date }}</span><strong>{{ x.title }}</strong><span class="ev-more__type">{{ x.type }}</span></a>
+      <li><a class="more-item" href="{{ x.href }}"><span class="date-line">{{ x.date }}</span><strong>{{ x.title }}</strong><span class="more-item__type">{{ x.type }}</span></a></li>
       {%- endfor %}
-    </div>
+    </ul>
   </div>
 </section>
 {%- endif %}

@@ -21,7 +21,7 @@ page_class: pg-opportunity
       {%- if v.facts.size > 0 %}
       <dl>{% for f in v.facts %}<div><dt>{{ f.k }}</dt><dd>{{ f.v }}{% if f.sub %}<span>{{ f.sub }}</span>{% endif %}</dd></div>{% endfor %}</dl>
       {%- endif %}
-      {%- if v.apply %}<a class="btn opp-facts__apply" href="{{ v.apply }}" rel="noopener">Apply</a>{% endif %}
+      {%- if v.apply %}<a class="btn opp-apply" href="{{ v.apply }}" rel="noopener">Apply</a>{% endif %}
     </div>
     {%- endif %}
     {%- if v.closed_text %}
@@ -40,18 +40,18 @@ page_class: pg-opportunity
       <ol>{% for h in v.toc %}<li><a href="#{{ h.id }}">{{ h.text }}</a></li>{% endfor %}</ol>
     </nav>
     {%- endif %}
-    {%- if v.apply %}<a class="btn opp-side__apply" href="{{ v.apply }}" rel="noopener">Apply</a>{% endif %}
+    {%- if v.apply %}<a class="btn opp-apply" href="{{ v.apply }}" rel="noopener">Apply</a>{% endif %}
   </aside>
   {%- endif %}
 </section>
 
 {%- if v.others.size > 0 %}
-<section class="opp-more">
+<section class="more-band">
   <div class="container">
     <h2 class="section-title">Open now<span class="stop">.</span></h2>
-    <ul class="opp-more__list">
+    <ul class="more-band__list">
       {%- for x in v.others %}
-      <li><a class="opp-more__item" href="{{ x.href }}"><span class="opp-more__date">Closes {{ x.deadline }}</span><strong>{{ x.title }}</strong>{% if x.type %}<span class="opp-more__type">{{ x.type }}</span>{% endif %}</a></li>
+      <li><a class="more-item" href="{{ x.href }}"><span class="date-line">Closes {{ x.deadline }}</span><strong>{{ x.title }}</strong>{% if x.type %}<span class="more-item__type">{{ x.type }}</span>{% endif %}</a></li>
       {%- endfor %}
     </ul>
     <a class="more-link" href="/opportunities/">All opportunities</a>
