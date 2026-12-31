@@ -241,7 +241,7 @@ collections:
               - { label: Steering Committee, name: steering, widget: text }
               - { label: Leadership box, name: leadership, widget: string }
               - { label: Coordination office, name: office, widget: text }
-              - { label: Scientific International Advisory Board, name: siab, widget: text }
+              - { label: Scientific Industry Advisory Board, name: siab, widget: text }
               - { label: Management Committee, name: management, widget: text }
               - { label: SDG, name: sdg, widget: text }
               - { label: Clubs, name: clubs, widget: text }
