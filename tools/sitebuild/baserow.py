@@ -15,6 +15,7 @@ Offline work: BASEROW_SNAPSHOT=/some/folder reads <table>.json files saved there
 Keep that folder outside the repository: it holds personal data.
 """
 from urllib.parse import quote
+import datetime as dt
 import json
 import os
 import pathlib
@@ -485,18 +486,38 @@ def opportunities(tables, mapper):
 # External events (other organisations' events we advertise) and quick updates from the community
 # ---------------------------------------------------------------------------
 def external_events(tables):
-    """Public rows with a date. They link to the organiser's own page; we never make a page for them."""
+    """Public rows with a start. Other organisations' events: they link to the organiser's own page, and we never make
+    a page for them. Start and end are stored as a moment (Baserow keeps them in UTC) and shown in the event's own time
+    zone, like our events. Details is our internal note on who went, so it is never shown: the card uses Excerpt."""
+    from zoneinfo import ZoneInfo
     out = []
     for r in tables.get('external_events', []):
-        start = to_date(text(r.get('Date')) or None)
-        if not r.get('Public') or not start:
+        if not r.get('Public'):
             continue
-        end = to_date(text(r.get('End date')) or None)
+        zone = text(r.get('Time zone')) or 'Europe/London'
+        tz = ZoneInfo(zone)
+
+        def moment(value):
+            v = text(value)
+            if not v:
+                return None
+            if 'T' not in v:                       # a date with no time
+                return dt.datetime.combine(to_date(v), dt.time(0, 0), tzinfo=tz)
+            return dt.datetime.fromisoformat(v.replace('Z', '+00:00')).astimezone(tz)
+        a, b = moment(r.get('Start date')), moment(r.get('End date'))
+        if not a:
+            continue
+        timed = (a.hour, a.minute) != (0, 0) or (b and (b.hour, b.minute) != (0, 0))
+        fmt = text(r.get('Format'))
+        where = 'Online' if fmt == 'Online' else ', '.join(x for x in [text(r.get('Venue')), text(r.get('City')), text(r.get('Country'))] if x)
+        if fmt == 'Hybrid':
+            where = (where + ' and online') if where else 'Hybrid'
         url = text(r.get('URL'))
-        out.append({'title': text(r.get('Title')), 'start': start, 'end': end if end and end != start else None,
-                    'timezone': text(r.get('Time zone')) or 'Europe/London', 'host': text(r.get('Host / organiser')),
-                    'where': text(r.get('Location / format')), 'url': url if url.startswith(('https://', 'http://')) else '',
-                    'summary': first_line(html_text(r.get('Details')))})
+        out.append({'title': text(r.get('Title')), 'start': a.date(), 'end': b.date() if b and b.date() != a.date() else None,
+                    'startTime': f'{a:%H:%M}' if timed else '', 'endTime': f'{b:%H:%M}' if timed and b else '',
+                    'timezone': zone, 'host': text(r.get('Host / organiser')), 'role': text(r.get('ELIXIR-UK role')) or 'Recommended',
+                    'where': where, 'url': url if url.startswith(('https://', 'http://')) else '',
+                    'summary': text(r.get('Excerpt'))})
     missing = [e['title'] for e in out if not e['url']]
     if missing:
         REPORT.warn('Baserow external events', 'public but no web address, so they can\'t be linked: ' + '; '.join(missing))

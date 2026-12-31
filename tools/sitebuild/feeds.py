@@ -92,8 +92,9 @@ def write(v, news, events, external, opps, updates, today):
         if (x['end'] or x['start']) < today or not x['url']:
             continue
         when = date_span(x['start'], x['end'])
-        line = ' · '.join(y for y in [f"{when['weekday']} {when['long']}", x['where'], f"Hosted by {x['host']}" if x['host'] else ''] if y)
-        ev.append((x['start'], f"{when['short']} – {x['title']}", x['url'], f"{line}. {x['summary']}".strip(), 'From the community'))
+        time = plain(event_time(x['start'], x['startTime'], x['endTime'], x['timezone'])) if x['startTime'] and not x['end'] else ''
+        line = ' · '.join(y for y in [f"{when['weekday']} {when['long']}", time, x['where'], f"Hosted by {x['host']}" if x['host'] else ''] if y)
+        ev.append((x['start'], f"{when['short']} – {x['title']}", x['url'], f"{line}. {x['summary']}".strip(), x['role']))
     ev.sort(key=lambda r: r[0])
     stamps = in_order(len(ev))
     channel('events', 'ELIXIR-UK upcoming events', 'Upcoming ELIXIR-UK events and community events we recommend, soonest first.',
