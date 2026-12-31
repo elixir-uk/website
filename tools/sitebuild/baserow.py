@@ -447,9 +447,9 @@ def opportunities(tables, mapper):
     it (empty means 23:59), "Time zone" where that time applies (empty means UK time). Nothing is converted on entry.
 
     Which calls get a page of their own: our own calls (any type but External call), calls that had a WordPress page,
-    and other organisations' calls we have written up (_records/opportunities/<name>.md). Any other external call is a
-    card that links straight to the call, like an external event: a page with nothing of ours on it adds a click and
-    competes with the funder's own page."""
+    and other organisations' calls with a Summary in Baserow or a write-up in _records/opportunities/<name>.md. An
+    external call with neither is a card that links straight to the call, like an external event: a page with nothing
+    of ours on it adds a click and competes with the funder's own page. The form says so beside the Summary field."""
     import datetime as dt
     from zoneinfo import ZoneInfo
     legacy = json.loads((ROOT / '_data/opportunity-addresses.json').read_text())
@@ -482,9 +482,10 @@ def opportunities(tables, mapper):
             day = to_date(raw[:10])
             deadline = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=ZoneInfo(zone))
         record = long_text('opportunities', slug)
-        body = record or html_text(r.get('Initial description'))
+        summary = html_text(r.get('Summary') or r.get('Initial description'))   # "Initial description" until the field is renamed
+        body = record or summary
         apply = text(r.get('Application form URL'))
-        page = text(r.get('Opportunity type')) != 'External call' or bool(old_id) or bool(record)
+        page = text(r.get('Opportunity type')) != 'External call' or bool(old_id) or bool(record) or bool(plain(summary).strip())
         if not page and not apply.startswith(('https://', 'http://')):
             REPORT.warn('Baserow opportunities', f'"{title}" is an external call with no "Application form URL", so it keeps a page of its own')
             page = True
