@@ -43,7 +43,7 @@
   .mega__clubs a:hover { background: rgb(255 255 255 / 0.08); }
   .mega__clubs .icon-disc { width: 40px; border: 0; }
   .mega__clubs .mega__link { font-size: var(--fs-sm); }
-  .site-nav__mobile-link { display: none !important; }
+  .site-nav__mobile-link { display: none; }
   .mega__events a { flex-direction: row; align-items: flex-start; gap: var(--s4); }
   .mega__events a > span:last-child { display: flex; flex-direction: column; gap: 2px; }
   .mega__feature--news { grid-column: span 3; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s5); }
@@ -105,6 +105,6 @@
     .mega__desc { color: #9fbcd0; }
     .mega__col a:hover { background: none; }
     .mega-scrim { display: none; }
-    .site-nav__mobile-link { display: flex !important; }
-    .site-nav__desktop-only, .site-nav__desktop-only + .mega { display: none !important; }
+    .site-nav__mobile-link { display: flex; }
+    .site-nav__desktop-only, .site-nav__desktop-only + .mega { display: none; }
   }

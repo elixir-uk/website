@@ -5,6 +5,6 @@
 {%- endcomment -%}
 {%- if include.size > 80 %}{% assign _av_size = "large" %}{% else %}{% assign _av_size = "small" %}{% endif -%}
 {%- if include.eager %}{% assign _av_load = "eager" %}{% else %}{% assign _av_load = "lazy" %}{% endif -%}
-<span class="avatar{% if include.logo %} avatar--logo{% endif %}{% if include.full %} avatar--full{% endif %}" style="width:{{ include.size }}px; --ring:{{ include.ring }}; font-size:{{ include.size | divided_by: 6 }}px">
+<span class="avatar{% if include.logo %} avatar--logo{% endif %}{% if include.full %} avatar--full{% endif %}" style="--av:{{ include.size }}px; --ring:{{ include.ring }}; font-size:{{ include.size | divided_by: 6 }}px">
   {%- if include.img %}{% include img.html img=include.img size=_av_size alt=include.alt cls=nil loading=_av_load %}{% else %}<span class="avatar__fill" aria-hidden="true">{{ include.initials }}</span>{% endif -%}
 </span>

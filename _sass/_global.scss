@@ -190,7 +190,7 @@ a.card:hover { color: var(--text); transform: translateY(-3px); box-shadow: var(
 
 /* Circle photo: navy duotone at rest (black becomes navy, white stays white); full colour with an orange ring when it, or the link around it, is hovered or focused.
    Logos are never tinted; .avatar--full (a person's own page) is always in colour with the ring. --ring is the colour of the ground the photo sits on. */
-.avatar { position: relative; aspect-ratio: 1; flex: none; display: inline-block; }
+.avatar { position: relative; display: inline-block; flex: none; width: var(--av, 48px); aspect-ratio: 1; }   /* --av: set by the include; pages may resize with width */
 .avatar > img, .avatar > .avatar__fill { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; background: #dbe4ea; }
 .avatar--logo > img { object-fit: contain; background: var(--white); padding: 16%; }
 .avatar__fill { display: grid; place-items: center; color: var(--navy); font-weight: 900; font-size: 2.2em; background: #dbe4ea; }

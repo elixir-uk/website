@@ -42,7 +42,8 @@
   .jn-ticks { display: grid; gap: var(--s3); font-size: var(--fs-lead); }
   .jn-ticks li { position: relative; padding-left: 1.8em; }
   .jn-ticks li::before { content: "✓"; position: absolute; left: 0; color: var(--orange-soft); font-weight: 900; }
-  .jn-org__act { @extend %l-row; --row-gap: var(--s4); align-items: center; margin-top: var(--s6) !important; }
+  .jn-org__act { @extend %l-row; --row-gap: var(--s4); align-items: center; }
+  .jn-org .jn-org__act { margin-top: var(--s6); }   // more room than the block's other paragraphs (.jn-org p)
   .jn-org .more-link { color: var(--orange-soft); }
   .jn-share { @extend %l-cards; --cards-min: 220px; --cards-gap: var(--s3); }
   .jn-share a { display: flex; flex-direction: column; gap: 4px; height: 100%; padding: var(--s4) var(--s5); border-radius: 22px 6px; background: var(--grey-light); color: var(--text); }

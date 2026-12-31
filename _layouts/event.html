@@ -72,7 +72,7 @@ page_class: pg-event
     <a class="ev-org" href="{{ o.href }}">
       <span class="eyebrow-sm">Organised by</span>
       <span class="ev-org__row">
-        {%- if o.icon.src %}<span class="avatar avatar--logo" style="width:64px; --ring:var(--grey-light); font-size:10px"><img src="{{ o.icon.src }}" alt="{{ o.name }} logo" loading="lazy" decoding="async"></span>{% endif %}
+        {%- if o.icon.src %}<span class="avatar avatar--logo" style="--av:64px; --ring:var(--grey-light); font-size:10px"><img src="{{ o.icon.src }}" alt="{{ o.name }} logo" loading="lazy" decoding="async"></span>{% endif %}
         <strong>{{ o.name }}</strong>
       </span>
       {%- if o.sum %}<span class="ev-org__sum">{{ o.sum }}</span>{% endif %}

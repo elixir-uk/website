@@ -8,7 +8,7 @@
   .c-closed { margin: 0 0 var(--s6); padding: var(--s3) var(--s5); max-width: 40rem; font-size: var(--fs-sm); }
   .c-hero__actions { @extend %l-row; --row-gap: var(--s3); }
   .c-hero__icon { justify-self: center; }
-  .c-hero__icon .avatar img { padding: 20% !important; box-shadow: 0 20px 50px rgb(2 52 82 / 0.12); }
+  .c-hero__icon .avatar img { padding: 20%; box-shadow: 0 20px 50px rgb(2 52 82 / 0.12); }
   .c-next { display: block; background: var(--navy); color: var(--white); }
   .c-next:hover { color: var(--white); background: var(--ink); }
   .c-next__inner { @extend %l-row; --row-gap: var(--s5); align-items: center; padding-block: var(--s4); }
@@ -50,7 +50,7 @@
   @media (max-width: 900px) {
     .c-hero__grid, .c-join { grid-template-columns: minmax(0, 1fr); }
     .c-hero__icon { justify-self: start; order: -1; }
-    .c-hero__icon .avatar { width: 120px !important; }
+    .c-hero__icon .avatar { width: 120px; }
     .c-side { position: static; }
   }
 }

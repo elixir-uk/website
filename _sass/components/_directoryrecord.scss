@@ -32,7 +32,7 @@
   .glance__people { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
   .rec-related { padding-block: var(--s4) var(--section-pad); }
   @media (max-width: 900px) {
-    .rec-hero__grid { grid-template-columns: minmax(0, 1fr) !important; }
+    .rec-hero__grid { grid-template-columns: minmax(0, 1fr); }
     .rec-hero__logo { max-width: 320px; order: -1; }
     .rec-hero__art { display: none; }
     .glance { position: static; }

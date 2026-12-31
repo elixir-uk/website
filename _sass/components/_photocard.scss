@@ -57,7 +57,7 @@
   .pcard--story .pcard__sum { display: none; }
   // The facts become one line above the title: date and type (reading time left out)
   .pcard--story .pcard__facts { order: -1; display: flex; gap: 0 18px; margin: 0 0 6px; padding: 0; border: 0; }
-  .pcard--story .pcard__facts div { padding: 0; border: 0 !important; }
+  .pcard--story .pcard__facts div { padding: 0; border: 0; }
   .pcard--story .pcard__facts div:nth-child(3) { display: none; }
   .pcard--story .pcard__facts dt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .pcard--story .pcard__facts dd { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }

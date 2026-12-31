@@ -16,7 +16,7 @@
   // Date circle in the event cards' style: day large, month under it; the full date with the year sits beside it
   .ev-card__date { align-self: start; }
   .ev-card__body p { margin: 0 0 4px; font-size: 15px; }
-  .ev-card__when { font-weight: 700; color: var(--navy); font-size: 17px !important; }
+  .ev-card__body .ev-card__when { font-size: 17px; font-weight: 700; color: var(--navy); }
   .ev-card__actions { grid-column: 1 / -1; display: grid; gap: 10px; }
   .ev-card__actions .btn { text-align: center; }
   .ev-card__actions:not(:has(*)) { display: none; }

@@ -30,16 +30,17 @@
   // Phones: a vertical timeline of the years in which members joined
   @media (max-width: 900px) {
     .tl__line { display: none; }
-    .tl__cols { display: block !important; margin-top: var(--s5); border-left: 2px solid var(--navy); }
+    .tl__cols { display: block; margin-top: var(--s5); border-left: 2px solid var(--navy); }
     .tl__col { padding: 0 0 var(--s5) 20px; border: 0; display: grid; grid-template-columns: auto 1fr; align-items: baseline; column-gap: 10px; }
     .tl__col:not(:has(.tl__logos)) { display: none; }
     .tl__col::before { content: ''; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--white); box-shadow: inset 0 0 0 2px var(--navy); }
     .tl__y { order: 1; padding: 0; border: 0; font-size: 1.1rem; }
-    .tl__n { order: 2; position: static; font-size: var(--fs-sm); font-weight: 400; letter-spacing: 0; color: var(--muted); opacity: 1 !important; }
+    .tl__n { order: 2; position: static; font-size: var(--fs-sm); font-weight: 400; letter-spacing: 0; color: var(--muted); }
     .tl__n::after { content: ' members'; }
     .tl__n .visually-hidden { display: none; }
     .tl__add { display: none; }
     .tl__logos { --cards-min: 76px; order: 3; grid-column: 1 / -1; padding: 10px 0 0; }
-    .tl__logos a { transform: none !important; }
+    .tl.will-animate .tl__n { opacity: 1; }
+    .tl.will-animate .tl__logos a { transform: none; }   // nothing animates in the phone list
   }
   @media (prefers-reduced-motion: reduce) { .tl * { transition: none !important; } }

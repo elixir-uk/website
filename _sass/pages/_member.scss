@@ -39,7 +39,7 @@
   @media (max-width: 760px) {
     .m-banner__grid { grid-template-columns: 1fr; }
     .m-banner__map { display: none; }
-    .m-banner__grid .avatar { width: 120px !important; }
+    .m-banner__grid .avatar { width: 120px; }
     .m-list { grid-template-columns: 1fr; }
   }
 }
