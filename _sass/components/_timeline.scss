@@ -9,7 +9,16 @@
   .tl__cols { display: grid; list-style: none; margin: 0; padding: 0; }
   .tl__col { position: relative; padding-top: var(--hh); border-left: 1px solid var(--border); }
   .tl__col:first-child { border-left: 0; }
-  .tl__n { position: absolute; left: 10px; bottom: calc(100% - var(--hh) + var(--hh) * var(--h) + 8px); font-size: clamp(1.3rem, 1rem + 0.9vw, 2.2rem); font-weight: 900; letter-spacing: -0.03em; line-height: 1; color: var(--navy); }
+  .tl__n {
+    position: absolute;
+    left: 10px;
+    bottom: calc(100% - var(--hh) + var(--hh) * var(--h) + 8px);
+    font-size: clamp(1.3rem, 1rem + 0.9vw, 2.2rem);
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    line-height: 1;
+    color: var(--navy);
+  }
   .tl__col.is-now .tl__n { color: var(--orange-text); }
   .tl__y { display: block; padding: 10px 10px 12px; border-top: 2px solid var(--navy); font-size: var(--fs-sm); font-weight: 700; color: var(--navy); }
   .tl__add { display: block; padding: 0 10px 8px; font-size: var(--fs-xs); color: var(--muted); }

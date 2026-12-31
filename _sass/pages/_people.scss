@@ -17,7 +17,17 @@
   .person__role { font-size: var(--fs-sm); line-height: 1.4; margin-top: 2px; }
   .person__inst { font-size: var(--fs-xs); color: var(--muted); }
   // Under the list: for people who are involved but not shown
-  .register { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s2) var(--s6); align-items: center; margin-top: var(--s8); padding: var(--s6) clamp(20px, 4vw, 40px); border-radius: 36px 10px; border: 1px solid var(--orange-pale); background: var(--cream); }
+  .register {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: var(--s2) var(--s6);
+    align-items: center;
+    margin-top: var(--s8);
+    padding: var(--s6) clamp(20px, 4vw, 40px);
+    border-radius: 36px 10px;
+    border: 1px solid var(--orange-pale);
+    background: var(--cream);
+  }
   .register__h { grid-column: 1; margin: 0; font-size: var(--fs-h3); color: var(--navy); }
   .register__body { grid-column: 1; margin: 0; max-width: 46rem; }
   .register .btn { grid-column: 2; grid-row: 1 / span 2; }

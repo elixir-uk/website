@@ -17,7 +17,17 @@
   .which dd { display: inline; margin: 0; font-size: var(--fs-sm); }
   .which__foot { margin: var(--s4) 0 0; padding-top: var(--s4); border-top: 1px solid var(--border); font-size: var(--fs-sm); }
   .filters { @extend %l-row; margin-bottom: var(--s5); }
-  .chip { font: inherit; font-size: var(--fs-sm); min-height: 40px; padding: 0 var(--s4); border: 1px solid #cbd6de; border-radius: 999px; background: var(--white); color: var(--navy); cursor: pointer; }
+  .chip {
+    font: inherit;
+    font-size: var(--fs-sm);
+    min-height: 40px;
+    padding: 0 var(--s4);
+    border: 1px solid #cbd6de;
+    border-radius: 999px;
+    background: var(--white);
+    color: var(--navy);
+    cursor: pointer;
+  }
   .chip span { color: var(--muted); font-size: var(--fs-xs); }
   .chip.is-active { background: var(--navy); border-color: var(--navy); color: var(--white); }
   .chip.is-active span { color: #9fbcd0; }

@@ -35,7 +35,15 @@
   .c-evs { padding-block: var(--section-pad); background: var(--grey-light); box-shadow: 0 0 0 100vmax var(--grey-light); clip-path: inset(0 -100vmax); margin-bottom: var(--s6); }
   .c-evs__cols { display: grid; grid-template-columns: 1fr; gap: var(--s6); }
   .evlist { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border); }
-  .evlist a { display: grid; grid-template-columns: 110px minmax(0, 1fr) auto; gap: var(--s3); align-items: baseline; padding: var(--s3) 0; border-bottom: 1px solid var(--border); color: var(--text); }
+  .evlist a {
+    display: grid;
+    grid-template-columns: 110px minmax(0, 1fr) auto;
+    gap: var(--s3);
+    align-items: baseline;
+    padding: var(--s3) 0;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+  }
   .evlist a:hover .evlist__title { color: var(--orange-text); }
   .evlist__date { font-size: var(--fs-sm); font-weight: 700; color: var(--orange-text); font-variant-numeric: tabular-nums; }
   .evlist__title { font-weight: 700; color: var(--navy); line-height: 1.3; }

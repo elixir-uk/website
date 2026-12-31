@@ -9,7 +9,20 @@
 
   // Show or hide each kind
   .net__kinds { @extend %l-row; }
-  .net__chip { display: inline-flex; align-items: center; gap: var(--s2); min-height: 40px; padding: 0 var(--s4) 0 var(--s3); border: 1px solid var(--border); border-radius: 999px; background: var(--white); font: inherit; font-size: var(--fs-sm); color: var(--navy); cursor: pointer; }
+  .net__chip {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s2);
+    min-height: 40px;
+    padding: 0 var(--s4) 0 var(--s3);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--white);
+    font: inherit;
+    font-size: var(--fs-sm);
+    color: var(--navy);
+    cursor: pointer;
+  }
   .net__chip[aria-pressed='false'] { color: var(--muted); background: var(--grey-light); text-decoration: line-through; }
   .net__chip[aria-pressed='false'] .net__swatch { opacity: 0.3; }
   .net__swatch { width: 12px; height: 12px; border-radius: 50%; flex: none; }
@@ -21,7 +34,19 @@
   .net__svg:active { cursor: grabbing; }
 
   .net__zoom { position: absolute; right: var(--s4); bottom: var(--s4); display: flex; gap: var(--s1); }
-  .net__zoom button { min-width: 40px; min-height: 40px; padding: 0 var(--s3); border: 1px solid #cbd6de; border-radius: 999px; background: var(--white); font: inherit; font-size: var(--fs-sm); font-weight: 700; color: var(--navy); cursor: pointer; }
+  .net__zoom button {
+    min-width: 40px;
+    min-height: 40px;
+    padding: 0 var(--s3);
+    border: 1px solid #cbd6de;
+    border-radius: 999px;
+    background: var(--white);
+    font: inherit;
+    font-size: var(--fs-sm);
+    font-weight: 700;
+    color: var(--navy);
+    cursor: pointer;
+  }
   .net__zoom button:hover { border-color: var(--navy); }
 
   // The drawing: rings, lines, nodes, labels. When a node is chosen or hovered, everything else fades.

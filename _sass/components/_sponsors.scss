@@ -8,7 +8,24 @@
 .prose .sponsors__logos { @extend %l-cards; @extend %l-bare; --cards-min: 150px; --cards-gap: 12px; }
 .prose .sponsors__logos li { margin: 0; padding: 0; }
 .prose .sponsors__logos li::before { content: none; }
-.sponsors__logo { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; height: 120px; padding: 0 10px; border: 1px solid transparent; border-radius: 28px 4px 28px 4px; background: var(--grey-light); text-align: center; text-decoration: none; font-size: 13px; line-height: 1.3; color: var(--muted); transition: background 0.3s var(--ease), border-color 0.3s var(--ease); }
+.sponsors__logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 120px;
+  padding: 0 10px;
+  border: 1px solid transparent;
+  border-radius: 28px 4px 28px 4px;
+  background: var(--grey-light);
+  text-align: center;
+  text-decoration: none;
+  font-size: 13px;
+  line-height: 1.3;
+  color: var(--muted);
+  transition: background 0.3s var(--ease), border-color 0.3s var(--ease);
+}
 .prose a.sponsors__logo { text-decoration: none; color: var(--muted); }
 a.sponsors__logo:hover { background: var(--white); border-color: var(--orange-pale); }
 .prose .sponsors__logo img { width: 100px; height: 56px; margin: 0; object-fit: contain; }

@@ -2,7 +2,17 @@
 @use "../layout";
 :where(.pg-services) {
 .filters { @extend %l-row; margin-bottom: var(--s5); }
-  .chip { font: inherit; font-size: var(--fs-sm); min-height: 40px; padding: 0 var(--s4); border: 1px solid var(--border); border-radius: 999px; background: var(--white); color: var(--navy); cursor: pointer; }
+  .chip {
+    font: inherit;
+    font-size: var(--fs-sm);
+    min-height: 40px;
+    padding: 0 var(--s4);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--white);
+    color: var(--navy);
+    cursor: pointer;
+  }
   .chip span { color: var(--muted); font-size: var(--fs-xs); }
   .chip:hover { border-color: var(--navy); }
   .chip.is-active { background: var(--navy); border-color: var(--navy); color: var(--white); }
@@ -18,7 +28,18 @@
   @media (max-width: 900px) { .about-svc__grid { grid-template-columns: 1fr; } }
   .svc { @extend %l-side-end; --side-gap: clamp(32px, 4vw, 64px); }
   .jump { @extend %l-row; margin-bottom: var(--s7); }
-  .jump a { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 var(--s4); border-radius: 999px; background: var(--grey-light); color: var(--navy); font-size: var(--fs-sm); font-weight: 700; }
+  .jump a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 40px;
+    padding: 0 var(--s4);
+    border-radius: 999px;
+    background: var(--grey-light);
+    color: var(--navy);
+    font-size: var(--fs-sm);
+    font-weight: 700;
+  }
   .jump a span { color: var(--orange-text); }
   .jump a:hover { background: var(--navy); color: var(--white); }
   .sgroup { scroll-margin-top: 100px; }

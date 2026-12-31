@@ -6,11 +6,30 @@
   .rec-hero__title { font-size: clamp(2rem, 1.5rem + 1.8vw, 3rem); margin: 0; }
   .rec-hero__lead { margin: var(--s5) 0 0; max-width: 42rem; font-size: var(--fs-lead); line-height: 1.55; color: var(--on-dark); }
   .rec-hero__badges { @extend %l-row; list-style: none; margin: var(--s5) 0 0; padding: 0; }
-  .rec-hero__badges a { display: inline-flex; align-items: center; min-height: 30px; padding: 0 var(--s3); border-radius: 999px; border: 1px solid rgb(255 255 255 / 0.3); color: var(--white); font-size: var(--fs-xs); font-weight: 700; }
+  .rec-hero__badges a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 30px;
+    padding: 0 var(--s3);
+    border-radius: 999px;
+    border: 1px solid rgb(255 255 255 / 0.3);
+    color: var(--white);
+    font-size: var(--fs-xs);
+    font-weight: 700;
+  }
   .rec-hero__badges a:hover { background: var(--white); color: var(--navy); }
   .rec-hero__actions { @extend %l-row; --row-gap: var(--s3); margin-top: var(--s6); }
   .rec-hero__actions:empty { display: none; }
-  .rec-hero__logo { display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 2; padding: var(--s5); border-radius: var(--radius-lg); background: var(--white); box-shadow: 0 24px 60px rgb(0 0 0 / 0.3); }
+  .rec-hero__logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 3 / 2;
+    padding: var(--s5);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: 0 24px 60px rgb(0 0 0 / 0.3);
+  }
   .rec-hero__logo img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
   .rec-hero__art { width: 100%; max-height: 280px; object-fit: contain; filter: invert(1) hue-rotate(180deg) brightness(1.1); mix-blend-mode: screen; opacity: 0.9; }
   .rec-body { @extend %l-side-end; padding-block: var(--s8); }
@@ -27,7 +46,19 @@
   .glance__labels li { display: flex; flex-direction: column; gap: 2px; font-size: var(--fs-xs); line-height: 1.45; }
   .glance__labels a { font-size: var(--fs-sm); font-weight: 700; color: var(--navy); }
   .glance__logos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s2); }
-  .glance__logos a { display: flex; align-items: center; justify-content: center; height: 72px; padding: var(--s3); border-radius: 8px; background: var(--white); font-size: var(--fs-xs); font-weight: 700; color: var(--navy); text-align: center; }
+  .glance__logos a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 72px;
+    padding: var(--s3);
+    border-radius: 8px;
+    background: var(--white);
+    font-size: var(--fs-xs);
+    font-weight: 700;
+    color: var(--navy);
+    text-align: center;
+  }
   .glance__logos img { max-width: 100%; max-height: 56px; width: auto; height: auto; object-fit: contain; }
   .glance__people { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
   .rec-related { padding-block: var(--s4) var(--section-pad); }

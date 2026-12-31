@@ -39,7 +39,17 @@
   // Step 0 – photos of people, which shrink into the map as the next step arrives
   .fn__l0 { inset: 2% 4% 2% 0; }
   .fn[data-s="0"] .fn__l0, .fn[data-s="1"] .fn__l0 { opacity: 1; }
-  .fn-ph { position: absolute; margin: 0; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 36px 10px; box-shadow: 0 20px 50px rgb(2 52 82 / 0.18); opacity: 0; transform: translateY(40px) scale(0.96); transition: transform 1s cubic-bezier(0.2, 0.7, 0.2, 1) calc(var(--i) * 40ms), opacity 0.7s calc(var(--i) * 40ms); }
+  .fn-ph {
+    position: absolute;
+    margin: 0;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 36px 10px;
+    box-shadow: 0 20px 50px rgb(2 52 82 / 0.18);
+    opacity: 0;
+    transform: translateY(40px) scale(0.96);
+    transition: transform 1s cubic-bezier(0.2, 0.7, 0.2, 1) calc(var(--i) * 40ms), opacity 0.7s calc(var(--i) * 40ms);
+  }
   .fn-ph img { width: 100%; height: 100%; object-fit: cover; }
   .fn.is-in[data-s="0"] .fn-ph { opacity: 1; transform: none; }
   .fn:not([data-s="0"]) .fn-ph { opacity: 0; transform: translate(var(--tx, 0), var(--ty, 0)) scale(0.04); }
@@ -54,11 +64,32 @@
   .fn__l1 .ukmap__land { fill: #dbe5ec; stroke: none; }
   .fn__l1 .ukmap__dot { opacity: 0; animation: none; }
   // The lines between neighbouring members, drawn in at step 1
-  .fn-mesh line { stroke: var(--navy); stroke-width: 1px; stroke-opacity: 0.35; vector-effect: non-scaling-stroke; stroke-dasharray: var(--len); stroke-dashoffset: var(--len); transition: stroke-dashoffset 1s cubic-bezier(0.2, 0.7, 0.2, 1) calc(var(--d) * 18ms); }
+  .fn-mesh line {
+    stroke: var(--navy);
+    stroke-width: 1px;
+    stroke-opacity: 0.35;
+    vector-effect: non-scaling-stroke;
+    stroke-dasharray: var(--len);
+    stroke-dashoffset: var(--len);
+    transition: stroke-dashoffset 1s cubic-bezier(0.2, 0.7, 0.2, 1) calc(var(--d) * 18ms);
+  }
   .fn[data-s="1"] .fn-mesh line { stroke-dashoffset: 0; }
   // The dots that travel: on the map (step 1), into the funnel (step 2, coloured by zone), to the UK Node (steps 3–4)
   .fn-dots { position: absolute; inset: 0; pointer-events: none; }
-  .fn-dot { position: absolute; left: 0; top: 0; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--orange); box-shadow: 0 0 0 3px rgb(247 148 29 / 0.18); opacity: var(--op, 0); transform: translate(var(--x), var(--y)) scale(var(--sc, 1)); transition: transform 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) calc(var(--d) * 14ms), opacity 0.6s, background 0.8s; }
+  .fn-dot {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 14px;
+    height: 14px;
+    margin: -7px 0 0 -7px;
+    border-radius: 50%;
+    background: var(--orange);
+    box-shadow: 0 0 0 3px rgb(247 148 29 / 0.18);
+    opacity: var(--op, 0);
+    transform: translate(var(--x), var(--y)) scale(var(--sc, 1));
+    transition: transform 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) calc(var(--d) * 14ms), opacity 0.6s, background 0.8s;
+  }
   .fn-dot.z1 { --zc: var(--orange); }
   .fn-dot.z2 { --zc: var(--blue); }
   .fn[data-s="2"] .fn-dot { background: var(--zc, var(--navy)); }
@@ -158,7 +189,17 @@
   .og { display: grid; justify-items: center; margin-top: clamp(32px, 3vw, 56px); }
 
   // Boxes, faces and the "N people" lists
-  .oc__b { position: relative; flex: 0 1 auto; min-width: 0; padding: 22px 26px; text-align: left; background: var(--white); border: 1px solid var(--border); border-radius: 36px 10px; box-shadow: 0 10px 30px rgb(2 52 82 / 0.06); }
+  .oc__b {
+    position: relative;
+    flex: 0 1 auto;
+    min-width: 0;
+    padding: 22px 26px;
+    text-align: left;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 36px 10px;
+    box-shadow: 0 10px 30px rgb(2 52 82 / 0.06);
+  }
   .oc__b h3 { margin: 0 0 4px; font-size: 1.15rem; color: var(--navy); }
   .oc__b p { max-width: 40rem; margin: 0 0 12px; font-size: var(--fs-sm); color: var(--muted); }
   .oc__b details summary { margin-top: 10px; font-size: var(--fs-sm); font-weight: 700; color: var(--blue-dark); cursor: pointer; }
@@ -170,7 +211,18 @@
   .oc__faces a:hover img { box-shadow: 0 0 0 2px var(--orange); }
 
   // The funder, and the line down to the middle row
-  .og__fund { position: relative; display: flex; align-items: center; gap: 10px; margin-bottom: 28px; padding: 10px 18px; border: 1px solid var(--border); border-radius: 999px; font-size: var(--fs-sm); color: var(--muted); }
+  .og__fund {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 28px;
+    padding: 10px 18px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    font-size: var(--fs-sm);
+    color: var(--muted);
+  }
   .og__fund span { font-weight: 900; color: var(--navy); }
   .og__fund::after { content: ""; position: absolute; left: 50%; top: 100%; height: 28px; border-left: 1.5px solid var(--navy); }
 
@@ -190,7 +242,18 @@
   .og__arrow { position: relative; height: 2px; background: var(--navy); }
   .og__arrow::after { content: ""; position: absolute; right: -1px; top: -5px; border: 6px solid transparent; border-left: 9px solid var(--navy); border-right: 0; }
   .og__arrow--rev::after { right: auto; left: -1px; border-left: 0; border-right: 9px solid var(--navy); }
-  .og__arrow span { position: absolute; left: 50%; bottom: 8px; transform: translateX(-50%); font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; color: var(--orange-text); }
+  .og__arrow span {
+    position: absolute;
+    left: 50%;
+    bottom: 8px;
+    transform: translateX(-50%);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--orange-text);
+  }
   .og__down { width: 0; height: 34px; margin-inline: auto; border-left: 1.5px solid var(--navy); }
 
   // Lower rows: two columns; connectors meet each box's centre, which is (row width − gap) / 4 from the edge
@@ -203,7 +266,17 @@
   .og__up { height: 62px; }
   .og__up::before { content: ""; position: absolute; left: var(--c); top: 0; bottom: 0; border-left: 1.5px dashed var(--navy); }
   .og__up::after { content: ""; position: absolute; left: calc(var(--c) - 6px); top: -1px; border: 6px solid transparent; border-bottom: 9px solid var(--navy); border-top: 0; }
-  .og__up span { position: absolute; left: calc(var(--c) + 14px); top: 50%; transform: translateY(-50%); font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--orange-text); }
+  .og__up span {
+    position: absolute;
+    left: calc(var(--c) + 14px);
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--orange-text);
+  }
   .og__grp { background: var(--grey-light); border: 0; box-shadow: none; color: var(--text); text-decoration: none; }
   .og__grp:hover { background: var(--cream); }
   .og__two--base .og__grp:last-child { background: var(--white); border: 1px dashed var(--border); }
