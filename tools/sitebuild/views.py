@@ -824,7 +824,7 @@ class Views:
                 if not years or years[-1]['year'] != e['start'].year:
                     years.append({'year': e['start'].year, 'items': []})
                 years[-1]['items'].append({'href': e['url'] or None, 'external': True, 'day': date_span(e['start'], e['end'])['day'], 'month': date_span(e['start'], e['end'])['month'],
-                                           'title': t(e['title']), 'type': t(f"Hosted by {e['host']}" if e['host'] else 'From the community'), 'type_slug': 'external',
+                                           'title': t(e['title']), 'type': t(e['role']), 'type_slug': 'external',
                                            'where': t(e['where']), 'recording': False, 'slides': False, 'acts': '', 'mems': '', 'extras': ''})
                 continue
             types[e['type']] = types.get(e['type'], 0) + 1
@@ -876,14 +876,17 @@ class Views:
                 'facts': [x for x in (when, fact('Type', t(e['type'])), who) if x]}
 
     def ext_card(self, x):
-        """Another organisation's event we advertise: no photo of our own, linked straight to the organiser."""
+        """Another organisation's event: no page or photo of our own, linked straight to the organiser. Its tag says what
+        ELIXIR-UK does for it (Sponsored, Supported or Recommended), where our own events show their format."""
         span = date_span(x['start'], x['end'])
         multi = x['end'] and x['end'] != x['start']
-        return {'href': x['url'] or None, 'external': True, 'image': None, 'format': None, 'format_slug': None,
+        time = plain(event_time(x['start'], x['startTime'], x['endTime'], x['timezone'])) if x['startTime'] and not multi else ''
+        return {'href': x['url'] or None, 'external': True, 'image': None, 'format': t(x['role']), 'format_slug': 'role',
                 'disc': {'day': span['day'], 'month': f"{span['month']} {span['year']}", 'range': '–' in span['day']},
-                'title': t(x['title']), 'sum': None,
+                'title': t(x['title']), 'sum': t(x['summary']) or None,
                 'facts': [y for y in (fact('Dates' if multi else 'Date', span['short']),
-                                      fact('Hosted by', t(x['host'])) if x['host'] else fact('From', 'The community'),
+                                      fact('Time', time) if time else None,
+                                      fact('Hosted by', t(x['host'])) if x['host'] else None,
                                       fact('Where', t(x['where'])) if x['where'] else None) if y]}
 
     # ------------------------------------------------------------------ the network (Explore the network page)
