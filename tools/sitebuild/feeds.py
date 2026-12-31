@@ -108,5 +108,5 @@ def write(v, news, events, external, opps, updates, today):
         d = o['deadline']
         deadline = f"Deadline {d:%A} {d.day} {d:%B %Y}" + (f", {d:%H:%M} {d.tzname()}" if (d.hour, d.minute) != (0, 0) else '')
         line = ' · '.join(x for x in [deadline, o['funder'], o['amount']] if x)
-        out.append(item(f"{o['title']} – closes {d.day} {d:%b}", f"/opportunity/{o['slug']}/", f"{line}. {o['excerpt']}".strip(), stamps[i], None, o['type']))
+        out.append(item(f"{o['title']} – closes {d.day} {d:%b}", f"/opportunity/{o['slug']}/" if o.get('page', True) else o['apply'], f"{line}. {o['excerpt']}".strip(), stamps[i], None, o['type']))
     channel('opportunities', 'ELIXIR-UK opportunities', 'Open calls, funding and awards for the ELIXIR-UK community, closing soonest first.', out)

@@ -24,7 +24,7 @@ import urllib.parse
 import urllib.request
 
 from . import backup
-from .common import REPORT, ROOT, SSL, plain, slugify, to_date
+from .common import REPORT, ROOT, SSL, plain, slugify, to_date, zone_name
 
 API = os.environ.get('BASEROW_URL', 'https://api.baserow.io').rstrip('/')
 TABLES = {
@@ -440,8 +440,16 @@ def grants(tables):
 # Opportunities (calls, bursaries, awards) – /opportunities/ and /opportunity/<name>/
 # ---------------------------------------------------------------------------
 def opportunities(tables, mapper):
-    """Public rows. Open until the deadline passes (UK time); then listed as past. Long text: _records/opportunities/<name>.md,
-    else Baserow's "Initial description"."""
+    """Public rows. Open until the deadline passes; then listed as past. Long text: _records/opportunities/<name>.md,
+    else Baserow's "Initial description".
+
+    The deadline is kept like external events: "Deadline to apply" is a date, "Deadline time" the time as the call gives
+    it (empty means 23:59), "Time zone" where that time applies (empty means UK time). Nothing is converted on entry.
+
+    Which calls get a page of their own: our own calls (any type but External call), calls that had a WordPress page,
+    and other organisations' calls with a Summary in Baserow or a write-up in _records/opportunities/<name>.md. An
+    external call with neither is a card that links straight to the call, like an external event: a page with nothing
+    of ours on it adds a click and competes with the funder's own page. The form says so beside the Summary field."""
     import datetime as dt
     from zoneinfo import ZoneInfo
     legacy = json.loads((ROOT / '_data/opportunity-addresses.json').read_text())
@@ -460,17 +468,34 @@ def opportunities(tables, mapper):
                         f'is at /opportunity/{slug}-{r["id"]}/ for now – untick Public on the duplicate, or rename one')
             slug = f'{slug}-{r["id"]}'
         seen[slug] = title
+        zone = zone_name(text(r.get('Time zone')))
         deadline = None
-        if text(r.get('Deadline to apply')):
-            deadline = dt.datetime.fromisoformat(text(r['Deadline to apply']).replace('Z', '+00:00')).astimezone(uk)
-        body = long_text('opportunities', slug) or html_text(r.get('Initial description'))
+        raw = text(r.get('Deadline to apply'))
+        if raw and 'T' in raw:                 # the field still holds a time (before the split): a moment, read in UK time
+            deadline = dt.datetime.fromisoformat(raw.replace('Z', '+00:00')).astimezone(uk)
+        elif raw:
+            hhmm = text(r.get('Deadline time')).replace('.', ':').strip() or '23:59'
+            if not re.fullmatch(r'([01]?\d|2[0-3]):[0-5]\d', hhmm):
+                REPORT.warn('Baserow opportunities', f'"{title}": Deadline time "{hhmm}" is not a 24-hour HH:MM time, so 23:59 is used')
+                hhmm = '23:59'
+            h, m = (int(x) for x in hhmm.split(':'))
+            day = to_date(raw[:10])
+            deadline = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=ZoneInfo(zone))
+        record = long_text('opportunities', slug)
+        summary = html_text(r.get('Summary') or r.get('Initial description'))   # "Initial description" until the field is renamed
+        body = record or summary
+        apply = text(r.get('Application form URL'))
+        page = text(r.get('Opportunity type')) != 'External call' or bool(old_id) or bool(record) or bool(plain(summary).strip())
+        if not page and not apply.startswith(('https://', 'http://')):
+            REPORT.warn('Baserow opportunities', f'"{title}" is an external call with no "Application form URL", so it keeps a page of its own')
+            page = True
         out.append({
             'rowId': r['id'], 'slug': slug, 'title': title,
             'type': text(r.get('Opportunity type')), 'deadline': deadline,
             'open': bool(deadline and deadline >= now),
             'funder': funder_names(r.get('Offered by') or r.get('Funder')), 'amount': text(r.get('Funding amount')),
             'duration': text(r.get('Funding duration')), 'frequency': text(r.get('Frequency')),
-            'apply': text(r.get('Application form URL')),
+            'apply': apply, 'page': page, 'timezone': zone,
             # Baserow's Image file field; until it is filled, the picture the WordPress page had (copied into assets/uploads)
             'image': (files(r.get('Image')) or [None])[0] or OLD_OPP_IMAGES.get(str(old_id or '')),
             'excerpt': plain(text(r.get('Excerpt'))) if len(plain(text(r.get('Excerpt')))) <= EXCERPT_MAX else '', 'body': body,
@@ -486,40 +511,41 @@ def opportunities(tables, mapper):
 # External events (other organisations' events we advertise) and quick updates from the community
 # ---------------------------------------------------------------------------
 def external_events(tables):
-    """Public rows with a start. Other organisations' events: they link to the organiser's own page, and we never make
-    a page for them. Start and end are typed as the clock reads where the event takes place, with its Time zone, and
-    shown that way, like our events. Details is our internal note on who went, so it is never shown: the card uses Excerpt."""
-    from zoneinfo import ZoneInfo
+    """Public rows with a start date. Other organisations' events: they link to the organiser's own page, and we never
+    make a page for them. Dates and times are kept apart in Baserow (Start date, Start time, End date, End time), typed
+    as the organiser gives them, with the event's Time zone. Date-only fields have no zone, so nothing is converted
+    whoever types them. Details is our internal note on who went, so it is never shown: the card uses Excerpt."""
     out = []
+    bad = []
     for r in tables.get('external_events', []):
         if not r.get('Public'):
             continue
-        zone = text(r.get('Time zone')) or 'Europe/London'
-        tz = ZoneInfo(zone)
-
-        def moment(value):
-            v = text(value)
-            if not v:
-                return None
-            if 'T' not in v:                       # a date with no time
-                return dt.datetime.combine(to_date(v), dt.time(0, 0), tzinfo=tz)
-            # Start date and End date are set to UTC for everyone in Baserow, so the clock time stored is the one
-            # typed: the time where the event takes place. It is read as that time in the event's own zone.
-            return dt.datetime.fromisoformat(v.replace('Z', '+00:00')).replace(tzinfo=tz)
-        a, b = moment(r.get('Start date')), moment(r.get('End date'))
+        title = text(r.get('Title'))
+        a = to_date(text(r.get('Start date'))[:10]) if text(r.get('Start date')) else None
         if not a:
             continue
-        timed = (a.hour, a.minute) != (0, 0) or (b and (b.hour, b.minute) != (0, 0))
+        b = to_date(text(r.get('End date'))[:10]) if text(r.get('End date')) else None
+        times = []
+        for f in ('Start time', 'End time'):
+            v = text(r.get(f)).replace('.', ':').strip()
+            if v and not re.fullmatch(r'([01]?\d|2[0-3]):[0-5]\d', v):
+                bad.append(f'{title} ({f}: "{v}")')
+                v = ''
+            times.append(v.zfill(5) if v else '')
+        start_t, end_t = times
         fmt = text(r.get('Format'))
         where = 'Online' if fmt == 'Online' else ', '.join(x for x in [text(r.get('Venue')), text(r.get('City')), text(r.get('Country'))] if x)
         if fmt == 'Hybrid':
             where = (where + ' and online') if where else 'Hybrid'
         url = text(r.get('URL'))
-        out.append({'title': text(r.get('Title')), 'start': a.date(), 'end': b.date() if b and b.date() != a.date() else None,
-                    'startTime': f'{a:%H:%M}' if timed else '', 'endTime': f'{b:%H:%M}' if timed and b else '',
-                    'timezone': zone, 'host': text(r.get('Host / organiser')), 'role': text(r.get('ELIXIR-UK role')) or 'Recommended',
+        out.append({'title': title, 'start': a, 'end': b if b and b != a else None,
+                    'startTime': start_t, 'endTime': end_t if start_t else '',
+                    'timezone': zone_name(text(r.get('Time zone'))), 'host': text(r.get('Host / organiser')),
+                    'role': text(r.get('ELIXIR-UK role')) or 'Recommended',
                     'where': where, 'url': url if url.startswith(('https://', 'http://')) else '',
                     'summary': text(r.get('Excerpt'))})
+    if bad:
+        REPORT.warn('Baserow external events', 'times must be written as 24-hour HH:MM, so these were left out: ' + '; '.join(bad))
     missing = [e['title'] for e in out if not e['url']]
     if missing:
         REPORT.warn('Baserow external events', 'public but no web address, so they can\'t be linked: ' + '; '.join(missing))

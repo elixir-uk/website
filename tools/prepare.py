@@ -122,6 +122,8 @@ def main():
     out['pages']['join_in'] = v.join_in(opps)
     out['opportunities'] = {}
     for o in opps:
+        if not o.get('page', True):    # an external call that links straight to the call: no page of ours
+            continue
         out['opportunities'][o['slug']] = v.opportunity(o, opps)
         stub('opportunities', o['slug'], 'opportunity', o['title'])
     out['news'] = {n['slug']: v.story(n) for n in news}
