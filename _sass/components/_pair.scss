@@ -18,7 +18,7 @@ body {
   :is(.pg-event, .pg-activity, .pg-record, .pg-opportunity) .site-main .container .container { max-width: none; }
 
   :is(.ev-body, .c-body, .rec-body, .opp-body.has-side, .ev-hero__grid, .c-hero__grid, .rec-hero__grid) {
-    display: flex; gap: var(--pair-gap); justify-content: center;
+    display: flex; gap: var(--pair-gap); justify-content: space-between;   // a lone column (no logo, no side) stays on the left edge
   }
   :is(.ev-body, .c-body, .rec-body, .opp-body.has-side) { align-items: flex-start; }
   :is(.ev-hero__grid, .c-hero__grid, .rec-hero__grid) { align-items: center; }
