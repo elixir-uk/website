@@ -763,13 +763,9 @@ class Views:
     def updates_filters(self, cards, updates):
         acts = sorted({a for u in updates for a in (u.get('activities') or [])}, key=lambda a: plain(self.rec['activities'][a]['name']).lower())
         mems = sorted({m for u in updates for m in (u.get('members') or [])}, key=lambda m: plain(self.rec['members'][m]['name']).lower())
-        hosts = {}
-        for c in cards:
-            hosts[c['host']] = hosts.get(c['host'], 0) + 1
         return {'years': [{'slug': y, 'name': y} for y in sorted({c['year'] for c in cards}, reverse=True)],
                 'acts': [{'slug': a, 'name': plain(self.rec['activities'][a]['name'])} for a in acts],
-                'mems': [{'slug': m, 'name': plain(self.rec['members'][m]['name'])} for m in mems],
-                'hosts': [{'slug': h, 'name': h} for h, n in sorted(hosts.items(), key=lambda x: (-x[1], x[0]))]}
+                'mems': [{'slug': m, 'name': plain(self.rec['members'][m]['name'])} for m in mems]}
 
     def update_cards(self, updates):
         # Each update gets its own address on /news/updates/ (#its-title), so search results and links land on it
@@ -780,9 +776,8 @@ class Views:
             while slug in seen:
                 slug, n = f'{base}-{n}', n + 1
             seen.add(slug)
-            host = urllib.parse.urlparse(u['link']).netloc.removeprefix('www.') if u['link'].startswith('http') else 'elixiruknode.org'
             out.append({'slug': slug, 'title': t(u['title']), 'date': date_parts(u['date'])['long'], 'iso': u['date'].isoformat(),
-                        'year': str(u['date'].year), 'acts': ' '.join(u.get('activities') or []), 'mems': ' '.join(u.get('members') or []), 'host': host,
+                        'year': str(u['date'].year), 'acts': ' '.join(u.get('activities') or []), 'mems': ' '.join(u.get('members') or []),
                         'text': t(u['text']) or None, 'short': t(first_sentence(u['text'], 200)) or None,
                         'href': u['link'] or None, 'external': u['link'].startswith(('http://', 'https://'))})
         return out
