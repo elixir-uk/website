@@ -193,3 +193,39 @@ _SIZE_ENDING = re.compile(r'(-\d{2,4}x\d{2,4}|-scaled|@\d+x|-e\d{10,13})+(?=\.[A
 def clean_file_name(name):
     """A file name without the size endings the old site added (-1024x683, -scaled, @1000x)."""
     return _SIZE_ENDING.sub('', name)
+
+
+# Time zones as Baserow lists them: one choice per region whose clocks always agree, named for people, not by city.
+# Each maps to a zone name the code uses (summer time is worked out from the date). A zone name typed straight into
+# Baserow (Europe/London) still works.
+ZONES = {
+    'UK, Ireland and Portugal (GMT/BST)': 'Europe/London',
+    'Central Europe (CET/CEST)': 'Europe/Paris',
+    'Eastern Europe (EET/EEST)': 'Europe/Helsinki',
+    'Turkey (TRT)': 'Europe/Istanbul',
+    'North America Eastern (ET)': 'America/New_York',
+    'North America Central (CT)': 'America/Chicago',
+    'North America Pacific (PT)': 'America/Los_Angeles',
+    'India (IST)': 'Asia/Kolkata',
+    'China and Singapore (UTC+8)': 'Asia/Singapore',
+    'Japan (JST)': 'Asia/Tokyo',
+    'Australia Eastern (AEST/AEDT)': 'Australia/Sydney',
+    'Queensland (AEST)': 'Australia/Brisbane',
+    'South Africa (SAST)': 'Africa/Johannesburg',
+    'UTC': 'UTC',
+}
+
+
+def zone_name(label, default='Europe/London'):
+    """The zone name for a Baserow Time zone choice; the default when empty or unknown (reported)."""
+    from zoneinfo import ZoneInfo
+    label = (label or '').strip()
+    if not label:
+        return default
+    name = ZONES.get(label, label)
+    try:
+        ZoneInfo(name)
+    except Exception:
+        REPORT.warn('Time zones', f'"{label}" is not a time zone the site knows, so UK time is used – add it to ZONES in tools/sitebuild/common.py')
+        return default
+    return name

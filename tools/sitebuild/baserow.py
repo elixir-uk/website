@@ -24,7 +24,7 @@ import urllib.parse
 import urllib.request
 
 from . import backup
-from .common import REPORT, ROOT, SSL, plain, slugify, to_date
+from .common import REPORT, ROOT, SSL, plain, slugify, to_date, zone_name
 
 API = os.environ.get('BASEROW_URL', 'https://api.baserow.io').rstrip('/')
 TABLES = {
@@ -468,7 +468,7 @@ def opportunities(tables, mapper):
                         f'is at /opportunity/{slug}-{r["id"]}/ for now – untick Public on the duplicate, or rename one')
             slug = f'{slug}-{r["id"]}'
         seen[slug] = title
-        zone = text(r.get('Time zone')) or 'Europe/London'
+        zone = zone_name(text(r.get('Time zone')))
         deadline = None
         raw = text(r.get('Deadline to apply'))
         if raw and 'T' in raw:                 # the field still holds a time (before the split): a moment, read in UK time
@@ -540,7 +540,7 @@ def external_events(tables):
         url = text(r.get('URL'))
         out.append({'title': title, 'start': a, 'end': b if b and b != a else None,
                     'startTime': start_t, 'endTime': end_t if start_t else '',
-                    'timezone': text(r.get('Time zone')) or 'Europe/London', 'host': text(r.get('Host / organiser')),
+                    'timezone': zone_name(text(r.get('Time zone'))), 'host': text(r.get('Host / organiser')),
                     'role': text(r.get('ELIXIR-UK role')) or 'Recommended',
                     'where': where, 'url': url if url.startswith(('https://', 'http://')) else '',
                     'summary': text(r.get('Excerpt'))})
