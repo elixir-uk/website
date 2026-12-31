@@ -2,7 +2,7 @@
 title: " GA4GH Task Execution Service (TES) standard within TREs"
 standfirst: "Alexander Kanitz leads a discussion on using the GA4GH Task Execution Service standard within Trusted Research Environments."
 start: "2024-04-11 14:00"
-end: "2024-04-11 14:00"
+end: "2024-04-11 15:00"
 type: "Community Call"
 organisers: ["uk-human-data-community"]
 online: true

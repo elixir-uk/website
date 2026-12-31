@@ -36,24 +36,32 @@ document.querySelectorAll("[data-tabs]").forEach((box) => {
   });
 });
 
-// Event times are printed in UK time (GMT or BST). Visitors whose own time zone is different also get the time
-// where they are, worked out by the browser: "10:00 AM GMT (11:00 AM your time)".
-{
+// Event times are printed in the event's own time zone ("14:00 – 15:00 GMT"). On an event's page, visitors whose
+// time zone differs from the event's get a second line with the time where they are, named: "Your time: 15:00 – 16:00 CET".
+// The day is added when it differs from the event's.
+if (document.body.classList.contains("pg-event")) {
   const zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
-  const sameAsUK = (d) => new Date(d).toLocaleString("en-GB", { timeZone: zone }) === new Date(d).toLocaleString("en-GB", { timeZone: "Europe/London" });
-  const clock = (d) => new Date(d).toLocaleTimeString("en-GB", { hour: "numeric", minute: "2-digit", hour12: true, timeZone: zone }).toUpperCase().replace(/\s+/g, " ");
+  const fmt = (d, tz, opts) => new Date(d).toLocaleString("en-GB", { timeZone: tz, ...opts });
+  const clock = (d) => fmt(d, zone, { hour: "2-digit", minute: "2-digit", hour12: false });
+  const day = (d, tz) => fmt(d, tz, { day: "numeric", month: "short" });
+  const label = (d) => new Intl.DateTimeFormat("en-GB", { timeZone: zone, timeZoneName: "short" })
+    .formatToParts(new Date(d)).find((p) => p.type === "timeZoneName").value;
   document.querySelectorAll("time.t-local[datetime]").forEach((t) => {
     const start = t.getAttribute("datetime");
-    if (!zone || sameAsUK(start)) return;
     const end = t.dataset.end;
-    const local = document.createElement("span");
-    local.className = "t-local__mine";
-    const day = (d) => new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: zone });
-    const multi = end && day(start) !== day(end);
-    local.textContent = multi
-      ? ` (${clock(start)} on ${day(start)} – ${clock(end)} on ${day(end)} your time)`
-      : ` (${clock(start)}${end ? " – " + clock(end) : ""} your time)`;
-    t.after(local);
+    const eventZone = t.dataset.zone || "Europe/London";
+    if (fmt(start, zone) === fmt(start, eventZone)) return;   // same clock time where the visitor is
+    // The visitor's day is named only when it isn't the event's day, or when the event runs past their midnight
+    const dStart = day(start, zone);
+    const other = dStart !== day(start, eventZone);
+    let text;
+    if (!end) text = `${clock(start)}${other ? ` on ${dStart}` : ""}`;
+    else if (day(end, zone) === dStart) text = `${clock(start)} – ${clock(end)}${other ? ` on ${dStart}` : ""}`;
+    else text = `${clock(start)} on ${dStart} – ${clock(end)} on ${day(end, zone)}`;
+    const mine = document.createElement("span");
+    mine.className = "t-local__mine";
+    mine.textContent = `Your time: ${text} ${label(start)}`;
+    t.after(mine);
   });
 }
 

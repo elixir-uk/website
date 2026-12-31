@@ -144,34 +144,28 @@ def date_span(start, end=None):
 
 
 def event_time(d, start, end='', zone='Europe/London', end_date=None):
-    """An event's time as people at the Node write it: '10:00 AM GMT' or '2:00 – 3:30 PM BST', in the event's own
-    time zone (CET for a meeting in Lyon). GMT or BST, CET or CEST, is taken from the date. Wrapped in <time> with the exact moment, so the page can add the visitor's own time if they
-    are outside the UK (assets/js/base.js)."""
+    """An event's time on the 24-hour clock, in the event's own time zone: '14:00 GMT' or '14:00 – 15:30 BST'
+    (CET for a meeting in Lyon). GMT or BST, CET or CEST, is taken from the date. Wrapped in <time> with the exact
+    moment and the zone, so the page can add the time where the visitor is when that differs (assets/js/base.js)."""
     if not (d and start):
         return ''
     from zoneinfo import ZoneInfo
-    london = ZoneInfo(zone or 'Europe/London')
+    tz = ZoneInfo(zone or 'Europe/London')
 
-    def at(hhmm):
+    def at(day, hhmm):
         h, m = (int(x) for x in hhmm.split(':')[:2])
-        return dt.datetime(d.year, d.month, d.day, h, m, tzinfo=london)
-
-    def clock(x, ampm=True):
-        return f"{x.hour % 12 or 12}:{x.minute:02d}" + (f" {'AM' if x.hour < 12 else 'PM'}" if ampm else '')
-    a = at(start)
-    label = a.tzname()                                 # GMT, BST, CET…
-    text = clock(a)
-    attrs = f'datetime="{a.isoformat()}"'
+        return dt.datetime(day.year, day.month, day.day, h, m, tzinfo=tz)
+    a = at(d, start)
+    text = f'{a:%H:%M}'
+    attrs = f'datetime="{a.isoformat()}" data-zone="{zone or "Europe/London"}"'
     if end:
-        b = at(end) if not end_date or end_date == d else dt.datetime(end_date.year, end_date.month, end_date.day,
-                                                                       *(int(x) for x in end.split(':')[:2]), tzinfo=london)
-        if b.date() != a.date():                       # runs over several days: say which day each time is on
-            text = f"{clock(a)} on {a.day} {a:%b} – {clock(b)} on {b.day} {b:%b}"
+        b = at(end_date if end_date and end_date != d else d, end)
+        if b.date() != a.date():                       # runs past midnight: say which day each time is on
+            text = f"{a:%H:%M} on {a.day} {a:%b} – {b:%H:%M} on {b.day} {b:%b}"
         else:
-            same = (a.hour < 12) == (b.hour < 12)
-            text = f"{clock(a, not same)} – {clock(b)}"
+            text = f"{a:%H:%M} – {b:%H:%M}"
         attrs += f' data-end="{b.isoformat()}"'
-    return f'<time class="t-local" {attrs}>{text} {label}</time>'
+    return f'<time class="t-local" {attrs}>{text} {a.tzname()}</time>'
 
 
 def _ssl_context():
