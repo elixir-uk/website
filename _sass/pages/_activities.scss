@@ -1,6 +1,7 @@
 // Page: activities – applies only on this page
+@use "../layout";
 :where(.pg-activities) {
-.clubs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: var(--s4); }
+.clubs { @extend %l-cards; @extend %l-bare; --cards-min: 260px; }
   .clubs li { display: flex; }
   .club { flex: 1; gap: var(--s3); padding: var(--s6) var(--s5); }
   .club .icon-disc { width: 84px; background: var(--grey-light); border: 0; }
@@ -20,7 +21,7 @@
   .chip span { color: var(--muted); font-size: var(--fs-xs); }
   .chip.is-active { background: var(--navy); border-color: var(--navy); color: var(--white); }
   .chip.is-active span { color: #9fbcd0; }
-  .eu { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: var(--s4); }
+  .eu { @extend %l-cards; @extend %l-bare; --cards-min: 340px; }
   .eu li { display: flex; }
   .eucard { flex: 1; flex-direction: row; gap: var(--s4); align-items: flex-start; }
   .eucard .icon-disc { width: 60px; background: var(--grey-light); border: 0; }

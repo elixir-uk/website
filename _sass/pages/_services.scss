@@ -1,4 +1,5 @@
 // Page: services – applies only on this page
+@use "../layout";
 :where(.pg-services) {
 .filters { display: flex; flex-wrap: wrap; gap: var(--s2); margin-bottom: var(--s5); }
   .chip { font: inherit; font-size: var(--fs-sm); min-height: 40px; padding: 0 var(--s4); border: 1px solid var(--border); border-radius: 999px; background: var(--white); color: var(--navy); cursor: pointer; }
@@ -26,7 +27,7 @@
   .sgroup__head h2 { font-size: var(--fs-h3); margin: 0 0 var(--s2); }
   .sgroup__head h2 span { color: var(--orange-text); font-weight: 400; }
   .sgroup__head p { margin: 0; color: var(--muted); font-size: var(--fs-sm); max-width: 60ch; }
-  .scards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: var(--s4); }
+  .scards { @extend %l-cards; @extend %l-bare; --cards-min: 250px; }
   .scards li { display: flex; }
   .scard { flex: 1; padding: 0; overflow: hidden; }
   .scard__logo { display: flex; align-items: center; justify-content: center; height: 136px; padding: var(--s4) var(--s5); border-bottom: 1px solid var(--border); }

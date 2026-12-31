@@ -1,4 +1,5 @@
 // RelatedCards
+@use "../layout";
 .rc { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s4); }
   .rc li { display: flex; }
   .rc__card { flex: 1; display: flex; gap: var(--s4); padding: var(--s4); border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--white); color: var(--text); transition: box-shadow 0.25s var(--ease), transform 0.25s var(--ease), border-color 0.25s; }
@@ -12,19 +13,19 @@
   .rc__more { margin-top: var(--s5); }
 
 
-  .rc--event { grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+  .rc--event { @extend %l-cards; }
   /* The date in a circle, like the date disc on upcoming events' photo cards; its ring turns orange on hover */
   .rc__card > .date-disc { align-self: flex-start; }
 
-  .rc--person { grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+  .rc--person { @extend %l-cards; --cards-min: 260px; }
   .rc--person .rc__card { align-items: center; }
 
-  .rc--icon { grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
+  .rc--icon { @extend %l-cards; --cards-min: 280px; }
   .rc--icon .rc__card { align-items: center; }
   .rc--icon .icon-disc { width: 56px; background: var(--grey-light); border: 0; }
   .rc--icon .icon-disc b { color: var(--navy); }
 
-  .rc--logo { grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); }
+  .rc--logo { @extend %l-cards; --cards-min: 200px; }
   .rc--logo .rc__card { flex-direction: column; align-items: stretch; padding: 0; overflow: hidden; }
   .rc__logo { display: flex; align-items: center; justify-content: center; height: 120px; padding: var(--s3) var(--s4); border-bottom: 1px solid var(--border); }
   .rc__logo img { max-width: 100%; max-height: 92px; width: auto; height: auto; object-fit: contain; }
@@ -32,10 +33,10 @@
   .rc--logo .rc__body { padding: var(--s3) var(--s4) var(--s4); }
   .rc--logo .rc__title { font-size: var(--fs-sm); }
 
-  .rc--project { grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+  .rc--project { @extend %l-cards; }
   .rc--project .rc__card { padding: var(--s5); }
 
-  .rc--art { grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+  .rc--art { @extend %l-cards; --cards-min: 260px; }
   .rc--art .rc__card { flex-direction: column; padding: 0; overflow: hidden; }
   .rc__art { display: flex; align-items: center; justify-content: center; height: 150px; padding: var(--s4); background: var(--grey-light); }
   .rc__art img { max-height: 120px; }

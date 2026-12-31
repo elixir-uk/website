@@ -1,3 +1,4 @@
+@use "layout";
 /* ELIXIR-UK design system – tokens from the live elixiruknode.org palette, B2 direction */
 :root {
   /* Colour */
@@ -260,7 +261,7 @@ a.card:hover { color: var(--text); transform: translateY(-3px); box-shadow: var(
 
 /* Figures in page text (the editor's "Figures" button): a row of boxes, each a big number with its label under it.
    <div class="counters"><div><span class="stat">32</span><p>member organisations</p></div> … </div> */
-.counters { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--s3); margin-block: var(--s5); }
+.counters { @extend %l-cards; --cards-min: 150px; --cards-fit: auto-fit; --cards-gap: var(--s3); margin-block: var(--s5); }
 .counters > div { padding: var(--s5); border-radius: 22px 6px; background: var(--navy-pale); }
 .counters .stat { display: block; font-size: clamp(2rem, 1.6rem + 1.4vw, 2.8rem); font-weight: 900; line-height: 1; letter-spacing: -0.03em; color: var(--orange-text); }
 .counters p { margin: var(--s2) 0 0; font-size: var(--fs-sm); line-height: 1.4; color: var(--navy); }
@@ -297,7 +298,7 @@ a.card:hover { color: var(--text); transform: translateY(-3px); box-shadow: var(
 /* Page text: a row of buttons, columns, boxes that link as a whole, embedded videos */
 .prose .buttons { display: flex; flex-wrap: wrap; gap: var(--s3); margin: var(--s5) 0; }
 .prose .buttons .btn { margin: 0; }
-.prose .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--s5); margin-block: var(--s5); }
+.prose .cols { @extend %l-cards; --cards-min: 200px; --cards-fit: auto-fit; --cards-gap: var(--s5); margin-block: var(--s5); }
 .prose .box { position: relative; }
 .prose .video iframe, .prose video.video { width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0; }
 

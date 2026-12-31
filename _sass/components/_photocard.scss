@@ -2,7 +2,8 @@
 // The whole card is one link. Photo in the leaf shape under the sliding blue overlay (.tile); events add a round date disc
 // and a label for online, hybrid or in person; the facts sit in a row of equal cells at the foot.
 // Hover: a pale navy tint, the text slides in, the overlay slides off the photo and the line underneath turns navy.
-.pgrid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: var(--s7) var(--s5); }
+@use "../layout";
+.pgrid { @extend %l-cards; @extend %l-bare; --cards-gap: var(--s7) var(--s5); }
   .pgrid > li { display: flex; }
 
 .pcard { position: relative; display: flex; flex-direction: column; width: 100%; padding: var(--s2) var(--s2) var(--s5); border-radius: 24px 24px 0 0; color: var(--text); transition: background 0.5s var(--ease); }

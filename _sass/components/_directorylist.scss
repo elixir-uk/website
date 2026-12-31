@@ -1,4 +1,5 @@
 // DirectoryList
+@use "../layout";
 .filters { display: flex; flex-wrap: wrap; gap: var(--s2); margin-bottom: var(--s3); }
   .chip { font: inherit; font-size: var(--fs-sm); min-height: 40px; padding: 0 var(--s4); border: 1px solid var(--border); border-radius: 999px; background: var(--white); color: var(--navy); cursor: pointer; transition: background 0.2s var(--ease), color 0.2s var(--ease), border-color 0.2s var(--ease); }
   .chip span { color: var(--muted); margin-left: 2px; font-size: var(--fs-xs); }
@@ -12,7 +13,7 @@
   .cards { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s4); }
   .cards > li { display: flex; }
   .cards > li > .card { flex: 1; }
-  .cards--logo { grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); }
+  .cards--logo { @extend %l-cards; --cards-min: 270px; }
   .lcard { padding: 0; overflow: hidden; }
   .lcard__logo { display: flex; align-items: center; justify-content: center; height: 140px; padding: var(--s5) var(--s6); border-bottom: 1px solid var(--border); }
   .lcard__logo img { max-width: 100%; max-height: 104px; width: auto; height: auto; object-fit: contain; }
@@ -99,7 +100,7 @@
   .plist__funder { margin: var(--s6) 0 var(--s3); font-size: var(--fs-sm); font-weight: 700; color: var(--orange-text); }
   .group__head + .plist__funder { margin-top: 0; }
 
-  .cards--area { grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); }
+  .cards--area { @extend %l-cards; --cards-min: 340px; }
   .acard { padding: 0; overflow: hidden; }
   .acard__art { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 10; padding: var(--s6); background: var(--grey-light); }
   .acard__art img { max-width: 100%; max-height: 180px; object-fit: contain; }

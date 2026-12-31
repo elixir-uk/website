@@ -1,0 +1,9 @@
+// Shared layout patterns. Components use them with @extend, so each pattern is written once here, the markup stays as
+// it is, and Sass groups every component that uses a pattern into one rule.
+
+// Card grid: as many columns as fit, each at least --cards-min wide (never wider than its container), gap --cards-gap.
+// --cards-fit: auto-fill (the default: columns keep their width when there are only a few cards) or auto-fit (they stretch).
+%l-cards { display: grid; grid-template-columns: repeat(var(--cards-fit, auto-fill), minmax(min(100%, var(--cards-min, 320px)), 1fr)); gap: var(--cards-gap, var(--s4)); }
+
+// A list without bullets or indent, for lists laid out as cards, rows or chips
+%l-bare { list-style: none; margin: 0; padding: 0; }

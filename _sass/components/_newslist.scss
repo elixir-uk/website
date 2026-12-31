@@ -1,6 +1,7 @@
 // NewsList
 // News & stories: the three newest stories, a grey band of Quick updates, then every other story as a list.
 // No boxes: full-colour photos, Lato Light titles, a small uppercase line for type and date.
+@use "../layout";
 .nw { --nw-gap: clamp(24px, 2.4vw, 48px); }
   .nw a { color: inherit; text-decoration: none; }
   .nw-meta { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 14px 0 0; font-size: 12px; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
@@ -71,7 +72,7 @@
 
 // Quick updates: short items in a pale band between the featured story and the grid
 .upd { margin: 0 0 var(--s8); padding: var(--s6); border-radius: 22px 6px; background: var(--navy-pale); }
-  .upd__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--s3); }
+  .upd__list { @extend %l-cards; @extend %l-bare; --cards-min: 280px; --cards-gap: var(--s3); }
   .upd__item { display: flex; flex-direction: column; gap: 4px; height: 100%; padding: var(--s4); border-radius: var(--radius); background: var(--white); color: var(--text); }
   a.upd__item:hover { color: var(--text); box-shadow: 0 0 0 2px var(--blue); }
   .upd__name { font-size: 1rem; font-weight: 700; color: var(--navy); line-height: 1.3; margin: 0; }

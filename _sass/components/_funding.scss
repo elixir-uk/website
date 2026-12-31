@@ -1,9 +1,10 @@
 // How we are funded – /about/funding/ (_includes/funding.html); pointer on /about/
+@use "../layout";
 .funding__heading { margin-bottom: var(--s6); }
 .funding-teaser > * { max-width: 46rem; }
 .funding-teaser .lead { margin: var(--s4) 0 var(--s5); }
 
-.funding__ways { list-style: none; margin: 0 0 var(--s8); padding: 0; display: grid; gap: var(--s5); grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+.funding__ways { @extend %l-cards; --cards-min: 340px; --cards-fit: auto-fit; list-style: none; margin: 0 0 var(--s8); padding: 0; --cards-gap: var(--s5); }
 .funding__way { gap: var(--s3); }
 .funding__way h3 { font-size: var(--fs-h3); margin: 0; }
 .funding__body { font-size: var(--fs-sm); line-height: 1.55; }

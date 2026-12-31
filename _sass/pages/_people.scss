@@ -1,9 +1,10 @@
 // Page: people – applies only on this page
+@use "../layout";
 :where(.pg-people) {
   .pfilter { margin-bottom: var(--s7); }
   // People from collaborator organisations: a blue duotone instead of navy (full colour on hover, as for everyone)
   .people-grid li[data-kind='collaborator'] .avatar::after { background: var(--blue); }
-  .people-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr)); gap: var(--s7) var(--s5); }
+  .people-grid { @extend %l-cards; @extend %l-bare; --cards-min: 180px; --cards-gap: var(--s7) var(--s5); }
   .people-grid li { display: flex; }
   .person { flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 2px; color: var(--text); }
   .person:hover { color: var(--text); }
