@@ -1,0 +1,16 @@
+{
+  "amount": "",
+  "apply": "https://elixiruknode.org/services/call-services/",
+  "body": "<p>The deadline for this round is Friday 23rd September 2022 @ 5pm. If you are working on a relevant service, and would like to apply for ELIXIR-UK Node Services status please follow the link to our webpage which describes the process and links to an Expression of Interest (EoI) form. If you have any questions about this please contact Catherine.</p>",
+  "deadline": "2022-09-23 17:00:00+01:00",
+  "duration": "",
+  "excerpt": "Apply for ELIXIR-UK Node service status.",
+  "frequency": "",
+  "funder": "ELIXIR-UK",
+  "image": null,
+  "related": {},
+  "rowId": 84,
+  "slug": "2022-call-for-elixir-uk-services",
+  "title": "2022 Call for ELIXIR-UK services",
+  "type": "Service call"
+}
