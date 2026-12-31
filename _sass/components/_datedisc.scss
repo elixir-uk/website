@@ -1,0 +1,16 @@
+// Date disc (_includes/date-disc.html): an event's day over its month, and the year when it isn't this one.
+// One size number (--d) sets the disc and its text, so every disc on the site has the same proportions.
+.date-disc { --d: 76px; flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center; width: var(--d); height: var(--d); border-radius: 50%; background: var(--white); box-shadow: 0 0 0 1px var(--orange-pale), 0 6px 16px rgb(2 52 82 / 0.1); line-height: 1.1; white-space: nowrap; color: var(--navy); transition: box-shadow 0.4s var(--ease), transform 0.4s var(--ease); }
+  .date-disc b { font-size: calc(var(--d) * 0.37); font-weight: 900; line-height: 1; }
+  .date-disc b.is-range { padding: 3px 0; font-size: calc(var(--d) * 0.245); }   // "19–20" needs a smaller day
+  .date-disc span { font-size: max(11px, calc(var(--d) * 0.135)); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--orange-text); }
+  .date-disc span + span { font-weight: 400; color: var(--muted); }   // the year
+  .date-disc--lg { --d: 104px; }
+  // In the menu: a small square tile on the dark panel
+  .date-disc--sm { --d: 56px; height: auto; padding: 6px 0; border-radius: 8px; background: rgb(255 255 255 / 0.08); box-shadow: none; color: var(--white); }
+  .date-disc--sm span { font-weight: 400; color: #9fb6c6; }
+  // Another organisation's event: a dashed edge
+  .date-disc.is-ext { border: 1px dashed #cbd6de; box-shadow: 0 0 0 1px #cbd6de; }
+  // Inside a link, the disc rings orange when the link is hovered or focused
+  a:is(:hover, :focus-visible) .date-disc:not(.date-disc--sm) { box-shadow: 0 0 0 2px var(--orange), 0 6px 16px rgb(2 52 82 / 0.1); }
+  @media (prefers-reduced-motion: reduce) { .date-disc { transition: none; } }

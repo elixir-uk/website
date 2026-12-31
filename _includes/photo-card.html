@@ -13,7 +13,7 @@
     <span class="pcard__format pcard__format--{{ _pc.format_slug }}">{% if _pc.format_slug == "in-person" %}<svg viewBox="0 0 10 12" aria-hidden="true"><path d="M5 11.3S9.3 7.4 9.3 4.6a4.3 4.3 0 0 0-8.6 0C.7 7.4 5 11.3 5 11.3Z" /></svg>{% else %}<svg viewBox="0 0 14 12" aria-hidden="true"><rect x="1" y="1" width="12" height="8" rx="1.5" /><path d="M4.5 11h5" /></svg>{% endif %}{{ _pc.format }}</span>
     {%- endif %}
     {%- if _pc.disc %}
-    <span class="pcard__disc"><b{% if _pc.disc.range %} class="is-range"{% endif %}>{{ _pc.disc.day }}</b><span>{{ _pc.disc.month }}</span></span>
+    {% if _pc.external %}{% assign _pc_dc = "pcard__disc is-ext" %}{% else %}{% assign _pc_dc = "pcard__disc" %}{% endif %}{% include date-disc.html day=_pc.disc.day month=_pc.disc.month year=nil size="md" cls=_pc_dc %}
     {%- endif %}
   </span>
   <span class="pcard__body{% if _pc.disc %} pcard__body--disc{% endif %}">
