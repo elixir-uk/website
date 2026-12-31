@@ -35,11 +35,7 @@
   }
   .nw-band h2, .nw-head h2 { margin: 0; font-size: clamp(1.8rem, 1.2rem + 1.4vw, 2.8rem); font-weight: 400; letter-spacing: -0.02em; color: var(--navy); }
   .nw-band p { margin: 12px 0 0; font-size: var(--fs-sm); color: var(--muted); }
-  .nw-band ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 var(--nw-gap); }
-  .nw-band li { padding: 16px 0 22px; border-top: 1px solid #cfdbe3; }
-  .nw-band li a, .nw-band__t { display: block; font-size: 1.1rem; line-height: 1.3; color: var(--navy); }
-  .nw-band li a:hover { color: var(--orange-text); }
-  .nw-band time { display: block; margin-top: 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+  .nw-band .upd-list { --upd-line: #cfdbe3; }
   .nw-band .more-link { grid-column: 2; }
 
   // All stories: tabs on a navy line, then rows
@@ -61,7 +57,6 @@
 
   @media (max-width: 900px) {
     .nw-top, .nw-band { grid-template-columns: 1fr; }
-    .nw-band ul { grid-template-columns: 1fr; }
     .nw-band .more-link { grid-column: auto; }
   }
   // Phones: the lead story stays large; everything else becomes a small square photo beside its title
@@ -79,17 +74,17 @@
     .nw-row .nw-s { display: none; }
   }
 
-// Quick updates: short items in a pale band between the featured story and the grid
-.upd { margin: 0 0 var(--s8); padding: var(--s6); border-radius: 22px 6px; background: var(--navy-pale); }
-  .upd__list { @extend %l-cards; @extend %l-bare; --cards-min: 280px; --cards-gap: var(--s3); }
-  .upd__item { display: flex; flex-direction: column; gap: 4px; height: 100%; padding: var(--s4); border-radius: var(--radius); background: var(--white); color: var(--text); }
-  a.upd__item:hover { color: var(--text); box-shadow: 0 0 0 2px var(--blue); }
-  .upd__name { font-size: 1rem; font-weight: 700; color: var(--navy); line-height: 1.3; margin: 0; }
-  .upd__list li { scroll-margin-top: 100px; }
-  .upd__list li:target .upd__item { box-shadow: 0 0 0 2px var(--orange); }
-  a.upd__item:hover .upd__name { color: var(--orange-text); }
-  .upd__text { font-size: var(--fs-sm); line-height: 1.5; color: var(--muted); }
-  .upd--page { margin: 0; }
+// Quick updates as lines: the band on News & stories and the whole list on /news/updates/ (_includes/updates-list.html)
+.upd-list { --upd-line: var(--border); list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(24px, 2.4vw, 48px); }
+  .upd-list li { padding: 16px 0 22px; border-top: 1px solid var(--upd-line); scroll-margin-top: 100px; }
+  .upd-list__t, .upd-list h2 { display: block; margin: 0; font-size: 1.1rem; font-weight: 400; line-height: 1.3; color: var(--navy); }
+  .upd-list a { color: var(--navy); text-decoration: none; }
+  .upd-list a:hover { color: var(--orange-text); }
+  .upd-list time { display: block; margin-top: 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+  .upd-list__s { margin: 10px 0 0; font-size: var(--fs-sm); line-height: 1.5; color: var(--text); }
+  .upd-list li:target { border-top-color: var(--orange); }
+  .upd-list li:target h2 { color: var(--orange-text); }
+  @media (max-width: 900px) { .upd-list { grid-template-columns: 1fr; } }
 
 // Quick updates page: the call to share an update, above the filters (link from _data/forms.yml)
 .upd-submit { display: flex; flex-direction: column; gap: var(--s2); margin: 0 0 var(--s6); padding: var(--s5) var(--s6); border-radius: 22px 6px; background: var(--navy); color: var(--on-dark); }

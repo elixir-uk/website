@@ -25,11 +25,7 @@
         <h2 id="upd-h">Quick updates<span class="stop">.</span></h2>
         <p>Short news from ELIXIR and the wider community, as shared in our weekly brief.</p>
       </div>
-      <ul>
-        {%- for _nl_u in _nl.updates limit: 6 %}
-        <li>{% if _nl_u.href %}<a href="{{ _nl_u.href }}"{% if _nl_u.external %} rel="noopener"{% endif %}>{{ _nl_u.title }}{% if _nl_u.external %} <span class="rc__ext" aria-label="(opens another website)">↗</span>{% endif %}</a>{% else %}<span class="nw-band__t">{{ _nl_u.title }}</span>{% endif %}<time datetime="{{ _nl_u.iso }}">{{ _nl_u.date }}</time></li>
-        {%- endfor %}
-      </ul>
+      {% include updates-list.html updates=_nl.updates limit=6 full=false %}
       <a class="more-link" href="/news/updates/">All updates</a>
     </section>
     {%- endif %}

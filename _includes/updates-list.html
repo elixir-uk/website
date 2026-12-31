@@ -1,13 +1,15 @@
-{%- comment -%} Quick updates as short cards. updates: list from views.update_cards; limit: how many to show;
+{%- comment -%} Quick updates as a list of lines: title (a link when there is one), date, then the text. Used in the band on
+  News & stories and on /news/updates/, so both look the same. updates: list from views.update_cards; limit: how many to show;
   full: true on /news/updates/, where each update has its own address (#slug), a heading search can find, and its whole text {%- endcomment -%}
-<ul class="upd__list"{% if include.full %} data-updlist{% endif %}>
+<ul class="upd-list"{% if include.full %} data-updlist{% endif %}>
   {%- for _ul_u in include.updates limit: include.limit %}
   <li{% if include.full %} id="{{ _ul_u.slug }}" data-year="{{ _ul_u.year }}" data-acts="{{ _ul_u.acts }}" data-mems="{{ _ul_u.mems }}"{% endif %}>
-    {%- if _ul_u.href %}<a class="upd__item" href="{{ _ul_u.href }}"{% if _ul_u.external %} rel="noopener"{% endif %}>{% else %}<div class="upd__item">{% endif %}
-      <time class="date-line" datetime="{{ _ul_u.iso }}">{{ _ul_u.date }}</time>
-      {%- if include.full %}<h2 class="upd__name" id="h-{{ _ul_u.slug }}">{% else %}<span class="upd__name">{% endif %}{{ _ul_u.title }}{% if _ul_u.external %} <span class="rc__ext" aria-label="(opens another website)">↗</span>{% endif %}{% if include.full %}</h2>{% else %}</span>{% endif %}
-      {%- if include.full %}{% if _ul_u.text %}<span class="upd__text">{{ _ul_u.text }}</span>{% endif %}{% elsif _ul_u.short %}<span class="upd__text">{{ _ul_u.short }}</span>{% endif %}
-    {%- if _ul_u.href %}</a>{% else %}</div>{% endif %}
+    {%- if include.full %}<h2 class="upd-list__t" id="h-{{ _ul_u.slug }}">{% endif %}
+    {%- if _ul_u.href %}<a href="{{ _ul_u.href }}"{% unless include.full %} class="upd-list__t"{% endunless %}{% if _ul_u.external %} rel="noopener"{% endif %}>{{ _ul_u.title }}{% if _ul_u.external %} <span class="rc__ext" aria-label="(opens another website)">↗</span>{% endif %}</a>
+    {%- elsif include.full %}{{ _ul_u.title }}{% else %}<span class="upd-list__t">{{ _ul_u.title }}</span>{% endif %}
+    {%- if include.full %}</h2>{% endif %}
+    <time datetime="{{ _ul_u.iso }}">{{ _ul_u.date }}</time>
+    {%- if include.full and _ul_u.text %}<p class="upd-list__s">{{ _ul_u.text }}</p>{% endif %}
   </li>
   {%- endfor %}
 </ul>
