@@ -213,19 +213,40 @@ collections:
             collapsed: true
             fields:
               - { label: Heading, name: title, widget: string }
+              - { label: Headline, name: headline, widget: string }
               - { label: Text, name: text, widget: text }
               - { label: Points, name: points, widget: list, summary: "{{title}}", fields: [{ label: Title, name: title, widget: string }, { label: Text, name: text, widget: text }] }
+          - { label: Photos at the top, name: heroPhotos, widget: list, min: 4, max: 4, field: { label: Photo, name: photo, widget: image } }
+          - label: Our story
+            name: story
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Line above the heading, name: kicker, widget: string }
+              - { label: People, name: people, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text }] }
+              - { label: Members, name: members, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text }] }
+              - { label: Funnel, name: funnel, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text }, { label: Labels, name: labels, widget: list, min: 3, max: 3, field: { label: Label, name: label, widget: string } }] }
+              - { label: Europe, name: europe, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: markdown }] }
+              - { label: Back to the UK, name: back, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text }, { label: Link, name: link, widget: object, fields: [{ label: Label, name: label, widget: string }, { label: Address, name: href, widget: string, hint: "e.g. /join-in/" }] }] }
+              - { label: Photos, name: photos, widget: list, min: 7, max: 7, field: { label: Photo, name: photo, widget: image } }
           - { label: Our vision, name: vision, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: text, widget: text, hint: "No full stop at the end – the orange one is added" }] }
-          - { label: Infrastructure, name: infrastructure, widget: object, collapsed: true, fields: [{ label: Heading, name: title, widget: string }, { label: Text, name: body, widget: markdown }] }
-          - label: The ELIXIR consortium
-            name: consortium
+          - { label: Photos with the vision, name: visionPhotos, widget: list, field: { label: Photo, name: photo, widget: image } }
+          - label: Governance
+            name: governance
             widget: object
             collapsed: true
             fields:
               - { label: Heading, name: title, widget: string }
-              - { label: Text above the points, name: text, widget: text }
-              - { label: Points, name: points, widget: list, field: { label: Point, name: point, widget: text, hint: "**Two stars** make words bold" } }
-              - { label: Text under the points, name: closing, widget: text }
+              - { label: Funder, name: funder, widget: object, fields: [{ label: Name, name: name, widget: string }, { label: Text, name: text, widget: text }] }
+              - { label: Steering Committee, name: steering, widget: text }
+              - { label: Leadership box, name: leadership, widget: string }
+              - { label: Coordination office, name: office, widget: text }
+              - { label: Scientific Industry Advisory Board, name: siab, widget: text }
+              - { label: Management Committee, name: management, widget: text }
+              - { label: SDG, name: sdg, widget: text }
+              - { label: Clubs, name: clubs, widget: text }
+              - { label: Line from the Clubs to the Management Committee, name: clubsLink, widget: string }
+              - { label: ELIXIR Europe, name: europe, widget: text }
       - name: join_in
         label: Join in
         file: join-in.md
