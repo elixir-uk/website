@@ -1,7 +1,6 @@
 // Page: person – applies only on this page
 :where(.pg-person) {
 .pf-band { padding-block: var(--s5) 120px; }
-  .pf-band .crumb { margin: 0; }
   .pf { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: start; margin-top: -110px; position: relative; }
   .pf-side { position: sticky; top: 100px; padding: var(--s6); border-radius: var(--radius-lg); background: var(--white); box-shadow: var(--shadow); }
   .pf-photo { display: flex; justify-content: center; margin-bottom: var(--s5); }

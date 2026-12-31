@@ -71,9 +71,6 @@
 
 // Quick updates: short items in a pale band between the featured story and the grid
 .upd { margin: 0 0 var(--s8); padding: var(--s6); border-radius: 22px 6px; background: var(--navy-pale); }
-  .upd__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--s2) var(--s5); margin-bottom: var(--s4); }
-  .upd__head p { margin: 0; font-size: var(--fs-sm); color: var(--muted); max-width: 36rem; }
-  .upd__title { font-size: 1.5rem; margin: 0; }
   .upd__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--s3); }
   .upd__item { display: flex; flex-direction: column; gap: 4px; height: 100%; padding: var(--s4); border-radius: var(--radius); background: var(--white); color: var(--text); }
   a.upd__item:hover { color: var(--text); box-shadow: 0 0 0 2px var(--blue); }
@@ -83,5 +80,4 @@
   .upd__list li:target .upd__item { box-shadow: 0 0 0 2px var(--orange); }
   a.upd__item:hover .upd__name { color: var(--orange-text); }
   .upd__text { font-size: var(--fs-sm); line-height: 1.5; color: var(--muted); }
-  .upd__more { display: inline-flex; margin-top: var(--s4); }
   .upd--page { margin: 0; }

@@ -13,9 +13,6 @@
   .d-hub { fill: var(--navy); stroke: var(--grey-light); stroke-width: 3; }
   .d-label { font: 700 11px var(--font); fill: var(--navy); text-anchor: middle; }
   .d-label--uk { font-weight: 900; fill: var(--orange-text); }
-  .d-key { list-style: none; margin: var(--s4) 0 0; padding: 0; display: grid; gap: 6px; font-size: var(--fs-xs); color: var(--text); }
-  .d-key li { display: flex; align-items: center; gap: var(--s2); }
-  .d-key span { flex: none; width: 12px; height: 12px; border-radius: 50%; }
   .k-node { background: var(--blue); }
   .k-hub { background: var(--navy); }
   .k-uk { background: var(--orange); }
@@ -164,7 +161,6 @@
 .og__arrow{position:relative;height:2px;background:var(--navy)}
 .og__arrow::after{content:"";position:absolute;right:-1px;top:-5px;border:6px solid transparent;border-left:9px solid var(--navy);border-right:0}
 .og__arrow--rev::after{right:auto;left:-1px;border-left:0;border-right:9px solid var(--navy)}
-.og__arrow--dash{background:repeating-linear-gradient(90deg,var(--navy) 0 6px,transparent 6px 11px)}
 .og__arrow span{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-text);white-space:nowrap}
 .oc__siab::before{display:none}
 .og__down{height:34px;border-left:1.5px solid var(--navy)}
