@@ -1,5 +1,5 @@
-{%- comment -%} Organigram: a body's members as small faces, with the full list of names under "N people". people: list of people {%- endcomment -%}
+{%- comment -%} Organigram: a body's members as small faces, with the full list of names under "N people". people: list of people; ring: colour of the ground behind the faces {%- endcomment -%}
 {%- if include.people.size > 0 %}
-<div class="oc__faces">{% for _of in include.people %}<a href="{{ _of.href }}" title="{{ _of.name }}, {{ _of.sub }}">{% include avatar.html img=_of.photo initials=_of.initials alt=_of.name size=38 logo=false ring="var(--white)" full=false eager=false %}</a>{% endfor %}</div>
+<div class="oc__faces">{% for _of in include.people %}<a href="{{ _of.href }}" title="{{ _of.name }}, {{ _of.sub }}">{% include avatar.html img=_of.photo initials=_of.initials alt=_of.name size=38 logo=false ring=include.ring full=false eager=false %}</a>{% endfor %}</div>
 <details><summary>{{ include.people.size }} {% if include.people.size == 1 %}person{% else %}people{% endif %}</summary><ul>{% for _of in include.people %}<li><a href="{{ _of.href }}">{{ _of.name }}</a> · {{ _of.sub }}</li>{% endfor %}</ul></details>
 {%- endif %}

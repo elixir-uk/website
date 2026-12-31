@@ -1,9 +1,10 @@
 // How we are funded – /about/funding/ (_includes/funding.html); pointer on /about/
+@use "../layout";
 .funding__heading { margin-bottom: var(--s6); }
 .funding-teaser > * { max-width: 46rem; }
 .funding-teaser .lead { margin: var(--s4) 0 var(--s5); }
 
-.funding__ways { list-style: none; margin: 0 0 var(--s8); padding: 0; display: grid; gap: var(--s5); grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+.funding__ways { @extend %l-cards; --cards-min: 340px; --cards-fit: auto-fit; list-style: none; margin: 0 0 var(--s8); padding: 0; --cards-gap: var(--s5); }
 .funding__way { gap: var(--s3); }
 .funding__way h3 { font-size: var(--fs-h3); margin: 0; }
 .funding__body { font-size: var(--fs-sm); line-height: 1.55; }
@@ -15,7 +16,7 @@
 .funding-members__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
 .funding-members__body { max-width: 46rem; }
 .funding-members__body p { margin: 0 0 var(--s4); }
-.funding-members__links { display: flex; flex-wrap: wrap; gap: var(--s3); margin: var(--s5) 0 0; }
+.funding-members__links { @extend %l-row; --row-gap: var(--s3); margin: var(--s5) 0 0; }
 @media (max-width: 860px) { .funding-members__grid { grid-template-columns: 1fr; gap: var(--s4); } }
 
 .funding__h { margin: 0; scroll-margin-top: 100px; }

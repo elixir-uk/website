@@ -4,55 +4,171 @@
 // Also: the opening photos drift at different speeds and the vision's photo strip slides sideways.
 // Everything that moves is a transform or an opacity, updated only when the page scrolls; nothing moves for people who
 // ask for reduced motion. Measurements are divided by the large-screen zoom (_global.scss).
-const fn = document.querySelector("[data-story]");
+const story = document.querySelector("[data-story]");
 const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-if (fn) {
- const stage = fn.querySelector(".fn__stage"), net = fn.querySelector(".fn__l3 svg");
- const Z=()=>parseFloat(getComputedStyle(document.documentElement).zoom)||1;
- const NS="http://www.w3.org/2000/svg", SR=()=>{const r=stage.getBoundingClientRect(),z=Z();return {left:r.left,top:r.top,width:r.width/z,height:r.height/z}};
- // photo collapse targets
- const st0=SR(); fn.querySelectorAll(".fn-ph").forEach(f=>{const r=f.getBoundingClientRect();f.style.setProperty("--tx",(st0.left+st0.width/2-(r.left+r.width/2))+"px");f.style.setProperty("--ty",(st0.top+st0.height/2-(r.top+r.height/2))+"px")});
- // map: positions of members, and a mesh to the nearest neighbours (distributed, not centralised)
- const map=fn.querySelector(".fn-uk"), mdots=[...map.querySelectorAll(".ukmap__dot")], par=mdots[0].parentNode, inv=par.getScreenCTM().inverse();
- const pts=mdots.map(d=>{const r=d.getBoundingClientRect();const p=new DOMPoint(r.left+r.width/2,r.top+r.height/2);const c=d.querySelector("circle")||d;return {sx:p.x-st0.left,sy:p.y-st0.top,m:{x:+c.getAttribute("cx"),y:+c.getAttribute("cy")}}});
- const mesh=document.createElementNS(NS,"g");mesh.setAttribute("class","fn-mesh");
- const P=pts.map(p=>p.m), D=(i,j)=>Math.hypot(P[i].x-P[j].x,P[i].y-P[j].y), E=new Set(), add=(i,j)=>E.add(i<j?i+"-"+j:j+"-"+i);
- P.forEach((_,i)=>P.map((_,j)=>j).filter(j=>j!==i).sort((x,y)=>D(i,x)-D(i,y)).slice(0,3).forEach(j=>add(i,j)));
- const inT=new Set([0]); while(inT.size<P.length){let best=null;inT.forEach(i=>P.forEach((_,j)=>{if(!inT.has(j)&&(!best||D(i,j)<best[2]))best=[i,j,D(i,j)]}));add(best[0],best[1]);inT.add(best[1])}
- [...E].forEach((k,n)=>{const [i,j]=k.split("-").map(Number),A=P[i],B=P[j];const l=document.createElementNS(NS,"line");l.setAttribute("x1",A.x);l.setAttribute("y1",A.y);l.setAttribute("x2",B.x);l.setAttribute("y2",B.y);l.style.setProperty("--len",Math.ceil(D(i,j)));l.style.setProperty("--d",n);mesh.append(l)});
- par.insertBefore(mesh,mdots[0]);
- // matrix: an organic funnel, members -> communities and projects -> services and knowledge
- const l2=fn.querySelector(".fn__l2"), l2r=l2.getBoundingClientRect(), z0=Z(), ox=(l2r.left-st0.left)/z0, oy=(l2r.top-st0.top)/z0, W=l2r.width/z0, H=l2r.height/z0; let seed=7; const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
- const mx=pts.map((p,i)=>{const t=i/(pts.length-1);const x=W*(0.08+0.84*t+ (rnd()-.5)*0.05);const spread=H*(0.62-0.38*t);return {x,y:H*0.55+(rnd()-.5)*spread,z:t<.34?0:t<.67?1:2}});
- const mxs=fn.querySelector(".fn-mx"); mx.forEach((a,i)=>{const nb=mx.map((b,j)=>[j,b]).filter(([j,b])=>b.x>a.x).sort((p,q)=>Math.hypot(p[1].x-a.x,p[1].y-a.y)-Math.hypot(q[1].x-a.x,q[1].y-a.y)).slice(0,2);nb.forEach(([j,b])=>{const pa=document.createElementNS(NS,"path");const cx=(a.x+b.x)/2;pa.setAttribute("d",`M${a.x},${a.y} C${cx},${a.y} ${cx},${b.y} ${b.x},${b.y}`);mxs.append(pa)})});
- // where the UK Node sits in the European network (measured without the layer's zoom)
- const l3=fn.querySelector(".fn__l3"); l3.style.transform="none"; const uk=net.querySelector(".d-node.uk").getBoundingClientRect(); l3.style.transform=""; const ukx=(uk.left+uk.width/2-st0.left)/Z(), uky=(uk.top+uk.height/2-st0.top)/Z();
- // the dots that travel between stages
- const box=fn.querySelector(".fn-dots"); const dots=pts.map((p,i)=>{const d=document.createElement("span");d.className="fn-dot z"+mx[i].z;d.style.setProperty("--d",i);box.append(d);return d});
- const live=()=>{const sr=SR();return mdots.map(d=>{const c=d.querySelector("circle")||d;const r=c.getBoundingClientRect();const z=Z();return [(r.left+r.width/2-sr.left)/z,(r.top+r.height/2-sr.top)/z]})};
- const place=s=>{const lp=live(); dots.forEach((d,i)=>{let x=lp[i][0],y=lp[i][1],op=s>=1?1:0,sc=1;
-   if(s===2){x=ox+mx[i].x;y=oy+mx[i].y}
-   if(s>=3){x=ukx;y=uky;op=0;sc=.2}
-   d.style.setProperty("--x",x+"px");d.style.setProperty("--y",y+"px");d.style.setProperty("--op",op);d.style.setProperty("--sc",sc)})};
- place(0); addEventListener("resize",()=>place(last));
- // arrows that travel along the network, outwards and back
- const ag=document.createElementNS(NS,"g");ag.setAttribute("class","fn-arrows");
- [...net.querySelectorAll(".d-coord, .d-uk-link")].forEach((l,i)=>{const x1=l.getAttribute("x1"),y1=l.getAttribute("y1"),x2=l.getAttribute("x2"),y2=l.getAttribute("y2");
-   [["",`M${x2},${y2} L${x1},${y1}`],["back",`M${x1},${y1} L${x2},${y2}`]].forEach(([c,path],k)=>{const a=document.createElementNS(NS,"path");a.setAttribute("d","M-4,-3 L4,0 L-4,3 Z");a.setAttribute("class","fn-arrow "+c);const m=document.createElementNS(NS,"animateMotion");m.setAttribute("dur",(2.4+(i%5)*.3)+"s");m.setAttribute("repeatCount","indefinite");m.setAttribute("rotate","auto");m.setAttribute("path",path);m.setAttribute("begin",(-(i*.37+k*1.2))+"s");a.append(m);ag.append(a)})});
- net.append(ag);
- // scroll
- const steps=[...fn.querySelectorAll(".fn__step")], rail=[...fn.querySelectorAll(".fn__rail li")]; const done=new Set(); let last=-1;
- const sp=[...document.querySelectorAll("[data-speed]")],strip=document.querySelector("[data-strip]");
- const t=()=>{const vh=innerHeight;
-  if(!still){sp.forEach(e=>{e.style.transform=`translate3d(0,${-scrollY*e.dataset.speed}px,0)`});
-  if(strip){const r=strip.getBoundingClientRect();strip.style.transform=`translate3d(${-(vh-r.top)*0.4+120}px,0,0)`}}
-  fn.classList.toggle("is-in",steps[0].getBoundingClientRect().top<vh*0.8);
-  let cur=steps[0];steps.forEach(x=>{if(x.getBoundingClientRect().top<vh*0.55)cur=x});
-  steps.forEach((x,i)=>{x.classList.toggle("on",x===cur);rail[i]?.classList.toggle("on",x===cur)});
-  const s=+cur.dataset.s; if(s!==last){last=s;fn.dataset.s=s;place(s)}
-  if(!still&&!done.has(cur)){done.add(cur);cur.querySelectorAll("[data-n]").forEach(b=>{const N=+b.dataset.n;let k=0;const f=()=>{k=Math.min(N,k+Math.ceil(N/28));b.textContent=k;if(k<N)requestAnimationFrame(f)};f()})}
-  };
- let queued=false; const tick=()=>{if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;t()})};
- addEventListener("scroll",tick,{passive:true}); addEventListener("resize",tick); t();
+const SVG = "http://www.w3.org/2000/svg";
 
+// The page zoom on large screens (1, 1.125 or 1.3): measured sizes are in zoomed pixels, CSS positions are not
+const zoom = () => parseFloat(getComputedStyle(document.documentElement).zoom) || 1;
+const svgEl = (tag, attrs) => {
+  const el = document.createElementNS(SVG, tag);
+  for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+  return el;
+};
+
+if (story) {
+  const stage = story.querySelector(".fn__stage");
+  const europe = story.querySelector(".fn__l3 svg");
+  // The stage's box in CSS pixels, so dots placed inside it line up at any zoom
+  const stageBox = () => {
+    const r = stage.getBoundingClientRect(), z = zoom();
+    return { left: r.left, top: r.top, width: r.width / z, height: r.height / z };
+  };
+  const start = stageBox();
+
+  // Step 0 → 1: each photo shrinks towards the middle of the stage
+  story.querySelectorAll(".fn-ph").forEach((photo) => {
+    const r = photo.getBoundingClientRect();
+    photo.style.setProperty("--tx", `${start.left + start.width / 2 - (r.left + r.width / 2)}px`);
+    photo.style.setProperty("--ty", `${start.top + start.height / 2 - (r.top + r.height / 2)}px`);
+  });
+
+  // Step 1: the member map. Each city links to its three nearest neighbours, plus the shortest links that join every
+  // city into one network – distributed, with no centre. Lines are drawn behind the dots.
+  const mapDots = [...story.querySelectorAll(".fn-uk .ukmap__dot")];
+  const cities = mapDots.map((d) => {
+    const c = d.querySelector("circle") || d;
+    return { x: +c.getAttribute("cx"), y: +c.getAttribute("cy") };
+  });
+  const dist = (i, j) => Math.hypot(cities[i].x - cities[j].x, cities[i].y - cities[j].y);
+  const links = new Set();
+  const link = (i, j) => links.add(i < j ? `${i}-${j}` : `${j}-${i}`);
+  cities.forEach((_, i) => {
+    cities.map((_, j) => j).filter((j) => j !== i).sort((a, b) => dist(i, a) - dist(i, b)).slice(0, 3).forEach((j) => link(i, j));
+  });
+  const joined = new Set([0]);
+  while (joined.size < cities.length) {
+    let best = null;
+    joined.forEach((i) => cities.forEach((_, j) => {
+      if (!joined.has(j) && (!best || dist(i, j) < best.d)) best = { i, j, d: dist(i, j) };
+    }));
+    link(best.i, best.j);
+    joined.add(best.j);
+  }
+  const mesh = svgEl("g", { class: "fn-mesh" });
+  [...links].forEach((key, n) => {
+    const [i, j] = key.split("-").map(Number);
+    const line = svgEl("line", { x1: cities[i].x, y1: cities[i].y, x2: cities[j].x, y2: cities[j].y });
+    line.style.setProperty("--len", Math.ceil(dist(i, j)));   // for drawing the line in
+    line.style.setProperty("--d", n);                          // a small delay each, so the network grows
+    mesh.append(line);
+  });
+  mapDots[0].parentNode.insertBefore(mesh, mapDots[0]);
+
+  // Step 2: the funnel – members on the left, communities and projects in the middle, services and knowledge on the
+  // right, narrowing as it goes. A fixed seed keeps the same "organic" shape on every visit.
+  const funnel = story.querySelector(".fn__l2").getBoundingClientRect();
+  const z0 = zoom();
+  const fx = (funnel.left - start.left) / z0, fy = (funnel.top - start.top) / z0;
+  const W = funnel.width / z0, H = funnel.height / z0;
+  let seed = 7;
+  const random = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+  const spots = cities.map((_, i) => {
+    const t = i / (cities.length - 1);
+    const x = W * (0.08 + 0.84 * t + (random() - 0.5) * 0.05);
+    const spread = H * (0.62 - 0.38 * t);
+    return { x, y: H * 0.55 + (random() - 0.5) * spread, zone: t < 0.34 ? 0 : t < 0.67 ? 1 : 2 };
+  });
+  const paths = story.querySelector(".fn-mx");
+  spots.forEach((a) => {   // each spot flows to its two nearest spots further right
+    spots.filter((b) => b.x > a.x).sort((p, q) => Math.hypot(p.x - a.x, p.y - a.y) - Math.hypot(q.x - a.x, q.y - a.y)).slice(0, 2).forEach((b) => {
+      const mid = (a.x + b.x) / 2;
+      paths.append(svgEl("path", { d: `M${a.x},${a.y} C${mid},${a.y} ${mid},${b.y} ${b.x},${b.y}` }));
+    });
+  });
+
+  // Steps 3–4: where the UK Node sits in the European network (measured with the layer at its final size)
+  const layer3 = story.querySelector(".fn__l3");
+  layer3.style.transform = "none";
+  const uk = europe.querySelector(".d-node.uk").getBoundingClientRect();
+  layer3.style.transform = "";
+  const ukX = (uk.left + uk.width / 2 - start.left) / zoom(), ukY = (uk.top + uk.height / 2 - start.top) / zoom();
+
+  // The dots that travel: on the map (step 1), into the funnel (step 2), into the UK Node (steps 3–4)
+  const box = story.querySelector(".fn-dots");
+  const dots = cities.map((_, i) => {
+    const dot = document.createElement("span");
+    dot.className = `fn-dot z${spots[i].zone}`;
+    dot.style.setProperty("--d", i);
+    box.append(dot);
+    return dot;
+  });
+  const onMap = () => {
+    const s = stageBox(), z = zoom();
+    return mapDots.map((d) => {
+      const r = (d.querySelector("circle") || d).getBoundingClientRect();
+      return [(r.left + r.width / 2 - s.left) / z, (r.top + r.height / 2 - s.top) / z];
+    });
+  };
+  const place = (step) => {
+    const map = onMap();
+    dots.forEach((dot, i) => {
+      let [x, y] = map[i], opacity = step >= 1 ? 1 : 0, scale = 1;
+      if (step === 2) { x = fx + spots[i].x; y = fy + spots[i].y; }
+      if (step >= 3) { x = ukX; y = ukY; opacity = 0; scale = 0.2; }
+      dot.style.setProperty("--x", `${x}px`);
+      dot.style.setProperty("--y", `${y}px`);
+      dot.style.setProperty("--op", opacity);
+      dot.style.setProperty("--sc", scale);
+    });
+  };
+
+  // Step 4: arrows travelling along every link, outwards (orange) and back (navy)
+  const arrows = svgEl("g", { class: "fn-arrows" });
+  [...europe.querySelectorAll(".d-coord, .d-uk-link")].forEach((line, i) => {
+    const [x1, y1, x2, y2] = ["x1", "y1", "x2", "y2"].map((a) => line.getAttribute(a));
+    [["", `M${x2},${y2} L${x1},${y1}`], ["back", `M${x1},${y1} L${x2},${y2}`]].forEach(([cls, route], k) => {
+      const arrow = svgEl("path", { d: "M-4,-3 L4,0 L-4,3 Z", class: `fn-arrow ${cls}` });
+      arrow.append(svgEl("animateMotion", { dur: `${2.4 + (i % 5) * 0.3}s`, repeatCount: "indefinite", rotate: "auto", path: route, begin: `${-(i * 0.37 + k * 1.2)}s` }));
+      arrows.append(arrow);
+    });
+  });
+  europe.append(arrows);
+
+  // Scrolling: the step whose text has passed 55% of the window is the current one
+  const steps = [...story.querySelectorAll(".fn__step")];
+  const rail = [...story.querySelectorAll(".fn__rail li")];
+  const drifting = [...document.querySelectorAll("[data-speed]")];
+  const strip = document.querySelector("[data-strip]");
+  const counted = new Set();
+  let current = -1;
+  const update = () => {
+    const vh = innerHeight;
+    if (!still) {
+      drifting.forEach((el) => { el.style.transform = `translate3d(0, ${-scrollY * el.dataset.speed}px, 0)`; });
+      if (strip) strip.style.transform = `translate3d(${-(vh - strip.getBoundingClientRect().top) * 0.4 + 120}px, 0, 0)`;
+    }
+    story.classList.toggle("is-in", steps[0].getBoundingClientRect().top < vh * 0.8);
+    let on = steps[0];
+    steps.forEach((s) => { if (s.getBoundingClientRect().top < vh * 0.55) on = s; });
+    steps.forEach((s, i) => { s.classList.toggle("on", s === on); rail[i]?.classList.toggle("on", s === on); });
+    const step = +on.dataset.s;
+    if (step !== current) { current = step; story.dataset.s = step; place(step); }
+    // Figures count up the first time their step arrives (the real figure is already in the page)
+    if (!still && !counted.has(on)) {
+      counted.add(on);
+      on.querySelectorAll("[data-n]").forEach((b) => {
+        const n = +b.dataset.n;
+        let k = 0;
+        const tick = () => { k = Math.min(n, k + Math.ceil(n / 28)); b.textContent = k; if (k < n) requestAnimationFrame(tick); };
+        tick();
+      });
+    }
+  };
+  let queued = false;
+  const ask = () => { if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; update(); }); } };
+  addEventListener("scroll", ask, { passive: true });
+  addEventListener("resize", () => { place(current); ask(); });
+  place(0);
+  update();
 }

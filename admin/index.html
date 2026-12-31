@@ -187,6 +187,22 @@
       toBlock: publication, toPreview: publication,
     });
 
+    // Figures: a row of boxes, each a big number with what it counts under it (styled by .counters in _global.scss)
+    const figures = (d) => `<div class="counters">${(d.items || []).map((x) => `<div><span class="stat">${esc(x.number)}</span><p>${esc(x.label)}</p></div>`).join('')}</div>`;
+    CMS.registerEditorComponent({
+      id: 'figures', label: 'Figures',
+      fields: [{
+        name: 'items', label: 'Figures', label_singular: 'figure', widget: 'list', summary: '{{fields.number}} {{fields.label}}',
+        fields: [
+          { name: 'number', label: 'Number', widget: 'string', hint: 'e.g. 32 or 500+' },
+          { name: 'label', label: 'What it counts', widget: 'string', hint: 'e.g. member organisations' },
+        ],
+      }],
+      pattern: /^<div class="counters">((?:<div><span class="stat">[^<]*<\/span><p>[^<]*<\/p><\/div>)+)<\/div>/,
+      fromBlock: (m) => ({ items: [...m[1].matchAll(/<div><span class="stat">([^<]*)<\/span><p>([^<]*)<\/p><\/div>/g)].map((x) => ({ number: toMarkdown(x[1]), label: toMarkdown(x[2]) })) }),
+      toBlock: figures, toPreview: figures,
+    });
+
     // The address of an event: an ordinary group of fields that is only there when people go somewhere
     const ObjectControl = CMS.getWidget('object').control;
     let address = null, format = null;

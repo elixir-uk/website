@@ -18,7 +18,10 @@ document.querySelectorAll(".ukmap").forEach((fig) => {
     const fb = fig.getBoundingClientRect();
     const x = d.x / vb.width * box.width + box.left - fb.left;
     const y = d.y / vb.height * box.height + box.top - fb.top;
-    pop.innerHTML = `<p class="ukmap__city">${d.city}</p>` + (d.members.length === 1 ? `<a href="${d.members[0].href}">${d.members[0].name}</a>` : `<ul>${d.members.map((m) => `<li><a href="${m.href}">${m.name}</a></li>`).join("")}</ul>`);
+    const one = d.members.length === 1;
+    pop.innerHTML = `<p class="ukmap__city">${d.city}</p>` + (one
+      ? `<a href="${d.members[0].href}">${d.members[0].name}</a>`
+      : `<ul>${d.members.map((m) => `<li><a href="${m.href}">${m.name}</a></li>`).join("")}</ul>`);
     pop.style.left = `${x}px`;
     pop.style.top = `${y}px`;
     pop.classList.toggle("is-left", x > fb.width * 0.55);

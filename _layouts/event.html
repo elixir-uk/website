@@ -23,7 +23,7 @@ page_class: pg-event
     </div>
     <div class="ev-aside">
     <div class="ev-card">
-      <div class="ev-card__date"><strong{% if v.day contains "–" %} class="is-range"{% endif %}>{{ v.day }}</strong><span>{{ v.month }}</span></div>
+      {% include date-disc.html day=v.day month=v.month year=nil size="lg" cls="ev-card__date" %}
       <div class="ev-card__body">
         <p class="ev-card__when">{{ v.when_card }}</p>
         {%- if v.time %}<p>{{ v.time }}</p>{% endif %}
@@ -72,7 +72,7 @@ page_class: pg-event
     <a class="ev-org" href="{{ o.href }}">
       <span class="eyebrow-sm">Organised by</span>
       <span class="ev-org__row">
-        {%- if o.icon.src %}<span class="avatar avatar--logo" style="width:64px; --ring:var(--grey-light); font-size:10px"><img src="{{ o.icon.src }}" alt="{{ o.name }} logo" loading="lazy" decoding="async"></span>{% endif %}
+        {%- if o.icon.src %}<span class="avatar avatar--logo" style="--av:64px; --ring:var(--grey-light); font-size:10px"><img src="{{ o.icon.src }}" alt="{{ o.name }} logo" loading="lazy" decoding="async"></span>{% endif %}
         <strong>{{ o.name }}</strong>
       </span>
       {%- if o.sum %}<span class="ev-org__sum">{{ o.sum }}</span>{% endif %}
@@ -85,14 +85,14 @@ page_class: pg-event
 <section class="container ev-related">{% include smart-tabs.html tabs=v.tabs bio=nil %}</section>
 
 {%- if v.also.size > 0 %}
-<section class="ev-more">
+<section class="more-band">
   <div class="container">
     <h2 class="section-title">Also coming up<span class="stop">.</span></h2>
-    <div class="ev-more__grid">
+    <ul class="more-band__list">
       {%- for x in v.also %}
-      <a class="ev-more__item lift" href="{{ x.href }}"><span class="ev-more__date">{{ x.date }}</span><strong>{{ x.title }}</strong><span class="ev-more__type">{{ x.type }}</span></a>
+      <li><a class="more-item" href="{{ x.href }}"><span class="date-line">{{ x.date }}</span><strong>{{ x.title }}</strong><span class="more-item__type">{{ x.type }}</span></a></li>
       {%- endfor %}
-    </div>
+    </ul>
   </div>
 </section>
 {%- endif %}
