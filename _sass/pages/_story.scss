@@ -2,6 +2,7 @@
 // A full-width lead photo with the headline on a white panel over its lower left. The panel and the body share two
 // columns: on the left the story's meta and, below, a side column that stays in view ("In this story", share links);
 // on the right the headline, the standfirst and the text, all starting at the same edge.
+@use "../layout";
 :where(.pg-story) {
   --a-side: 300px;
   --a-gap: clamp(40px, 5vw, 88px);
@@ -31,7 +32,7 @@
   .a-in ul + ul { margin-top: 16px; }
   .a-in__list a { display: flex; align-items: center; gap: 10px; font-size: var(--fs-sm); font-weight: 700; color: var(--navy); text-decoration: none; }
   .a-in__list .icon-disc { width: 36px; border: 0; }
-  .a-share { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; font-size: var(--fs-sm); color: var(--muted); }
+  .a-share { @extend %l-row; --row-gap: 8px; margin: 0; font-size: var(--fs-sm); color: var(--muted); }
   .a-share span { width: 100%; }
   .a-share a { padding: 6px 14px; border: 1px solid var(--border); border-radius: 999px; font-weight: 700; color: var(--navy); text-decoration: none; }
   .a-share a:hover { border-color: var(--orange); color: var(--orange-text); }

@@ -1,19 +1,19 @@
 // DirectoryRecord
+@use "../layout";
 .rec-hero { padding-block: clamp(48px, 6vw, 80px); }
   .rec-hero__grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(240px, 0.8fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
   .rec-hero__eyebrow { color: var(--orange-soft); }
   .rec-hero__title { font-size: clamp(2rem, 1.5rem + 1.8vw, 3rem); margin: 0; }
   .rec-hero__lead { margin: var(--s5) 0 0; max-width: 42rem; font-size: var(--fs-lead); line-height: 1.55; color: var(--on-dark); }
-  .rec-hero__badges { list-style: none; display: flex; flex-wrap: wrap; gap: var(--s2); margin: var(--s5) 0 0; padding: 0; }
+  .rec-hero__badges { @extend %l-row; list-style: none; margin: var(--s5) 0 0; padding: 0; }
   .rec-hero__badges a { display: inline-flex; align-items: center; min-height: 30px; padding: 0 var(--s3); border-radius: 999px; border: 1px solid rgb(255 255 255 / 0.3); color: var(--white); font-size: var(--fs-xs); font-weight: 700; }
   .rec-hero__badges a:hover { background: var(--white); color: var(--navy); }
-  .rec-hero__actions { display: flex; flex-wrap: wrap; gap: var(--s3); margin-top: var(--s6); }
+  .rec-hero__actions { @extend %l-row; --row-gap: var(--s3); margin-top: var(--s6); }
   .rec-hero__actions:empty { display: none; }
   .rec-hero__logo { display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 2; padding: var(--s5); border-radius: var(--radius-lg); background: var(--white); box-shadow: 0 24px 60px rgb(0 0 0 / 0.3); }
   .rec-hero__logo img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
   .rec-hero__art { width: 100%; max-height: 280px; object-fit: contain; filter: invert(1) hue-rotate(180deg) brightness(1.1); mix-blend-mode: screen; opacity: 0.9; }
-  .rec-body { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: clamp(32px, 5vw, 80px); padding-block: var(--s8); align-items: start; }
-  .rec-body:not(:has(.glance)) { grid-template-columns: minmax(0, 1fr); }
+  .rec-body { @extend %l-side-end; padding-block: var(--s8); }
   .rec-h { font-size: var(--fs-h3); margin: 0 0 var(--s4); }
   .glance { position: sticky; top: 100px; padding: var(--s5); border-radius: var(--radius-lg); background: var(--grey-light); }
   .glance__h { margin: 0 0 var(--s4); font-size: var(--fs-sm); font-weight: 700; letter-spacing: 0;  color: var(--navy); }
@@ -32,7 +32,7 @@
   .glance__people { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
   .rec-related { padding-block: var(--s4) var(--section-pad); }
   @media (max-width: 900px) {
-    .rec-hero__grid, .rec-body { grid-template-columns: minmax(0, 1fr) !important; }
+    .rec-hero__grid { grid-template-columns: minmax(0, 1fr) !important; }
     .rec-hero__logo { max-width: 320px; order: -1; }
     .rec-hero__art { display: none; }
     .glance { position: static; }

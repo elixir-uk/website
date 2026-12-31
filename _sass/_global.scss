@@ -96,7 +96,7 @@ img { max-width: 100%; height: auto; display: block; }
 .section--navy h2, .section--navy h3 { color: var(--white); }
 
 /* Section heading row: title left, "All …" link right, aligned on the baseline */
-.section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: var(--s5); flex-wrap: wrap; margin-bottom: var(--s6); }
+.section-head { @extend %l-row; --row-gap: var(--s5); justify-content: space-between; align-items: flex-end; margin-bottom: var(--s6); }
 // The orange full stop marks page titles only, not section headings
 h2 .stop, h3 .stop { display: none; }
 .section-head p { margin: var(--s3) 0 0; max-width: 40rem; }
@@ -296,7 +296,7 @@ a.card:hover { color: var(--text); transform: translateY(-3px); box-shadow: var(
 .prose .table-wrap :is(th, td):first-child, .page-text .table-wrap :is(th, td):first-child { min-width: 5.5rem; }
 
 /* Page text: a row of buttons, columns, boxes that link as a whole, embedded videos */
-.prose .buttons { display: flex; flex-wrap: wrap; gap: var(--s3); margin: var(--s5) 0; }
+.prose .buttons { @extend %l-row; --row-gap: var(--s3); margin: var(--s5) 0; }
 .prose .buttons .btn { margin: 0; }
 .prose .cols { @extend %l-cards; --cards-min: 200px; --cards-fit: auto-fit; --cards-gap: var(--s5); margin-block: var(--s5); }
 .prose .box { position: relative; }
@@ -309,7 +309,7 @@ a.card:hover { color: var(--text); transform: translateY(-3px); box-shadow: var(
 .publication p { margin: 0 0 var(--s3); }
 .publication__title { font-size: var(--fs-md, 1.15rem); font-weight: 700; color: var(--navy); }
 .publication__cite, .publication__doi { font-size: var(--fs-sm); }
-.publication__act { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s4); }
+.publication__act { @extend %l-row; --row-gap: var(--s4); align-items: center; }
 .publication p:last-child { margin-bottom: 0; }
 
 /* Markdown in the CMS: [Label](link){: .btn} is a button; a quote marked {: .note} is a note panel */

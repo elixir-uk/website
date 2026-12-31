@@ -1,4 +1,5 @@
 // Page: home – applies only on this page
+@use "../layout";
 :where(.pg-home) {
 .video-dialog { width: min(92vw, 1100px); padding: 0; border: 0; border-radius: var(--radius-lg); background: #000; overflow: visible; }
   .video-dialog::backdrop { background: rgb(2 52 82 / 0.85); }
@@ -23,7 +24,7 @@
   }
   .hero__title { font-size: clamp(3rem, 1.8rem + 6vw, 7rem); margin: 0; }
   .hero__intro { margin: var(--s5) 0 var(--s6); max-width: 34rem; font-size: var(--fs-lead); line-height: 1.55; color: var(--on-dark); }
-  .hero__actions { display: flex; gap: var(--s3); flex-wrap: wrap; }
+  .hero__actions { @extend %l-row; --row-gap: var(--s3); }
 
   /* Three ways in: one illustration each, no boxes */
   .ways { background: var(--grey-light); }

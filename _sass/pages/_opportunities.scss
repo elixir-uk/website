@@ -25,7 +25,7 @@
       .opp-status--open span { background: #dcefe3; }
     // Closed: the same red as an event's "Past event" label
     .opp-status--closed span { background: #b3261e; color: var(--white); }
-  .opp-facts { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s5) var(--s7); margin-top: var(--s6); padding: var(--s5) var(--s6); border-radius: var(--radius-lg); background: var(--white); }
+  .opp-facts { @extend %l-row; --row-gap: var(--s5) var(--s7); align-items: center; margin-top: var(--s6); padding: var(--s5) var(--s6); border-radius: var(--radius-lg); background: var(--white); }
     .opp-facts dl { @extend %l-cards; --cards-min: 170px; --cards-fit: auto-fit; flex: 1; --cards-gap: var(--s5) var(--s6); margin: 0; }
     .opp-facts dt { font-size: var(--fs-xs); color: var(--muted); }
     .opp-facts dd { margin: 2px 0 0; font-size: 1.05rem; font-weight: 700; color: var(--navy); line-height: 1.35; }
@@ -36,7 +36,7 @@
     .opp-closed a:hover { color: var(--white); text-decoration-thickness: 2px; }
   // Body: the text, with "On this page" and Apply beside it on wide screens
   .opp-body { padding-block: var(--s7) var(--s8); }
-  .opp-body.has-side { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: clamp(32px, 5vw, 80px); align-items: start; }
+  .opp-body.has-side { @extend %l-side-end; --side: 260px; }
   .opp-body .prose { max-width: 46rem; }
   .opp-side { position: sticky; top: 100px; display: grid; gap: var(--s5); }
   .opp-toc__h { margin: 0 0 var(--s3); font-size: var(--fs-sm); font-weight: 700; color: var(--navy); }
@@ -45,7 +45,6 @@
   .opp-toc a:hover { color: var(--navy); }
   // Other open calls at the foot
   @media (max-width: 900px) {
-    .opp-body.has-side { grid-template-columns: minmax(0, 1fr); }
     .opp-side { display: none; }
     .opp-facts .opp-apply { width: 100%; }
   }

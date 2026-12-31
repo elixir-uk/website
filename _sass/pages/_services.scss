@@ -1,7 +1,7 @@
 // Page: services – applies only on this page
 @use "../layout";
 :where(.pg-services) {
-.filters { display: flex; flex-wrap: wrap; gap: var(--s2); margin-bottom: var(--s5); }
+.filters { @extend %l-row; margin-bottom: var(--s5); }
   .chip { font: inherit; font-size: var(--fs-sm); min-height: 40px; padding: 0 var(--s4); border: 1px solid var(--border); border-radius: 999px; background: var(--white); color: var(--navy); cursor: pointer; }
   .chip span { color: var(--muted); font-size: var(--fs-xs); }
   .chip:hover { border-color: var(--navy); }
@@ -16,8 +16,8 @@
   .selected-how { padding: var(--s6); }
   .selected-how h3 { margin: 0 0 var(--s3); }
   @media (max-width: 900px) { .about-svc__grid { grid-template-columns: 1fr; } }
-  .svc { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: clamp(32px, 4vw, 64px); align-items: start; }
-  .jump { display: flex; flex-wrap: wrap; gap: var(--s2); margin-bottom: var(--s7); }
+  .svc { @extend %l-side-end; --side-gap: clamp(32px, 4vw, 64px); }
+  .jump { @extend %l-row; margin-bottom: var(--s7); }
   .jump a { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 var(--s4); border-radius: 999px; background: var(--grey-light); color: var(--navy); font-size: var(--fs-sm); font-weight: 700; }
   .jump a span { color: var(--orange-text); }
   .jump a:hover { background: var(--navy); color: var(--white); }
@@ -35,7 +35,7 @@
   .scard__logo b { color: var(--navy); font-size: 1.2rem; text-align: center; }
   .scard__body { display: flex; flex-direction: column; gap: var(--s2); padding: var(--s4) var(--s5) var(--s5); flex: 1; }
   .scard__sum { font-size: var(--fs-sm); line-height: 1.5; }
-  .scard__badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: var(--s2); }
+  .scard__badges { @extend %l-row; --row-gap: 6px; margin-top: auto; padding-top: var(--s2); }
   .badge { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 3px; background: #e3f1f7; color: var(--blue-dark); }
   .svc__side { position: sticky; top: 100px; display: flex; flex-direction: column; gap: var(--s5); }
   .cfs { padding: var(--s6); border-radius: var(--radius-lg); background: var(--ink); color: var(--on-dark); }
@@ -46,5 +46,5 @@
   .explain .acc > summary { font-size: var(--fs-sm); padding-block: var(--s3); }
   .explain .acc__body { font-size: var(--fs-sm); }
   .explain { border-top: 1px solid var(--border); }
-  @media (max-width: 1000px) { .svc { grid-template-columns: 1fr; } .svc__side { position: static; } }
+  @media (max-width: 1000px) { .svc__side { position: static; } }
 }

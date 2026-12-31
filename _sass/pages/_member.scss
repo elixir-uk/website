@@ -22,7 +22,7 @@
   .m-main { padding-bottom: 96px; }
   .m-sec { padding: 56px 0; border-top: 1px solid var(--border); }
   .m-sec--first { border-top: 0; }
-  .m-sec__head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 24px; flex-wrap: wrap; }
+  .m-sec__head { @extend %l-row; --row-gap: 16px; justify-content: space-between; align-items: baseline; margin-bottom: 24px; }
   .m-sec__head h2 { margin: 0; font-size: var(--fs-section); font-weight: 900; letter-spacing: -0.02em; }
   .m-sec__head a { font-weight: 700; }
   .m-people { @extend %l-cards; --cards-min: 170px; --cards-gap: 12px; }

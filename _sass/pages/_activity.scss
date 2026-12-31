@@ -6,17 +6,16 @@
   .c-hero__title { font-size: clamp(2.1rem, 1.5rem + 2vw, 3rem); margin: 0; color: var(--navy); }
   .c-hero__lead { margin: var(--s5) 0 var(--s6); max-width: 40rem; font-size: var(--fs-lead); line-height: 1.55; color: #2f3e49; }
   .c-closed { margin: 0 0 var(--s6); padding: var(--s3) var(--s5); max-width: 40rem; font-size: var(--fs-sm); }
-  .c-hero__actions { display: flex; gap: var(--s3); flex-wrap: wrap; }
+  .c-hero__actions { @extend %l-row; --row-gap: var(--s3); }
   .c-hero__icon { justify-self: center; }
   .c-hero__icon .avatar img { padding: 20% !important; box-shadow: 0 20px 50px rgb(2 52 82 / 0.12); }
   .c-next { display: block; background: var(--navy); color: var(--white); }
   .c-next:hover { color: var(--white); background: var(--ink); }
-  .c-next__inner { display: flex; align-items: center; gap: var(--s5); flex-wrap: wrap; padding-block: var(--s4); }
+  .c-next__inner { @extend %l-row; --row-gap: var(--s5); align-items: center; padding-block: var(--s4); }
   .c-next__label { font-size: var(--fs-sm); font-weight: 700; letter-spacing: 0;  color: var(--orange-soft); }
   .c-next__title { flex: 1 1 320px; }
   .c-next__go { font-weight: 700; color: var(--orange-soft); }
-  .c-body { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: clamp(32px, 5vw, 80px); padding-block: var(--s8); align-items: start; }
-  .c-body:not(:has(.c-side)) { grid-template-columns: minmax(0, 1fr); }
+  .c-body { @extend %l-side-end; padding-block: var(--s8); }
   .c-copy { max-width: 70ch; }
   .c-side { display: flex; flex-direction: column; gap: var(--s4); position: sticky; top: 100px; }
   .c-box { padding: var(--s5); border-radius: var(--radius-lg); background: var(--grey-light); }
@@ -49,7 +48,7 @@
   .c-join p { margin: var(--s3) 0 0; color: var(--on-dark); }
   .c-join__btn { font-size: 1.05rem; min-height: 56px; padding: 0 2em; }
   @media (max-width: 900px) {
-    .c-hero__grid, .c-body, .c-join { grid-template-columns: minmax(0, 1fr); }
+    .c-hero__grid, .c-join { grid-template-columns: minmax(0, 1fr); }
     .c-hero__icon { justify-self: start; order: -1; }
     .c-hero__icon .avatar { width: 120px !important; }
     .c-side { position: static; }

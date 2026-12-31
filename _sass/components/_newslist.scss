@@ -4,7 +4,7 @@
 @use "../layout";
 .nw { --nw-gap: clamp(24px, 2.4vw, 48px); }
   .nw a { color: inherit; text-decoration: none; }
-  .nw-meta { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 14px 0 0; font-size: 12px; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+  .nw-meta { @extend %l-row; --row-gap: 6px 18px; margin: 14px 0 0; font-size: 12px; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
   .nw-meta b { font-weight: 700; color: var(--orange-text); }
   .nw-img { display: block; overflow: hidden; border-radius: 6px; background: var(--grey-light); }
   .nw-img img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s var(--ease); }
@@ -34,9 +34,9 @@
   .nw-band .more-link { grid-column: 2; }
 
   // All stories: tabs on a navy line, then rows
-  .nw-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 24px; border-bottom: 1px solid var(--navy); }
+  .nw-head { @extend %l-row; --row-gap: 24px; align-items: end; justify-content: space-between; border-bottom: 1px solid var(--navy); }
   .nw-head h2 { margin-bottom: 16px; }
-  .nw-tabs { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+  .nw-tabs { @extend %l-row; --row-gap: 8px 28px; }
   .nw-tabs button { position: relative; padding: 0 0 14px; border: 0; background: none; font: inherit; font-weight: 900; color: var(--muted); cursor: pointer; }
   .nw-tabs button span { margin-left: 4px; font-size: 12px; font-weight: 400; }
   .nw-tabs button:hover { color: var(--navy); }

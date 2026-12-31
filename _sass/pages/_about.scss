@@ -5,6 +5,7 @@
 //    page-about.js sets data-s on .fn (0–4) and moves the dots; everything here reacts to data-s.
 // 3. Our role and what makes us different. 4. The vision over a sliding strip of photos. 5. The governance organigram.
 // Tall pictures use calc(N * var(--vh)), so the large-screen zoom can't push them off the screen (_global.scss).
+@use "../layout";
 :where(.pg-about) {
   .ab-kicker { display: block; margin: 0 0 14px; font-size: var(--fs-sm); font-weight: 700; color: var(--orange-text); }
 
@@ -163,7 +164,7 @@
   .oc__b details summary { margin-top: 10px; font-size: var(--fs-sm); font-weight: 700; color: var(--blue-dark); cursor: pointer; }
   .oc__b details ul { columns: 2; gap: 24px; list-style: none; margin: 10px 0 0; padding: 0; font-size: var(--fs-sm); }
   .oc__b details ul a { color: inherit; }
-  .oc__faces { display: flex; flex-wrap: wrap; gap: 4px; max-width: 760px; }
+  .oc__faces { @extend %l-row; --row-gap: 4px; max-width: 760px; }
   .oc__faces a { display: block; border-radius: 50%; }
   .oc__faces .avatar { display: block; }
   .oc__faces a:hover img { box-shadow: 0 0 0 2px var(--orange); }

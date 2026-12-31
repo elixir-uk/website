@@ -16,7 +16,7 @@
   .which dt::after { content: ' – '; font-weight: 400; color: var(--muted); }
   .which dd { display: inline; margin: 0; font-size: var(--fs-sm); }
   .which__foot { margin: var(--s4) 0 0; padding-top: var(--s4); border-top: 1px solid var(--border); font-size: var(--fs-sm); }
-  .filters { display: flex; flex-wrap: wrap; gap: var(--s2); margin-bottom: var(--s5); }
+  .filters { @extend %l-row; margin-bottom: var(--s5); }
   .chip { font: inherit; font-size: var(--fs-sm); min-height: 40px; padding: 0 var(--s4); border: 1px solid #cbd6de; border-radius: 999px; background: var(--white); color: var(--navy); cursor: pointer; }
   .chip span { color: var(--muted); font-size: var(--fs-xs); }
   .chip.is-active { background: var(--navy); border-color: var(--navy); color: var(--white); }
@@ -27,7 +27,7 @@
   .eucard .icon-disc { width: 60px; background: var(--grey-light); border: 0; }
   .eucard .icon-disc b, .club .icon-disc b { color: var(--navy); font-size: 1.4rem; }
   .eucard__body { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-  .eucard__type { display: flex; align-items: center; gap: var(--s2); flex-wrap: wrap; font-size: var(--fs-xs); font-weight: 700; color: var(--orange-text); }
+  .eucard__type { @extend %l-row; align-items: center; font-size: var(--fs-xs); font-weight: 700; color: var(--orange-text); }
   .eucard__text { font-size: var(--fs-sm); line-height: 1.5; }
   .lead-badge { font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 3px; background: #fdeee2; color: #8f4006; }
   .ctas { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s4); margin-bottom: var(--s6); }
