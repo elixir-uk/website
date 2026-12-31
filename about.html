@@ -94,20 +94,20 @@ permalink: /about/
     <div class="og">
       <div class="og__fund"><span>{{ _gv.funder.name }}</span>{{ _gv.funder.text }}</div>
       <div class="og__mid">
-        <div class="oc__b oc__sc"><h3>Steering Committee</h3><p data-edit="governance.steering">{{ _gv.steering }}</p>{% include org-faces.html people=o.steering %}</div>
+        <div class="oc__b oc__sc"><h3>Steering Committee</h3><p data-edit="governance.steering">{{ _gv.steering }}</p>{% include org-faces.html people=o.steering ring="var(--white)" %}</div>
         <div class="og__arrow"><span>informs</span></div>
         <div class="oc__b oc__lead">
           <h3>{{ _gv.leadership }}</h3>
           <div class="oc__heads">{% for p in o.heads %}<a href="{{ p.href }}">{% include avatar.html img=p.photo initials=p.initials alt="" size=84 logo=false ring="var(--navy)" full=true eager=false %}<span><b>{{ p.name }}</b><small>{{ p.institution }}</small></span></a>{% endfor %}</div>
-          <div class="oc__co"><h4>Coordination office</h4><p data-edit="governance.office">{{ _gv.office }}</p>{% include org-faces.html people=o.office %}</div>
+          <div class="oc__co"><h4>Coordination office</h4><p data-edit="governance.office">{{ _gv.office }}</p>{% include org-faces.html people=o.office ring="var(--navy)" %}</div>
         </div>
         <div class="og__arrow og__arrow--rev"><span>informs</span></div>
-        <div class="oc__b oc__siab"><h3>Scientific and Industry Advisory Board</h3><p data-edit="governance.siab">{{ _gv.siab }}</p>{% include org-faces.html people=o.siab %}</div>
+        <div class="oc__b oc__siab"><h3>Scientific and Industry Advisory Board</h3><p data-edit="governance.siab">{{ _gv.siab }}</p>{% include org-faces.html people=o.siab ring="var(--white)" %}</div>
       </div>
       <div class="og__down"></div>
       <div class="og__two">
-        <div class="oc__b"><h3>Management Committee</h3><p data-edit="governance.management">{{ _gv.management }}</p>{% include org-faces.html people=o.management %}</div>
-        <div class="oc__b"><h3>Scientific Development Group</h3><p data-edit="governance.sdg">{{ _gv.sdg }}</p>{% include org-faces.html people=o.sdg %}<a class="more-link" href="/services/">Our endorsed services</a></div>
+        <div class="oc__b"><h3>Management Committee</h3><p data-edit="governance.management">{{ _gv.management }}</p>{% include org-faces.html people=o.management ring="var(--white)" %}</div>
+        <div class="oc__b"><h3>Scientific Development Group</h3><p data-edit="governance.sdg">{{ _gv.sdg }}</p>{% include org-faces.html people=o.sdg ring="var(--white)" %}<a class="more-link" href="/services/">Our endorsed services</a></div>
       </div>
       <div class="og__up"><span data-edit="governance.clubsLink">{{ _gv.clubsLink }}</span></div>
       <div class="og__two og__two--base">

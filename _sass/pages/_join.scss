@@ -1,4 +1,5 @@
 // Page: Join in – applies only on this page
+@use "../layout";
 :where(.pg-join) {
   .jn-lead { max-width: 44rem; margin: var(--s3) 0 var(--s6); font-size: var(--fs-lead); line-height: 1.55; }
   /* The steps as the logo's chain of circles: each one a little larger than the last, all on one axis joined by a thin line */
@@ -22,13 +23,13 @@
   .jn-mini, .jn-ticks, .jn-tags, .jn-clubs, .jn-share { list-style: none; margin: 0; padding: 0; }
   .jn-mini { display: grid; gap: var(--s2); font-size: var(--fs-sm); }
   .jn-mini b { color: var(--orange-text); margin-right: var(--s2); }
-  .jn-tags { display: flex; flex-wrap: wrap; gap: var(--s2); }
+  .jn-tags { @extend %l-row; }
   .jn-tags a { display: inline-flex; min-height: 34px; align-items: center; padding: 0 var(--s3); border-radius: 999px; border: 1px solid var(--border); font-size: var(--fs-sm); color: var(--navy); }
   .jn-tags a:hover { border-color: var(--navy); }
   .jn-big { display: flex; align-items: baseline; gap: var(--s3); }
   .jn-big b { font-size: 2.5rem; font-weight: 900; line-height: 1; color: var(--navy); }
   .jn-big span { color: var(--muted); }
-  .jn-clubs { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: var(--s3); }
+  .jn-clubs { @extend %l-cards; --cards-min: 300px; --cards-gap: var(--s3); min-width: 0; }   // may shrink inside the steps grid
   .jn-clubs li { display: flex; align-items: center; gap: var(--s3); padding: var(--s3); border-radius: var(--radius-lg); background: var(--grey-light); }
   .jn-club { flex: 1; display: flex; align-items: center; gap: var(--s3); min-width: 0; color: var(--text); }
   .jn-club:hover b { color: var(--orange-text); }
@@ -41,9 +42,10 @@
   .jn-ticks { display: grid; gap: var(--s3); font-size: var(--fs-lead); }
   .jn-ticks li { position: relative; padding-left: 1.8em; }
   .jn-ticks li::before { content: "✓"; position: absolute; left: 0; color: var(--orange-soft); font-weight: 900; }
-  .jn-org__act { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s4); margin-top: var(--s6) !important; }
+  .jn-org__act { @extend %l-row; --row-gap: var(--s4); align-items: center; }
+  .jn-org .jn-org__act { margin-top: var(--s6); }   // more room than the block's other paragraphs (.jn-org p)
   .jn-org .more-link { color: var(--orange-soft); }
-  .jn-share { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--s3); }
+  .jn-share { @extend %l-cards; --cards-min: 220px; --cards-gap: var(--s3); }
   .jn-share a { display: flex; flex-direction: column; gap: 4px; height: 100%; padding: var(--s4) var(--s5); border-radius: 22px 6px; background: var(--grey-light); color: var(--text); }
   .jn-share a:hover { background: var(--navy-pale); color: var(--text); }
   .jn-share b { color: var(--navy); }

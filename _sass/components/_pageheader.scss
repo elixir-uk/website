@@ -4,7 +4,6 @@
   .ph__mark { position: absolute; right: -140px; top: -160px; width: 520px; color: rgb(255 255 255 / 0.06); pointer-events: none; }
   .ph__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(24px, 4vw, 64px); align-items: center; }
   .ph--art .ph__grid, .ph__grid:has(.ph__side) { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
-  .ph__eyebrow { color: var(--orange-soft); }
   .ph__title { font-size: clamp(2.1rem, 1.5rem + 2vw, 3rem); margin: 0; max-width: 18ch; }
   .ph--md .ph__title { font-size: clamp(1.9rem, 1.4rem + 1.6vw, 2.5rem); max-width: 26ch; }
   .ph__intro { margin: var(--s5) 0 0; max-width: 40rem; font-size: var(--fs-lead); line-height: 1.55; color: var(--on-dark); }

@@ -1,5 +1,6 @@
 // Members page: membership timeline (_includes/directory-list.html, assets/js/members-timeline.js).
 // A step line climbs to today's total; under each year, the logos of the members who joined that year.
+@use "../layout";
 .tl { padding-block: clamp(56px, 6vw, 110px); background: var(--grey-light); }
   .tl__sub { margin: var(--s3) 0 0; max-width: 40rem; font-size: 1.1rem; }
   .tl__chart { --hh: clamp(140px, 16vw, 240px); position: relative; margin-top: clamp(32px, 4vw, 64px); }
@@ -8,11 +9,20 @@
   .tl__cols { display: grid; list-style: none; margin: 0; padding: 0; }
   .tl__col { position: relative; padding-top: var(--hh); border-left: 1px solid var(--border); }
   .tl__col:first-child { border-left: 0; }
-  .tl__n { position: absolute; left: 10px; bottom: calc(100% - var(--hh) + var(--hh) * var(--h) + 8px); font-size: clamp(1.3rem, 1rem + 0.9vw, 2.2rem); font-weight: 900; letter-spacing: -0.03em; line-height: 1; color: var(--navy); }
+  .tl__n {
+    position: absolute;
+    left: 10px;
+    bottom: calc(100% - var(--hh) + var(--hh) * var(--h) + 8px);
+    font-size: clamp(1.3rem, 1rem + 0.9vw, 2.2rem);
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    line-height: 1;
+    color: var(--navy);
+  }
   .tl__col.is-now .tl__n { color: var(--orange-text); }
   .tl__y { display: block; padding: 10px 10px 12px; border-top: 2px solid var(--navy); font-size: var(--fs-sm); font-weight: 700; color: var(--navy); }
   .tl__add { display: block; padding: 0 10px 8px; font-size: var(--fs-xs); color: var(--muted); }
-  .tl__logos { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 6px; list-style: none; margin: 0; padding: 0 10px; }
+  .tl__logos { @extend %l-cards; --cards-min: 84px; --cards-gap: 6px; list-style: none; margin: 0; padding: 0 10px; }
   .tl__logos a { display: grid; place-items: center; height: 48px; border-radius: 12px 4px; background: var(--white); box-shadow: 0 0 0 1px var(--border); }
   .tl__logos a:hover, .tl__logos a:focus-visible { box-shadow: 0 0 0 2px var(--orange); }
   .tl__logos img { width: calc(100% - 14px); height: 34px; object-fit: contain; }
@@ -29,16 +39,17 @@
   // Phones: a vertical timeline of the years in which members joined
   @media (max-width: 900px) {
     .tl__line { display: none; }
-    .tl__cols { display: block !important; margin-top: var(--s5); border-left: 2px solid var(--navy); }
+    .tl__cols { display: block; margin-top: var(--s5); border-left: 2px solid var(--navy); }
     .tl__col { padding: 0 0 var(--s5) 20px; border: 0; display: grid; grid-template-columns: auto 1fr; align-items: baseline; column-gap: 10px; }
     .tl__col:not(:has(.tl__logos)) { display: none; }
     .tl__col::before { content: ''; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--white); box-shadow: inset 0 0 0 2px var(--navy); }
     .tl__y { order: 1; padding: 0; border: 0; font-size: 1.1rem; }
-    .tl__n { order: 2; position: static; font-size: var(--fs-sm); font-weight: 400; letter-spacing: 0; color: var(--muted); opacity: 1 !important; }
+    .tl__n { order: 2; position: static; font-size: var(--fs-sm); font-weight: 400; letter-spacing: 0; color: var(--muted); }
     .tl__n::after { content: ' members'; }
     .tl__n .visually-hidden { display: none; }
     .tl__add { display: none; }
-    .tl__logos { order: 3; grid-column: 1 / -1; padding: 10px 0 0; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); }
-    .tl__logos a { transform: none !important; }
+    .tl__logos { --cards-min: 76px; order: 3; grid-column: 1 / -1; padding: 10px 0 0; }
+    .tl.will-animate .tl__n { opacity: 1; }
+    .tl.will-animate .tl__logos a { transform: none; }   // nothing animates in the phone list
   }
   @media (prefers-reduced-motion: reduce) { .tl * { transition: none !important; } }

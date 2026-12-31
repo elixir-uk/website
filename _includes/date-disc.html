@@ -1,0 +1,6 @@
+{%- comment -%}
+  Date disc: an event's day over its month (and year), wherever a date stands on its own – photo cards, related and
+  past-event cards, the event page's date card and the menu (_sass/components/_datedisc.scss).
+  day; month; year or nil; size: "sm" (the menu's square tile), "md" or "lg" (the event page); cls: extra classes or nil
+{%- endcomment -%}
+<span class="date-disc date-disc--{{ include.size }}{% if include.cls %} {{ include.cls }}{% endif %}"><b{% if include.day contains "–" %} class="is-range"{% endif %}>{{ include.day }}</b><span>{{ include.month }}</span>{% if include.year %}<span>{{ include.year }}</span>{% endif %}</span>

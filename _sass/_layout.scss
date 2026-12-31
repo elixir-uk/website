@@ -1,0 +1,34 @@
+// Shared layout patterns. Components use them with @extend, so each pattern is written once here, the markup stays as
+// it is, and Sass groups every component that uses a pattern into one rule.
+
+// Settings an element reads for itself apply only to that element: a row inside a row, or a grid inside a grid,
+// doesn't take its parent's gap or card width (custom properties are otherwise inherited). --side and --main-min
+// stay inherited: the side-column patterns set them on the layout and read them on its two children.
+@each $p in row-gap, cards-min, cards-gap, cards-fit, side-gap {
+  @property --#{$p} { syntax: '*'; inherits: false; }
+}
+
+// Card grid: as many columns as fit, each at least --cards-min wide (never wider than its container), gap --cards-gap.
+// --cards-fit: auto-fill (the default: columns keep their width when there are only a few cards) or auto-fit (they stretch).
+%l-cards { display: grid; grid-template-columns: repeat(var(--cards-fit, auto-fill), minmax(min(100%, var(--cards-min, 320px)), 1fr)); gap: var(--cards-gap, var(--s4)); }
+
+// A list without bullets or indent, for lists laid out as cards, rows or chips
+%l-bare { list-style: none; margin: 0; padding: 0; }
+
+// Main content with a side column. The side column keeps --side width and the main part takes the rest (it is at least
+// --main-min wide); when both don't fit, they wrap onto their own rows at full width – no media query needed. A layout
+// with only the main part (no side column on this page) simply gets the full width.
+// %l-side-end: the side column comes after the main part; %l-side-start: before it.
+%l-side-end, %l-side-start { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--side-gap, clamp(32px, 5vw, 80px)); }
+%l-side-end {
+  > :first-child { flex: 999 1 var(--main-min, 30rem); min-width: 0; }
+  > :last-child:not(:first-child) { flex: 1 1 var(--side, 340px); min-width: 0; }
+}
+%l-side-start {
+  > :first-child:not(:last-child) { flex: 1 1 var(--side, 300px); min-width: 0; }
+  > :last-child { flex: 999 1 var(--main-min, 30rem); min-width: 0; }
+}
+
+// A row of items that wraps onto more lines when it runs out of room – buttons, pills, tags, filters, links.
+// Gap: --row-gap (one value, or row and column).
+%l-row { display: flex; flex-wrap: wrap; gap: var(--row-gap, var(--s2)); }
