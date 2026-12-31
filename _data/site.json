@@ -1,7 +1,12 @@
 {
   "name": "ELIXIR-UK",
   "tagline": "People. AI-readiness. Sustainable infrastructures",
-  "description": "ELIXIR-UK is the UK node of ELIXIR, Europe's infrastructure for life-science data.",
+  "description": "ELIXIR-UK is the UK Node of ELIXIR, Europe's infrastructure for bioscience research data objects.",
+  "share_image": {
+    "src": "/assets/images/share.jpg",
+    "w": 1200,
+    "h": 630
+  },
   "copyright": "ELIXIR-UK on behalf of Earlham Institute",
   "social": [
     {

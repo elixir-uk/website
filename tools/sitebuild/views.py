@@ -806,7 +806,7 @@ class Views:
             'members': [{'href': f'/members/{s}/', 'name': t(self.rec['members'][s]['name'])} for s in links.get('members', [])],
             'tabs': self.tabs('news', n['slug'], n['display'], skip=('people', 'members', 'news'), heading='Related'),
             'more': self.cards('news', [x['slug'] for x in more]),
-            'description': plain(n['excerpt']),
+            'description': plain(n['excerpt']), 'share_image': self.img.share(n['image']),
             'jsonld': {'@context': 'https://schema.org', '@type': 'NewsArticle', 'headline': plain(n['title']), 'datePublished': n['date'].isoformat(),
                        'image': n['image'], 'description': plain(n['excerpt']), 'publisher': {'@type': 'Organization', 'name': 'ELIXIR-UK'}},
         }
@@ -1015,7 +1015,7 @@ class Views:
                             'sum': t(first_sentence(o['summary'])) or None, 'go': 'Find out how to join →' if o['joinLink'] else 'About this community →'} for o in orgs],
             'tabs': self.tabs('events', e['slug'], e['display'], skip=('people',), heading='Related'),
             'also': [{'href': self.href('events', x['slug']), 'date': date_parts(x['start'])['long'], 'title': t(x['title']), 'type': t(x['type']) + (' · Online' if x['format'] == 'online' else '')} for x in also],
-            'description': plain(e['standfirst']) or None,
+            'description': plain(e['standfirst']) or None, 'share_image': self.img.share(e['image']),
             'jsonld': {
                 '@context': 'https://schema.org', '@type': 'Event', 'name': plain(e['title']),
                 'description': plain(e['standfirst']),
@@ -1111,6 +1111,6 @@ class Views:
             'body': body or None, 'toc': toc if len(toc) >= 3 else [],
             'others': [{'href': f"/opportunity/{x['slug']}/", 'title': t(x['title']), 'type': t(x['type']) or None,
                         'deadline': date_parts(x['deadline'].date())['long']} for x in others],
-            'description': plain(o['excerpt']) or None,
+            'description': plain(o['excerpt']) or None, 'share_image': self.img.share(o.get('image')),
             'jsonld': None,
         }

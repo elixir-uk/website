@@ -6,13 +6,17 @@ page_class: ""
 {%- comment -%}
   Every page. Generated pages (members, services, stories, events …) take their description and
   structured data (JSON-LD) from _data/gen; hand-written pages set them in their front matter.
+  Sharing previews (LinkedIn, Bluesky, Slack, email): stories, events and opportunities use their own picture,
+  cropped to 1200 × 630 by the build; every other page uses the default in assets/images/share.jpg.
 {%- endcomment -%}
 {%- assign description = page.description -%}
 {%- assign jsonld = page.jsonld -%}
+{%- assign share = site.data.site.share_image -%}
 {%- if page.gen %}
   {%- assign vm = site.data.gen[page.gen][page.slug] -%}
   {%- assign description = description | default: vm.description -%}
   {%- assign jsonld = jsonld | default: vm.jsonld -%}
+  {%- if vm contains 'share_image' and vm.share_image %}{% if vm.share_image.src %}{% assign share = vm.share_image %}{% endif %}{% endif %}
 {%- endif %}
 {%- assign description = description | default: site.data.site.description -%}
 {%- if page.title %}{% capture full_title %}{{ page.title }} | {{ site.data.site.name }}{% endcapture %}{% else %}{% capture full_title %}{{ site.data.site.name }} | {{ site.data.site.tagline }}{% endcapture %}{% endif -%}
@@ -31,8 +35,15 @@ page_class: ""
     {%- endunless %}
     <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/assets/css/site.css">
+    <meta property="og:site_name" content="{{ site.data.site.name }}">
+    <meta property="og:type" content="{% if page.gen == 'news' %}article{% else %}website{% endif %}">
     <meta property="og:title" content="{{ full_title | escape }}">
     <meta property="og:description" content="{{ description | escape }}">
+    <meta property="og:url" content="{{ site.canonical_root }}{{ page.url }}">
+    <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}{{ share.src }}">
+    <meta property="og:image:width" content="{{ share.w }}">
+    <meta property="og:image:height" content="{{ share.h }}">
+    <meta name="twitter:card" content="summary_large_image">
     {%- if jsonld %}
     <script type="application/ld+json">{{ jsonld | jsonify }}</script>
     {%- endif %}
