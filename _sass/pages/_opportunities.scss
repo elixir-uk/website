@@ -7,6 +7,7 @@
   .opp__text { font-size: var(--fs-sm); line-height: 1.5; flex: 1; }
   .opp__facts { display: flex; flex-direction: column; gap: 2px; padding-top: var(--s3); border-top: 1px solid var(--border); font-size: var(--fs-xs); }
   .opp__facts b { display: inline-block; min-width: 4.5rem; color: var(--navy); }
+  .opp__out { font-size: var(--fs-xs); font-weight: 600; color: var(--link, var(--navy)); }
   .opps-none { max-width: 44rem; }
   .opps-pastlink { margin: var(--s6) 0 0; }
   .opps-note { margin: 0 0 var(--s5); }

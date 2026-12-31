@@ -1056,8 +1056,13 @@ class Views:
         # Resized and copied by the build (images.py), so the page never loads it from Baserow or WordPress
         return self.img.get(o.get('image'), 'logo') if o.get('image') else None
 
+    @staticmethod
+    def opp_href(o):
+        # Other organisations' calls with nothing of ours to add link straight to the call (baserow.opportunities)
+        return f"/opportunity/{o['slug']}/" if o.get('page', True) else o['apply']
+
     def opportunity_card(self, o):
-        return {'href': f"/opportunity/{o['slug']}/", 'title': t(o['title']), 'type': t(o['type']) or None,
+        return {'href': self.opp_href(o), 'external': not o.get('page', True), 'title': t(o['title']), 'type': t(o['type']) or None,
                 'deadline': date_parts(o['deadline'].date())['long'] if o['deadline'] else None,
                 'funder': t(o['funder']) or None, 'amount': t(o['amount']) or None,
                 'text': t(o['excerpt'] or first_sentence(o['body'], 200)) or None, 'image': self.opp_image(o)}
@@ -1073,7 +1078,7 @@ class Views:
     def opportunity(self, o, opps):
         # Built around the reader's questions: is it open, how long is left, is it for me, how much, how to apply.
         # Facts in a row under the title; the text below with "On this page" and Apply beside it.
-        d = o['deadline'].astimezone(UK) if o['deadline'] else None   # UK time, so the zone reads BST or GMT
+        d = o['deadline']   # in the call's own zone, so it reads as the call gives it: 17:00 CET, 23:59 BST
         if o['open']:
             left = (d.date() - TODAY).days
             status = 'Closes today' if left <= 0 else 'Closes tomorrow' if left == 1 else f'Closes in {left} days'
@@ -1108,7 +1113,7 @@ class Views:
             'lead_text': lead, 'facts': facts,
             'apply': o['apply'] if o['open'] and o['apply'] else None,
             'body': body or None, 'toc': toc if len(toc) >= 3 else [],
-            'others': [{'href': f"/opportunity/{x['slug']}/", 'title': t(x['title']), 'type': t(x['type']) or None,
+            'others': [{'href': self.opp_href(x), 'external': not x.get('page', True), 'title': t(x['title']), 'type': t(x['type']) or None,
                         'deadline': date_parts(x['deadline'].date())['long']} for x in others],
             'description': plain(o['excerpt']) or None, 'share_image': self.img.share(o.get('image')),
             'jsonld': None,

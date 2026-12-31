@@ -51,7 +51,7 @@ page_class: pg-opportunity
     <h2 class="section-title">Open now<span class="stop">.</span></h2>
     <ul class="more-band__list">
       {%- for x in v.others %}
-      <li><a class="more-item" href="{{ x.href }}"><span class="date-line">Closes {{ x.deadline }}</span><strong>{{ x.title }}</strong>{% if x.type %}<span class="more-item__type">{{ x.type }}</span>{% endif %}</a></li>
+      <li><a class="more-item" href="{{ x.href }}"{% if x.external %} rel="noopener"{% endif %}><span class="date-line">Closes {{ x.deadline }}</span><strong>{{ x.title }}</strong>{% if x.type %}<span class="more-item__type">{{ x.type }}</span>{% endif %}</a></li>
       {%- endfor %}
     </ul>
     <a class="more-link" href="/opportunities/">All opportunities</a>

@@ -440,8 +440,16 @@ def grants(tables):
 # Opportunities (calls, bursaries, awards) – /opportunities/ and /opportunity/<name>/
 # ---------------------------------------------------------------------------
 def opportunities(tables, mapper):
-    """Public rows. Open until the deadline passes (UK time); then listed as past. Long text: _records/opportunities/<name>.md,
-    else Baserow's "Initial description"."""
+    """Public rows. Open until the deadline passes; then listed as past. Long text: _records/opportunities/<name>.md,
+    else Baserow's "Initial description".
+
+    The deadline is kept like external events: "Deadline to apply" is a date, "Deadline time" the time as the call gives
+    it (empty means 23:59), "Time zone" where that time applies (empty means UK time). Nothing is converted on entry.
+
+    Which calls get a page of their own: our own calls (any type but External call), calls that had a WordPress page,
+    and other organisations' calls we have written up (_records/opportunities/<name>.md). Any other external call is a
+    card that links straight to the call, like an external event: a page with nothing of ours on it adds a click and
+    competes with the funder's own page."""
     import datetime as dt
     from zoneinfo import ZoneInfo
     legacy = json.loads((ROOT / '_data/opportunity-addresses.json').read_text())
@@ -460,17 +468,33 @@ def opportunities(tables, mapper):
                         f'is at /opportunity/{slug}-{r["id"]}/ for now – untick Public on the duplicate, or rename one')
             slug = f'{slug}-{r["id"]}'
         seen[slug] = title
+        zone = text(r.get('Time zone')) or 'Europe/London'
         deadline = None
-        if text(r.get('Deadline to apply')):
-            deadline = dt.datetime.fromisoformat(text(r['Deadline to apply']).replace('Z', '+00:00')).astimezone(uk)
-        body = long_text('opportunities', slug) or html_text(r.get('Initial description'))
+        raw = text(r.get('Deadline to apply'))
+        if raw and 'T' in raw:                 # the field still holds a time (before the split): a moment, read in UK time
+            deadline = dt.datetime.fromisoformat(raw.replace('Z', '+00:00')).astimezone(uk)
+        elif raw:
+            hhmm = text(r.get('Deadline time')).replace('.', ':').strip() or '23:59'
+            if not re.fullmatch(r'([01]?\d|2[0-3]):[0-5]\d', hhmm):
+                REPORT.warn('Baserow opportunities', f'"{title}": Deadline time "{hhmm}" is not a 24-hour HH:MM time, so 23:59 is used')
+                hhmm = '23:59'
+            h, m = (int(x) for x in hhmm.split(':'))
+            day = to_date(raw[:10])
+            deadline = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=ZoneInfo(zone))
+        record = long_text('opportunities', slug)
+        body = record or html_text(r.get('Initial description'))
+        apply = text(r.get('Application form URL'))
+        page = text(r.get('Opportunity type')) != 'External call' or bool(old_id) or bool(record)
+        if not page and not apply.startswith(('https://', 'http://')):
+            REPORT.warn('Baserow opportunities', f'"{title}" is an external call with no "Application form URL", so it keeps a page of its own')
+            page = True
         out.append({
             'rowId': r['id'], 'slug': slug, 'title': title,
             'type': text(r.get('Opportunity type')), 'deadline': deadline,
             'open': bool(deadline and deadline >= now),
             'funder': funder_names(r.get('Offered by') or r.get('Funder')), 'amount': text(r.get('Funding amount')),
             'duration': text(r.get('Funding duration')), 'frequency': text(r.get('Frequency')),
-            'apply': text(r.get('Application form URL')),
+            'apply': apply, 'page': page, 'timezone': zone,
             # Baserow's Image file field; until it is filled, the picture the WordPress page had (copied into assets/uploads)
             'image': (files(r.get('Image')) or [None])[0] or OLD_OPP_IMAGES.get(str(old_id or '')),
             'excerpt': plain(text(r.get('Excerpt'))) if len(plain(text(r.get('Excerpt')))) <= EXCERPT_MAX else '', 'body': body,
