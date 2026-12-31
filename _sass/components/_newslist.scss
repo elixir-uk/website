@@ -57,7 +57,6 @@
 
   @media (max-width: 900px) {
     .nw-top, .nw-band { grid-template-columns: 1fr; }
-    .upd-list { grid-template-columns: 1fr; }
     .nw-band .more-link { grid-column: auto; }
   }
   // Phones: the lead story stays large; everything else becomes a small square photo beside its title
@@ -85,6 +84,7 @@
   .upd-list__s { margin: 10px 0 0; font-size: var(--fs-sm); line-height: 1.5; color: var(--text); }
   .upd-list li:target { border-top-color: var(--orange); }
   .upd-list li:target h2 { color: var(--orange-text); }
+  @media (max-width: 900px) { .upd-list { grid-template-columns: 1fr; } }
 
 // Quick updates page: the call to share an update, above the filters (link from _data/forms.yml)
 .upd-submit { display: flex; flex-direction: column; gap: var(--s2); margin: 0 0 var(--s6); padding: var(--s5) var(--s6); border-radius: 22px 6px; background: var(--navy); color: var(--on-dark); }
