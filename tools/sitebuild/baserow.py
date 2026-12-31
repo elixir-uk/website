@@ -486,40 +486,41 @@ def opportunities(tables, mapper):
 # External events (other organisations' events we advertise) and quick updates from the community
 # ---------------------------------------------------------------------------
 def external_events(tables):
-    """Public rows with a start. Other organisations' events: they link to the organiser's own page, and we never make
-    a page for them. Start and end are typed as the clock reads where the event takes place, with its Time zone, and
-    shown that way, like our events. Details is our internal note on who went, so it is never shown: the card uses Excerpt."""
-    from zoneinfo import ZoneInfo
+    """Public rows with a start date. Other organisations' events: they link to the organiser's own page, and we never
+    make a page for them. Dates and times are kept apart in Baserow (Start date, Start time, End date, End time), typed
+    as the organiser gives them, with the event's Time zone. Date-only fields have no zone, so nothing is converted
+    whoever types them. Details is our internal note on who went, so it is never shown: the card uses Excerpt."""
     out = []
+    bad = []
     for r in tables.get('external_events', []):
         if not r.get('Public'):
             continue
-        zone = text(r.get('Time zone')) or 'Europe/London'
-        tz = ZoneInfo(zone)
-
-        def moment(value):
-            v = text(value)
-            if not v:
-                return None
-            if 'T' not in v:                       # a date with no time
-                return dt.datetime.combine(to_date(v), dt.time(0, 0), tzinfo=tz)
-            # Start date and End date are set to UTC for everyone in Baserow, so the clock time stored is the one
-            # typed: the time where the event takes place. It is read as that time in the event's own zone.
-            return dt.datetime.fromisoformat(v.replace('Z', '+00:00')).replace(tzinfo=tz)
-        a, b = moment(r.get('Start date')), moment(r.get('End date'))
+        title = text(r.get('Title'))
+        a = to_date(text(r.get('Start date'))[:10]) if text(r.get('Start date')) else None
         if not a:
             continue
-        timed = (a.hour, a.minute) != (0, 0) or (b and (b.hour, b.minute) != (0, 0))
+        b = to_date(text(r.get('End date'))[:10]) if text(r.get('End date')) else None
+        times = []
+        for f in ('Start time', 'End time'):
+            v = text(r.get(f)).replace('.', ':').strip()
+            if v and not re.fullmatch(r'([01]?\d|2[0-3]):[0-5]\d', v):
+                bad.append(f'{title} ({f}: "{v}")')
+                v = ''
+            times.append(v.zfill(5) if v else '')
+        start_t, end_t = times
         fmt = text(r.get('Format'))
         where = 'Online' if fmt == 'Online' else ', '.join(x for x in [text(r.get('Venue')), text(r.get('City')), text(r.get('Country'))] if x)
         if fmt == 'Hybrid':
             where = (where + ' and online') if where else 'Hybrid'
         url = text(r.get('URL'))
-        out.append({'title': text(r.get('Title')), 'start': a.date(), 'end': b.date() if b and b.date() != a.date() else None,
-                    'startTime': f'{a:%H:%M}' if timed else '', 'endTime': f'{b:%H:%M}' if timed and b else '',
-                    'timezone': zone, 'host': text(r.get('Host / organiser')), 'role': text(r.get('ELIXIR-UK role')) or 'Recommended',
+        out.append({'title': title, 'start': a, 'end': b if b and b != a else None,
+                    'startTime': start_t, 'endTime': end_t if start_t else '',
+                    'timezone': text(r.get('Time zone')) or 'Europe/London', 'host': text(r.get('Host / organiser')),
+                    'role': text(r.get('ELIXIR-UK role')) or 'Recommended',
                     'where': where, 'url': url if url.startswith(('https://', 'http://')) else '',
                     'summary': text(r.get('Excerpt'))})
+    if bad:
+        REPORT.warn('Baserow external events', 'times must be written as 24-hour HH:MM, so these were left out: ' + '; '.join(bad))
     missing = [e['title'] for e in out if not e['url']]
     if missing:
         REPORT.warn('Baserow external events', 'public but no web address, so they can\'t be linked: ' + '; '.join(missing))
