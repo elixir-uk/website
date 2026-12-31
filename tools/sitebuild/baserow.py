@@ -487,8 +487,8 @@ def opportunities(tables, mapper):
 # ---------------------------------------------------------------------------
 def external_events(tables):
     """Public rows with a start. Other organisations' events: they link to the organiser's own page, and we never make
-    a page for them. Start and end are stored as a moment (Baserow keeps them in UTC) and shown in the event's own time
-    zone, like our events. Details is our internal note on who went, so it is never shown: the card uses Excerpt."""
+    a page for them. Start and end are typed as the clock reads where the event takes place, with its Time zone, and
+    shown that way, like our events. Details is our internal note on who went, so it is never shown: the card uses Excerpt."""
     from zoneinfo import ZoneInfo
     out = []
     for r in tables.get('external_events', []):
@@ -503,7 +503,9 @@ def external_events(tables):
                 return None
             if 'T' not in v:                       # a date with no time
                 return dt.datetime.combine(to_date(v), dt.time(0, 0), tzinfo=tz)
-            return dt.datetime.fromisoformat(v.replace('Z', '+00:00')).astimezone(tz)
+            # Start date and End date are set to UTC for everyone in Baserow, so the clock time stored is the one
+            # typed: the time where the event takes place. It is read as that time in the event's own zone.
+            return dt.datetime.fromisoformat(v.replace('Z', '+00:00')).replace(tzinfo=tz)
         a, b = moment(r.get('Start date')), moment(r.get('End date'))
         if not a:
             continue
