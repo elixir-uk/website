@@ -1,18 +1,5 @@
 [
   {
-    "end": null,
-    "endTime": "18:00",
-    "host": "Bioschemas",
-    "role": "Recommended",
-    "start": "2023-11-27",
-    "startTime": "17:00",
-    "summary": "Outcomes from BioHackathon projects and an analysis of live deployments of Bioschemas markup.",
-    "timezone": "Europe/Paris",
-    "title": "Bioschemas monthly community call",
-    "url": "https://docs.google.com/document/d/1kd5F97ogdiPNhLTnkei-RVR8TC8Ohpc5QSPX3KsfDrk/edit#heading=h.c46h5ok1t5go",
-    "where": "Online"
-  },
-  {
     "end": "2023-11-30",
     "endTime": "",
     "host": "Cambridge Healthtech Institute",
@@ -403,32 +390,6 @@
     "where": "Portugal"
   },
   {
-    "end": null,
-    "endTime": "",
-    "host": "ELIXIR-CONVERGE",
-    "role": "Recommended",
-    "start": "2022-06-29",
-    "startTime": "",
-    "summary": "Kick-off of the work on lesson plans that build FAIR skills for data stewards and researchers.",
-    "timezone": "Europe/Paris",
-    "title": "ELIXIR-CONVERGE FAIR hackathon",
-    "url": "https://docs.google.com/document/d/1KXMawj2VsNMD4vqKFnWD32igpSGkSNuIB_OtLHtHNpM/edit",
-    "where": "Online"
-  },
-  {
-    "end": null,
-    "endTime": "15:00",
-    "host": "ELIXIR",
-    "role": "Recommended",
-    "start": "2022-10-03",
-    "startTime": "14:00",
-    "summary": "Rescheduled meeting on impact and communications.",
-    "timezone": "Europe/Paris",
-    "title": "ELIXIR Communications Group: impact and communications",
-    "url": "https://docs.google.com/document/d/1bx2Zxdzf-9CjcSiaWU6yQMDnwlxV2mjYfRILu31VHnA/edit",
-    "where": "Online"
-  },
-  {
     "end": "2022-11-04",
     "endTime": "",
     "host": "ELIXIR 3D BioInfo Community",
@@ -639,19 +600,6 @@
   {
     "end": null,
     "endTime": "",
-    "host": "ELIXIR Data Platform",
-    "role": "Recommended",
-    "start": "2020-11-30",
-    "startTime": "",
-    "summary": "The Platform's annual meeting, online.",
-    "timezone": "Europe/Paris",
-    "title": "ELIXIR Data Platform virtual meeting",
-    "url": "https://docs.google.com/document/d/1DWB9U1vUqaEPFNAXIsiME2hugHGC3wr9xOivNZjM7zs/edit#heading=h.lt6vrrcwfvdt",
-    "where": "Online"
-  },
-  {
-    "end": null,
-    "endTime": "",
     "host": "EOSC-Pillar",
     "role": "Recommended",
     "start": "2020-11-12",
@@ -660,19 +608,6 @@
     "timezone": "Europe/Paris",
     "title": "EOSC-Pillar webinar: RDM training and support catalogue",
     "url": "https://www.portal.catris.eu/home",
-    "where": "Online"
-  },
-  {
-    "end": "2020-11-25",
-    "endTime": "",
-    "host": "ELIXIR",
-    "role": "Recommended",
-    "start": "2020-11-23",
-    "startTime": "",
-    "summary": "The yearly meeting of ELIXIR's technical and training coordinators.",
-    "timezone": "Europe/Paris",
-    "title": "ELIXIR Technical and Training Coordinators meeting",
-    "url": "https://docs.google.com/document/d/15ZgeKIAK7XY2XAgfOKCLo7s62VWJx8Ecrn6R8ptYH-M/edit#heading=h.6pt5dnpauvey",
     "where": "Online"
   },
   {
@@ -686,19 +621,6 @@
     "timezone": "Europe/Paris",
     "title": "EUCANCan webinar on sharing cancer genomic data",
     "url": "https://eucancan.com/2020/09/28/first-ever-eucancan-community-engagement-webinar-scheduled-for-november-3-2020/",
-    "where": "Online"
-  },
-  {
-    "end": null,
-    "endTime": "",
-    "host": "B1MG",
-    "role": "Recommended",
-    "start": "2020-10-21",
-    "startTime": "09:00",
-    "summary": "Setting a framework for engaging stakeholders across the project's work packages.",
-    "timezone": "Europe/Paris",
-    "title": "B1MG stakeholder coordination kick-off",
-    "url": "https://drive.google.com/file/d/1GSTytEqzrHuxtCFuXsW--nS4rSBEbHA8/view",
     "where": "Online"
   },
   {
