@@ -8,9 +8,11 @@
   "frequency": "",
   "funder": "ELIXIR",
   "image": null,
+  "page": true,
   "related": {},
   "rowId": 76,
   "slug": "nominate-your-service-as-an-elixir-core-data-resource-or-rir",
+  "timezone": "Europe/London",
   "title": "Nominate your service as an ELIXIR Core Data Resource or RIR",
   "type": "External call"
 }

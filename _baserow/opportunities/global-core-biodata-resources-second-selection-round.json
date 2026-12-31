@@ -2,15 +2,17 @@
   "amount": "",
   "apply": "https://globalbiodata.org/scientific-activities/global-core-biodata-resources/gcbr-selection-2023/",
   "body": "<p>The Global Biodata Coalition (GBC) is pleased to announce a second round of selection of Global Core Biodata Resources, that will run throughout 2023. GCBRs are deposition databases and knowledgebases of fundamental importance to the broad life science community and the long-term preservation of biological data. The purpose of this round is to provide an opportunity for biodata resources which meet the GCBR criteria, but were not able to engage in the 2022 process, to participate in the early establishment of the GCBR list.</p>",
-  "deadline": "2023-05-09 00:59:00+01:00",
+  "deadline": "2023-05-08 23:59:00+01:00",
   "duration": "",
   "excerpt": "Second round of selecting deposition databases and knowledgebases of fundamental importance to the life sciences.",
   "frequency": "",
   "funder": "Global Biodata Coalition",
   "image": null,
+  "page": true,
   "related": {},
   "rowId": 77,
   "slug": "global-core-biodata-resources-second-selection-round",
+  "timezone": "Europe/London",
   "title": "Global Core Biodata Resources: second selection round",
   "type": "External call"
 }

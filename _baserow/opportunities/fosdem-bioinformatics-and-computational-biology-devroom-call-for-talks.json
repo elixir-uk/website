@@ -8,9 +8,11 @@
   "frequency": "",
   "funder": "FOSDEM",
   "image": null,
+  "page": true,
   "related": {},
   "rowId": 24,
   "slug": "fosdem-bioinformatics-and-computational-biology-devroom-call-for-talks",
+  "timezone": "Europe/London",
   "title": "FOSDEM Bioinformatics and Computational Biology Devroom: call for talks",
   "type": "External call"
 }

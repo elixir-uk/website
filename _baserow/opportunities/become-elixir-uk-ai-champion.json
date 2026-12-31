@@ -8,9 +8,11 @@
   "frequency": "",
   "funder": "ELIXIR-UK",
   "image": "/assets/uploads/illustration-isometrics-ai.svg",
+  "page": true,
   "related": {},
   "rowId": 21,
   "slug": "become-elixir-uk-ai-champion",
+  "timezone": "Europe/London",
   "title": "Become ELIXIR-UK’s AI Champion in Europe",
   "type": "Internal call for members"
 }

@@ -1,16 +1,18 @@
 {
   "amount": "",
   "apply": "https://biohackathon-europe.org/projects/",
-  "body": "<p>Call for projects for BioHackathon Europe 2026.</p>",
-  "deadline": "2026-04-16 00:59:00+01:00",
+  "body": "",
+  "deadline": "2026-04-15 23:59:00+01:00",
   "duration": "",
   "excerpt": "Propose a project for BioHackathon Europe 2026.",
   "frequency": "",
   "funder": "ELIXIR",
   "image": null,
+  "page": false,
   "related": {},
   "rowId": 32,
   "slug": "biohackathon-europe-2026-project-call",
+  "timezone": "Europe/London",
   "title": "BioHackathon Europe 2026 – project call",
   "type": "External call"
 }

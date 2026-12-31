@@ -8,9 +8,11 @@
   "frequency": "",
   "funder": "ELIXIR Toxicology Community",
   "image": null,
+  "page": true,
   "related": {},
   "rowId": 80,
   "slug": "elixir-toxicology-community-seeks-a-new-co-lead",
+  "timezone": "Europe/London",
   "title": "ELIXIR Toxicology Community seeks a new co-lead",
   "type": "External call"
 }

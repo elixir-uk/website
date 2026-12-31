@@ -8,9 +8,11 @@
   "frequency": "one-off",
   "funder": "INTEGRATE project",
   "image": "/assets/uploads/logo_square-integrate.png",
+  "page": true,
   "related": {},
   "rowId": 8,
   "slug": "peer-mentoring-to-bridge-the-gap-between-bytes-and-bench",
+  "timezone": "Europe/London",
   "title": "Peer mentoring to bridge the gap between ‘Bytes and Bench’",
   "type": "External call"
 }

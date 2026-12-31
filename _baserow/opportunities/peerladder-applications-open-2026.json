@@ -8,9 +8,11 @@
   "frequency": "one-off",
   "funder": "DisCouRSE",
   "image": "/assets/uploads/illustration-isometrics-career-ladder.png",
+  "page": true,
   "related": {},
   "rowId": 12,
   "slug": "peerladder-applications-open-2026",
+  "timezone": "Europe/London",
   "title": "Applications for peer-mentoring and leadership development for dRTPs",
   "type": "External call"
 }

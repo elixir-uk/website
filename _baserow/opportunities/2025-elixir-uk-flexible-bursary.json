@@ -8,9 +8,11 @@
   "frequency": "Bi-annual",
   "funder": "ELIXIR-UK",
   "image": "/assets/uploads/illustration-isometrics-application-bursaries.png",
+  "page": true,
   "related": {},
   "rowId": 15,
   "slug": "2025-elixir-uk-flexible-bursary",
+  "timezone": "Europe/London",
   "title": "2025 ELIXIR-UK flexible bursary",
   "type": "Internal call for members"
 }

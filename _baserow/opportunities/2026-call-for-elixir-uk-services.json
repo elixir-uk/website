@@ -8,9 +8,11 @@
   "frequency": "One-off",
   "funder": "",
   "image": "/assets/uploads/illustration-isometrics-survey-application.png",
+  "page": true,
   "related": {},
   "rowId": 11,
   "slug": "2026-call-for-elixir-uk-services",
+  "timezone": "Europe/London",
   "title": "2026 Call for ELIXIR-UK services",
   "type": "Service call"
 }

@@ -8,9 +8,11 @@
   "frequency": "",
   "funder": "ELIXIR Training Platform",
   "image": null,
+  "page": true,
   "related": {},
   "rowId": 88,
   "slug": "nominations-for-the-elixir-training-platform-exco",
+  "timezone": "Europe/London",
   "title": "Nominations for the ELIXIR Training Platform ExCo",
   "type": "External call"
 }

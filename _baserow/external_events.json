@@ -46,7 +46,7 @@
     "start": "2023-09-20",
     "startTime": "",
     "summary": "The Community's implementation study, FAIR toxicology data and collaboration with PARC.",
-    "timezone": "Europe/Brussels",
+    "timezone": "Europe/Paris",
     "title": "ELIXIR Toxicology Community meeting 2023",
     "url": "https://www.eu-parc.eu/",
     "where": "Brussels, Belgium and online"
@@ -59,7 +59,7 @@
     "start": "2023-09-13",
     "startTime": "",
     "summary": "The Community's annual meeting, held with its implementation study and back to back with the emerging Microbiome Community.",
-    "timezone": "Europe/Madrid",
+    "timezone": "Europe/Paris",
     "title": "ELIXIR Biodiversity Community meeting 2023",
     "url": "https://elixir-europe.org/events/elixir-biodiversity-community-f2fhybrid-meeting-and-implementation-study-meeting",
     "where": "Barcelona, Spain and online"
@@ -202,7 +202,7 @@
     "start": "2023-06-13",
     "startTime": "",
     "summary": "For data support staff getting to know the tools of the life science and health research infrastructures.",
-    "timezone": "Europe/Amsterdam",
+    "timezone": "Europe/Paris",
     "title": "Health-RI and EOSC-Life workshop: bridging researchers and infrastructures",
     "url": "https://ds-wizard.org/",
     "where": "Utrecht, Netherlands and online"
@@ -293,7 +293,7 @@
     "start": "2023-06-05",
     "startTime": "",
     "summary": "ELIXIR's annual meeting, in Dublin and online.",
-    "timezone": "Europe/Dublin",
+    "timezone": "Europe/London",
     "title": "ELIXIR All Hands 2023",
     "url": "https://elixir-events.eventscase.com/EN/elixirallhands2023",
     "where": "Dublin, Ireland and online"
@@ -306,7 +306,7 @@
     "start": "2023-03-27",
     "startTime": "",
     "summary": "Planning for the 2024–28 programme, with a small content-a-thon.",
-    "timezone": "Europe/Amsterdam",
+    "timezone": "Europe/Paris",
     "title": "ELIXIR Tools Platform meeting 2023",
     "url": "https://elixir-europe.org/events/elixir-tools-platform-f2f-hybrid-meeting",
     "where": "Leiden, Netherlands"
@@ -319,7 +319,7 @@
     "start": "2023-04-12",
     "startTime": "",
     "summary": "Community meeting and implementation study kick-off, with a workshop on microbiome modelling.",
-    "timezone": "Europe/Lisbon",
+    "timezone": "Europe/London",
     "title": "ELIXIR Systems Biology Community meeting 2023",
     "url": "https://elixir-europe.org/intranet?destination=node/294322",
     "where": "Braga, Portugal and online"
@@ -345,7 +345,7 @@
     "start": "2023-10-30",
     "startTime": "",
     "summary": "A week of hacking on projects that tackle challenges in bioinformatics.",
-    "timezone": "Europe/Madrid",
+    "timezone": "Europe/Paris",
     "title": "BioHackathon Europe 2023",
     "url": "https://elixir-europe.org/events/biohackathon-europe",
     "where": "Barcelona, Spain"
@@ -358,7 +358,7 @@
     "start": "2023-04-13",
     "startTime": "",
     "summary": "Experts on AI in healthcare discuss health digitalisation and data-driven innovation.",
-    "timezone": "Europe/Amsterdam",
+    "timezone": "Europe/Paris",
     "title": "ELIXIR Innovation and SME Forum: AI in health research",
     "url": "https://elixir-europe.org/events/innovation-sme-forum-ai-health-research",
     "where": "Utrecht, Netherlands"
@@ -371,7 +371,7 @@
     "start": "2022-11-08",
     "startTime": "",
     "summary": "International funders set an agenda for sustainable research software.",
-    "timezone": "Europe/Amsterdam",
+    "timezone": "Europe/Paris",
     "title": "Future of Research Software workshop",
     "url": "https://future-of-research-software.org/",
     "where": "Amsterdam, Netherlands"
@@ -384,7 +384,7 @@
     "start": "2022-12-12",
     "startTime": "",
     "summary": "The first German BioHackathon, with 11 projects.",
-    "timezone": "Europe/Berlin",
+    "timezone": "Europe/Paris",
     "title": "BioHackathon Germany 2022",
     "url": "https://www.denbi.de/",
     "where": "Wittenberg, Germany"
@@ -397,7 +397,7 @@
     "start": "2022-09-28",
     "startTime": "",
     "summary": "ELIXIR Portugal's annual meeting, with its scientific advisory board review.",
-    "timezone": "Europe/Lisbon",
+    "timezone": "Europe/London",
     "title": "BioData.pt All Hands 2022",
     "url": "https://biodata.pt/",
     "where": "Portugal"
@@ -482,7 +482,7 @@
   },
   {
     "end": "2022-08-23",
-    "endTime": "00:00",
+    "endTime": "",
     "host": "ELIXIR IDP Community",
     "role": "Recommended",
     "start": "2022-08-16",
@@ -579,7 +579,7 @@
     "start": "2021-03-04",
     "startTime": "",
     "summary": "National health data infrastructures, Health-RI communities and international perspectives.",
-    "timezone": "Europe/Amsterdam",
+    "timezone": "Europe/Paris",
     "title": "Health-RI conference 2021",
     "url": "https://www.aanmelder.nl/hri2021",
     "where": "Online"
@@ -891,7 +891,7 @@
     "start": "2020-10-20",
     "startTime": "",
     "summary": "Computing skills for reproducible research.",
-    "timezone": "Europe/Berlin",
+    "timezone": "Europe/Paris",
     "title": "Software Carpentry course 2020",
     "url": "https://www.denbi.de/training/789-software-carpentry-course-2020",
     "where": "EMBL Heidelberg, Heidelberg, Germany"

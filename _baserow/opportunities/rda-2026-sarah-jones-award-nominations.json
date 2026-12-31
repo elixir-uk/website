@@ -1,16 +1,18 @@
 {
   "amount": "",
   "apply": "https://www.rd-alliance.org/news/nominations-open-2026-sarah-jones-award/",
-  "body": "<p>Bi-annual award for contribution to collaboration in Open Science.</p>",
-  "deadline": "2026-06-15 00:59:00+01:00",
+  "body": "",
+  "deadline": "2026-06-14 23:59:00+01:00",
   "duration": "",
   "excerpt": "Nominate someone for the award that recognises contributions to collaboration in Open Science.",
   "frequency": "",
   "funder": "Research Data Alliance",
   "image": null,
+  "page": false,
   "related": {},
   "rowId": 34,
   "slug": "rda-2026-sarah-jones-award-nominations",
+  "timezone": "Europe/London",
   "title": "RDA 2026 Sarah Jones Award – nominations",
   "type": "External call"
 }

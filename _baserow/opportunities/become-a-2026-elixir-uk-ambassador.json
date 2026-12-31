@@ -8,9 +8,11 @@
   "frequency": "Annual",
   "funder": "ELIXIR-UK",
   "image": "/assets/uploads/illustration-isometrics-team-rowing.svg",
+  "page": true,
   "related": {},
   "rowId": 19,
   "slug": "become-a-2026-elixir-uk-ambassador",
+  "timezone": "Europe/London",
   "title": "Become a 2026 ELIXIR-UK Ambassador",
   "type": "Internal call for members"
 }

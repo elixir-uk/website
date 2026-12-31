@@ -8,9 +8,11 @@
   "frequency": "",
   "funder": "UKRI Medical Research Council",
   "image": null,
+  "page": true,
   "related": {},
   "rowId": 75,
   "slug": "mrc-human-functional-genomics-initiative-clusters",
+  "timezone": "Europe/London",
   "title": "MRC Human Functional Genomics Initiative clusters",
   "type": "External call"
 }

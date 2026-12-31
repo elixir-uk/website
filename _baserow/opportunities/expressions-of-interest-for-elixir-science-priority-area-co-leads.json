@@ -8,9 +8,11 @@
   "frequency": "",
   "funder": "ELIXIR",
   "image": null,
+  "page": true,
   "related": {},
   "rowId": 74,
   "slug": "expressions-of-interest-for-elixir-science-priority-area-co-leads",
+  "timezone": "Europe/London",
   "title": "Expressions of interest for ELIXIR Science Priority Area co-leads",
   "type": "External call"
 }

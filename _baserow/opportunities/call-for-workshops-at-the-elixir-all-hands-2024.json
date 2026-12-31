@@ -8,9 +8,11 @@
   "frequency": "",
   "funder": "ELIXIR",
   "image": null,
+  "page": true,
   "related": {},
   "rowId": 71,
   "slug": "call-for-workshops-at-the-elixir-all-hands-2024",
+  "timezone": "Europe/London",
   "title": "Call for workshops at the ELIXIR All Hands 2024",
   "type": "External call"
 }

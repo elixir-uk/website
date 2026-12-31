@@ -8,9 +8,11 @@
   "frequency": "",
   "funder": "AgroServ",
   "image": null,
+  "page": true,
   "related": {},
   "rowId": 72,
   "slug": "agroserv-call-for-proposals-access-to-research-services",
+  "timezone": "Europe/London",
   "title": "AgroServ call for proposals: access to research services",
   "type": "External call"
 }

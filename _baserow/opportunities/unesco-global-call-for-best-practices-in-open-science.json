@@ -8,9 +8,11 @@
   "frequency": "",
   "funder": "UNESCO",
   "image": null,
+  "page": true,
   "related": {},
   "rowId": 85,
   "slug": "unesco-global-call-for-best-practices-in-open-science",
+  "timezone": "Europe/London",
   "title": "UNESCO global call for best practices in open science",
   "type": "External call"
 }

@@ -8,9 +8,11 @@
   "frequency": "",
   "funder": "ELIXIR Training Platform",
   "image": null,
+  "page": true,
   "related": {},
   "rowId": 87,
   "slug": "elixir-node-to-node-training-exchange-funding",
+  "timezone": "Europe/London",
   "title": "ELIXIR Node-to-Node training exchange funding",
   "type": "External call"
 }

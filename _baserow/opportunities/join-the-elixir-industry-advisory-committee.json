@@ -8,9 +8,11 @@
   "frequency": "",
   "funder": "ELIXIR",
   "image": null,
+  "page": true,
   "related": {},
   "rowId": 83,
   "slug": "join-the-elixir-industry-advisory-committee",
+  "timezone": "Europe/London",
   "title": "Join the ELIXIR Industry Advisory Committee",
   "type": "External call"
 }

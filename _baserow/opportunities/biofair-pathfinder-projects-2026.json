@@ -8,9 +8,11 @@
   "frequency": "",
   "funder": "BioFAIR",
   "image": null,
+  "page": true,
   "related": {},
   "rowId": 23,
   "slug": "biofair-pathfinder-projects-2026",
+  "timezone": "Europe/London",
   "title": "BioFAIR Pathfinder Projects 2026",
   "type": "External call"
 }

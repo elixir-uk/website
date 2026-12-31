@@ -8,9 +8,11 @@
   "frequency": "",
   "funder": "FAIRplus",
   "image": null,
+  "page": true,
   "related": {},
   "rowId": 86,
   "slug": "fairplus-fellowship-programme",
+  "timezone": "Europe/London",
   "title": "FAIRplus Fellowship Programme",
   "type": "External call"
 }

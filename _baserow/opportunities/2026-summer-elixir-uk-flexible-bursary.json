@@ -8,9 +8,11 @@
   "frequency": "Bi-annual",
   "funder": "ELIXIR-UK",
   "image": "/assets/uploads/illustration-isometrics-application-bursaries.png",
+  "page": true,
   "related": {},
   "rowId": 10,
   "slug": "2026-summer-elixir-uk-flexible-bursary",
+  "timezone": "Europe/London",
   "title": "2026 Summer ELIXIR-UK Flexible bursary",
   "type": "Internal call for members"
 }

@@ -1,16 +1,18 @@
 {
   "amount": "",
   "apply": "https://app.onlinesurveys.jisc.ac.uk/s/liverpool/reskill-mentor-application-form",
-  "body": "<p>MRC reskilling scheme: 9–12 month one-to-one mentorship for wet-lab scientists moving into data science.</p>",
+  "body": "",
   "deadline": null,
   "duration": "",
   "excerpt": "Volunteer mentors needed: guide a wet-lab scientist moving into data science, one to one, for nine to 12 months.",
   "frequency": "",
   "funder": "MRC",
   "image": null,
+  "page": false,
   "related": {},
   "rowId": 35,
   "slug": "biodatabridge-volunteer-mentors-needed",
+  "timezone": "Europe/London",
   "title": "BioDataBridge – volunteer mentors needed",
   "type": "External call"
 }

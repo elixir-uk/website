@@ -8,9 +8,11 @@
   "frequency": "Annual",
   "funder": "ELIXIR-UK",
   "image": null,
+  "page": true,
   "related": {},
   "rowId": 20,
   "slug": "elixir-uk-impact-award-2026",
+  "timezone": "Europe/London",
   "title": "ELIXIR-UK Impact Award 2026",
   "type": "Internal call for members"
 }

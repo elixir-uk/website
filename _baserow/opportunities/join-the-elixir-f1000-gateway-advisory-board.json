@@ -8,9 +8,11 @@
   "frequency": "",
   "funder": "ELIXIR",
   "image": null,
+  "page": true,
   "related": {},
   "rowId": 81,
   "slug": "join-the-elixir-f1000-gateway-advisory-board",
+  "timezone": "Europe/London",
   "title": "Join the ELIXIR F1000 Gateway Advisory Board",
   "type": "External call"
 }

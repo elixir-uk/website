@@ -8,9 +8,11 @@
   "frequency": "one-off",
   "funder": "UKRI",
   "image": "/assets/uploads/UK_Research_and_Innovation_logo.svg",
+  "page": true,
   "related": {},
   "rowId": 5,
   "slug": "access-compute-resource-for-ai-x-engineering-biology-research",
+  "timezone": "Europe/London",
   "title": "Access compute resource for AI x engineering biology research",
   "type": "External call"
 }

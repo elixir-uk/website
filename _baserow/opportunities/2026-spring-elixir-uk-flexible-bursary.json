@@ -8,9 +8,11 @@
   "frequency": "Quarterly",
   "funder": "",
   "image": "/assets/uploads/illustration-isometrics-application-bursaries.png",
+  "page": true,
   "related": {},
   "rowId": 17,
   "slug": "2026-spring-elixir-uk-flexible-bursary",
+  "timezone": "Europe/London",
   "title": "2026 Spring ELIXIR-UK Flexible bursary",
   "type": "Internal call for members"
 }

@@ -8,9 +8,11 @@
   "frequency": "Annual",
   "funder": "BioFAIR",
   "image": "/assets/uploads/logo-biofair.svg",
+  "page": true,
   "related": {},
   "rowId": 9,
   "slug": "become-a-biofair-fellow-applications-open-for-2026-27-cohort",
+  "timezone": "Europe/London",
   "title": "Become a BioFAIR Fellow: applications open for 2026/27 cohort",
   "type": "External call"
 }

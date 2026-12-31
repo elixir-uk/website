@@ -8,9 +8,11 @@
   "frequency": "",
   "funder": "ELIXIR-UK",
   "image": null,
+  "page": true,
   "related": {},
   "rowId": 84,
   "slug": "2022-call-for-elixir-uk-services",
+  "timezone": "Europe/London",
   "title": "2022 Call for ELIXIR-UK services",
   "type": "Service call"
 }

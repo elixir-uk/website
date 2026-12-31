@@ -8,9 +8,11 @@
   "frequency": "",
   "funder": "",
   "image": null,
+  "page": true,
   "related": {},
   "rowId": 13,
   "slug": "jmbs-2025-special-issue",
+  "timezone": "Europe/London",
   "title": "Contribute to JMB's 2025 Special Issue on Computational Resources for Molecular Biology",
   "type": "External call"
 }

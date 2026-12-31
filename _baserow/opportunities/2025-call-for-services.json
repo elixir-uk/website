@@ -8,9 +8,11 @@
   "frequency": "",
   "funder": "",
   "image": null,
+  "page": true,
   "related": {},
   "rowId": 14,
   "slug": "2025-call-for-services",
+  "timezone": "Europe/London",
   "title": "2025 Call for ELIXIR-UK services",
   "type": "Service call"
 }
