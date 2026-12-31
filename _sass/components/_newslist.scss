@@ -90,3 +90,9 @@
   a.upd__item:hover .upd__name { color: var(--orange-text); }
   .upd__text { font-size: var(--fs-sm); line-height: 1.5; color: var(--muted); }
   .upd--page { margin: 0; }
+
+// Quick updates page: the call to share an update, above the filters (link from _data/forms.yml)
+.upd-submit { display: flex; flex-direction: column; gap: var(--s2); margin: 0 0 var(--s6); padding: var(--s5) var(--s6); border-radius: 22px 6px; background: var(--navy); color: var(--on-dark); }
+.upd-submit:hover { color: var(--on-dark); background: var(--blue-dark); }
+.upd-submit__h { font-size: 1.2rem; font-weight: 900; line-height: 1.2; color: var(--white); }
+.upd-submit .more-link { margin-top: var(--s2); color: var(--orange-soft); }

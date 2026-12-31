@@ -1,4 +1,4 @@
-// Quick updates: filter by search text and by ticking years, source websites, Communities and members.
+// Quick updates: filter by search text and by ticking years, Communities and members.
 // Within a filter any ticked box matches; across filters every one with something ticked has to match.
 // The choices are kept in the address so a view can be shared.
 const fold = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
@@ -14,7 +14,6 @@ if (uf) {
   const text = new Map(rows.map((r) => [r, fold(r.textContent)]));
   const values = {
     year: (r) => [r.dataset.year],
-    host: (r) => [r.dataset.host],
     act: (r) => r.dataset.acts.split(" "),
     mem: (r) => r.dataset.mems.split(" "),
   };

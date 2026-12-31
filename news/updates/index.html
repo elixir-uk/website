@@ -8,10 +8,16 @@ description: Short news from ELIXIR and the wider life-science data community, a
 {%- assign f = site.data.gen.pages.news.update_filters -%}
 <section class="section">
   <div class="container">
+    {%- if site.data.forms.submit_news != "" %}
+    <a class="upd-submit" href="{{ site.data.forms.submit_news }}" rel="noopener">
+      <span class="upd-submit__h">Got news for the community?</span>
+      <span>A new resource, paper, release or milestone from your group – send it in and we'll consider sharing it here and in our weekly brief.</span>
+      <span class="more-link">Share an update</span>
+    </a>
+    {%- endif %}
     <form class="pfilter" data-ufilter role="search" aria-label="Filter updates">
       <label class="pfilter__field pfilter__field--search"><span>Search</span><input type="search" name="q" placeholder="Topic, organisation or keyword" autocomplete="off"></label>
       {%- include pfilter-multi.html name="year" label="Year" all="Any year" options=f.years key="slug" text="name" %}
-      {%- include pfilter-multi.html name="host" label="From" all="Any website" options=f.hosts key="slug" text="name" %}
       {%- include pfilter-multi.html name="act" label="Community or Club" all="All" options=f.acts key="slug" text="name" %}
       {%- include pfilter-multi.html name="mem" label="Member organisation" all="All members" options=f.mems key="slug" text="name" %}
       <p class="pfilter__status" aria-live="polite"><span data-ufilter-status></span> <button type="reset" class="linkish" data-ufilter-reset hidden>Clear filters</button></p>
