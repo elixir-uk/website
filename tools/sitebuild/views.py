@@ -993,11 +993,7 @@ class Views:
                 return d.isoformat()
             h, m = map(int, tm.split(':'))
             return dt.datetime(d.year, d.month, d.day, h, m, tzinfo=ZoneInfo(e.get('timezone') or 'Europe/London')).isoformat()
-        ymd = lambda d: d.strftime('%Y%m%d')
-        hm = lambda tm: tm.replace(':', '') + '00'
         end_d = e['end'] or e['start']
-        dates = f"{ymd(e['start'])}T{hm(e['startTime'])}/{ymd(end_d)}T{hm(e['endTime'] or e['startTime'])}" if e['startTime'] else f"{ymd(e['start'])}/{ymd(end_d + dt.timedelta(days=1))}"
-        cal = f"https://calendar.google.com/calendar/render?action=TEMPLATE&text={urllib.parse.quote(plain(e['title']))}&dates={dates}&ctz={e.get('timezone') or 'Europe/London'}" + (f"&location={urllib.parse.quote(where)}" if where else '')
         virtual = {'@type': 'VirtualLocation', 'url': e['registration'] or f"https://elixiruknode.org/events/{e['slug']}/"}
         physical = {'@type': 'Place', 'name': e['venue'] or e['locality'] or None, 'address': {'@type': 'PostalAddress', 'streetAddress': e['street'] or None,
                     'addressLocality': e['locality'] or None, 'postalCode': e['postcode'] or None, 'addressCountry': e['country'] or 'GB'}}
@@ -1008,7 +1004,7 @@ class Views:
             'month': date_span(e['start'], e['end'])['month'], 'day': date_span(e['start'], e['end'])['day'], 'when': when, 'when_card': when if multi else date_parts(e['start'])['full'],
             'time': time, 'where': t(where) if where else None, 'cost': cost,
             'where_card': 'Online' if e['format'] == 'online' else (t(where) + (' and online' if e['format'] == 'hybrid' else '') if where else formats[e['format']]),
-            'cta': 'Join in' if call else 'Register', 'calendar': cal, 'join': join, 'standfirst': t(e['standfirst']) or None,
+            'cta': 'Join in' if call else 'Register', 'join': join, 'standfirst': t(e['standfirst']) or None,
             'registration': e['registration'], 'programme': e['programme'], 'recording': e['recording'], 'slides': e['slides'],
             'speakers': [self.person(p) for p in speakers],
             'orgs': [{'href': f"/activities/{o['slug']}/", 'name': t(o['name']), 'icon': self.icon(o),

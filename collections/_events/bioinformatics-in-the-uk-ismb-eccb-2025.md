@@ -1,8 +1,8 @@
 ---
 title: Bioinformatics in the UK Track at ISMB / ECCB 2025
 standfirst: "A track dedicated to bioinformatics in the UK at the ISMB/ECCB 2025 conference."
-start: "2025-07-21 '11:20'"
-end: "2025-07-21 '20:00'"
+start: "2025-07-21 11:20"
+end: "2025-07-21 20:00"
 type: Conference
 online: false
 format: in-person

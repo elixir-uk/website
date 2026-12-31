@@ -120,7 +120,7 @@ class Check:
         if isinstance(v, dt.datetime):
             return v.date(), f'{v:%H:%M}'
         text = '' if v is None else str(v).strip()
-        m = re.match(r'^(\d{4}-\d{2}-\d{2})(?:[ T](\d{1,2}:\d{2}))?', text)
+        m = re.match(r'^(\d{4}-\d{2}-\d{2})(?:[ T](\d{1,2}:\d{2})(?::\d{2})?)?$', text)
         if not text:
             if required:
                 REPORT.error(self.where, f'"{key}" is required (a date and time such as 2026-11-25 10:00)')
